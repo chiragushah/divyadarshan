@@ -218,6 +218,7 @@ const GULIKA = [7, 6, 5, 4, 3, 2, 1]
 
 export const CHOGHADIYA_CYCLE = ['Udveg', 'Chal', 'Labh', 'Amrit', 'Kaal', 'Shubh', 'Rog'] as const
 const CHOG_DAY_START = ['Udveg', 'Amrit', 'Rog', 'Labh', 'Shubh', 'Chal', 'Kaal']
+const CHOG_NIGHT_CYCLE = ['Shubh', 'Amrit', 'Chal', 'Rog', 'Kaal', 'Labh', 'Udveg']
 const CHOG_NIGHT_START = ['Shubh', 'Chal', 'Kaal', 'Udveg', 'Amrit', 'Rog', 'Labh']
 
 export const HORA_LORDS = ['Sun', 'Venus', 'Mercury', 'Moon', 'Saturn', 'Jupiter', 'Mars'] as const
@@ -290,9 +291,9 @@ export function computePanchang(y: number, m: number, d: number, loc: Location):
     chog.push({ name: CHOGHADIYA_CYCLE[(dStart + i) % 7], start: iso(rs + i * part), end: iso(rs + (i + 1) * part), night: false })
   }
   const nPart = nightLen / 8
-  const nStart = CHOGHADIYA_CYCLE.indexOf(CHOG_NIGHT_START[vi] as never)
+  const nStart = CHOG_NIGHT_CYCLE.indexOf(CHOG_NIGHT_START[vi])
   for (let i = 0; i < 8; i++) {
-    chog.push({ name: CHOGHADIYA_CYCLE[(nStart + i) % 7], start: iso(ss + i * nPart), end: iso(ss + (i + 1) * nPart), night: true })
+    chog.push({ name: CHOG_NIGHT_CYCLE[(nStart + i) % 7], start: iso(ss + i * nPart), end: iso(ss + (i + 1) * nPart), night: true })
   }
 
   // Hora: 12 day + 12 night, starting with the weekday lord.

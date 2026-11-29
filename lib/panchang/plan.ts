@@ -31,8 +31,11 @@ export function buildPlan(p: PanchangDay): PlanSlot[] {
     if (overlaps(s, e, p.rahuKaal.start, p.rahuKaal.end)) { cautions.push('Rahu Kaal'); score -= 2 }
     if (overlaps(s, e, p.yamaganda.start, p.yamaganda.end)) { cautions.push('Yamaganda'); score -= 1 }
     if (overlaps(s, e, p.gulika.start, p.gulika.end)) { cautions.push('Gulika Kaal'); score -= 1 }
-    if (overlaps(s, e, p.abhijit.start, p.abhijit.end)) { bonus.push('Abhijit Muhurat'); score += 2 }
+    // Many traditions do not count Abhijit on Wednesday, so it earns no bonus then.
+    if (p.varaIndex !== 3 && overlaps(s, e, p.abhijit.start, p.abhijit.end)) { bonus.push('Abhijit Muhurat'); score += 2 }
     if (overlaps(s, e, p.brahmaMuhurta.start, p.brahmaMuhurta.end)) { bonus.push('Brahma Muhurta'); score += 1 }
+    // A bonus never lifts a slot that sits in a kaal (Rahu/Yama/Gulika) above Good.
+    if (cautions.length && score > 2) score = 2
     const rating: PlanSlot['rating'] = score >= 3 ? 'Excellent' : score >= 1 ? 'Good' : score === 0 ? 'Neutral' : 'Avoid new starts'
     const hg: Guide = HORA_GUIDE[h.name]
     const cg: Guide = CHOG_GUIDE[chog.name]
@@ -45,5 +48,5 @@ export function buildPlan(p: PanchangDay): PlanSlot[] {
 
 /** Best contiguous-ish windows of the day for a quick "best times" summary. */
 export function bestSlots(plan: PlanSlot[], n = 3): PlanSlot[] {
-  return [...plan].filter(s => s.score >= 3 && !s.cautions.includes('Rahu Kaal')).sort((a, b) => b.score - a.score).slice(0, n).sort((a, b) => t(a.start) - t(b.start))
+  return [...plan].filter(s => s.score >= 3 && s.cautions.length === 0).sort((a, b) => b.score - a.score).slice(0, n).sort((a, b) => t(a.start) - t(b.start))
 }

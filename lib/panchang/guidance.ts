@@ -5,7 +5,7 @@
 export interface Guide { quality: 'best' | 'good' | 'neutral' | 'avoid'; goodFor: string[]; avoid: string[]; note: string }
 
 export const HORA_GUIDE: Record<string, Guide> = {
-  Sun: { quality: 'neutral', goodFor: ['Meeting officials or elders', 'Government paperwork', 'Surya Namaskar and Surya puja', 'Taking charge of a task'], avoid: ['Starting a partnership', 'Arguments with seniors'], note: 'Hora of authority, vitality and the father.' },
+  Sun: { quality: 'neutral', goodFor: ['Meeting officials or elders', 'Government paperwork', 'Surya Namaskar and Surya puja', 'Taking charge of a task'], avoid: ['Arguments with seniors', 'Ego-driven decisions'], note: 'Hora of authority, vitality and the father.' },
   Moon: { quality: 'good', goodFor: ['Travel and short trips', 'Trading in liquids, dairy, food', 'Puja of Shiva or the Devi', 'Time with mother and family'], avoid: ['Legal confrontations', 'Decisions made in a restless mood'], note: 'Hora of the mind, nourishment and care. Strongest in the bright fortnight.' },
   Mars: { quality: 'avoid', goodFor: ['Property and land matters', 'Sport, exercise, strength work', 'Recovering dues', 'Hanuman or Kartikeya puja'], avoid: ['Signing partnerships', 'Starting auspicious ceremonies', 'Heated discussions'], note: 'Hora of energy and conflict. Good for bold, physical work.' },
   Mercury: { quality: 'good', goodFor: ['Studying and exams', 'Writing, accounts, contracts', 'Business deals and negotiation', 'Learning a new skill'], avoid: ['Rushing through paperwork'], note: 'Hora of intellect, speech and trade.' },
@@ -20,7 +20,7 @@ export const CHOG_GUIDE: Record<string, Guide> = {
   Labh: { quality: 'good', goodFor: ['Business, trade, starting studies, money matters'], avoid: [], note: 'Gain. Good for work that should bring returns.' },
   Chal: { quality: 'neutral', goodFor: ['Travel, errands, anything that involves movement'], avoid: ['Fixed, long-term commitments'], note: 'Moving. Fine for travel, not for settling things.' },
   Udveg: { quality: 'avoid', goodFor: ['Government or official work'], avoid: ['New ventures', 'Auspicious ceremonies'], note: 'Anxiety. Better kept for routine or official matters.' },
-  Rog: { quality: 'avoid', goodFor: ['Completing pending tasks'], avoid: ['New starts', 'Medical procedures that can wait'], note: 'Illness. Avoid fresh beginnings.' },
+  Rog: { quality: 'avoid', goodFor: ['Completing pending tasks'], avoid: ['New starts', 'Starting treatment or elective procedures'], note: 'Illness. Avoid fresh beginnings.' },
   Kaal: { quality: 'avoid', goodFor: ['Quiet meditation, silent japa'], avoid: ['New starts', 'Long travel', 'Important decisions'], note: 'Loss. The weakest slot of the day.' },
 }
 
