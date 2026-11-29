@@ -472,7 +472,7 @@ export const FESTIVALS: Festival[] = [
       { region: 'South India (Chidambaram)', note: 'Women in silk sarees, men in veshti with angavastram, for the Nataraja abhishekams and dance offerings.' },
     ],
     dates2026: '15 February 2026',
-    dates2027: '5 March 2027',
+    dates2027: '6 March 2027',
     dateNote: 'Maha Shivaratri falls on the Chaturdashi of the dark fortnight of Phalguna (Magha in some regions). The worship is a night-long vigil through four prahars; the date shifts across Feb–March each year.',
     mythology: 'Many sacred events are tied to this night. It is held to be the night Shiva performed the Tandava — the cosmic dance of creation, preservation and dissolution — and the night of his marriage to Parvati. It is also the night Shiva manifested as the Lingodbhava, an infinite column of fire whose top and base neither Brahma nor Vishnu could find, humbling their pride. And during the churning of the ocean, when the deadly halahala poison emerged, Shiva drank it to save creation, holding it in his throat (which turned blue — Neelkantha); the night-long vigil honours his sacrifice.',
     history: 'Maha Shivaratri is attested in the Puranas and in centuries of temple tradition across the Shaiva world. The all-night abhishekam at the twelve Jyotirlingas, the Bhasma Aarti of Ujjain, and the gathering of ascetic orders (naga sadhus, aghoris) are traditions documented over many generations.',
