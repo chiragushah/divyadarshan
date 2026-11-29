@@ -16,7 +16,7 @@ export function buildDigest(p: PanchangDay, link?: string): string {
   const lines: string[] = [
     '🕉️ *DivyaDarshanam Panchang*',
     `📅 *${dateLong(p.dateKey)}* · ${p.location.name}`,
-    `_${p.lunar.masaAmanta} · ${tl.paksha} paksha_`,
+    `_${p.lunar.masaAmanta} (amanta) · ${tl.paksha} paksha_`,
     '',
     `🌅 ${fmtTime(p.sunrise)}   🌇 ${fmtTime(p.sunset)}`,
     `🌙 *Tithi:* ${tl.paksha} ${tl.name} till ${fmtEnd(p.tithis[0].end, p.dateKey)}`,
@@ -27,10 +27,11 @@ export function buildDigest(p: PanchangDay, link?: string): string {
   lines.push('', '✅ *Auspicious times*')
   lines.push(`• Abhijit Muhurat: ${fmtTime(p.abhijit.start)} – ${fmtTime(p.abhijit.end)}${p.varaIndex === 3 ? ' _(not counted on Wednesday in many traditions)_' : ''}`)
   for (const b of best) lines.push(`• ${fmtTime(b.start)} – ${fmtEnd(b.end, p.dateKey)}: ${b.hora} hora, ${b.choghadiya}`)
-  lines.push('', '⚠️ *Avoid new work*')
+  lines.push('', '⚠️ *Better not to begin new work*')
   lines.push(`• Rahu Kaal: ${fmtTime(p.rahuKaal.start)} – ${fmtTime(p.rahuKaal.end)}`)
   lines.push(`• Yamaganda: ${fmtTime(p.yamaganda.start)} – ${fmtTime(p.yamaganda.end)}`)
   lines.push('', `🙏 _${p.vara}: ${VARA_FOCUS[p.vara].text}_`)
+  lines.push('', '_Guidance only; confirm major muhurats with your priest._')
   if (link) lines.push('', `Hour-by-hour guide: ${link}`)
   return lines.join('\n')
 }

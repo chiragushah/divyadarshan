@@ -124,8 +124,9 @@ function sunTimes(date: Date, loc: Location) {
 
 function moonTimes(date: Date, loc: Location) {
   const obs = new Astronomy.Observer(loc.lat, loc.lng, 0)
-  const rise = Astronomy.SearchRiseSet(Astronomy.Body.Moon, obs, +1, date, 1.2)
-  const set = Astronomy.SearchRiseSet(Astronomy.Body.Moon, obs, -1, date, 1.2)
+  // Panchang convention: the Moon's centre at geometric altitude 0 (matches drik-style sources).
+  const rise = Astronomy.SearchAltitude(Astronomy.Body.Moon, obs, +1, date, 1.2, 0)
+  const set = Astronomy.SearchAltitude(Astronomy.Body.Moon, obs, -1, date, 1.2, 0)
   return { rise: rise?.date ?? null, set: set?.date ?? null }
 }
 
@@ -198,7 +199,7 @@ function lunarInfo(at: Date): LunarInfo {
     masaAmanta: (adhik ? 'Adhik ' : '') + MASAS[idx],
     masaPurnimanta: (adhik ? 'Adhik ' : '') + MASAS[purnIdx],
     adhik,
-    ritu: RITUS[Math.floor(((adhik ? idx : idx) % 12) / 2)],
+    ritu: RITUS[Math.floor(((Math.floor(sunS / 30) + 1) % 12) / 2)],  // solar ritu from the Sun's sidereal rashi
     ayana,
     vikramSamvat: vikram,
     shakaYear: shaka,
@@ -325,7 +326,7 @@ export function computePanchang(y: number, m: number, d: number, loc: Location):
   const tMid = Math.floor(elongation(new Date(rs + dayLen / 2)) / 12) + 1
   if (tMid === 4) flags.push('Vinayaka Chaturthi')
   if (tMid === 8 || tMid === 23) flags.push('Ashtami')
-  if (tMid === 14) flags.push('Chaturdashi')
+  if (tMid === 14 || tMid === 29) flags.push('Chaturdashi')
 
   return {
     dateKey: `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`,
@@ -335,8 +336,8 @@ export function computePanchang(y: number, m: number, d: number, loc: Location):
     sunrise: rise.toISOString(),
     sunset: set.toISOString(),
     nextSunrise: nextRise.toISOString(),
-    moonrise: moon.rise?.toISOString() ?? null,
-    moonset: moon.set?.toISOString() ?? null,
+    moonrise: moon.rise && moon.rise.getTime() < nextRise.getTime() ? moon.rise.toISOString() : null,
+    moonset: moon.set && moon.set.getTime() < nextRise.getTime() ? moon.set.toISOString() : null,
     dayLengthMin: Math.round(dayLen / MS_MIN),
     tithis, nakshatras, yogas, karanas,
     paksha: tithiNum <= 15 ? 'Shukla' : 'Krishna',

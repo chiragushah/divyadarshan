@@ -37,7 +37,7 @@ export function buildPlan(p: PanchangDay): PlanSlot[] {
     const nr = t(p.nextSunrise)
     if (overlaps(s, e, new Date(nr - 96 * 60e3).toISOString(), new Date(nr - 48 * 60e3).toISOString())) { bonus.push('Brahma Muhurta'); score += 1 }
     // A bonus never lifts a slot that sits in a kaal (Rahu/Yama/Gulika) above Good.
-    if (cautions.length && score > 2) score = 2
+    if ((cautions.length || p.flags.includes('Amavasya')) && score > 2) score = 2
     const rating: PlanSlot['rating'] = score >= 3 ? 'Excellent' : score >= 1 ? 'Good' : score === 0 ? 'Neutral' : 'Avoid new starts'
     const hg: Guide = HORA_GUIDE[h.name]
     const cg: Guide = CHOG_GUIDE[chog.name]

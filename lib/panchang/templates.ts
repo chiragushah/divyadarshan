@@ -11,7 +11,7 @@ export function digestParams(p: PanchangDay): string[] {
     p.location.name,                                            // {{2}}
     `${tl.paksha} ${tl.name} till ${fmtEnd(p.tithis[0].end, p.dateKey)}`, // {{3}}
     `${p.nakshatras[0].name} till ${fmtEnd(p.nakshatras[0].end, p.dateKey)}`, // {{4}}
-    `${fmtTime(p.abhijit.start)}-${fmtTime(p.abhijit.end)}`,    // {{5}}
+    `${fmtTime(p.abhijit.start)}-${fmtTime(p.abhijit.end)}${p.varaIndex === 3 ? ' (optional on Wednesday)' : ''}`, // {{5}}
     `${fmtTime(p.rahuKaal.start)}-${fmtTime(p.rahuKaal.end)}`,  // {{6}}
     best || 'see app',                                          // {{7}}
   ]
@@ -27,7 +27,7 @@ export interface AlertEvent { key: string; label: string; start: string; end: st
 export function alertEvents(p: PanchangDay): AlertEvent[] {
   const ev: AlertEvent[] = [
     { key: 'brahma', label: 'Brahma Muhurta begins', start: p.brahmaMuhurta.start, end: p.brahmaMuhurta.end, rating: 'Excellent', goodFor: 'Meditation, japa, study' },
-    { key: 'abhijit', label: 'Abhijit Muhurat begins', start: p.abhijit.start, end: p.abhijit.end, rating: 'Excellent', goodFor: 'Any important new beginning' },
+    ...(p.varaIndex === 3 ? [] : [{ key: 'abhijit', label: 'Abhijit Muhurat begins', start: p.abhijit.start, end: p.abhijit.end, rating: 'Excellent', goodFor: 'Any important new beginning' }]),
     { key: 'rahu', label: 'Rahu Kaal begins', start: p.rahuKaal.start, end: p.rahuKaal.end, rating: 'Avoid new starts', goodFor: 'Routine work only' },
   ]
   // No pre-dawn pings: skip Brahma Muhurta alerts that would land before 05:00 IST.

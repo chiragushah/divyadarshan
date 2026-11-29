@@ -166,7 +166,7 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
             <Row label="Rashi">Sun in {p.sunRashi}, Moon in {p.moonRashi}</Row>
             <Row label="Lunar month">{p.lunar.masaAmanta} (amanta) · {p.lunar.masaPurnimanta} (purnimanta)</Row>
             <Row label="Season">{p.lunar.ritu} ritu · {p.lunar.ayana}</Row>
-            <Row label="Year">Vikram Samvat {p.lunar.vikramSamvat} · Shaka {p.lunar.shakaYear} · {p.lunar.samvatsara}</Row>
+            <Row label="Year">Vikram Samvat {p.lunar.vikramSamvat} · Shaka {p.lunar.shakaYear} · {p.lunar.samvatsara} (Shaka-style name; some panchangs use a different one)</Row>
           </section>
         </div>
 
@@ -176,7 +176,7 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 12 }}>
             {[
               { s: p.brahmaMuhurta, q: 'good', t: 'Quiet prayer, japa, meditation, study.' },
-              { s: p.abhijit, q: 'best', t: p.varaIndex === 3 ? 'Usually the most auspicious midday window, but many traditions do not count Abhijit on Wednesday. Check with your family pandit before relying on it.' : 'The most auspicious midday window. Good for starting important work.' },
+              { s: p.abhijit, q: 'best', t: p.varaIndex === 3 ? 'Considered an especially favourable midday window, but not counted on Wednesday in many traditions. Check with your family pandit.' : 'Considered an especially favourable midday window. Good for starting important work.' },
               { s: p.rahuKaal, q: 'avoid', t: 'Avoid starting new work, travel or purchases.' },
               { s: p.yamaganda, q: 'avoid', t: 'Avoid auspicious starts.' },
               { s: p.gulika, q: 'avoid', t: 'Good for repeating or finishing work, not for new starts.' },
@@ -209,7 +209,7 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
         <section className="card card-p" style={{ marginBottom: 20 }}>
           <h2 className="font-serif" style={{ fontSize: 21, fontWeight: 600, marginBottom: 4 }}>Hour by hour: what to do when</h2>
           <p style={{ fontSize: 13.5, color: 'var(--muted)', lineHeight: 1.6, marginBottom: 14 }}>
-            Each row is one hora (planetary hour). The rating combines the hora lord, the Choghadiya, Rahu Kaal, Yamaganda, Gulika and Abhijit. Day horas run from sunrise to sunset, night horas from sunset to the next sunrise.
+            Each row is one hora (planetary hour). The rating combines the hora lord, the Choghadiya, Rahu Kaal, Yamaganda, Gulika and Abhijit. Day horas run from sunrise to sunset, night horas from sunset to the next sunrise. Hora and Choghadiya are separate systems; the rating is this app's simple combination of them. It does not consider your personal horoscope (janma nakshatra, tarabala, chandrabala) or the day's tithi, nakshatra, yoga and karana.
           </p>
           {[false, true].map(night => (
             <div key={String(night)} style={{ marginBottom: night ? 0 : 18 }}>
@@ -270,7 +270,7 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
         </section>
 
         <p style={{ fontSize: 12.5, color: 'var(--muted2)', lineHeight: 1.65 }}>
-          Calculated from the positions of the Sun and Moon for {loc.name} (Lahiri ayanamsa, sunrise to sunrise, times in IST). Muhurat and hora guidance follows common almanac tradition; regional panchangs can differ by a few minutes, and a few customs differ in what they recommend. For weddings, grih pravesh and other major rituals, please confirm the final muhurat with your family priest or temple.
+          Calculated from the positions of the Sun and Moon for {loc.name} (Lahiri ayanamsa, sunrise to sunrise, times in IST). Ratings are general guidance for the day. They do not consider your personal horoscope (janma nakshatra, tarabala, chandrabala), nor the day's tithi, nakshatra, yoga or karana. Customs differ by region, and panchangs can differ by a few minutes. Vikram Samvat is shown in the Chaitradi style. For weddings, grih pravesh and other major rituals, please confirm the final muhurat with your family priest or temple.
         </p>
       </div>
     </div>
