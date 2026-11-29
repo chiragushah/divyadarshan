@@ -1,6 +1,7 @@
 'use client'
 import { useEffect, useRef, useState } from 'react'
 import { Bot, CalendarDays, ChefHat, HandHeart, Landmark, Tv } from 'lucide-react'
+import { LIVE_DARSHAN } from '@/lib/featureFlags'
 import LiveToday from '@/components/home/LiveToday'
 
 export default function SplashScreen() {
@@ -149,7 +150,7 @@ export default function SplashScreen() {
           <div style={{display:'flex',gap:24,marginBottom:24,flexWrap:'wrap',justifyContent:'center',maxWidth:640}}>
             {[
               {icon:<Landmark size={24}/>,label:'422 Temples'},
-              {icon:<Tv size={24}/>,label:'Live Darshan'},
+              ...(LIVE_DARSHAN ? [{icon:<Tv size={24}/>,label:'Live Darshan'}] : []),
               {icon:<CalendarDays size={24}/>,label:'Panchang & Muhurat'},
               {icon:<ChefHat size={24}/>,label:'Festivals & Prasad'},
               {icon:<Bot size={24}/>,label:'AI Planner'},

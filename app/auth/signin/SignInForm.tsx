@@ -8,9 +8,9 @@ import { Backpack, BookOpen, Bot, CalendarDays, Compass, FileText, Flame, HandHe
 
 // Full feature list shown on the login page so users know everything they get before signing in.
 const FEATURES = [
-  { icon: <Landmark size={20} />,    label: 'Temple Directory', desc: 'Browse 400+ sacred temples. Filter by deity, state, type and live darshan.' },
+  { icon: <Landmark size={20} />,    label: 'Temple Directory', desc: 'Browse 400+ sacred temples. Filter by deity, state and type.' },
   { icon: <MapPin size={20} />,      label: 'Nearby Temples', desc: 'Find temples around you — with a direction-of-travel filter for temples on your route.' },
-  { icon: <Radio size={20} />,       label: 'Live Darshan', desc: 'Watch live aarti & darshan from 56+ major temples — anytime, anywhere.' },
+  { icon: <CalendarDays size={20} />, label: 'Daily Panchang & Muhurat', desc: 'Tithi, nakshatra, Rahu Kaal, Abhijit Muhurat and an hour-by-hour guide for any city.' },
   { icon: <Flame size={20} />,       label: 'Festival Guide', desc: '51 festivals in depth — significance, rituals, food, prasad, dance, deity & temples to visit.' },
   { icon: <CalendarDays size={20} />,label: 'Festival Calendar', desc: 'Month-wise guide to festivals, pilgrim seasons and auspicious dates.' },
   { icon: <Compass size={20} />,     label: 'Pilgrimage Circuits', desc: 'Curated multi-temple yatra routes — Char Dham, Jyotirlingas and more.' },
@@ -184,9 +184,9 @@ export default function SignInForm() {
             </Link>
 
             <div className="hero">
-              <div className="eyebrow"><span className="ldot" /> 56 Temples Streaming Live Now</div>
+              <div className="eyebrow"><span className="ldot" /> 422 Temples · Daily Panchang · Festival Guide</div>
               <h1>Every sacred temple.<br /><em>One companion.</em></h1>
-              <p className="hero-body">India has over 2 million temples. Planning a pilgrimage means dozens of scattered tabs, outdated blogs, and guesswork on auspicious dates. DivyaDarshanam brings AI-powered planning, live darshan streams, savings tools, and a pilgrim community — into one platform.</p>
+              <p className="hero-body">India has over 2 million temples. Planning a pilgrimage means dozens of scattered tabs, outdated blogs, and guesswork on auspicious dates. DivyaDarshanam brings AI-powered planning, savings tools, and a pilgrim community — into one platform.</p>
             </div>
 
             <div className="divider-line" />

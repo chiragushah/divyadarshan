@@ -7,7 +7,7 @@ import ExploreClient from './ExploreClient'
 
 export const metadata: Metadata = {
   title: 'Explore Temples — DivyaDarshanam',
-  description: 'Browse 294+ sacred temples across India. Filter by deity, state, live darshan and more.',
+  description: 'Browse 294+ sacred temples across India. Filter by deity, state and more.',
 }
 
 interface Props {
@@ -33,9 +33,7 @@ export default async function ExplorePage({ searchParams }: Props) {
   if (searchParams.city)     filter.city       = searchParams.city
   if (searchParams.deity)    filter.deity      = { $regex: searchParams.deity, $options: 'i' }
   if (searchParams.category) filter.categories = searchParams.category
-  if (searchParams.live === 'true') filter.live_status = { $in: ['official', 'channel'] }
-  // ← FIX: Live Darshan tab also filters by has_live
-  if (searchParams.tab === 'darshan') filter.live_status = { $in: ['official', 'channel'] }
+  // Live Darshan filters are switched off (see lib/featureFlags.ts)
   // Religion filter
   if (searchParams.religion) {
     const r = searchParams.religion

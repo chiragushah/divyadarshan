@@ -1,14 +1,15 @@
 'use client'
 import Link from 'next/link'
 import LiveToday from '@/components/home/LiveToday'
+import { LIVE_DARSHAN } from '@/lib/featureFlags'
 
 const TEMPLE_CARDS = [
   { img: 'https://krsnbtjnctdzjg0j.public.blob.vercel-storage.com/temples/kedarnath-temple.jpg', title: 'Kedarnath Temple', desc: 'One of the holiest Shiva shrines. Plan your trek with AI-guided itineraries.', link: '/temple/kedarnath-temple' },
-  { img: 'https://krsnbtjnctdzjg0j.public.blob.vercel-storage.com/temples/tirumala-venkateswara-temple.jpg', title: 'Tirumala Tirupati', desc: 'Most visited temple on Earth. Check live darshan slots.', link: '/temple/tirumala-venkateswara-temple' },
-  { img: 'https://krsnbtjnctdzjg0j.public.blob.vercel-storage.com/temples/kashi-vishwanath-temple.jpg', title: 'Kashi Vishwanath', desc: 'The eternal city of Lord Shiva. Watch live darshan from the Jyotirlinga.', link: '/temple/kashi-vishwanath-temple' },
+  { img: 'https://krsnbtjnctdzjg0j.public.blob.vercel-storage.com/temples/tirumala-venkateswara-temple.jpg', title: 'Tirumala Tirupati', desc: 'Most visited temple on Earth. Plan your visit with timings and best season.', link: '/temple/tirumala-venkateswara-temple' },
+  { img: 'https://krsnbtjnctdzjg0j.public.blob.vercel-storage.com/temples/kashi-vishwanath-temple.jpg', title: 'Kashi Vishwanath', desc: 'The eternal city of Lord Shiva. Explore the Jyotirlinga, its history and aarti timings.', link: '/temple/kashi-vishwanath-temple' },
   { img: 'https://krsnbtjnctdzjg0j.public.blob.vercel-storage.com/temples/vaishno-devi-shrine.jpg', title: 'Vaishno Devi', desc: 'Plan your trek to Maa Vaishno Devi with route guides.', link: '/temple/vaishno-devi-shrine' },
-  { img: 'https://krsnbtjnctdzjg0j.public.blob.vercel-storage.com/temples/shirdi-sai-baba-samadhi.jpg', title: 'Shirdi Sai Baba', desc: 'Watch live darshan from Shirdi Sai Baba Samadhi Mandir.', link: '/temple/shirdi-sai-baba-samadhi' },
-  { img: 'https://krsnbtjnctdzjg0j.public.blob.vercel-storage.com/temples/somnath-temple.jpg', title: 'Somnath Temple', desc: 'First Jyotirlinga of Lord Shiva. Watch sunset aarti live.', link: '/temple/somnath-temple' },
+  { img: 'https://krsnbtjnctdzjg0j.public.blob.vercel-storage.com/temples/shirdi-sai-baba-samadhi.jpg', title: 'Shirdi Sai Baba', desc: 'Timings, aarti schedule and travel guide for Shirdi.', link: '/temple/shirdi-sai-baba-samadhi' },
+  { img: 'https://krsnbtjnctdzjg0j.public.blob.vercel-storage.com/temples/somnath-temple.jpg', title: 'Somnath Temple', desc: 'First Jyotirlinga of Lord Shiva. Know the aarti timings and the best time to visit.', link: '/temple/somnath-temple' },
 ]
 
 const FEATURES = [
@@ -16,10 +17,9 @@ const FEATURES = [
   { n: '02', title: 'Muhurat on WhatsApp', desc: 'Get a morning summary and optional alerts when an important muhurat begins. Share any day with family in one tap.' },
   { n: '03', title: 'Festivals & Prasad Recipes', desc: 'Dates, rituals and stories for the festival calendar, with regional prasad recipes you can scale to your gathering.' },
   { n: '04', title: 'AI Yatra Planner', desc: 'Tell our AI your destination, days and budget. Get a complete day-by-day pilgrimage itinerary.' },
-  { n: '05', title: 'Live Darshan Streams', desc: 'Watch live darshan from 46+ major temples anytime from anywhere in the world.' },
-  { n: '06', title: 'Sankalp & Navagraha Guide', desc: 'Write your Sankalp, and follow Sanskrit shlokas and beej mantras for all 9 planets with pronunciation links.' },
-  { n: '07', title: 'Pilgrimage Journal', desc: 'Log every temple you visit. Build a lifetime pilgrimage passport of your sacred journey.' },
-  { n: '08', title: 'Group Yatra & Savings', desc: 'Organise family pilgrimages with seat tracking, shared expenses and a monthly savings goal.' },
+  { n: '05', title: 'Sankalp & Navagraha Guide', desc: 'Write your Sankalp, and follow Sanskrit shlokas and beej mantras for all 9 planets with pronunciation links.' },
+  { n: '06', title: 'Pilgrimage Journal', desc: 'Log every temple you visit. Build a lifetime pilgrimage passport of your sacred journey.' },
+  { n: '07', title: 'Group Yatra & Savings', desc: 'Organise family pilgrimages with seat tracking, shared expenses and a monthly savings goal.' },
 ]
 
 const TESTIMONIALS = [
@@ -53,19 +53,19 @@ export default function HomePage() {
       </div>
 
       <div className="cta-strip">
-        <div className="live-badge"><span className="ldot" /> 46 Temples Streaming Live Now</div>
+        <div className="live-badge"><span className="ldot" /> Today&apos;s Panchang, Festivals &amp; Prasad Recipes</div>
         <h2 style={{fontFamily:"'Playfair Display',serif",fontSize:'clamp(1.4rem,3vw,2rem)',fontWeight:700,color:'#1A0A00',marginBottom:8}}>Begin Your Sacred Journey Today</h2>
-        <p style={{fontSize:'1rem',color:'#6B5B4E',marginBottom:24,maxWidth:540,margin:'0 auto 24px'}}>Plan your pilgrimage with AI, watch live darshan, write your Sankalp &mdash; all free, forever.</p>
+        <p style={{fontSize:'1rem',color:'#6B5B4E',marginBottom:24,maxWidth:540,margin:'0 auto 24px'}}>Plan your pilgrimage with AI, check today&apos;s muhurat, write your Sankalp &mdash; all free, forever.</p>
         <div className="ctas">
           <a href="/auth/signup" className="cta-main">Begin Your Yatra &mdash; Free &rarr;</a>
           <a href="/manifest" className="cta-gold">&#x1F64F; Write Your Sankalp</a>
-          <a href="/explore?tab=darshan" className="cta-sec">Watch Live Darshan</a>
+          <a href="/panchang" className="cta-sec">Today&apos;s Panchang</a>
         </div>
       </div>
 
       <div className="stats">
         <div className="stats-inner">
-          {[{n:'422',l:'Sacred Temples'},{n:'46',l:'Live Streams'},{n:'18',l:'States Covered'},{n:'\u20B90',l:'Free Forever'}].map(s => (
+          {[{n:'422',l:'Sacred Temples'},{n:'45',l:'Prasad Recipes'},{n:'18',l:'States Covered'},{n:'\u20B90',l:'Free Forever'}].map(s => (
             <div key={s.l}><div className="stat-n">{s.n}</div><div className="stat-l">{s.l}</div></div>
           ))}
         </div>

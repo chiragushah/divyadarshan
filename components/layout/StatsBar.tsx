@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 
 const DEFAULT_STATS = [
   { value: '294', label: 'Sacred Temples' },
-  { value: '56', label: 'Live Darshan Streams' },
+  { value: '45', label: 'Prasad Recipes' },
   { value: '12', label: 'Pilgrimage Circuits' },
   { value: '28', label: 'States Covered' },
 ]
@@ -20,7 +20,7 @@ export default function StatsBar() {
 
   const stats = [
     { value: templeCount, label: 'Sacred Temples' },
-    { value: '56', label: 'Live Darshan Streams' },
+    { value: '45', label: 'Prasad Recipes' },
     { value: '12', label: 'Pilgrimage Circuits' },
     { value: '28', label: 'States Covered' },
   ]

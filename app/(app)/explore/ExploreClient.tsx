@@ -10,7 +10,6 @@ import type { Temple } from '@/types'
 
 const TABS: { id: string; icon?: React.ReactNode; label: string }[] = [
   { id: 'directory', label: 'All Temples' },
-  { id: 'darshan',   icon: <Radio size={15} />,       label: 'Live Darshan' },
   { id: 'nearby',    icon: <MapPin size={15} />,      label: 'Nearby' },
   { id: 'seasonal',  icon: <CalendarDays size={15} />, label: 'This Month' },
 ]
@@ -484,7 +483,6 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
               <p className="text-sm" style={{ color:'var(--muted)' }}>
                 {activeFilters.category && <><strong style={{ color:'var(--crimson)' }}>{activeFilters.category}</strong> · </>}
                 {total.toLocaleString()} temples
-                {activeTab==='darshan' && <span className="ml-2" style={{ color:'var(--live)', display:'inline-flex', alignItems:'center', gap:4 }}><Radio size={13} /> Live only</span>}
               </p>
               {activeFilters.category && (
                 <button onClick={()=>update('category','')} className="text-xs" style={{ color:'var(--crimson)' }}>Clear filter x</button>

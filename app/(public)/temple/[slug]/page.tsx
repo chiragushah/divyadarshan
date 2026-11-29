@@ -10,6 +10,7 @@ import DataConfidenceBadge from '@/components/temple/DataConfidenceBadge'
 import ReportButton from '@/components/temple/ReportButton'
 import MarkVisited from '@/components/temple/MarkVisited'
 import LiveDarshanSection from '@/components/temple/LiveDarshanSection'
+import { LIVE_DARSHAN } from '@/lib/featureFlags'
 import { liveTier, honestLive } from '@/lib/liveStatus'
 import DeepDiveSection from '@/components/temple/DeepDiveSection'
 import BestTimeToVisit from '@/components/temple/BestTimeToVisit'
@@ -155,7 +156,7 @@ export default async function TemplePage({ params }: Props) {
                   {t.image_credit}
                 </a>
               )}
-              {liveTier(t) === 'verified' && (
+              {LIVE_DARSHAN && liveTier(t) === 'verified' && (
                 <div className="absolute top-4 left-4">
                   <span className="badge-live px-3 py-1.5 text-xs font-semibold rounded-lg">
                     <span className="live-dot" /> Live Darshan Available
@@ -230,7 +231,7 @@ export default async function TemplePage({ params }: Props) {
               </span>
             </div>
 
-            <LiveDarshanSection
+            {LIVE_DARSHAN && <LiveDarshanSection
               tier={liveTier(t)}
               status={t.live_status || (t.has_live ? 'unverified' : 'none')}
               slug={t.slug}
@@ -242,7 +243,7 @@ export default async function TemplePage({ params }: Props) {
               bookingUrl={(t.poojas || []).find((p: any) => p.booking_url)?.booking_url}
               verifiedAt={t.live_verified_at ? new Date(t.live_verified_at).toISOString() : null}
               note={t.live_note}
-            />
+            />}
 
             {/* —— BEST TIME TO VISIT ——————————————— */}
             <BestTimeToVisit temple={{
@@ -885,7 +886,7 @@ export default async function TemplePage({ params }: Props) {
                     {r.image_url
                       ? <img src={(r.image_url.includes('wikimedia') || r.image_url.includes('wikipedia')) ? `/api/image-proxy?url=${encodeURIComponent(r.image_url)}` : r.image_url} alt="" className="w-full h-full object-cover absolute inset-0" />
                       : <span style={{ color:'rgba(255,255,255,.2)' }}>{r.name.charAt(0)}</span>}
-                    {r.has_live && (
+                    {LIVE_DARSHAN && r.has_live && (
                       <span className="absolute top-1.5 left-1.5 badge-live text-[9px]">
                         <span className="live-dot w-1.5 h-1.5" /> Live
                       </span>
