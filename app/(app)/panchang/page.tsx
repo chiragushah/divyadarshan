@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight, CalendarDays, Sun, Moon } from 'lucide-react'
 import { CITIES } from '@/lib/cityCoords'
 import { FESTIVALS } from '@/lib/data/festivals'
 import { festivalDateInYear } from '@/lib/festivalDates'
-import { computePanchang, parseDateKey, todayIST, fmtTime, fmtEnd, tithiLabel } from '@/lib/panchang/engine'
+import { computePanchang, parseDateKey, todayIST, hinduToday, fmtTime, fmtEnd, tithiLabel } from '@/lib/panchang/engine'
 import { buildPlan, bestSlots } from '@/lib/panchang/plan'
 import { CHOG_GUIDE, TITHI_NATURE, TITHI_NATURE_GUIDE, TITHI_DEITY, VARA_FOCUS, yogaQuality, nakshatraGuide, SPECIAL_DAY_NOTE } from '@/lib/panchang/guidance'
 import WhatsAppSubscribe from '@/components/panchang/WhatsAppSubscribe'
@@ -39,8 +39,8 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
   const rawDate = first(searchParams.date)
   const dateOk = parseDateKey(rawDate)
   const badDate = !!rawDate && !dateOk
-  const { y, m, d } = dateOk ?? todayIST()
   const loc = resolveCity(first(searchParams.city))
+  const { y, m, d } = dateOk ?? hinduToday(loc)
   const p = computePanchang(y, m, d, loc)
   const plan = buildPlan(p)
   const best = bestSlots(plan)

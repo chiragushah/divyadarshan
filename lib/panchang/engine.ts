@@ -385,3 +385,12 @@ export function todayIST(): { y: number; m: number; d: number } {
   const t = new Date(Date.now() + IST_OFFSET_MIN * MS_MIN)
   return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate() }
 }
+
+/** The Hindu day runs sunrise to sunrise: before today's sunrise the current vara is still yesterday's. */
+export function hinduToday(loc: Location): { y: number; m: number; d: number } {
+  const t = todayIST()
+  const p = computePanchang(t.y, t.m, t.d, loc)
+  if (Date.now() >= Date.parse(p.sunrise)) return t
+  const prev = new Date(Date.UTC(t.y, t.m - 1, t.d - 1))
+  return { y: prev.getUTCFullYear(), m: prev.getUTCMonth() + 1, d: prev.getUTCDate() }
+}

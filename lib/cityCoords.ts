@@ -45,6 +45,8 @@ export const CITIES: City[] = [
   { name: 'Jammu', lat: 32.7266, lng: 74.8570, state: 'J&K' },
   { name: 'Katra (Vaishno Devi)', lat: 32.9916, lng: 74.9460, state: 'J&K' },
   { name: 'Srinagar', lat: 34.0837, lng: 74.7973, state: 'J&K' },
+  { name: 'Leh', lat: 34.1526, lng: 77.5771, state: 'Ladakh' },
+  { name: 'Kedarnath', lat: 30.7352, lng: 79.0669, state: 'Uttarakhand' },
   { name: 'Shimla', lat: 31.1048, lng: 77.1734, state: 'Himachal Pradesh' },
   { name: 'Bhopal', lat: 23.2599, lng: 77.4126, state: 'Madhya Pradesh' },
   { name: 'Indore', lat: 22.7196, lng: 75.8577, state: 'Madhya Pradesh' },

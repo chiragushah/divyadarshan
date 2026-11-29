@@ -30,6 +30,8 @@ export function alertEvents(p: PanchangDay): AlertEvent[] {
     { key: 'abhijit', label: 'Abhijit Muhurat begins', start: p.abhijit.start, end: p.abhijit.end, rating: 'Excellent', goodFor: 'Any important new beginning' },
     { key: 'rahu', label: 'Rahu Kaal begins', start: p.rahuKaal.start, end: p.rahuKaal.end, rating: 'Avoid new starts', goodFor: 'Routine work only' },
   ]
+  // No pre-dawn pings: skip Brahma Muhurta alerts that would land before 05:00 IST.
+  if (new Date(Date.parse(p.brahmaMuhurta.start) + 5.5 * 3600e3).getUTCHours() < 5) ev.shift()
   buildPlan(p).filter((s: PlanSlot) => s.rating === 'Excellent' && !s.night).forEach(s =>
     ev.push({ key: `hora-${s.start.slice(11,16)}`, label: `${s.hora} hora begins`, start: s.start, end: s.end, rating: s.rating, goodFor: s.goodFor.slice(0, 2).join(', ') }))
   return ev

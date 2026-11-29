@@ -1,6 +1,6 @@
 import { ImageResponse } from 'next/og'
 import { NextRequest } from 'next/server'
-import { computePanchang, parseDateKey, todayIST, fmtTime, fmtEnd, tithiLabel } from '@/lib/panchang/engine'
+import { computePanchang, parseDateKey, hinduToday, fmtTime, fmtEnd, tithiLabel } from '@/lib/panchang/engine'
 import { buildPlan, bestSlots } from '@/lib/panchang/plan'
 import { resolveCity } from '@/components/panchang/panchangUi'
 
@@ -10,8 +10,8 @@ export const dynamic = 'force-dynamic'
 // Shareable day card (1080x1350, portrait: fits a WhatsApp status / group post).
 export async function GET(req: NextRequest) {
   const sp = req.nextUrl.searchParams
-  const parsed = parseDateKey(sp.get('date')) ?? todayIST()
   const loc = resolveCity(sp.get('city'))
+  const parsed = parseDateKey(sp.get('date')) ?? hinduToday(loc)
   const p = computePanchang(parsed.y, parsed.m, parsed.d, loc)
   const tl = tithiLabel(p.tithiAtSunrise)
   const best = bestSlots(buildPlan(p), 3)

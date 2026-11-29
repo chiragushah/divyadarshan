@@ -9,7 +9,7 @@ import { sendTemplate, waConfigured, normalisePhone } from '@/lib/whatsapp'
 export const dynamic = 'force-dynamic'
 export const maxDuration = 60
 
-const WINDOW_MIN = 15           // matches the GitHub Actions schedule
+const WINDOW_MIN = 40           // runs every 15 min; slack covers delayed or skipped runs (keys prevent repeats)
 const DIGEST_FROM_IST_HOUR = 5  // send the morning digest from 05:00 IST
 
 // Called every 15 minutes. Optional ?test=<phone> sends one digest + one alert to that number only.
@@ -54,6 +54,7 @@ export async function GET(req: NextRequest) {
         if (keys.includes(key)) continue
         const t = Date.parse(ev.start)
         if (t > now || t <= now - WINDOW_MIN * 60e3) continue
+        if (t < new Date(s.consent_at).getTime()) continue  // nothing from before they opted in
         const r = await sendTemplate(s.phone, alertT, alertParams(p, ev.label, ev.start, ev.end, ev.rating, ev.goodFor))
         if (r.ok) { keys.push(key); out.alerts++ } else { out.failed++; err = r.error || 'send failed' }
       }

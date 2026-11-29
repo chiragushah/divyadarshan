@@ -33,7 +33,9 @@ export function buildPlan(p: PanchangDay): PlanSlot[] {
     if (overlaps(s, e, p.gulika.start, p.gulika.end)) { cautions.push('Gulika Kaal'); score -= 1 }
     // Many traditions do not count Abhijit on Wednesday, so it earns no bonus then.
     if (p.varaIndex !== 3 && overlaps(s, e, p.abhijit.start, p.abhijit.end)) { bonus.push('Abhijit Muhurat'); score += 2 }
-    if (overlaps(s, e, p.brahmaMuhurta.start, p.brahmaMuhurta.end)) { bonus.push('Brahma Muhurta'); score += 1 }
+    // Brahma Muhurta precedes sunrise, so it falls in the last night hora, before the next sunrise.
+    const nr = t(p.nextSunrise)
+    if (overlaps(s, e, new Date(nr - 96 * 60e3).toISOString(), new Date(nr - 48 * 60e3).toISOString())) { bonus.push('Brahma Muhurta'); score += 1 }
     // A bonus never lifts a slot that sits in a kaal (Rahu/Yama/Gulika) above Good.
     if (cautions.length && score > 2) score = 2
     const rating: PlanSlot['rating'] = score >= 3 ? 'Excellent' : score >= 1 ? 'Good' : score === 0 ? 'Neutral' : 'Avoid new starts'

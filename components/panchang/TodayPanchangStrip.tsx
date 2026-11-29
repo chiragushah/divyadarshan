@@ -1,11 +1,11 @@
 import Link from 'next/link'
-import { computePanchang, todayIST, fmtTime, fmtEnd, tithiLabel } from '@/lib/panchang/engine'
+import { computePanchang, hinduToday, fmtTime, fmtEnd, tithiLabel } from '@/lib/panchang/engine'
 import { resolveCity } from './panchangUi'
 
 // Compact "today" card, server-rendered. Defaults to Mumbai; the full page lets people pick any city.
 export default function TodayPanchangStrip({ city }: { city?: string }) {
-  const t = todayIST()
   const loc = resolveCity(city)
+  const t = hinduToday(loc)
   let p
   try { p = computePanchang(t.y, t.m, t.d, loc) } catch { return null }
   const tl = tithiLabel(p.tithiAtSunrise)
