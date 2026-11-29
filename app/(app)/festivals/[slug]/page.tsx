@@ -8,6 +8,7 @@ import { nextOccurrence } from '@/lib/festivalDates'
 import { baseServings } from '@/lib/prasad/scale'
 import { isoOf } from '@/lib/prasad/festivalOptions'
 import { dietFor, DIET_LABEL } from '@/lib/data/prasad/diet'
+import FestivalPanchang from '@/components/panchang/FestivalPanchang'
 import PrepPlan from '@/components/prasad/PrepPlan'
 import ReminderBox from '@/components/prasad/ReminderBox'
 import BasketLink from '@/components/prasad/BasketLink'
@@ -156,6 +157,8 @@ export default async function FestivalDetailPage({ params }: Props) {
             {f.dateNote && <p style={{ fontSize: 12.5, color: 'var(--muted)', marginTop: 12, lineHeight: 1.6 }}>{f.dateNote}</p>}
           </div>
         )}
+
+        {occ && <FestivalPanchang y={occ.date.getFullYear()} m={occ.date.getMonth() + 1} d={occ.date.getDate()} accent={f.accent} approx={occ.approx} />}
 
         {/* Significance */}
         <Section title="Significance — why we celebrate" accent={f.accent}>
