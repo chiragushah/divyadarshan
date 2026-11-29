@@ -23,6 +23,10 @@ const NAV: Group[] = [
     { href: "/plan/calendar",      label: "Month-by-month guide",  desc: "Where to go and when" },
     { href: "/festivals/prasad",   label: "Prasad recipes",        desc: "Regional recipes with scaling and shopping lists" },
   ]},
+  { label: "Panchang", also: ["/panchang"], items: [
+    { href: "/panchang",          label: "Today's panchang",   desc: "Tithi, nakshatra, muhurats and what to do each hour" },
+    { href: "/panchang/calendar", label: "Panchang calendar",  desc: "Day-wise tithi, Ekadashi, Purnima and festivals" },
+  ]},
   { label: "Plan", items: [
     { href: "/plan",           label: "AI yatra planner",   desc: "A day-by-day itinerary for your trip" },
     { href: "/plan/checklist", label: "Packing checklist",  desc: "What to carry for your destination" },

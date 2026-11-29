@@ -146,3 +146,8 @@ export function buildMultiICS(events: ICSEvent[]): string {
   lines.push('END:VCALENDAR')
   return lines.join('\r\n')
 }
+
+// Exact calendar date a festival falls on in a given year (2026/2027 data), or null.
+export function festivalDateInYear(f: Festival, year: number): Date | null {
+  return parseDateString(year === 2026 ? f.dates2026 : year === 2027 ? f.dates2027 : undefined, year)
+}

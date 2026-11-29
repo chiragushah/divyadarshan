@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { FESTIVALS } from '@/lib/data/festivals'
 import { nextOccurrence } from '@/lib/festivalDates'
 import AddToCalendar from '@/components/festival/AddToCalendar'
+import TodayPanchangStrip from '@/components/panchang/TodayPanchangStrip'
 import { CalendarDays, ArrowLeft } from 'lucide-react'
 
 export const dynamic = 'force-dynamic'
@@ -44,6 +45,7 @@ export default function UpcomingFestivalsPage() {
       </div>
 
       <div className="max-w-5xl mx-auto px-6 py-8">
+        <TodayPanchangStrip />
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           {items.map(({ f, occ }) => {
             const d = occ.date
