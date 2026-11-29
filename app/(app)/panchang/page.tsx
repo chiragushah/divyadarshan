@@ -176,7 +176,7 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 12 }}>
             {[
               { s: p.brahmaMuhurta, q: 'good', t: 'Quiet prayer, japa, meditation, study.' },
-              { s: p.abhijit, q: 'best', t: 'The most auspicious midday window. Good for starting important work.' },
+              { s: p.abhijit, q: 'best', t: p.varaIndex === 3 ? 'Usually the most auspicious midday window, but many traditions do not count Abhijit on Wednesday. Check with your family pandit before relying on it.' : 'The most auspicious midday window. Good for starting important work.' },
               { s: p.rahuKaal, q: 'avoid', t: 'Avoid starting new work, travel or purchases.' },
               { s: p.yamaganda, q: 'avoid', t: 'Avoid auspicious starts.' },
               { s: p.gulika, q: 'avoid', t: 'Good for repeating or finishing work, not for new starts.' },

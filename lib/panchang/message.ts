@@ -25,7 +25,7 @@ export function buildDigest(p: PanchangDay, link?: string): string {
   ]
   if (p.flags.length) lines.push(`🪔 *${p.flags.join(' · ')}*`)
   lines.push('', '✅ *Auspicious times*')
-  lines.push(`• Abhijit Muhurat: ${fmtTime(p.abhijit.start)} – ${fmtTime(p.abhijit.end)}`)
+  lines.push(`• Abhijit Muhurat: ${fmtTime(p.abhijit.start)} – ${fmtTime(p.abhijit.end)}${p.varaIndex === 3 ? ' _(not counted on Wednesday in many traditions)_' : ''}`)
   for (const b of best) lines.push(`• ${fmtTime(b.start)} – ${fmtEnd(b.end, p.dateKey)}: ${b.hora} hora, ${b.choghadiya}`)
   lines.push('', '⚠️ *Avoid new work*')
   lines.push(`• Rahu Kaal: ${fmtTime(p.rahuKaal.start)} – ${fmtTime(p.rahuKaal.end)}`)

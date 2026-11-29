@@ -28,7 +28,7 @@ export default function FestivalPanchang({ y, m, d, accent, approx }: { y: numbe
         {cell('Nakshatra', `${p.nakshatras[0].name}, until ${fmtEnd(p.nakshatras[0].end, p.dateKey)}`)}
         {cell('Lunar month', `${p.lunar.masaAmanta} (amanta)`)}
         {cell('Sunrise / Sunset', `${fmtTime(p.sunrise)} / ${fmtTime(p.sunset)}`)}
-        {cell('Abhijit Muhurat', `${fmtTime(p.abhijit.start)} to ${fmtTime(p.abhijit.end)}`)}
+        {cell('Abhijit Muhurat', `${fmtTime(p.abhijit.start)} to ${fmtTime(p.abhijit.end)}${p.varaIndex === 3 ? ' (not counted on Wednesday in many traditions)' : ''}`)}
         {cell('Rahu Kaal', `${fmtTime(p.rahuKaal.start)} to ${fmtTime(p.rahuKaal.end)}`)}
       </div>
       {best.length > 0 && (
