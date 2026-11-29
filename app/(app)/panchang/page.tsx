@@ -7,6 +7,7 @@ import { festivalDateInYear } from '@/lib/festivalDates'
 import { computePanchang, parseDateKey, todayIST, fmtTime, fmtEnd, tithiLabel } from '@/lib/panchang/engine'
 import { buildPlan, bestSlots } from '@/lib/panchang/plan'
 import { CHOG_GUIDE, TITHI_NATURE, TITHI_NATURE_GUIDE, TITHI_DEITY, VARA_FOCUS, yogaQuality, nakshatraGuide, SPECIAL_DAY_NOTE } from '@/lib/panchang/guidance'
+import WhatsAppSubscribe from '@/components/panchang/WhatsAppSubscribe'
 import SharePanel from '@/components/panchang/SharePanel'
 import { buildDigest, buildHourly } from '@/lib/panchang/message'
 import { resolveCity, addDays, key, first, QUALITY_COLOR } from '@/components/panchang/panchangUi'
@@ -125,6 +126,8 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
           hourly={buildHourly(p, `https://divyadarshanam.org/panchang?date=${p.dateKey}&city=${encodeURIComponent(loc.name)}`)}
           cardUrl={`/api/panchang/card?date=${p.dateKey}&city=${encodeURIComponent(loc.name)}`}
         />
+
+        <WhatsAppSubscribe cities={CITIES.map(c => c.name)} defaultCity={loc.name} />
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(310px, 1fr))', gap: 20, marginBottom: 20 }}>
           {/* Five limbs */}

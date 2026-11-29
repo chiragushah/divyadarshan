@@ -1,0 +1,12 @@
+name: Muhurat WhatsApp dispatch
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call dispatch endpoint
+        run: |
+          curl -fsS -m 55 -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" "${{ secrets.APP_URL }}/api/cron/muhurat-dispatch"

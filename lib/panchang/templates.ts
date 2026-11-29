@@ -1,0 +1,36 @@
+// Parameter builders for the two WhatsApp templates. Template text to submit in Meta Business Manager is in docs/whatsapp-templates.md.
+import { type PanchangDay, fmtTime, fmtEnd, tithiLabel } from './engine'
+import { buildPlan, bestSlots, type PlanSlot } from './plan'
+
+export function digestParams(p: PanchangDay): string[] {
+  const tl = tithiLabel(p.tithiAtSunrise)
+  const best = bestSlots(buildPlan(p), 2).map(b => `${fmtTime(b.start)}-${fmtEnd(b.end, p.dateKey)} (${b.hora})`).join(', ')
+  const d = new Date(p.dateKey + 'T12:00:00Z').toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' })
+  return [
+    d,                                                          // {{1}}
+    p.location.name,                                            // {{2}}
+    `${tl.paksha} ${tl.name} till ${fmtEnd(p.tithis[0].end, p.dateKey)}`, // {{3}}
+    `${p.nakshatras[0].name} till ${fmtEnd(p.nakshatras[0].end, p.dateKey)}`, // {{4}}
+    `${fmtTime(p.abhijit.start)}-${fmtTime(p.abhijit.end)}`,    // {{5}}
+    `${fmtTime(p.rahuKaal.start)}-${fmtTime(p.rahuKaal.end)}`,  // {{6}}
+    best || 'see app',                                          // {{7}}
+  ]
+}
+
+export function alertParams(p: PanchangDay, label: string, start: string, end: string, rating: string, goodFor: string): string[] {
+  return [label, `${fmtTime(start)}-${fmtEnd(end, p.dateKey)}`, rating, goodFor, p.location.name]
+}
+
+export interface AlertEvent { key: string; label: string; start: string; end: string; rating: string; goodFor: string }
+
+/** Moments worth an alert: Brahma, Abhijit, Rahu Kaal start, and each Excellent hora. */
+export function alertEvents(p: PanchangDay): AlertEvent[] {
+  const ev: AlertEvent[] = [
+    { key: 'brahma', label: 'Brahma Muhurta begins', start: p.brahmaMuhurta.start, end: p.brahmaMuhurta.end, rating: 'Excellent', goodFor: 'Meditation, japa, study' },
+    { key: 'abhijit', label: 'Abhijit Muhurat begins', start: p.abhijit.start, end: p.abhijit.end, rating: 'Excellent', goodFor: 'Any important new beginning' },
+    { key: 'rahu', label: 'Rahu Kaal begins', start: p.rahuKaal.start, end: p.rahuKaal.end, rating: 'Avoid new starts', goodFor: 'Routine work only' },
+  ]
+  buildPlan(p).filter((s: PlanSlot) => s.rating === 'Excellent' && !s.night).forEach(s =>
+    ev.push({ key: `hora-${s.start.slice(11,16)}`, label: `${s.hora} hora begins`, start: s.start, end: s.end, rating: s.rating, goodFor: s.goodFor.slice(0, 2).join(', ') }))
+  return ev
+}
