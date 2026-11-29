@@ -7,16 +7,16 @@ import { festivalDateInYear } from '@/lib/festivalDates'
 import { computePanchang, parseDateKey, todayIST, fmtTime, fmtEnd, tithiLabel } from '@/lib/panchang/engine'
 import { buildPlan, bestSlots } from '@/lib/panchang/plan'
 import { CHOG_GUIDE, TITHI_NATURE, TITHI_NATURE_GUIDE, TITHI_DEITY, VARA_FOCUS, yogaQuality, nakshatraGuide, SPECIAL_DAY_NOTE } from '@/lib/panchang/guidance'
-import { resolveCity, addDays, key, QUALITY_COLOR } from '@/components/panchang/panchangUi'
+import { resolveCity, addDays, key, first, QUALITY_COLOR } from '@/components/panchang/panchangUi'
 
 export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
-  title: 'Daily Panchang & Muhurat | DivyaDarshanam',
+  title: 'Daily Panchang & Muhurat',
   description: 'Tithi, nakshatra, yoga, karana, Rahu Kaal, Abhijit Muhurat, Choghadiya and an hour-by-hour guide of what to do when, for any date and city in India.',
 }
 
-type SP = { date?: string; city?: string }
+type SP = { date?: string | string[]; city?: string | string[] }
 
 function Pill({ q, children }: { q: string; children: React.ReactNode }) {
   const c = QUALITY_COLOR[q] ?? QUALITY_COLOR.neutral
@@ -33,9 +33,11 @@ function Row({ label, children }: { label: string; children: React.ReactNode }) 
 }
 
 export default function PanchangPage({ searchParams }: { searchParams: SP }) {
-  const parsed = parseDateKey(searchParams.date) ?? todayIST()
-  const { y, m, d } = parsed
-  const loc = resolveCity(searchParams.city)
+  const rawDate = first(searchParams.date)
+  const dateOk = parseDateKey(rawDate)
+  const badDate = !!rawDate && !dateOk
+  const { y, m, d } = dateOk ?? todayIST()
+  const loc = resolveCity(first(searchParams.city))
   const p = computePanchang(y, m, d, loc)
   const plan = buildPlan(p)
   const best = bestSlots(plan)
@@ -101,6 +103,12 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
             <CalendarDays size={15} /> Month view
           </Link>
         </form>
+
+        {badDate && (
+          <div className="card card-p" style={{ marginBottom: 20, borderLeft: '4px solid #C0570A', fontSize: 14.5 }}>
+            We could not read that date, so this is today&rsquo;s panchang. Pick a date between 1950 and 2100.
+          </div>
+        )}
 
         {p.flags.length > 0 && (
           <div className="card card-p" style={{ marginBottom: 20, borderLeft: '4px solid var(--crimson)' }}>

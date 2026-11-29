@@ -24,3 +24,8 @@ export const QUALITY_COLOR: Record<string, { bg: string; fg: string; bd: string 
   avoid: { bg: '#8B1A1A14', fg: '#8B1A1A', bd: '#8B1A1A40' },
   'Avoid new starts': { bg: '#8B1A1A14', fg: '#8B1A1A', bd: '#8B1A1A40' },
 }
+
+/** Next.js gives string | string[] | undefined for query params; take the first value. */
+export function first(v: string | string[] | undefined): string | undefined {
+  return Array.isArray(v) ? v[0] : v
+}

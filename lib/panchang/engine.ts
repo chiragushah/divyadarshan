@@ -191,7 +191,7 @@ function lunarInfo(at: Date): LunarInfo {
   const gm = ist.getUTCMonth() + 1
   // Months Chaitra..Ashvina/Kartika fall mostly Mar–Nov; Pausha..Phalguna fall Dec–Mar of the following Gregorian year.
   // A lunar month index >= 9 (Pausha, Magha, Phalguna) seen in Jan–Mar belongs to the year that began the previous spring.
-  const beforeNewYear = (idx >= 9 && gm <= 4) || (idx === 11 && gm <= 4)
+  const beforeNewYear = idx >= 8 && gm <= 4
   const shaka = (beforeNewYear ? gy - 1 : gy) - 78
   const vikram = (beforeNewYear ? gy - 1 : gy) + 57
   return {
@@ -307,9 +307,12 @@ export function computePanchang(y: number, m: number, d: number, loc: Location):
 
   const flags: string[] = []
   const sunriseTithi = tithiNum
-  if (sunriseTithi === 11 || sunriseTithi === 26) flags.push('Ekadashi')
-  if (sunriseTithi === 15) flags.push('Purnima')
-  if (sunriseTithi === 30) flags.push('Amavasya')
+  // A tithi counts for the day if it is in force at sunrise, or if it begins and ends between two sunrises
+  // (a "kshaya" tithi: it would otherwise be skipped by the sunrise rule).
+  const marks = (nums: number[]) => nums.includes(sunriseTithi) || tithis.some(t => nums.includes(t.index + 1) && new Date(t.end).getTime() < nr)
+  if (marks([11, 26])) flags.push('Ekadashi')
+  if (marks([15])) flags.push('Purnima')
+  if (marks([30])) flags.push('Amavasya')
   // Pradosh: Trayodashi prevailing at sunset
   const tAtSunset = Math.floor(elongation(set) / 12) + 1
   if (tAtSunset === 13 || tAtSunset === 28) flags.push('Pradosh')
@@ -372,7 +375,8 @@ export function parseDateKey(s: string | undefined | null): { y: number; m: numb
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s)
   if (!m) return null
   const y = +m[1], mo = +m[2], d = +m[3]
-  if (mo < 1 || mo > 12 || d < 1 || d > 31 || y < 1900 || y > 2100) return null
+  if (mo < 1 || mo > 12 || d < 1 || y < 1950 || y > 2100) return null
+  if (d > new Date(Date.UTC(y, mo, 0)).getUTCDate()) return null
   return { y, m: mo, d }
 }
 
