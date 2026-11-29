@@ -1,6 +1,7 @@
 'use client'
 import { useEffect, useRef, useState } from 'react'
-import { Bot, HandHeart, Landmark, Tv } from 'lucide-react'
+import { Bot, CalendarDays, ChefHat, HandHeart, Landmark, Tv } from 'lucide-react'
+import LiveToday from '@/components/home/LiveToday'
 
 export default function SplashScreen() {
   const audioRef = useRef<HTMLAudioElement>(null)
@@ -63,29 +64,30 @@ export default function SplashScreen() {
         <div onClick={enter} style={{
           position:'fixed',inset:0,zIndex:9999,cursor:'pointer',
           background:'#FFFFFF',
-          display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',
-          padding:'40px 24px',textAlign:'center',
+          display:'flex',flexDirection:'column',alignItems:'center',
+          padding:'40px 24px',textAlign:'center',overflowY:'auto',
           opacity:exiting?0:1,transition:exiting?'opacity .9s ease':'none',
         }}>
 
           {/* Top saffron border */}
           <div style={{position:'absolute',top:0,left:0,right:0,height:4,background:'linear-gradient(90deg,#C0570A,#FFD700,#8B1A1A,#FFD700,#C0570A)'}} />
 
+          <div style={{margin:'auto 0',display:'flex',flexDirection:'column',alignItems:'center',width:'100%'}}>
           {/* Om */}
-          <div style={{fontSize:28,color:'#C0570A',marginBottom:20,letterSpacing:12,animation:'glow 3s ease-in-out infinite'}}>
+          <div style={{fontSize:22,color:'#C0570A',marginBottom:10,letterSpacing:12,animation:'glow 3s ease-in-out infinite'}}>
             ॐ ॐ ॐ
           </div>
 
           {/* Logo */}
           <img src="/dd-logo-clean.png" alt="DivyaDarshanam" style={{
-            height:132,width:'auto',objectFit:'contain',marginBottom:20,
+            height:96,width:'auto',objectFit:'contain',marginBottom:10,
             animation:'float 4s ease-in-out infinite',
           }} />
 
           {/* Brand name */}
           <h1 style={{
             fontFamily:"'Playfair Display',Georgia,serif",
-            fontSize:'clamp(2rem,5vw,3rem)',
+            fontSize:'clamp(1.9rem,4.5vw,2.6rem)',
             fontWeight:700,color:'#8B1A1A',
             marginBottom:6,lineHeight:1.2,
           }}>
@@ -98,47 +100,9 @@ export default function SplashScreen() {
           </p>
 
           {/* Tagline English */}
-          <p style={{fontSize:14,color:'#A89B8C',marginBottom:32,letterSpacing:'.08em',textTransform:'uppercase',fontWeight:600}}>
+          <p style={{fontSize:14,color:'#A89B8C',marginBottom:22,letterSpacing:'.08em',textTransform:'uppercase',fontWeight:600}}>
             India&apos;s Complete Temple &amp; Pilgrimage Companion
           </p>
-
-          {/* Divider */}
-          <div style={{display:'flex',alignItems:'center',gap:12,marginBottom:32,width:'100%',maxWidth:400}}>
-            <div style={{flex:1,height:1,background:'linear-gradient(to right,transparent,#FFD4B8)'}} />
-            <span style={{color:'#C0570A',display:'inline-flex'}}><Landmark size={18}/></span>
-            <div style={{flex:1,height:1,background:'linear-gradient(to left,transparent,#FFD4B8)'}} />
-          </div>
-
-          {/* Sayings */}
-          <div style={{maxWidth:480,marginBottom:40}}>
-            <p style={{
-              fontFamily:"'Playfair Display',Georgia,serif",
-              fontSize:'clamp(1rem,2.5vw,1.3rem)',
-              fontStyle:'italic',color:'#3D2B1F',
-              lineHeight:1.8,marginBottom:12,
-            }}>
-              &ldquo;When your Sankalp is pure and your heart is true,<br />
-              the universe conspires to make it happen.&rdquo;
-            </p>
-            <p style={{fontSize:13,color:'#C0570A',fontWeight:600,letterSpacing:'.06em'}}>
-              संकल्प लो • श्रद्धा से चलो • दर्शन पाओ
-            </p>
-          </div>
-
-          {/* 4 pillars */}
-          <div style={{display:'flex',gap:24,marginBottom:40,flexWrap:'wrap',justifyContent:'center'}}>
-            {[
-              {icon:<Landmark size={24}/>,label:'422 Temples'},
-              {icon:<Tv size={24}/>,label:'Live Darshan'},
-              {icon:<Bot size={24}/>,label:'AI Planner'},
-              {icon:<HandHeart size={24}/>,label:'Sankalp'},
-            ].map(p => (
-              <div key={p.label} style={{textAlign:'center'}}>
-                <div style={{marginBottom:4,display:'flex',justifyContent:'center',color:'#C0570A'}}>{p.icon}</div>
-                <div style={{fontSize:11,fontWeight:700,color:'#8B1A1A',letterSpacing:'.08em',textTransform:'uppercase'}}>{p.label}</div>
-              </div>
-            ))}
-          </div>
 
           {/* CTA Button */}
           <div style={{
@@ -148,7 +112,7 @@ export default function SplashScreen() {
             fontSize:16,fontWeight:800,color:'white',
             boxShadow:'0 8px 32px rgba(139,26,26,0.25)',
             animation:'pulse 2s ease-in-out infinite',
-            display:'flex',alignItems:'center',gap:10,marginBottom:16,
+            display:'flex',alignItems:'center',gap:10,marginBottom:12,
           }}>
             <HandHeart size={18}/> Begin My Sacred Journey
           </div>
@@ -161,6 +125,44 @@ export default function SplashScreen() {
             Sacred music will play &bull; Click anywhere to enter
           </p>
 
+
+          {/* Today */}
+          <div style={{width:'100%',marginBottom:28,marginTop:20}}><LiveToday variant="splash" /></div>
+
+          {/* Sayings */}
+          <div style={{maxWidth:480,marginBottom:28}}>
+            <p style={{
+              fontFamily:"'Playfair Display',Georgia,serif",
+              fontSize:'clamp(.95rem,2.2vw,1.15rem)',
+              fontStyle:'italic',color:'#3D2B1F',
+              lineHeight:1.8,marginBottom:12,
+            }}>
+              &ldquo;When your Sankalp is pure and your heart is true,<br />
+              the universe conspires to make it happen.&rdquo;
+            </p>
+            <p style={{fontSize:13,color:'#C0570A',fontWeight:600,letterSpacing:'.06em'}}>
+              संकल्प लो • श्रद्धा से चलो • दर्शन पाओ
+            </p>
+          </div>
+
+          {/* 4 pillars */}
+          <div style={{display:'flex',gap:24,marginBottom:24,flexWrap:'wrap',justifyContent:'center',maxWidth:640}}>
+            {[
+              {icon:<Landmark size={24}/>,label:'422 Temples'},
+              {icon:<Tv size={24}/>,label:'Live Darshan'},
+              {icon:<CalendarDays size={24}/>,label:'Panchang & Muhurat'},
+              {icon:<ChefHat size={24}/>,label:'Festivals & Prasad'},
+              {icon:<Bot size={24}/>,label:'AI Planner'},
+              {icon:<HandHeart size={24}/>,label:'Sankalp'},
+            ].map(p => (
+              <div key={p.label} style={{textAlign:'center'}}>
+                <div style={{marginBottom:4,display:'flex',justifyContent:'center',color:'#C0570A'}}>{p.icon}</div>
+                <div style={{fontSize:11,fontWeight:700,color:'#8B1A1A',letterSpacing:'.08em',textTransform:'uppercase'}}>{p.label}</div>
+              </div>
+            ))}
+          </div>
+
+          </div>
           {/* Bottom saffron border */}
           <div style={{position:'absolute',bottom:0,left:0,right:0,height:4,background:'linear-gradient(90deg,#C0570A,#FFD700,#8B1A1A,#FFD700,#C0570A)'}} />
 
