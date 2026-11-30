@@ -1,10 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustrative image of a temple">
-<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDEBD0"/><stop offset="1" stop-color="#F5C08A"/></linearGradient>
-<radialGradient id="g"><stop offset="0" stop-color="#FFF6E5" stop-opacity=".95"/><stop offset="1" stop-color="#FFF6E5" stop-opacity="0"/></radialGradient></defs>
-<rect width="1200" height="900" fill="url(#s)"/>
-<circle cx="648" cy="276" r="230" fill="url(#g)"/><circle cx="648" cy="276" r="74" fill="#D9603B" opacity=".9"/>
-<path d="M768 216 q10 -10 20 0 q10 -10 20 0" fill="none" stroke="#7A1E1E" stroke-width="3" stroke-linecap="round"/><path d="M814 202 q10 -10 20 0 q10 -10 20 0" fill="none" stroke="#7A1E1E" stroke-width="3" stroke-linecap="round"/><path d="M860 188 q10 -10 20 0 q10 -10 20 0" fill="none" stroke="#7A1E1E" stroke-width="3" stroke-linecap="round"/><polygon points="0,900 0,530 60,521 120,512 180,506 240,501 300,500 360,501 420,506 480,512 540,521 600,530 660,539 720,548 780,554 840,559 900,560 960,559 1020,554 1080,548 1140,539 1200,530 1200,900" fill="#E9B98A" opacity="0.75"/><polygon points="0,900 0,608 60,599 120,583 180,565 240,547 300,535 360,530 420,534 480,546 540,563 600,581 660,598 720,608 780,610 840,603 900,589 960,571 1020,553 1080,538 1140,531 1200,532 1200,900" fill="#D99A6C" opacity="0.75"/><rect x="0" y="690" width="1200" height="210" fill="#C98B5C"/>
-<g fill="#5C1010"><path d="M575.0 520.0 L825.0 520.0 L820.4 475.9 L579.6 475.9Z"/><path d="M579.6 472.9 L820.4 472.9 L811.2 428.7 L588.8 428.7Z"/><path d="M588.8 425.7 L811.2 425.7 L798.6 381.6 L601.4 381.6Z"/><path d="M601.4 378.6 L798.6 378.6 L783.1 334.4 L616.9 334.4Z"/><path d="M616.9 331.4 L783.1 331.4 L765.2 287.3 L634.8 287.3Z"/><path d="M634.8 284.3 L765.2 284.3 L744.9 240.1 L655.1 240.1Z"/><path d="M655.1 237.1 L744.9 237.1 L722.5 193.0 L677.5 193.0Z"/><ellipse cx="700" cy="184.0" rx="32.5" ry="9"/><path d="M695 176.0 Q700 146.0 705 176.0Z"/><path d="M700 150.0 v-46" stroke="#5C1010" stroke-width="3"/><path d="M700 104.0 l42 12 l-42 12Z" fill="#E2703A"/><path d="M460.0 530.0 L580.0 530.0 L576.3 503.0 L463.7 503.0Z"/><path d="M463.7 500.0 L576.3 500.0 L568.6 473.0 L471.4 473.0Z"/><path d="M471.4 470.0 L568.6 470.0 L558.3 443.0 L481.7 443.0Z"/><path d="M481.7 440.0 L558.3 440.0 L545.6 413.0 L494.4 413.0Z"/><path d="M494.4 410.0 L545.6 410.0 L530.8 383.0 L509.2 383.0Z"/><ellipse cx="520" cy="374.0" rx="15.6" ry="9"/><path d="M515 366.0 Q520 336.0 525 366.0Z"/><path d="M520 340.0 v-46" stroke="#5C1010" stroke-width="3"/><path d="M520 294.0 l42 12 l-42 12Z" fill="#E2703A"/><path d="M820.0 530.0 L940.0 530.0 L936.3 503.0 L823.7 503.0Z"/><path d="M823.7 500.0 L936.3 500.0 L928.6 473.0 L831.4 473.0Z"/><path d="M831.4 470.0 L928.6 470.0 L918.3 443.0 L841.7 443.0Z"/><path d="M841.7 440.0 L918.3 440.0 L905.6 413.0 L854.4 413.0Z"/><path d="M854.4 410.0 L905.6 410.0 L890.8 383.0 L869.2 383.0Z"/><ellipse cx="880" cy="374.0" rx="15.6" ry="9"/><path d="M875 366.0 Q880 336.0 885 366.0Z"/><path d="M880 340.0 v-46" stroke="#5C1010" stroke-width="3"/><path d="M880 294.0 l42 12 l-42 12Z" fill="#E2703A"/><rect x="560" y="510" width="280" height="130"/><rect x="330" y="510" width="260" height="130"/><path d="M316 510 L604 510 L580 476 L340 476Z"/><path d="M369.0 640 v-80.6 q13.0 -39.0 26.0 0 v80.6Z" fill="#FBE3B5" opacity=".85"/><path d="M421.0 640 v-80.6 q13.0 -39.0 26.0 0 v80.6Z" fill="#FBE3B5" opacity=".85"/><path d="M473.0 640 v-80.6 q13.0 -39.0 26.0 0 v80.6Z" fill="#FBE3B5" opacity=".85"/><path d="M525.0 640 v-80.6 q13.0 -39.0 26.0 0 v80.6Z" fill="#FBE3B5" opacity=".85"/><rect x="290.0" y="640" width="620" height="13"/><rect x="264.0" y="653" width="672" height="13"/><rect x="238.0" y="666" width="724" height="13"/><rect x="212.0" y="679" width="776" height="13"/></g>
-<rect x="0" y="690" width="1200" height="6" fill="#5C1010" opacity=".25"/>
-<rect x="28" y="826" width="286" height="48" rx="24" fill="#000" opacity=".5"/><text x="171" y="858" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#fff">Illustrative image</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Shitaladevi Temple: photograph awaited">
+<defs>
+<radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#8E2020"/><stop offset=".55" stop-color="#5C1010"/><stop offset="1" stop-color="#330808"/></radialGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFD98A" stop-opacity=".35"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<circle cx="600" cy="330" r="260" fill="url(#glow)"/>
+<rect x="36" y="36" width="1128" height="828" fill="none" stroke="#E8C47A" stroke-opacity=".35" stroke-width="1.5"/>
+<g fill="none" stroke="#E8C47A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M470 470 V330 C470 250 530 205 600 150 C670 205 730 250 730 330 V470"/>
+<path d="M505 470 V338 C505 280 548 246 600 205 C652 246 695 280 695 338 V470" stroke-opacity=".55"/>
+<path d="M440 470 H760 M420 492 H780"/>
+<path d="M600 150 V118"/>
+</g>
+<path d="M600 300 C582 328 578 348 600 372 C622 348 618 328 600 300Z" fill="#E8C47A"/>
+<path d="M572 392 H628 L618 412 H582Z" fill="#E8C47A"/>
+<text x="600" y="610" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#FFF6E5">Shitaladevi Temple</text>
+<text x="600" y="664" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="#E8C47A">Mahim, Mumbai</text>
+<path d="M540 716 H660" stroke="#E8C47A" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="600" y="768" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="4" fill="#FFF6E5" fill-opacity=".75">PHOTOGRAPH AWAITED</text>
 </svg>

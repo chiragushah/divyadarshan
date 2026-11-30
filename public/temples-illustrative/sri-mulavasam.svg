@@ -1,10 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Illustrative image of a temple">
-<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE3B5"/><stop offset="1" stop-color="#F6B26B"/></linearGradient>
-<radialGradient id="g"><stop offset="0" stop-color="#FFF6E5" stop-opacity=".95"/><stop offset="1" stop-color="#FFF6E5" stop-opacity="0"/></radialGradient></defs>
-<rect width="1200" height="900" fill="url(#s)"/>
-<circle cx="804" cy="288" r="230" fill="url(#g)"/><circle cx="804" cy="288" r="74" fill="#E2703A" opacity=".9"/>
-<path d="M924 228 q10 -10 20 0 q10 -10 20 0" fill="none" stroke="#7A1E1E" stroke-width="3" stroke-linecap="round"/><path d="M970 214 q10 -10 20 0 q10 -10 20 0" fill="none" stroke="#7A1E1E" stroke-width="3" stroke-linecap="round"/><path d="M1016 200 q10 -10 20 0 q10 -10 20 0" fill="none" stroke="#7A1E1E" stroke-width="3" stroke-linecap="round"/><polygon points="0,900 0,530 60,521 120,512 180,506 240,501 300,500 360,501 420,506 480,512 540,521 600,530 660,539 720,548 780,554 840,559 900,560 960,559 1020,554 1080,548 1140,539 1200,530 1200,900" fill="#E9B98A" opacity="0.75"/><polygon points="0,900 0,564 60,583 120,599 180,608 240,609 300,602 360,588 420,569 480,551 540,537 600,530 660,532 720,542 780,558 840,577 900,594 960,606 1020,610 1080,605 1140,593 1200,576 1200,900" fill="#D99A6C" opacity="0.75"/><rect x="0" y="690" width="1200" height="210" fill="#C98B5C"/>
-<g fill="#5C1010"><path d="M330 490 Q600 310 870 490Z"/><path d="M430 390 Q600 240 770 390Z"/><path d="M588 322 l12 -50 l12 50Z"/><rect x="390" y="490" width="420" height="150"/><rect x="420" y="515" width="40" height="125" fill="#FBE3B5" opacity=".8"/><rect x="504" y="515" width="40" height="125" fill="#FBE3B5" opacity=".8"/><rect x="588" y="515" width="40" height="125" fill="#FBE3B5" opacity=".8"/><rect x="672" y="515" width="40" height="125" fill="#FBE3B5" opacity=".8"/><rect x="756" y="515" width="40" height="125" fill="#FBE3B5" opacity=".8"/><rect x="320.0" y="640" width="560" height="13"/><rect x="294.0" y="653" width="612" height="13"/><rect x="268.0" y="666" width="664" height="13"/><rect x="242.0" y="679" width="716" height="13"/><rect x="250" y="380" width="10" height="260"/><ellipse cx="255" cy="390" rx="26" ry="5"/><ellipse cx="255" cy="420" rx="24" ry="5"/><ellipse cx="255" cy="450" rx="22" ry="5"/><ellipse cx="255" cy="480" rx="20" ry="5"/><ellipse cx="255" cy="510" rx="18" ry="5"/><ellipse cx="255" cy="540" rx="16" ry="5"/><ellipse cx="255" cy="570" rx="14" ry="5"/></g>
-<rect x="0" y="690" width="1200" height="6" fill="#5C1010" opacity=".25"/>
-<rect x="28" y="826" width="286" height="48" rx="24" fill="#000" opacity=".5"/><text x="171" y="858" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#fff">Illustrative image</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Sri Mulavasam: photograph awaited">
+<defs>
+<radialGradient id="bg" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#8E2020"/><stop offset=".55" stop-color="#5C1010"/><stop offset="1" stop-color="#330808"/></radialGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFD98A" stop-opacity=".35"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="900" fill="url(#bg)"/>
+<circle cx="600" cy="330" r="260" fill="url(#glow)"/>
+<rect x="36" y="36" width="1128" height="828" fill="none" stroke="#E8C47A" stroke-opacity=".35" stroke-width="1.5"/>
+<g fill="none" stroke="#E8C47A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M470 470 V330 C470 250 530 205 600 150 C670 205 730 250 730 330 V470"/>
+<path d="M505 470 V338 C505 280 548 246 600 205 C652 246 695 280 695 338 V470" stroke-opacity=".55"/>
+<path d="M440 470 H760 M420 492 H780"/>
+<path d="M600 150 V118"/>
+</g>
+<path d="M600 300 C582 328 578 348 600 372 C622 348 618 328 600 300Z" fill="#E8C47A"/>
+<path d="M572 392 H628 L618 412 H582Z" fill="#E8C47A"/>
+<text x="600" y="610" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#FFF6E5">Sri Mulavasam</text>
+<text x="600" y="664" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="#E8C47A">Kerala</text>
+<path d="M540 716 H660" stroke="#E8C47A" stroke-opacity=".6" stroke-width="1.5"/>
+<text x="600" y="768" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="4" fill="#FFF6E5" fill-opacity=".75">PHOTOGRAPH AWAITED</text>
 </svg>

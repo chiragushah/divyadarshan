@@ -75,28 +75,28 @@ export const TEMPLE_IMAGE_FIXES: Record<string, ImageFix> = {
   "siruvapuri-balamurugan-temple": { file: "Siruvapuri_Sri_Murugan_Temple.jpg", credit: "Selvakumar mallar", licence: "CC0" },
   "tijara-fort-jain-temple": { file: "Tijara_Jain_Temple_-_Main(2).jpg", credit: "Pratyk321", licence: "CC BY-SA 4.0" },
   "walkeshwar-banganga-mumbai": { file: "Banganga_tank_at_Walkeshwar.jpg", credit: "邰秉宥", licence: "CC BY-SA 2.0" },
+  "bhadrakali-temple-ahmedabad": { file: "Bhadra_Kali_Mandir.jpg", credit: "Parth Bhatt", licence: "CC0" },
+  "charbhuja-temple-garhbor": { file: "Charbhuja_Ji_Temple_in_Rajasthan_in_Rajsamand.jpg", credit: "Kavya", licence: "CC BY-SA 4.0" },
+  "malanada-duryodhana-temple": { file: "Poruvazhi_Peruviruthi_Malanada.jpg", credit: "Akhilan", licence: "CC BY-SA 3.0" },
+  "narasimha-swamy-temple-mattapally": { file: "Mattapalli_tower.jpg", credit: "Ashwin9696", licence: "CC BY-SA 3.0" },
+  "narsobawadi-datta-mandir": { file: "Extension_at_Shri_Datta_Paduka_Mandir_at_Narsoba_Wadi_-_panoramio.jpg", credit: "Deepak Patil", licence: "CC BY-SA 3.0" },
+  "navadwip-dhama-temples": { file: "Exterior_view_of_Nabadwip_Mahanirban_Math.jpg", credit: "বাক্যবাগীশ", licence: "CC BY-SA 4.0" },
+  "sanwaliya-seth-temple": { file: "SANWARIYA_SETH_JI_TEMPLE_CHITTORGARH.jpg", credit: "Sohansohan1987", licence: "CC BY-SA 4.0" },
+  "shrinathji-temple-nathdwara": { file: "Krishna_in_the_form_of_Srinathji,_Nathdwara,_Rajasthan,_c._1800_CE._Paper,_23×33cm,_National_Museum,_Delhi.jpg", credit: "SpeakingArch (painting c. 1800, National Museum, Delhi)", licence: "CC BY-SA 4.0" },
+  "ramdeora-temple-rajasthan": { file: "Baba_Ramdevji_ka_samadhi.JPG", credit: "Rsmn", licence: "CC BY-SA 4.0" },
+  "drupada-nagar-temples": { file: "Kampilys_Agastya_Temple.jpg", credit: "Giridharmamidi", licence: "CC BY-SA 3.0" },
 }
 
-// Temples with no usable free photo: a stylised drawing (scripts/gen-illustrative-temples.py), always labelled as illustrative.
+// Temples with no usable free photo: a branded 'photograph awaited' card (scripts/gen-temple-placeholders.py).
 export const ILLUSTRATIVE_TEMPLES = new Set<string>([
   'adhar-devi-temple-mount-abu',
-  'bhadrakali-temple-ahmedabad',
-  'charbhuja-temple-garhbor',
-  'drupada-nagar-temples',
   'kapaleshwar-temple-nashik',
   'karneshwar-dham',
-  'malanada-duryodhana-temple',
-  'narasimha-swamy-temple-mattapally',
-  'narsobawadi-datta-mandir',
-  'navadwip-dhama-temples',
-  'ramdeora-temple-rajasthan',
-  'sanwaliya-seth-temple',
-  'shrinathji-temple-nathdwara',
   'sri-mulavasam',
   'shitaladevi-temple-mahim-mumbai',
   'morya-gosavi-mangalmurti-chinchwad',
 ])
-export const ILLUSTRATIVE_CREDIT = 'Illustrative image, not a photograph of this temple'
+export const ILLUSTRATIVE_CREDIT = 'Photograph awaited'
 
 const enc = (f: string) => encodeURIComponent(f).replace(/%2F/g, '/')
 export const fixImageUrl = (f: ImageFix) => `https://commons.wikimedia.org/wiki/Special:FilePath/${enc(f.file)}?width=1280`
