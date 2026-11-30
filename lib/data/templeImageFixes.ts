@@ -77,6 +77,27 @@ export const TEMPLE_IMAGE_FIXES: Record<string, ImageFix> = {
   "walkeshwar-banganga-mumbai": { file: "Banganga_tank_at_Walkeshwar.jpg", credit: "邰秉宥", licence: "CC BY-SA 2.0" },
 }
 
+// Temples with no usable free photo: a stylised drawing (scripts/gen-illustrative-temples.py), always labelled as illustrative.
+export const ILLUSTRATIVE_TEMPLES = new Set<string>([
+  'adhar-devi-temple-mount-abu',
+  'bhadrakali-temple-ahmedabad',
+  'charbhuja-temple-garhbor',
+  'drupada-nagar-temples',
+  'kapaleshwar-temple-nashik',
+  'karneshwar-dham',
+  'malanada-duryodhana-temple',
+  'narasimha-swamy-temple-mattapally',
+  'narsobawadi-datta-mandir',
+  'navadwip-dhama-temples',
+  'ramdeora-temple-rajasthan',
+  'sanwaliya-seth-temple',
+  'shrinathji-temple-nathdwara',
+  'sri-mulavasam',
+  'shitaladevi-temple-mahim-mumbai',
+  'morya-gosavi-mangalmurti-chinchwad',
+])
+export const ILLUSTRATIVE_CREDIT = 'Illustrative image, not a photograph of this temple'
+
 const enc = (f: string) => encodeURIComponent(f).replace(/%2F/g, '/')
 export const fixImageUrl = (f: ImageFix) => `https://commons.wikimedia.org/wiki/Special:FilePath/${enc(f.file)}?width=1280`
 export const fixCreditUrl = (f: ImageFix) => `https://commons.wikimedia.org/wiki/File:${enc(f.file)}`
@@ -85,9 +106,16 @@ export const fixCreditUrl = (f: ImageFix) => `https://commons.wikimedia.org/wiki
 export function applyImageFix<T extends Record<string, any>>(t: T): T {
   if (!t || typeof t.slug !== 'string') return t
   const f = TEMPLE_IMAGE_FIXES[t.slug]
-  if (!f) return t
+  const ill = ILLUSTRATIVE_TEMPLES.has(t.slug)
+  if (!f && !ill) return t
   const cur = String(t.blob_image_url || t.image_url || '')
   if (cur && !/wikimedia|wikipedia/.test(cur)) return t
+  if (!f) {
+    ;(t as any).image_url = `/temples-illustrative/${t.slug}.svg`
+    ;(t as any).image_credit = ILLUSTRATIVE_CREDIT
+    ;(t as any).image_credit_url = '/about'
+    return t
+  }
   ;(t as any).image_url = fixImageUrl(f)
   ;(t as any).image_credit = `Photo: ${f.credit} / Wikimedia Commons (${f.licence})`
   ;(t as any).image_credit_url = fixCreditUrl(f)
