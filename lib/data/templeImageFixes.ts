@@ -87,16 +87,15 @@ export const TEMPLE_IMAGE_FIXES: Record<string, ImageFix> = {
   "drupada-nagar-temples": { file: "Kampilys_Agastya_Temple.jpg", credit: "Giridharmamidi", licence: "CC BY-SA 3.0" },
 }
 
-// Temples with no usable free photo: a branded 'photograph awaited' card (scripts/gen-temple-placeholders.py).
-export const ILLUSTRATIVE_TEMPLES = new Set<string>([
-  'adhar-devi-temple-mount-abu',
-  'kapaleshwar-temple-nashik',
-  'karneshwar-dham',
-  'sri-mulavasam',
-  'shitaladevi-temple-mahim-mumbai',
-  'morya-gosavi-mangalmurti-chinchwad',
-])
-export const ILLUSTRATIVE_CREDIT = 'Photograph awaited'
+// Photos supplied by the DivyaDarshanam team (30 Nov 2026), stored in public/temples/.
+export const LOCAL_TEMPLE_PHOTOS: Record<string, string> = {
+  'adhar-devi-temple-mount-abu': 'Photo: DivyaDarshanam',
+  'kapaleshwar-temple-nashik': 'Photo: DivyaDarshanam',
+  'karneshwar-dham': 'Photo: DivyaDarshanam',
+  'morya-gosavi-mangalmurti-chinchwad': 'Photo: DivyaDarshanam',
+  'shitaladevi-temple-mahim-mumbai': 'Photo: DivyaDarshanam',
+  'sri-mulavasam': 'Historic painting of Lokeshvara, shown for illustration',
+}
 
 const enc = (f: string) => encodeURIComponent(f).replace(/%2F/g, '/')
 export const fixImageUrl = (f: ImageFix) => `https://commons.wikimedia.org/wiki/Special:FilePath/${enc(f.file)}?width=1280`
@@ -106,13 +105,13 @@ export const fixCreditUrl = (f: ImageFix) => `https://commons.wikimedia.org/wiki
 export function applyImageFix<T extends Record<string, any>>(t: T): T {
   if (!t || typeof t.slug !== 'string') return t
   const f = TEMPLE_IMAGE_FIXES[t.slug]
-  const ill = ILLUSTRATIVE_TEMPLES.has(t.slug)
+  const ill = t.slug in LOCAL_TEMPLE_PHOTOS
   if (!f && !ill) return t
   const cur = String(t.blob_image_url || t.image_url || '')
   if (cur && !/wikimedia|wikipedia/.test(cur)) return t
   if (!f) {
-    ;(t as any).image_url = `/temples-illustrative/${t.slug}.svg`
-    ;(t as any).image_credit = ILLUSTRATIVE_CREDIT
+    ;(t as any).image_url = `/temples/${t.slug}.jpg`
+    ;(t as any).image_credit = LOCAL_TEMPLE_PHOTOS[t.slug]
     ;(t as any).image_credit_url = '/about'
     return t
   }
