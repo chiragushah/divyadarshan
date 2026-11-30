@@ -1,4 +1,5 @@
 import mongoose, { Schema, model, models, Document } from 'mongoose'
+import { applyImageFix } from '@/lib/data/templeImageFixes'
 
 export interface IPooja {
   name: string           // e.g. "Rudrabhishek", "Sahasranamarchana"
@@ -176,5 +177,15 @@ for (const op of ['find', 'findOne', 'countDocuments'] as const) {
     next()
   })
 }
+
+// Fill missing or dead images from the audited Commons list (lib/data/templeImageFixes.ts) on every read.
+TempleSchema.post('find', function (docs: any) { if (Array.isArray(docs)) docs.forEach(applyImageFix) })
+TempleSchema.post('findOne', function (this: any, doc: any) {
+  if (!doc) return
+  // A query that selects only image fields has no slug on the result; take it from the filter.
+  const slug = typeof doc.slug === 'string' ? doc.slug : this.getFilter?.().slug
+  if (typeof slug === 'string' && typeof doc.slug !== 'string') { const tmp = applyImageFix({ ...(doc.toObject?.() ?? doc), slug }); doc.image_url = tmp.image_url; return }
+  applyImageFix(doc)
+})
 
 export const Temple = models.Temple || model<ITemple>('Temple', TempleSchema)
