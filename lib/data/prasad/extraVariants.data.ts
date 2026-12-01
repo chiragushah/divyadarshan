@@ -8,8 +8,8 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "region": "Odisha (Puri)",
       "culture": "Jagannath temple servitors; Rath Yatra (Adhara Pana ritual on the chariots)",
       "title": "Adhara Pana (home-scale)",
-      "intro": "A thick, milky, spiced drink of sweetened milk and chhena, banana, mango, orange, coconut and parched rice, finished with pepper, cardamom, clove and nutmeg. It is the Puri drink poured for the deities on their chariots, and this is a household adaptation of the published ingredient list.",
-      "story": "Adhara means lip and pana means drink. At Puri, a day after Suna Besha, on Asadha Shukla Dwadashi (one scholar quoted by ETV Bharat gives the thirteenth day), servitors raise large earthen pots of pana up the three chariots until the pots reach the lips of Jagannath, Balabhadra and Subhadra. Nine pots, three to a chariot, each roughly a metre tall, are made by the potters of Kumbharpada over at least a month, and the water is drawn from the well of Chauni Matha.\n\nThe drink is described as a mixture of milk, milk cream, cheese (chhena), unrefined sugar, molasses, ripe banana, pepper, camphor and nutmeg, among other spices. After the offering the pots are broken. Temple accounts say the pana is not for devotees or servitors; it is for the minor guardian deities of the chariots (Rath Rakhyak, also called Parsva Devatas) and the unseen beings believed to stay on them. One travel feature describes the pana differently and says it is shared with devotees, so accounts are not uniform.\n\nBecause the temple drink is not usually shared with devotees, this home recipe is a devotional adaptation: the quantities are a halved household recipe published by Lost Recipes of Odisha, and the ritual below offers a small cup at home and shares the rest with the family.",
+      "intro": "This is a thick, milky drink with spices. It has sweetened milk and chhena, banana, mango, orange, coconut and parched rice. Pepper, cardamom, clove and nutmeg go in at the end. In Puri this drink is poured for the deities on their chariots. This recipe is a home version made from the published ingredient list.",
+      "story": "Adhara means lip and pana means drink. In Puri the ritual comes a day after Suna Besha, on Asadha Shukla Dwadashi. One scholar quoted by ETV Bharat gives the thirteenth day instead. Servitors lift large earthen pots of pana up the three chariots. They raise the pots until they reach the lips of Jagannath, Balabhadra and Subhadra. There are nine pots, three for each chariot, and each is about a metre tall. The potters of Kumbharpada take at least a month to make them. The water comes from the well of Chauni Matha.\n\nThe drink is described as a mixture of milk, milk cream, cheese (chhena), unrefined sugar, molasses, ripe banana, pepper, camphor and nutmeg, with other spices. After the offering the pots are broken. Temple accounts say the pana is not for devotees or servitors. It is for the minor guardian deities of the chariots (Rath Rakhyak, also called Parsva Devatas). It is also for the unseen beings who are believed to stay on the chariots. One travel article describes the pana differently and says it is shared with devotees. So the accounts do not all agree.\n\nThe temple drink is not usually shared with devotees. So this home recipe is a devotional version for the home. The quantities are a halved household recipe published by Lost Recipes of Odisha. In the ritual below, you offer a small cup at home and share the rest with the family.",
       "serves": "10 small glasses (about 2 litres)",
       "prep": "35 min + 1 hr chilling",
       "cook": "None",
@@ -24,7 +24,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
           "group": "Base",
           "items": [
             "1 litre (4 cups) water - cool, boiled and cooled",
-            "250 g (1 1/4 cups) powdered crystal sugar or yellow jaggery - strained if jaggery",
+            "250 g (1 1/4 cups) powdered crystal sugar or yellow jaggery - strain it if you use jaggery",
             "250 ml (1 cup) full-fat milk - boiled and cooled completely",
             "125 g fresh chhena - crumbled very fine",
             "50 g khoya - grated"
@@ -51,12 +51,12 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
             "4 green cardamom pods - seeds ground",
             "2 cloves - ground",
             "1 pinch nutmeg powder",
-            "1 grain-sized piece edible (pacha) camphor - optional; use no more than a grain"
+            "1 grain-sized piece edible (pacha) camphor - optional, and use no more than a grain"
           ]
         }
       ],
       "mise": [
-        "Boil and fully cool the milk.",
+        "Boil the milk and let it cool fully.",
         "Crumble the chhena fine and grate the khoya.",
         "Mash the bananas and mango pulp separately.",
         "Sift the chhatua and crush the parched rice.",
@@ -64,64 +64,64 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       ],
       "method": [
         {
-          "title": "Dissolve the sweetener",
-          "text": "Stir the sugar or jaggery into the water until fully dissolved. Strain if jaggery was used.",
-          "why": "The sugar must dissolve before the dairy goes in or it will stay gritty.",
+          "title": "Melt the sugar or jaggery",
+          "text": "Stir the sugar or jaggery into the water until it melts fully. Strain the water if you used jaggery.",
+          "why": "The sugar must melt before the milk, chhena and khoya go in. If not, the drink will stay gritty.",
           "cue": "The liquid is clear with no crystals at the bottom."
         },
         {
           "title": "Add banana, coconut, ginger and rice",
           "text": "Stir in the mashed bananas, coconut, ginger and crushed parched rice. Mix well.",
-          "why": "The banana gives body and the rice adds a light texture.",
+          "why": "The banana makes the drink thick. The rice gives it a light bite.",
           "cue": "The base looks thick and slightly cloudy."
         },
         {
           "title": "Add milk, chhena and khoya",
-          "text": "Pour in the cooled milk, then add the chhena and khoya. Swirl with a ladle or whisk gently.",
-          "why": "Cold dairy must be added after the base so that it does not curdle.",
-          "cue": "Fine chhena crumbs float throughout; no hard lumps."
+          "text": "Pour in the cooled milk. Then add the chhena and khoya. Stir gently in circles with a ladle or whisk.",
+          "why": "Add the cold milk, chhena and khoya only after the base is ready. Then the milk does not split (break into white lumps and thin water).",
+          "cue": "Fine chhena crumbs float all through the drink. There are no hard lumps."
         },
         {
           "title": "Add the fruit",
-          "text": "Stir in the mango pulp, orange juice, apple and raisins gently. The milk is already in, so add the juice slowly and keep stirring so the acid does not split it.",
-          "why": "Fruit gives the drink its sweetness and fragrance.",
-          "cue": "A uniform pale golden colour with specks of fruit."
+          "text": "Gently stir in the mango pulp, orange juice, apple and raisins. The milk is already in. So add the juice slowly and keep stirring. Then the sour juice does not split the milk.",
+          "why": "Fruit gives the drink its sweetness and its nice smell.",
+          "cue": "The drink is an even pale golden colour with small bits of fruit."
         },
         {
           "title": "Thicken with chhatua",
-          "text": "Add the chhatua in three portions, whisking each smooth, adding up to 250 ml cold water if the drink is too thick.",
-          "why": "Adding it in portions prevents lumps.",
+          "text": "Add the chhatua in three parts and whisk each part until smooth. If the drink is too thick, add up to 250 ml cold water.",
+          "why": "Adding it in parts stops lumps from forming.",
           "cue": "The drink coats a spoon thinly and pours slowly."
         },
         {
           "title": "Season",
-          "text": "Stir in the pepper, cardamom, clove and nutmeg, and the camphor grain if using. Taste and adjust.",
-          "why": "Spices give the pana its warm, cooling finish.",
-          "cue": "A perfumed aroma with a light peppery finish."
+          "text": "Stir in the pepper, cardamom, clove and nutmeg. Add the grain of camphor if you are using it. Taste the drink and add more sugar or spice if needed.",
+          "why": "The spices give the pana a warm and cooling taste at the end.",
+          "cue": "It smells sweet like perfume. There is a light taste of pepper at the end."
         },
         {
           "title": "Chill",
-          "text": "Pour into an earthen pot or covered jug and chill at least 1 hour. Stir well before serving.",
-          "why": "Chilling blends the flavours and thickens the drink slightly.",
-          "cue": "Cold, thick and fragrant."
+          "text": "Pour the pana into an earthen pot or a covered jug. Chill it for at least 1 hour. Stir well before serving.",
+          "why": "Chilling mixes the tastes together and makes the drink a little thicker.",
+          "cue": "The drink is cold and thick, and it smells nice."
         }
       ],
-      "offering": "At Puri the drink is offered on the chariots on Asadha Shukla Dwadashi, after Suna Besha. At home, a small clay cup can be offered before Jagannath during Rath Yatra week as a family adaptation.",
+      "offering": "In Puri the drink is offered on the chariots on Asadha Shukla Dwadashi, after Suna Besha. At home, a family can offer a small clay cup before Jagannath during Rath Yatra week. This is a family version of the ritual.",
       "ritual": [
         "Make the pana fresh on the day and pour a little into a small clay cup.",
-        "Place the cup in front of the Jagannath image with a lamp and a tulsi leaf and offer it with a short prayer.",
-        "Share the rest with the family afterwards. This is a household adaptation: the temple's own pana at Puri is not generally distributed to devotees."
+        "Place the cup in front of the Jagannath image with a lamp and a tulsi leaf. Offer it with a short prayer.",
+        "Afterwards, share the rest with the family. This is a home version of the ritual. The temple's own pana at Puri is not generally given out to devotees."
       ],
       "serving": "Serve cold in small glasses of about 200 ml.",
-      "storage": "Best the same day; keep covered in the refrigerator up to one day. Do not leave out in the heat.",
+      "storage": "It is best on the same day. Keep it covered in the fridge for up to one day. Do not leave it out in the heat.",
       "troubleshooting": [
         {
-          "problem": "The drink curdled.",
+          "problem": "The drink split into lumps.",
           "fix": "The milk was warm or the orange juice went in too quickly. Cool the milk fully and stir the juice in gently."
         },
         {
           "problem": "It is gritty.",
-          "fix": "The sugar did not dissolve or the chhena was coarse. Dissolve sugar first and crumble the chhena very fine."
+          "fix": "The sugar did not melt or the chhena was not fine enough. Melt the sugar first and crumble the chhena very fine."
         },
         {
           "problem": "Too thick.",
@@ -133,15 +133,15 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         }
       ],
       "variations": [
-        "Replace khoya with extra chhena if unavailable.",
-        "Leave out camphor if you are unsure of its source."
+        "If you cannot get khoya, use extra chhena in its place.",
+        "Leave out the camphor if you are not sure where it comes from."
       ],
       "tips": [
         "Cool everything before mixing.",
         "Use fresh fruit.",
-        "Camphor must be edible grade and a grain only."
+        "The camphor must be edible grade. Use only a grain."
       ],
-      "differs": "Puri's Adhara Pana is a thick spiced milk, chhena and fruit drink for the chariot deities, unlike the bael-based Pana Sankranti drink of the new year."
+      "differs": "Puri's Adhara Pana is a thick, spiced drink of milk, chhena and fruit for the chariot deities. It is different from the bael drink of Pana Sankranti, the new year."
     }
   ],
   "khaja": [
@@ -150,39 +150,39 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "region": "Bihar (Silao, Nalanda)",
       "culture": "Halwai (Sah) sweet-makers of Silao; Dussehra, Diwali and Chhath festive sweet",
       "title": "Silao Khaja",
-      "intro": "Bihar's GI-tagged khaja, from Silao in Nalanda district: many very thin sheets of dough joined with a ghee-flour paste, rolled into a log, sliced, fried slowly and dipped warm in a sticky, cardamom-and-aniseed-flavoured sugar syrup. This is a home-scale version of the published method.",
-      "story": "Silao is a village in Nalanda district, between Rajgir and Nalanda, and its khaja received a Geographical Indication tag in 2018. Local belief, noted by the Incredible India tourism site, says the people of Silao offered the sweet to the Buddha as he travelled from Rajgir to Nalanda. The Incredible India page describes the sweet as having 12 to 16 very thin sheets of dough and credits Silao's climate and water for its crispness. The Sahs community of halwais is usually credited with the original recipe (Slurrp).\n\nThe Better India reports that the archaeologist J. D. Beglar's 1872-73 visit and research is linked to the GI tag, and cites the 12th-century Sanskrit text Manasollasa, which describes a fried sweet called khajjaka. It also links the khaja served at Puri's Jagannath temple to this wider family of sweets. These origin stories are claims rather than settled history.\n\nSlurrp describes khaja as a staple at Dussehra, Diwali and Chhath. The recipe below follows the published outline (ghee-flour paste between thin sheets, rolled log, sliced, fried, dipped warm in syrup) at home scale; our home version uses six sheets, fewer than the 12-16 described for the village sweet.",
+      "intro": "This is Bihar's GI-tagged khaja, from Silao in Nalanda district. Many very thin sheets of dough are joined with a paste of ghee and flour. They are rolled into a log, sliced and fried slowly. The warm pieces are dipped in a sticky sugar syrup flavoured with cardamom and aniseed. This is a home-scale version of the published method.",
+      "story": "Silao is a village in Nalanda district, between Rajgir and Nalanda. Its khaja received a Geographical Indication tag in 2018. The Incredible India tourism site notes a local belief. It says the people of Silao offered the sweet to the Buddha as he travelled from Rajgir to Nalanda. The Incredible India page says the sweet has 12 to 16 very thin sheets of dough. It says Silao's climate and water make it crisp. The Sahs community of halwais is usually named as the makers of the original recipe (Slurrp).\n\nThe Better India reports that the 1872-73 visit and research of the archaeologist J. D. Beglar is linked to the GI tag. It also mentions the 12th-century Sanskrit text Manasollasa, which describes a fried sweet called khajjaka. It links the khaja served at Puri's Jagannath temple to this wider family of sweets too. These origin stories are claims. They are not settled history.\n\nSlurrp says khaja is a regular sweet at Dussehra, Diwali and Chhath. The recipe below follows the published outline at home scale. The outline is ghee-flour paste between thin sheets, then a rolled log, sliced, fried and dipped warm in syrup. Our home version uses six sheets. That is fewer than the 12-16 described for the village sweet.",
       "serves": "8-10 people (about 20 pieces)",
       "prep": "50 min + 20 min resting",
       "cook": "1 hr 15 min (frying in 4-5 batches)",
       "equipment": [
-        "Long rolling pin and a smooth work surface - the sheets must be rolled paper-thin",
-        "Wide, deep kadai - gives room for the pieces to puff and float",
+        "Long rolling pin and a smooth work surface - you must roll the sheets as thin as paper",
+        "Wide, deep kadai - gives the pieces room to puff up and float",
         "Sharp knife - a clean cut keeps the layers open",
         "Slotted spoon and a wire rack - to drain before and after the syrup",
-        "Plate greased with ghee - the glazed khaja is set on it so it does not stick"
+        "Plate greased with ghee - put the syrup-coated khaja on it so that it does not stick"
       ],
       "ingredients": [
         {
           "group": "Dough",
           "items": [
-            "3 cups (375 g) maida - refined flour gives thin, pale sheets",
-            "3 tbsp (45 g) melted ghee - rubbed into the flour so the dough fries short and crisp",
-            "1/2 tsp salt - lifts the sweetness",
-            "About 2/3 cup (150 ml) cold water - added a little at a time for a firm dough"
+            "3 cups (375 g) maida - this fine white flour gives thin, pale sheets",
+            "3 tbsp (45 g) melted ghee - rubbed into the flour so that the fried dough is crisp and crumbly",
+            "1/2 tsp salt - brings out the sweetness",
+            "About 2/3 cup (150 ml) cold water - add a little at a time to make a firm dough"
           ]
         },
         {
           "group": "Layering paste",
           "items": [
-            "2 tbsp (30 g) ghee, at room temperature - the barrier that separates the sheets",
+            "2 tbsp (30 g) ghee, at room temperature - it keeps the sheets apart",
             "2 tbsp (15 g) maida - whisked into the ghee (makes about 4 tbsp of paste)"
           ]
         },
         {
           "group": "Frying",
           "items": [
-            "About 1 litre ghee or refined oil - enough for the pieces to float; ghee gives the traditional aroma"
+            "About 1 litre ghee or refined oil - enough for the pieces to float. Ghee gives the traditional smell"
           ]
         },
         {
@@ -198,78 +198,78 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       ],
       "mise": [
         "Whisk the 2 tbsp ghee and 2 tbsp maida for the paste until smooth, like soft butter.",
-        "Grind the cardamom and roast and powder the aniseed.",
-        "Grease a large plate with ghee for setting the glazed khaja.",
+        "Grind the cardamom. Roast the aniseed and powder it.",
+        "Grease a large plate with ghee. The syrup-coated khaja will set on it.",
         "Set a wire rack over a tray near the stove."
       ],
       "method": [
         {
           "title": "Make a firm dough",
-          "text": "Mix the maida and salt, pour in the melted ghee and rub with your fingertips until the flour looks like damp breadcrumbs. Add cold water a spoonful at a time and knead 6-8 minutes into a smooth, firm dough, stiffer than chapati dough. Cover and rest 20 minutes.",
-          "why": "The ghee shortens the gluten so the layers shatter when bitten; firm dough rolls thin without tearing.",
-          "cue": "The dough is smooth, does not stick to the hands and a pressed dent springs back slowly."
+          "text": "Mix the maida and salt. Pour in the melted ghee and rub with your fingertips until the flour looks like damp breadcrumbs. Add cold water a spoonful at a time. Knead for 6-8 minutes into a smooth, firm dough. It should be stiffer than chapati dough. Cover and rest for 20 minutes.",
+          "why": "The ghee stops the dough from turning stretchy, so the layers break crisply when you bite them. A firm dough rolls thin without tearing.",
+          "cue": "The dough is smooth and does not stick to your hands. If you press a dent in it, the dent comes back slowly."
         },
         {
           "title": "Make the layering paste",
-          "text": "Whisk the 2 tbsp ghee with the 2 tbsp maida to a smooth, spreadable paste. Keep it at room temperature.",
-          "why": "The paste keeps the sheets from welding together in the hot fat, which is what makes them separate into layers.",
+          "text": "Whisk the 2 tbsp ghee with the 2 tbsp maida into a smooth paste that spreads easily. Keep it at room temperature.",
+          "why": "The paste stops the sheets from sticking to each other in the hot fat. This is what makes them open into layers.",
           "cue": "It spreads like soft butter and holds its shape on a spoon."
         },
         {
           "title": "Roll thin sheets",
-          "text": "Divide the dough into 6 equal balls (about 95 g each). Roll each into a square about 28 cm by 28 cm, as thin as you can manage, about 1 mm, dusting lightly with maida. Cover rolled sheets with a cloth while you work.",
-          "why": "Thin sheets are the signature of Silao khaja; thick ones give a doughy, tight khaja.",
-          "cue": "You can see the outline of your hand faintly through the sheet and it does not tear when lifted."
+          "text": "Divide the dough into 6 equal balls (about 95 g each). Roll each ball into a square of about 28 cm by 28 cm. Roll it as thin as you can, about 1 mm, and dust it lightly with maida. Cover the rolled sheets with a cloth while you work.",
+          "why": "Thin sheets are the special mark of Silao khaja. Thick sheets give a heavy, tight khaja that feels like dough.",
+          "cue": "You can faintly see the shape of your hand through the sheet. It does not tear when you lift it."
         },
         {
           "title": "Stack with paste",
-          "text": "Lay one sheet down and spread about 1 tbsp of paste thinly to the edges. Cover with a second sheet, spread another tablespoon, and top with a third plain sheet. Repeat with the other three sheets to make a second stack. This uses about 4 tbsp of paste in all.",
-          "why": "Each sheet needs paste on its face or the layers will fuse.",
-          "cue": "Each stack is smooth with no bare patches, three sheets thick."
+          "text": "Lay one sheet down. Spread about 1 tbsp of paste thinly, right to the edges. Cover with a second sheet and spread another tablespoon. Put a third plain sheet on top. Repeat with the other three sheets to make a second stack. This uses about 4 tbsp of paste in all.",
+          "why": "Each sheet needs paste on its face. If not, the layers will stick together as one.",
+          "cue": "Each stack is smooth, with no bare patches. It is three sheets thick."
         },
         {
           "title": "Roll into logs",
-          "text": "Starting from one edge, roll each stack up tightly into a log about 28 cm long and 3.5 cm thick, pressing out air as you go. Dab the end with water to seal.",
-          "why": "A tight roll keeps all the layers in contact so they puff together.",
-          "cue": "The log is firm, even and has no gaps at the ends."
+          "text": "Start from one edge and roll each stack tightly into a log. The log should be about 28 cm long and 3.5 cm thick. Press out the air as you roll. Dab the end with water to seal it.",
+          "why": "A tight roll keeps all the layers touching, so they puff up together.",
+          "cue": "The log is firm and even. It has no gaps at the ends."
         },
         {
           "title": "Slice and press",
-          "text": "Trim about 1.5 cm off each end and cut each log into 10 slices, each about 2.5 cm thick, with a sharp knife (20 pieces in all). Stand each slice with the spiral face up and press it with your palm to about 1.5 cm thick, so the spiral spreads.",
-          "why": "A sharp cut keeps the layers open; pressing evens the piece so it fries uniformly.",
+          "text": "Trim about 1.5 cm off each end. Cut each log into 10 slices with a sharp knife, each about 2.5 cm thick (20 pieces in all). Stand each slice with the spiral face up. Press it with your palm to about 1.5 cm thick, so that the spiral spreads.",
+          "why": "A sharp cut keeps the layers open. Pressing makes the piece even, so it fries evenly.",
           "cue": "Each piece shows a clear tight spiral of thin layers."
         },
         {
           "title": "Fry slowly",
-          "text": "Heat the ghee or oil in the kadai on medium-low for 5 minutes (about 130-140 C). A pinch of dough should sink, then rise slowly with tiny bubbles. Slide in 4-5 pieces and fry 10-12 minutes, turning gently, until the layers lift and the khaja is an even pale gold. Drain on the rack and cool 5 minutes. Repeat with the remaining pieces.",
-          "why": "Low heat cooks the inner layers before the outside colours; hot fat leaves a dark shell and raw centre.",
-          "cue": "The pieces float, the layers have fanned open and the bubbling is slow and steady."
+          "text": "Heat the ghee or oil in the kadai on medium-low for 5 minutes (about 130-140 C). Test with a pinch of dough. It should sink, then rise slowly with tiny bubbles. Slide in 4-5 pieces and fry for 10-12 minutes. Turn them gently, until the layers lift and the khaja is an even pale gold. Drain on the rack and cool for 5 minutes. Repeat with the remaining pieces.",
+          "why": "Low heat cooks the inner layers before the outside turns brown. Fat that is too hot leaves a dark shell and a raw centre.",
+          "cue": "The pieces float and the layers have opened like a fan. The bubbling is slow and steady."
         },
         {
           "title": "Make the syrup",
-          "text": "Dissolve the sugar in the water over medium heat, then boil 8-10 minutes until the syrup is sticky and a drop pulled between finger and thumb makes a thread that holds. Stir in the cardamom, aniseed and pepper, and keep on the lowest heat. If it thickens too much, stir in a spoonful of hot water.",
-          "why": "A thick, sticky syrup glazes the khaja instead of soaking in, which keeps it crisp.",
+          "text": "Melt the sugar in the water over medium heat. Then boil for 8-10 minutes until the syrup is sticky. Pull a drop between your finger and thumb. It should make a thread that holds. Stir in the cardamom, aniseed and pepper, and keep the syrup on the lowest heat. If it thickens too much, stir in a spoonful of hot water.",
+          "why": "A thick, sticky syrup coats the khaja and does not soak in. This keeps the khaja crisp.",
           "cue": "A thin thread forms and the syrup coats the back of a spoon."
         },
         {
           "title": "Dip and set",
-          "text": "While the khaja is still warm, slip each piece into the warm syrup for 20-30 seconds, turning once. Lift out, let the excess drip off, and set on the greased plate. Leave 30-40 minutes until the glaze turns matte and crisp.",
-          "why": "Dipping warm lets the glaze cling; a long soak makes the layers soft.",
-          "cue": "The surface has a thin, dry, sugary crust and the layers still show."
+          "text": "While the khaja is still warm, slip each piece into the warm syrup for 20-30 seconds. Turn it once. Lift it out and let the extra syrup drip off. Set it on the greased plate. Leave for 30-40 minutes until the sugar coating turns dull and crisp.",
+          "why": "When the khaja is warm, the syrup sticks to it well. A long soak makes the layers soft.",
+          "cue": "The surface has a thin, dry crust of sugar. You can still see the layers."
         }
       ],
-      "offering": "A festive sweet of Bihar, made for Dussehra, Diwali and Chhath. It is offered at home as an ordinary festival naivedya; no specific temple rite for Silao khaja is documented in the sources consulted.",
+      "offering": "This is a festive sweet of Bihar, made for Dussehra, Diwali and Chhath. It is offered at home as an ordinary festival naivedya. The sources we checked do not record any special temple rite for Silao khaja.",
       "ritual": [
-        "Bathe, wear clean clothes and place a few pieces on a clean plate or banana leaf before the household deity or the Chhath altar when it is made for that festival.",
-        "Light a lamp, add a tulsi leaf, and offer with a short prayer.",
-        "Let it stand a few minutes, then share it with the family, elders first, and with neighbours."
+        "Bathe and wear clean clothes. Place a few pieces on a clean plate or banana leaf before the household deity. If you make it for Chhath, place it before the Chhath altar.",
+        "Light a lamp and add a tulsi leaf. Offer the khaja with a short prayer.",
+        "Let it stand for a few minutes. Then share it with the family, elders first, and with neighbours."
       ],
-      "serving": "Serve at room temperature, one or two pieces each, with tea. Silao khaja is traditionally boxed and gifted.",
-      "storage": "Keeps in an airtight tin for about 1-2 weeks in dry weather (our estimate; the sources give no figure). If it softens in humid weather, crisp it 5 minutes in a 120 C oven.",
+      "serving": "Serve at room temperature, one or two pieces each, with tea. By tradition, Silao khaja is packed in boxes and given as a gift.",
+      "storage": "It keeps in an airtight tin for about 1-2 weeks in dry weather. This is our estimate, as the sources give no figure. If it turns soft in damp weather, heat it for 5 minutes in a 120 C oven to make it crisp again.",
       "troubleshooting": [
         {
           "problem": "The khaja is flat and hard.",
-          "fix": "The dough was too soft or the sheets too thick, or the paste was missed in patches. Roll thinner and spread paste to the edges."
+          "fix": "The dough was too soft or the sheets were too thick. Or the paste did not cover some patches. Roll thinner and spread the paste to the edges."
         },
         {
           "problem": "Brown outside and raw inside.",
@@ -277,33 +277,33 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         },
         {
           "problem": "The layers stuck together.",
-          "fix": "The paste was too thin or the log cut with a blunt knife. Use a sharp knife and press, do not drag."
+          "fix": "The paste was too thin or the log was cut with a blunt knife. Use a sharp knife and press down. Do not drag the knife."
         },
         {
-          "problem": "It went soft after glazing.",
-          "fix": "The syrup was too thin or the dip too long. Cook the syrup until sticky and dip for no more than 30 seconds."
+          "problem": "It went soft after the syrup dip.",
+          "fix": "The syrup was too thin or the dip was too long. Cook the syrup until it is sticky. Dip for no more than 30 seconds."
         }
       ],
       "variations": [
         "Some published home recipes add a pinch of cinnamon to the syrup (Slurrp lists cinnamon and black pepper).",
-        "Skip the syrup and roll the warm fried pieces in powdered sugar for a drier khaja (our adaptation).",
-        "Jain: as written, with no root vegetables; use ghee or oil as your family practice permits."
+        "Skip the syrup. Roll the warm fried pieces in powdered sugar for a drier khaja (our adaptation).",
+        "Jain: make it as written. It has no root vegetables. Use ghee or oil as your family practice allows."
       ],
       "tips": [
-        "Thin sheets are everything; take the time to roll.",
-        "Keep the heat low for fry.",
-        "Cool the fried khaja 5 minutes before the syrup.",
-        "Set glazed khaja on a greased plate or it will stick."
+        "Thin sheets matter the most. Take your time to roll.",
+        "Keep the heat low when you fry.",
+        "Cool the fried khaja for 5 minutes before the syrup.",
+        "Set the syrup-coated khaja on a greased plate, or it will stick."
       ],
-      "differs": "Silao khaja is the GI-tagged Nalanda version, described with 12-16 very thin sheets, ghee-flour paste and a cardamom-and-aniseed sugar syrup; Puri khaja is a separate Odisha temple tradition of the same family."
+      "differs": "Silao khaja is the GI-tagged Nalanda version. It is described with 12-16 very thin sheets, ghee-flour paste and a sugar syrup with cardamom and aniseed. Puri khaja is a separate Odisha temple tradition of the same family."
     },
     {
       "id": "andhra-madatha-kaja",
       "region": "Andhra Pradesh (Tapeswaram and Kakinada, East Godavari)",
       "culture": "Telugu households and sweet-makers of the Godavari delta; weddings, Diwali and festivals",
       "title": "Madatha Kaja",
-      "intro": "Telugu kaja is a cousin of khaja: a single thin sheet of dough is brushed with ghee, rolled into a log, sliced, flattened, fried very slowly and dipped briefly in a light one-string cardamom-and-lemon syrup. Madatha kaja is the layered, folded form, drier than gottam kaja and firming up over time.",
-      "story": "Kakinada kaja is said to date to 1891, when Chittipeddi Kotaiah, who had come from China Parimi near Tenali, started a sweet shop in Kakinada; it continues as Kotaiah Sweets (The Hans India, Wikipedia). Two forms are described: gottam kaja, hollow and cylindrical with syrup inside, and madatha kaja, made of folded layers of dough that hold syrup between them. Wikipedia says madatha kaja is also called Tapeswaram kaja and comes from Tapeswaram village in East Godavari district, and that Tapeswaram kaja and Kakinada kaja are slightly different but often confused.\n\nCooking from Heart describes madatha kaja as a festive sweet often served at Telugu weddings, celebrations and Diwali, and says madatha means fold in Telugu. The sources consulted do not record a temple rite or prasad tradition for kaja, so this version is included as a regional sibling of Puri khaja, not as a named temple offering.\n\nThe recipe below follows that published home method: a ghee-rubbed dough, one thin sheet brushed with ghee and rolled into a log, slow frying and a short dip.",
+      "intro": "Telugu kaja is a close relative of khaja. A single thin sheet of dough is brushed with ghee and rolled into a log. The log is sliced and the pieces are pressed flat. They are fried very slowly and dipped for a short time in a light one-string syrup with cardamom and lemon. Madatha kaja is the layered, folded form. It is drier than gottam kaja and becomes firmer over time.",
+      "story": "Kakinada kaja is said to date to 1891. In that year Chittipeddi Kotaiah, who had come from China Parimi near Tenali, started a sweet shop in Kakinada. The shop continues as Kotaiah Sweets (The Hans India, Wikipedia). Two forms are described. Gottam kaja is hollow and shaped like a tube, with syrup inside. Madatha kaja is made of folded layers of dough that hold syrup between them. Wikipedia says madatha kaja is also called Tapeswaram kaja. It comes from Tapeswaram village in East Godavari district. Wikipedia also says Tapeswaram kaja and Kakinada kaja are slightly different, but people often mix them up.\n\nCooking from Heart describes madatha kaja as a festive sweet. It is often served at Telugu weddings, celebrations and Diwali. The same source says madatha means fold in Telugu. The sources we checked do not record a temple rite or prasad tradition for kaja. So this version is included as a regional relative of Puri khaja. It is not a named temple offering.\n\nThe recipe below follows that published home method. It has a dough rubbed with ghee, and one thin sheet brushed with ghee and rolled into a log. Then come slow frying and a short dip.",
       "serves": "5-6 people (about 20 pieces)",
       "prep": "35 min + 20 min resting",
       "cook": "25 min",
@@ -319,10 +319,10 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
           "group": "Dough",
           "items": [
             "1 1/2 cups (190 g) maida - plus extra for dusting",
-            "1 1/2 tbsp (20 g) ghee, room temperature - rubbed in for crispness",
+            "1 1/2 tbsp (20 g) ghee, room temperature - rubbed in to make the kaja crisp",
             "1 pinch salt",
-            "2 pinches baking soda (optional) - gives a lighter puff",
-            "About 1/3 cup (80 ml) water - added gradually"
+            "2 pinches baking soda (optional) - makes the kaja puff up lighter",
+            "About 1/3 cup (80 ml) water - add it little by little"
           ]
         },
         {
@@ -335,7 +335,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         {
           "group": "Frying",
           "items": [
-            "About 750 ml oil - for deep frying; ghee can be used"
+            "About 750 ml oil - for deep frying. You can use ghee"
           ]
         },
         {
@@ -344,100 +344,100 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
             "3/4 cup (150 g) sugar",
             "1/2 cup (120 ml) water",
             "1/4 tsp cardamom powder",
-            "1/2 tsp lemon juice - stops the sugar from crystallising"
+            "1/2 tsp lemon juice - stops the sugar from turning back into grains"
           ]
         }
       ],
       "mise": [
-        "Make the dough first so it can rest.",
-        "Measure the syrup ingredients so you can start the syrup while the first batch fries.",
+        "Make the dough first, so that it can rest.",
+        "Measure the syrup ingredients. Then you can start the syrup while the first batch fries.",
         "Dust the work surface with maida."
       ],
       "method": [
         {
           "title": "Make the dough",
-          "text": "Mix the maida, salt and baking soda if using. Rub in the ghee until crumbly. Add water a little at a time and knead into a soft, pliable dough. Cover and rest 20 minutes, then knead for 2 minutes.",
-          "why": "Resting relaxes the gluten so the dough rolls very thin.",
-          "cue": "The dough is smooth, soft and springs back slowly."
+          "text": "Mix the maida and salt, and the baking soda if you are using it. Rub in the ghee until the flour is crumbly. Add water a little at a time and knead into a soft dough that bends easily. Cover and rest for 20 minutes. Then knead for 2 minutes.",
+          "why": "Resting makes the dough less tight, so it rolls very thin.",
+          "cue": "The dough is smooth and soft. It springs back slowly when pressed."
         },
         {
           "title": "Roll one thin sheet",
-          "text": "On a floured surface roll the dough into a large thin rectangle about 40 cm by 30 cm, as thin as you can manage (about 2 mm). Trim the rough edges to make them straight.",
-          "why": "One thin sheet rolled up gives the many layers.",
-          "cue": "The sheet is even, with straight edges, and does not tear when lifted."
+          "text": "Dust the surface with flour. Roll the dough into a large thin rectangle of about 40 cm by 30 cm. Make it as thin as you can (about 2 mm). Trim the rough edges to make them straight.",
+          "why": "One thin sheet, rolled up, gives the many layers.",
+          "cue": "The sheet is even, with straight edges. It does not tear when you lift it."
         },
         {
           "title": "Spread ghee and roll",
-          "text": "Brush 2 tsp ghee over the sheet and dust lightly with maida. Roll it up tightly from the 30 cm edge. Seal the last edge with a few drops of water.",
-          "why": "Ghee between the folds keeps the layers separate when fried.",
-          "cue": "The log is tight, even and uniform."
+          "text": "Brush 2 tsp ghee over the sheet and dust it lightly with maida. Roll it up tightly from the 30 cm edge. Seal the last edge with a few drops of water.",
+          "why": "Ghee between the folds keeps the layers apart when you fry them.",
+          "cue": "The log is tight and has the same thickness all along."
         },
         {
           "title": "Even the log and slice",
-          "text": "Roll the log gently on the surface with both hands to even it and lengthen it to about 45-50 cm, then trim the ends. Cut into pieces about 2.5 cm (1 inch) thick. Press each piece lightly with your finger, then roll once, gently, with the pin to show the layers.",
-          "why": "Pressing flat helps the layers open and cook through.",
-          "cue": "Each piece shows a clear spiral of layers and holds together."
+          "text": "Roll the log gently on the surface with both hands. This makes it even and stretches it to about 45-50 cm. Then trim the ends. Cut the log into pieces about 2.5 cm (1 inch) thick. Press each piece lightly with your finger. Then roll once, gently, with the pin to show the layers.",
+          "why": "Pressing the pieces flat helps the layers open and cook right through.",
+          "cue": "Each piece shows a clear spiral of layers and does not fall apart."
         },
         {
           "title": "Make the syrup",
-          "text": "Dissolve the sugar in the water over medium heat, stirring until clear. Boil 5-7 minutes until a drop pulled between finger and thumb makes a single thin thread. Take off the heat and stir in the cardamom and lemon juice. Keep it warm; if it thickens, stir in a teaspoon of water and reheat gently.",
-          "why": "One-string syrup coats the kaja without soaking it soft.",
-          "cue": "A single, short thread forms between thumb and forefinger."
+          "text": "Melt the sugar in the water over medium heat. Stir until the syrup is clear. Boil for 5-7 minutes. Then pull a drop between your finger and thumb. It should make a single thin thread. Take the pan off the heat and stir in the cardamom and lemon juice. Keep the syrup warm. If it thickens, stir in a teaspoon of water and heat it gently again.",
+          "why": "One-string syrup coats the kaja but does not soak in and make it soft.",
+          "cue": "A single, short thread forms between your thumb and first finger."
         },
         {
           "title": "Fry on the lowest heat",
-          "text": "Heat the oil on the lowest flame. Test with a pinch of dough; it should rise slowly, not at once. Add 5-6 pieces. They take about 2 minutes to puff, then fry 5-7 minutes more, turning occasionally, until golden brown. If they rise instantly or bubble hard, switch off the heat for 2-3 minutes.",
+          "text": "Heat the oil on the lowest flame. Test with a pinch of dough. It should rise slowly, not at once. Add 5-6 pieces. They take about 2 minutes to puff up. Then fry for 5-7 minutes more, turning now and then, until golden brown. If the pieces rise at once or bubble hard, switch off the heat for 2-3 minutes.",
           "why": "Slow frying cooks the layers right through and keeps the colour even.",
-          "cue": "Pieces puff gradually and turn an even golden brown."
+          "cue": "The pieces puff up slowly and turn an even golden brown."
         },
         {
-          "title": "Dip briefly",
-          "text": "Lift the kaja with a slotted spoon, drain briefly, and drop it into the warm syrup. It should hiss and bubble. Turn it to coat and lift out after about 1 minute.",
-          "why": "A short dip gives a glossy coat; a long soak dulls it.",
-          "cue": "The kaja is glossy but still crisp."
+          "title": "Dip for a short time",
+          "text": "Lift the kaja with a slotted spoon and drain it for a moment. Drop it into the warm syrup. It should hiss and bubble. Turn it to coat all sides and lift it out after about 1 minute.",
+          "why": "A short dip gives a shiny coat. A long soak makes it dull.",
+          "cue": "The kaja is shiny but still crisp."
         },
         {
           "title": "Dry",
-          "text": "Spread the kaja on a plate and leave until it comes to room temperature and the glaze sets.",
-          "why": "The glaze needs to dry for the crisp finish.",
-          "cue": "The surface is dry to the touch."
+          "text": "Spread the kaja on a plate. Leave it until it comes to room temperature and the syrup coat sets.",
+          "why": "The syrup coat must dry to give the crisp finish.",
+          "cue": "The surface feels dry when you touch it."
         }
       ],
-      "offering": "A festive sweet of coastal Andhra, made for weddings, Diwali and celebrations. At home it can be offered as ordinary festival naivedya; no specific temple rite is documented for it in the sources consulted.",
+      "offering": "This is a festive sweet of coastal Andhra, made for weddings, Diwali and celebrations. At home it can be offered as ordinary festival naivedya. The sources we checked do not record any special temple rite for it.",
       "ritual": [
-        "Make it on the morning of the festival and place a few pieces on a clean plate before the household deity.",
-        "Light a lamp, offer with a short prayer, and share it with the family after."
+        "Make it on the morning of the festival. Place a few pieces on a clean plate before the household deity.",
+        "Light a lamp and offer the kaja with a short prayer. Afterwards, share it with the family."
       ],
       "serving": "Serve at room temperature with tea or coffee, two pieces each.",
-      "storage": "Keeps in an airtight container for up to 15 days.",
+      "storage": "It keeps in an airtight container for up to 15 days.",
       "troubleshooting": [
         {
           "problem": "The kaja is hard.",
-          "fix": "The dough was too stiff or the log too tightly pressed. Keep the dough soft and roll the sheet very thin."
+          "fix": "The dough was too stiff or the log was pressed too tightly. Keep the dough soft and roll the sheet very thin."
         },
         {
           "problem": "Brown but raw inside.",
           "fix": "The oil was too hot. Fry on the lowest flame."
         },
         {
-          "problem": "Soggy after the dip.",
-          "fix": "The syrup was too thin or the soak too long. Keep it one-string and dip for 1 minute."
+          "problem": "Soft and wet after the dip.",
+          "fix": "The syrup was too thin or the soak was too long. Keep the syrup at one string and dip for 1 minute."
         },
         {
-          "problem": "Sugar crystallised.",
-          "fix": "Add lemon juice to the syrup and warm it gently, adding a teaspoon of water if it thickens."
+          "problem": "The sugar turned back into grains.",
+          "fix": "Add lemon juice to the syrup and warm it gently. Add a teaspoon of water if it thickens."
         }
       ],
       "variations": [
-        "Gottam kaja is the hollow, cylindrical cousin where the syrup is held inside the shell; it uses a different rolling method.",
-        "Some cooks use ghee for frying for a richer flavour."
+        "Gottam kaja is the hollow, tube-shaped relative. It holds the syrup inside the shell and uses a different rolling method.",
+        "Some cooks fry in ghee for a richer taste."
       ],
       "tips": [
-        "Roll the sheet into one long log instead of shaping each piece.",
+        "Roll the sheet into one long log. Do not shape each piece one by one.",
         "Keep the syrup warm and at one string.",
-        "Do not soak longer than a minute."
+        "Do not soak for longer than a minute."
       ],
-      "differs": "Andhra's madatha kaja is a single ghee-brushed sheet rolled into a log, fried on the lowest heat and dipped briefly in a light lemon-cardamom syrup."
+      "differs": "Andhra's madatha kaja is a single sheet brushed with ghee and rolled into a log. It is fried on the lowest heat and dipped for a short time in a light lemon-cardamom syrup."
     }
   ],
   "laddu": [
@@ -446,15 +446,15 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "region": "Gujarat & Rajasthan",
       "culture": "Gujarati and Marwari households — Ganesh Chaturthi, Diwali",
       "title": "Churma na Ladva (Gor Churma Laddu)",
-      "intro": "Not a gram-flour or boondi laddu: coarse wheat dough is shaped into thick fingers (muthia), fried slowly in ghee, crushed to a sandy churma and bound with melted jaggery and more ghee. Rustic, crumbly and deeply wheaty.",
-      "story": "Cookery writers describe churma laddu as a sweet of Gujarat and Rajasthan, made for Ganesh Chaturthi and Diwali (and, in one Gujarati account, Holi and weddings), and offered as bhog to Lord Ganesha. In Gujarati homes it is served with a thali of dal, vegetable curry and rice; in Rajasthan the same churma accompanies dal-baati.\n\nThe method is the identity of the sweet: coarse wheat dough with ghee rubbed in is shaped into thick muthia, fried on a low flame until cooked right through, cooled completely, then crushed. The published recipes stress that the muthia must be cool before they are ground, and that coarse flour gives the grainy crumb.\n\nThe binder is gor (jaggery), mixed with ghee, which makes the laddu darker and more caramel-flavoured than sugar versions. Some cooks add nuts, poppy seeds or sugar candy, though one Gujarati account says the traditional recipe has no dry fruit.",
+      "intro": "This is not a gram-flour or boondi laddu. Coarse wheat dough is shaped into thick fingers (muthia) and fried slowly in ghee. The muthia are crushed to a sandy churma. Melted jaggery and more ghee hold it together. It is a simple village-style sweet, crumbly, with a strong taste of wheat.",
+      "story": "Cookery writers describe churma laddu as a sweet of Gujarat and Rajasthan. It is made for Ganesh Chaturthi and Diwali. One Gujarati account adds Holi and weddings. It is offered as bhog to Lord Ganesha. In Gujarati homes it is served with a thali of dal, vegetable curry and rice. In Rajasthan the same churma is eaten with dal-baati.\n\nThe method is what makes this sweet what it is. Ghee is rubbed into coarse wheat dough, and the dough is shaped into thick muthia. The muthia are fried on a low flame until cooked right through. They are cooled completely and then crushed. The published recipes stress that the muthia must be cool before they are ground. They also say that coarse flour gives the grainy crumb.\n\nGor (jaggery), mixed with ghee, holds the laddu together. It makes the laddu darker than sugar versions, with a deeper burnt-sugar taste. Some cooks add nuts, poppy seeds or sugar candy. But one Gujarati account says the traditional recipe has no dry fruit.",
       "serves": "6-7 people (12 laddus of about 60 g)",
       "prep": "25 min",
       "cook": "45 min",
       "equipment": [
-        "Small deep heavy kadai (20-22 cm) - holds the ghee deep enough to fry the muthia evenly without scorching",
+        "Small deep heavy kadai (20-22 cm) - holds the ghee deep enough to fry the muthia evenly without burning",
         "Slotted spoon — to lift the muthia out and drain them",
-        "Mixer-grinder or heavy mortar — to crush the cooled muthia to a coarse crumb; a rolling pin and clean cloth also work",
+        "Mixer-grinder or heavy mortar — to crush the cooled muthia to a coarse crumb. A rolling pin and clean cloth also work",
         "Wide steel plate or parat — for mixing the churma with jaggery by hand",
         "Small saucepan — to melt the jaggery without water"
       ],
@@ -462,17 +462,17 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         {
           "group": "Muthia (dough)",
           "items": [
-            "2½ cups (320 g) coarse whole-wheat flour (karkara atta) — coarse flour is what gives the grainy churma; if only fine atta is available, replace 3 tbsp of it with fine semolina",
-            "¼ cup (50 g) ghee, melted — rubbed in to make the dough short and crumbly",
-            "½ cup (120 ml) lukewarm water, approximately — add gradually; the dough must be stiff",
-            "Ghee or oil for frying, about 2 cups (400 ml) - comes about halfway up the muthia in a small deep kadai; they are turned during frying; strain and reuse the rest"
+            "2½ cups (320 g) coarse whole-wheat flour (karkara atta) — coarse flour gives the grainy churma. If you can get only fine atta, replace 3 tbsp of it with fine semolina",
+            "¼ cup (50 g) ghee, melted — rubbed in to make the dough crisp and crumbly",
+            "About ½ cup (120 ml) lukewarm water — add it little by little. The dough must be stiff",
+            "Ghee or oil for frying, about 2 cups (400 ml) - comes about halfway up the muthia in a small deep kadai. You turn them as they fry. Strain the rest and use it again"
           ]
         },
         {
           "group": "To bind and flavour",
           "items": [
-            "1 cup (about 200 g) grated jaggery (gor) — dark, soft jaggery melts best; remove any grit",
-            "⅓ cup (70 g) ghee - plus 1 tbsp more if the mixture seems dry",
+            "1 cup (about 200 g) grated jaggery (gor) — dark, soft jaggery melts best. Remove any grit",
+            "⅓ cup (70 g) ghee - plus 1 tbsp more if the mixture feels dry",
             "2 tbsp chopped almonds — optional but traditional in many homes",
             "2 tbsp chopped cashews",
             "2 tbsp raisins",
@@ -483,82 +483,82 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         }
       ],
       "mise": [
-        "Grate the jaggery and pick out any stones or fibres.",
-        "Chop the almonds and cashews; keep the raisins ready.",
-        "Dry-roast the poppy seeds for 30 seconds on low heat, until fragrant but not coloured, and tip them onto a plate.",
-        "Keep a plate lined with kitchen paper for draining the fried muthia.",
-        "Have a bowl of ghee within reach for greasing palms while shaping."
+        "Grate the jaggery and pick out any stones or threads.",
+        "Chop the almonds and cashews. Keep the raisins ready.",
+        "Dry-roast the poppy seeds for 30 seconds on low heat. They should smell nice but not change colour. Tip them onto a plate.",
+        "Line a plate with kitchen paper to drain the fried muthia.",
+        "Keep a bowl of ghee close by to grease your palms while shaping."
       ],
       "method": [
         {
           "title": "Make the stiff dough",
-          "text": "Mix the coarse flour with ¼ cup melted ghee and rub it between your palms until the flour holds together when squeezed. Add the lukewarm water a spoonful at a time and knead for 3–4 minutes into a firm, stiff dough. Cover and rest for 10 minutes.",
-          "why": "The ghee rub keeps the fried dough short and crumbly; too much water makes it hard and dense and it will not crumble well.",
-          "cue": "The dough is firm, does not stick to your hands, and holds a fingerprint without springing back."
+          "text": "Mix the coarse flour with ¼ cup melted ghee. Rub it between your palms until the flour holds together when you squeeze it. Add the lukewarm water a spoonful at a time. Knead for 3–4 minutes into a firm, stiff dough. Cover and rest for 10 minutes.",
+          "why": "Rubbing in the ghee keeps the fried dough crisp and crumbly. Too much water makes it hard and heavy, and then it will not crumble well.",
+          "cue": "The dough is firm and does not stick to your hands. A fingerprint stays in it and does not spring back."
         },
         {
           "title": "Shape the muthia",
-          "text": "Divide the dough into 12 portions and shape each into a thick oblong dumpling about 7 cm long and 3 cm thick, pressing it firmly in your palm so the surface has a few natural cracks.",
-          "why": "Thick pieces fry into a crust with a tender centre; thin ones go hard and give a dusty churma.",
-          "cue": "Each muthia is compact, with no loose crumbs, and slightly cracked on the surface."
+          "text": "Divide the dough into 12 parts. Shape each part into a thick, long dumpling, about 7 cm long and 3 cm thick. Press it firmly in your palm, so that the surface has a few natural cracks.",
+          "why": "Thick pieces fry into a crust with a soft centre. Thin pieces go hard and give a dusty churma.",
+          "cue": "Each muthia is tightly pressed, with no loose crumbs. It has small cracks on the surface."
         },
         {
           "title": "Fry on very low heat",
-          "text": "Heat the ghee in the kadai on low heat until a pinch of dough sinks and rises slowly with a few bubbles. Slide in 4-5 muthia at a time. Fry for 12-15 minutes, turning every 3 minutes so all sides brown, until deep golden brown. Prick one with a knife near the end.",
-          "why": "High heat browns the outside while the centre stays raw and pasty; slow frying cooks the wheat through, which is what makes the churma crumble and taste nutty.",
-          "cue": "The surface is deep golden and crisp, and a knife pushed into the centre comes out clean and dry."
+          "text": "Heat the ghee in the kadai on low heat. It is ready when a pinch of dough sinks and then rises slowly with a few bubbles. Slide in 4-5 muthia at a time. Fry for 12-15 minutes until deep golden brown. Turn them every 3 minutes so that all sides brown. Prick one with a knife near the end.",
+          "why": "High heat browns the outside, but the centre stays raw and sticky. Slow frying cooks the wheat right through. This is what makes the churma crumble and taste nutty.",
+          "cue": "The surface is deep golden and crisp. A knife pushed into the centre comes out clean and dry."
         },
         {
           "title": "Drain and cool completely",
-          "text": "Lift the muthia onto the paper-lined plate and leave them for 30 minutes, until they feel cool and firm to the touch.",
-          "why": "Crushing them hot makes the churma clump into paste and the jaggery then turns the mixture heavy.",
-          "cue": "A muthia snaps cleanly and no steam or warmth remains inside."
+          "text": "Lift the muthia onto the paper-lined plate. Leave them for 30 minutes, until they feel cool and firm when you touch them.",
+          "why": "If you crush them hot, the churma sticks together like a paste. Then the jaggery makes the mixture heavy.",
+          "cue": "A muthia breaks with a clean snap. There is no steam or warmth left inside."
         },
         {
           "title": "Crush to churma",
-          "text": "Break the muthia into pieces and pulse in a mixer in short bursts, or pound in a mortar, to a coarse sandy crumb with a few small granules. Sieve through a coarse strainer and re-crush any large pieces.",
-          "why": "A coarse, uneven crumb keeps the laddu light; a fine powder makes it sticky and pasty.",
-          "cue": "The churma looks like moist breadcrumbs, mostly the size of rice grains, and clumps lightly when pressed."
+          "text": "Break the muthia into pieces. Grind them in a mixer in short bursts, or pound them in a mortar. You want a coarse, sandy crumb with a few small grains. Pass it through a coarse strainer and crush any large pieces again.",
+          "why": "A coarse, uneven crumb keeps the laddu light. A fine powder makes it sticky like paste.",
+          "cue": "The churma looks like moist breadcrumbs, mostly the size of rice grains. It sticks together lightly when you press it."
         },
         {
           "title": "Roast the nuts and melt the jaggery",
-          "text": "Heat ⅓ cup ghee in a small pan on low heat. Add the almonds and cashews and roast for 1½ minutes until pale gold, then add the raisins until they puff, about 20 seconds. Lift out with a slotted spoon. In the same ghee, add the grated jaggery and warm on the lowest heat for 2–3 minutes, stirring, only until it melts into a smooth liquid. Switch off at once.",
-          "why": "Jaggery should be just melted, not cooked to a syrup: overcooked jaggery sets hard and the laddus become rock-like once cool.",
-          "cue": "The jaggery and ghee form a glossy, pourable, light brown liquid with no lumps and no darkening."
+          "text": "Heat ⅓ cup ghee in a small pan on low heat. Add the almonds and cashews and roast for 1½ minutes until pale gold. Then add the raisins and cook until they puff, about 20 seconds. Lift everything out with a slotted spoon. Add the grated jaggery to the same ghee. Warm it on the lowest heat for 2–3 minutes and stir. Stop as soon as it melts into a smooth liquid. Switch off at once.",
+          "why": "The jaggery should only melt. Do not cook it to a syrup. Jaggery cooked too long sets hard, and the laddus become like rock when cool.",
+          "cue": "The jaggery and ghee make a shiny, light brown liquid that pours easily. It has no lumps and has not turned darker."
         },
         {
-          "title": "Combine",
-          "text": "Tip the churma onto the steel plate, add the cardamom, nutmeg and roasted nuts, and pour the warm jaggery-ghee mixture over it. Mix with a spoon, then with your hands once it is comfortable to touch. Add 1 tbsp more melted ghee if it feels dry.",
-          "why": "Warm jaggery coats the grains evenly; if it is allowed to go cold it cannot bind the crumb.",
-          "cue": "A pinch pressed in the palm holds its shape and does not crumble when released."
+          "title": "Mix everything",
+          "text": "Tip the churma onto the steel plate. Add the cardamom, nutmeg and roasted nuts. Pour the warm jaggery-ghee mixture over it. Mix with a spoon first. Use your hands when it is cool enough to touch. Add 1 tbsp more melted ghee if it feels dry.",
+          "why": "Warm jaggery coats the grains evenly. If it goes cold, it cannot hold the crumb together.",
+          "cue": "Press a pinch in your palm. It holds its shape and does not crumble when you open your hand."
         },
         {
           "title": "Shape and coat",
-          "text": "While the mixture is still warm, grease your palms lightly with ghee. Take a portion of about 60 g, press firmly and roll into a round laddu. Roll each one in the toasted poppy seeds and rest on a plate for 1 hour.",
-          "why": "Firm pressing is what binds the laddu; waiting until the mixture is cold makes shaping impossible, and the rest lets the jaggery set.",
-          "cue": "The laddus are round, hold their shape when lifted, and feel dry and firm after an hour."
+          "text": "While the mixture is still warm, grease your palms lightly with ghee. Take about 60 g of the mixture, press it firmly and roll it into a round laddu. Roll each laddu in the toasted poppy seeds. Rest the laddus on a plate for 1 hour.",
+          "why": "Firm pressing is what holds the laddu together. If you wait until the mixture is cold, you cannot shape it. The rest gives the jaggery time to set.",
+          "cue": "The laddus are round and keep their shape when you lift them. After an hour they feel dry and firm."
         }
       ],
-      "offering": "Offered as bhog to Lord Ganesha (especially on Ganesh Chaturthi) and at Diwali puja; two or three laddus on a leaf or small plate, then shared as prasad.",
+      "offering": "The laddus are offered as bhog to Lord Ganesha, especially on Ganesh Chaturthi, and at Diwali puja. Place two or three laddus on a leaf or small plate. Then share them as prasad.",
       "ritual": [
-        "Bathe, wear clean clothes and prepare the laddus before the puja without tasting them.",
-        "Place two or three laddus on a clean steel plate or banana leaf, with a tulsi leaf or a few durva blades if the family follows that custom.",
-        "After the aarti, place the plate before the deity, sprinkle a little water around it and offer it with a short prayer while the lamp is lit.",
-        "Leave it for a few minutes, then take it as prasad and distribute it, starting with the eldest, to everyone present and to neighbours."
+        "Bathe and wear clean clothes. Make the laddus before the puja and do not taste them.",
+        "Place two or three laddus on a clean steel plate or banana leaf. Add a tulsi leaf or a few durva blades if the family follows that custom.",
+        "After the aarti, place the plate before the deity. Sprinkle a little water around it. Offer it with a short prayer while the lamp is lit.",
+        "Leave it for a few minutes and then take it as prasad. Give it to everyone present and to neighbours, starting with the eldest."
       ],
-      "serving": "Serve at room temperature, one laddu per person, on a festive thali or on its own. In Rajasthani homes crumbled churma is also eaten with dal-baati, but as prasad it is always shaped.",
-      "storage": "Keep in an airtight container at room temperature for up to a week; cooler months suit it best. In hot weather refrigerate and bring back to room temperature before serving.",
+      "serving": "Serve at room temperature, one laddu per person, on a festive thali or on its own. In Rajasthani homes crumbled churma is also eaten with dal-baati. But as prasad it is always shaped.",
+      "storage": "Keep in an airtight container at room temperature for up to a week. It keeps best in the cooler months. In hot weather keep it in the fridge. Bring it back to room temperature before serving.",
       "troubleshooting": [
         {
           "problem": "The laddus fall apart when I shape them.",
-          "fix": "The mixture is too dry or too cool. Add 1–2 tbsp warm melted ghee and press harder, or rewarm the plate-ful briefly over a pan of hot water."
+          "fix": "The mixture is too dry or too cool. Add 1–2 tbsp warm melted ghee and press harder. Or warm the whole plate again for a short time over a pan of hot water."
         },
         {
           "problem": "The laddus are hard.",
-          "fix": "The jaggery was cooked to a syrup, or too little ghee was used. Melt it just until liquid next time and keep the ghee at ⅓ cup."
+          "fix": "The jaggery was cooked to a syrup, or there was too little ghee. Next time, melt the jaggery only until it is liquid. Keep the ghee at ⅓ cup."
         },
         {
-          "problem": "The churma tastes raw or pasty.",
+          "problem": "The churma tastes raw or sticky like paste.",
           "fix": "The muthia were fried too fast or were too large. Fry on low heat for the full 12–15 minutes and test with a knife."
         },
         {
@@ -567,19 +567,19 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         }
       ],
       "variations": [
-        "Some published recipes add 1-2 tbsp roasted gram flour (besan) and semolina to the dough for texture.",
-        "An oven-baked version (Archana's Kitchen) bakes the dough balls at 180 C for 20-30 minutes instead of frying; lighter but different.",
-        "Add 2 tbsp sugar candy pieces (mishri) for crunch, or sun-dried coconut (coconut shortens keeping time).",
+        "Some published recipes add 1-2 tbsp roasted gram flour (besan) and semolina to the dough for a better bite.",
+        "An oven-baked version (Archana's Kitchen) bakes the dough balls at 180 C for 20-30 minutes and does not fry them. It is lighter but different.",
+        "Add 2 tbsp sugar candy pieces (mishri) for crunch, or add sun-dried coconut. With coconut the laddus keep for a shorter time.",
         "Some cooks use sugar instead of jaggery for a paler laddu."
       ],
       "tips": [
-        "Coarse flour matters more than any other choice; fine flour gives a sticky laddu.",
+        "Coarse flour matters more than any other choice. Fine flour gives a sticky laddu.",
         "Fry on low heat and test the centre with a knife.",
-        "Cool the churma fully, then add warm — not hot — jaggery.",
+        "Cool the churma fully. Then add jaggery that is warm, not hot.",
         "Do not add water to the jaggery.",
-        "For Jain or no-onion-garlic offerings the recipe has no onion, garlic or root vegetables as written."
+        "For Jain or no-onion-garlic offerings: as written, the recipe has no onion, garlic or root vegetables."
       ],
-      "differs": "Wheat churma bound with jaggery and ghee; no gram flour, no boondi, no sugar syrup."
+      "differs": "Wheat churma held together with jaggery and ghee. It has no gram flour, no boondi and no sugar syrup."
     }
   ],
   "narkel-naru-sandesh": [
@@ -588,13 +588,13 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "region": "Assam",
       "culture": "Assamese households — Magh (Bhogali) Bihu",
       "title": "Narikol Laru",
-      "intro": "Assam's coconut laddu is the simplest of the family: fresh coconut dry-roasted in an open pan, sweetened with sugar and rolled while warm. There is no khoa, no chhena and no flour; it is pale, soft and tastes of coconut. Made without the optional ghee, it is the only vegan version of this dish.",
-      "story": "Narikol means coconut in Assamese and laru is the Assamese form of laddu. Laru is among the foods typically made for Magh Bihu, the mid-January harvest festival also called Bhogali Bihu (bhog means feast); on Uruka, the eve, homes prepare laru, pitha, sira (flattened rice) and doi (curd) for the next day. Narikol laru is also described as made regularly in Assamese homes, not only at Bihu.\n\nOn Bihu morning the meji, a stack of logs, bamboo or hay, is lit and prayers are offered for a safe hearth and a good year; published accounts list pitha and other foods among the offerings. No source we found describes a specific rite for laru, so the offering below is left to your family's custom.\n\nPublished recipes use grated coconut and sugar (one adds optional semolina); a jaggery version is a common home swap but we did not find it documented, so it is given only as an untested variation.",
+      "intro": "Assam's coconut laddu is the simplest of this family of sweets. Fresh coconut is dry-roasted in an open pan, sweetened with sugar and rolled while warm. There is no khoa, no chhena and no flour. It is pale and soft, and it tastes of coconut. The ghee is optional. Made without ghee, it is the only vegan version of this dish.",
+      "story": "Narikol means coconut in Assamese and laru is the Assamese form of laddu. Laru is one of the foods usually made for Magh Bihu. This is the harvest festival of mid-January, also called Bhogali Bihu (bhog means feast). The evening before is called Uruka. On Uruka, homes make laru, pitha, sira (flattened rice) and doi (curd) for the next day. Narikol laru is also said to be made regularly in Assamese homes, not only at Bihu.\n\nOn Bihu morning people light the meji, a stack of logs, bamboo or hay. They pray for a safe home fire and a good year. Published accounts list pitha and other foods among the offerings. No source we found describes a special rite for laru. So the offering below is left to your family's custom.\n\nPublished recipes use grated coconut and sugar, and one adds optional semolina. Many homes use jaggery in place of sugar. But we did not find this written in any source, so it is given only as an untested variation.",
       "serves": "14–16 laru",
       "prep": "15 min",
       "cook": "20 min",
       "equipment": [
-        "Heavy kadai or non-stick pan — open pan so moisture can evaporate",
+        "Heavy kadai or non-stick pan — use an open pan so that the water can dry off",
         "Flat wooden spatula",
         "Plate for cooling"
       ],
@@ -602,7 +602,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         {
           "group": "Laru",
           "items": [
-            "2 cups lightly packed (200 g) finely grated fresh coconut — white flesh only; brown skin turns the laru grey and bitter",
+            "2 cups lightly packed (200 g) finely grated fresh coconut — white flesh only. Brown skin turns the laru grey and bitter",
             "1/2 cup (100 g) sugar",
             "2–3 green cardamom pods, powdered (about 1/4 tsp) — optional",
             "1 tsp ghee — optional, and it makes the dish non-vegan"
@@ -610,73 +610,73 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         }
       ],
       "mise": [
-        "Grate the coconut finely, white flesh only; squeeze lightly if wet.",
+        "Grate the coconut finely, white flesh only. Squeeze it lightly if it is wet.",
         "Powder the cardamom.",
-        "Grease your palms lightly or keep a bowl of water for wetting them."
+        "Grease your palms lightly, or keep a bowl of water to wet them."
       ],
       "method": [
         {
           "title": "Warm the pan",
-          "text": "Heat a heavy pan on low to medium heat. Add the ghee, if using, then the coconut.",
-          "why": "A pan that is too hot toasts the coconut brown before it dries.",
-          "cue": "Fine steam rises and a coconut smell begins."
+          "text": "Heat a heavy pan on low to medium heat. Add the ghee, if you are using it. Then add the coconut.",
+          "why": "If the pan is too hot, the coconut turns brown before it dries.",
+          "cue": "Fine steam rises and you begin to smell the coconut."
         },
         {
           "title": "Dry the coconut",
-          "text": "Stir continuously for 5–7 minutes until the raw smell fades and the coconut feels lighter and drier. Keep it white or barely golden.",
-          "why": "Removing the moisture first lets the sugar bind rather than turn to syrup.",
-          "cue": "The shreds look dry and separate and do not stick together."
+          "text": "Stir without stopping for 5–7 minutes. The raw smell should fade and the coconut should feel lighter and drier. Keep it white or only just golden.",
+          "why": "Dry out the water first. Then the sugar holds the coconut together and does not turn into syrup.",
+          "cue": "The coconut shreds look dry. They stay apart and do not stick together."
         },
         {
           "title": "Add the sugar",
-          "text": "Add the sugar. It melts into a wet, glossy mixture within about 2 minutes. Keep stirring on low heat.",
-          "why": "The sugar needs to dissolve into the coconut's own moisture; a hot pan crystallises it.",
-          "cue": "The mixture looks glossy and wet."
+          "text": "Add the sugar. It melts into a wet, shiny mixture in about 2 minutes. Keep stirring on low heat.",
+          "why": "The sugar must melt into the coconut's own water. A hot pan turns it back into hard grains.",
+          "cue": "The mixture looks shiny and wet."
         },
         {
-          "title": "Cook until it binds",
-          "text": "Cook 6–10 minutes more, stirring, until the mixture thickens and gathers into one mass that pulls away from the sides. Take a little on a spoon, cool it for 30 seconds and roll it: it should hold.",
-          "why": "Undercooked mix falls apart; overcooked turns hard like toffee.",
+          "title": "Cook until it holds together",
+          "text": "Cook for 6–10 minutes more and keep stirring. The mixture will thicken and come together as one lump that leaves the sides of the pan. Take a little on a spoon, cool it for 30 seconds and roll it. It should hold its shape.",
+          "why": "If you cook it too little, the mixture falls apart. If you cook it too long, it turns hard like toffee.",
           "cue": "A cooled pinch rolls into a ball that holds its shape."
         },
         {
           "title": "Add cardamom and shape",
-          "text": "Stir in the cardamom and take off the heat. While still warm, roll about 1 tablespoon at a time into firm balls, wetting or greasing palms. If it firms up, warm briefly on the stove.",
-          "why": "The mixture sets as it cools; shaping must be done warm.",
-          "cue": "Smooth, even balls with no cracks."
+          "text": "Stir in the cardamom and take the pan off the heat. While the mixture is still warm, roll about 1 tablespoon at a time into firm balls. Wet or grease your palms as you work. If the mixture becomes firm, warm it for a short time on the stove.",
+          "why": "The mixture sets as it cools. So you must shape it while it is warm.",
+          "cue": "The balls are smooth and even, with no cracks."
         },
         {
           "title": "Cool completely",
-          "text": "Set the laru on a plate and cool for 30 minutes before offering or storing.",
-          "why": "Warm laru stored in a box sweat and turn soft.",
-          "cue": "Cool and set to the touch."
+          "text": "Set the laru on a plate. Cool them for 30 minutes before you offer or store them.",
+          "why": "If you store warm laru in a box, they become damp and turn soft.",
+          "cue": "The laru feel cool and firm when you touch them."
         }
       ],
-      "offering": "Laru is shared with the Bihu feast and with visitors. No source documents a laru-specific offering; if your family places sweets before the shrine, set a few aside untasted.",
+      "offering": "Laru is shared with the Bihu feast and with visitors. No source records an offering that is only for laru. If your family places sweets before the shrine, set a few aside without tasting them.",
       "ritual": [
-        "Make the laru before the feast; set a few aside untasted if your family offers sweets at the home shrine.",
-        "Offer a short prayer in your family's way, then serve elders and visitors, with tea.",
-        "Customs vary by family and region; follow your elders."
+        "Make the laru before the feast. If your family offers sweets at the home shrine, set a few aside without tasting them.",
+        "Offer a short prayer in your family's way. Then serve elders and visitors, with tea.",
+        "Customs are different in each family and region. Follow your elders."
       ],
       "serving": "Serve at room temperature with pitha and tea.",
-      "storage": "Airtight container for about a day in cool weather; refrigerate for 4–5 days and bring to room temperature before serving.",
+      "storage": "Keep in an airtight container for about a day in cool weather. In the fridge they keep for 4–5 days. Bring them to room temperature before serving.",
       "troubleshooting": [
         {
           "problem": "The laru crumble.",
-          "fix": "The mixture was undercooked. Return to low heat for a minute or two, stirring, then test again; if it is very dry, sprinkle a teaspoon of water."
+          "fix": "The mixture was not cooked enough. Put it back on low heat for a minute or two and stir. Then test again. If it is very dry, sprinkle a teaspoon of water."
         },
         {
           "problem": "The laru are hard.",
-          "fix": "Overcooked. Next time test a pinch before taking off the heat."
+          "fix": "The mixture was cooked too long. Next time test a pinch before you take it off the heat."
         },
         {
           "problem": "The laru are grey.",
-          "fix": "Brown coconut skin was included. Use only white flesh."
+          "fix": "Brown coconut skin got into the mixture. Use only white flesh."
         }
       ],
       "variations": [
-        "Jaggery version (untested here): about 120 g (2/3 cup) grated jaggery melted with 2 tbsp water and strained, cooked down until it holds a roll; the laru are brown and softer.",
-        "Desiccated coconut: 120 g (1 1/2 cups) soaked 15 minutes in about 100 ml warm water or milk; cook for less time.",
+        "Jaggery version (untested here): melt about 120 g (2/3 cup) grated jaggery with 2 tbsp water and strain it. Cook it down until it holds a roll. The laru are brown and softer.",
+        "Desiccated coconut: soak 120 g (1 1/2 cups) for 15 minutes in about 100 ml warm water or milk. Cook for less time.",
         "Roll the laru in extra desiccated coconut."
       ],
       "tips": [
@@ -684,7 +684,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         "Do not hurry the first drying stage.",
         "Shape while warm."
       ],
-      "differs": "Assam's laru is plain coconut and sugar roasted in an open pan, with no jaggery syrup, ghee or chhena sweet alongside."
+      "differs": "Assam's laru is plain coconut and sugar roasted in an open pan. It has no jaggery syrup and no ghee, and no chhena sweet is served with it."
     }
   ],
   "diwali-faral": [
@@ -693,26 +693,26 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "region": "Goa",
       "culture": "Goan Hindu (Saraswat and other Konkani) households — Diwali morning",
       "title": "Kalayle Fov and Rosantle Fov (Godshe Fov)",
-      "intro": "In Goa the Diwali morning plate is built on fov, flattened rice, not on fried faral. The two sweet classics are kalayle fov (washed fov mixed by hand with fresh coconut and jaggery) and rosantle fov (fov soaked in jaggery-sweetened coconut milk). Nothing is fried and nothing is cooked for long.",
-      "story": "In Goa, fov (flattened rice) is the main breakfast on Diwali, eaten after the morning puja, and families make it in many forms. Goan food writing lists sweet kalayle (godh) fov, mixed by hand with coconut and jaggery, and rosantle fov, made with coconut milk and jaggery and sometimes infused with turmeric leaves, alongside batat fov (potato, coconut, green chilli, coriander) and milk, buttermilk, curd and kokum versions. Leftover fov is soaked overnight in coconut milk and jaggery and eaten the next morning as kitkitayille fov.\n\nGoan accounts, as reported by food writers, connect fov to Krishna: Sudama brought him poha, the only gift he could afford, and after Krishna defeated Narakasura people are said to have made him poha in celebration.\n\nPublished recipes give few quantities for these (for example 1 cup fov, 1/2 cup coconut and 2 1/2 tbsp jaggery for kalayle; 1 cup fov to 400 ml coconut milk and 4 tbsp jaggery for a cooked rosantle). The quantities below are a home-cook scaling; families vary by hand and by the thickness of their fov.",
+      "intro": "In Goa the Diwali morning plate is based on fov, flattened rice, and not on fried faral. There are two well-loved sweet kinds. Kalayle fov is washed fov mixed by hand with fresh coconut and jaggery. Rosantle fov is fov soaked in coconut milk sweetened with jaggery. Nothing is fried and nothing is cooked for long.",
+      "story": "In Goa, fov (flattened rice) is the main breakfast on Diwali. It is eaten after the morning puja, and families make it in many forms. Goan food writing lists sweet kalayle (godh) fov, mixed by hand with coconut and jaggery. It also lists rosantle fov, made with coconut milk and jaggery. Turmeric leaves are sometimes soaked in it for their smell. Then there is batat fov (potato, coconut, green chilli, coriander). There are milk, buttermilk, curd and kokum versions too. Leftover fov is soaked overnight in coconut milk and jaggery. It is eaten the next morning as kitkitayille fov.\n\nFood writers report Goan accounts that link fov to Krishna. Sudama brought him poha, the only gift he could afford. And after Krishna defeated Narakasura, people are said to have made him poha to celebrate.\n\nPublished recipes give few quantities for these. One example for kalayle is 1 cup fov, 1/2 cup coconut and 2 1/2 tbsp jaggery. For a cooked rosantle, an example is 1 cup fov to 400 ml coconut milk and 4 tbsp jaggery. The quantities below are scaled for a home cook. Each family changes them by hand and by the thickness of its fov.",
       "serves": "4–5 people (one small bowl each of both versions)",
       "prep": "25 min",
       "cook": "5 min",
       "equipment": [
-        "Wide mixing bowl — fov must be tossed gently without breaking",
-        "Grater or coconut scraper — fresh coconut is the heart of both versions",
-        "Blender and fine muslin — to extract thick coconut milk for the rosantle version",
+        "Wide mixing bowl — you must mix the fov gently so that it does not break",
+        "Grater or coconut scraper — fresh coconut is the most important part of both versions",
+        "Blender and fine muslin (thin cotton cloth) — to squeeze out thick coconut milk for the rosantle version",
         "Small saucepan — to melt the jaggery"
       ],
       "ingredients": [
         {
           "group": "Kalayle fov (dry, hand-mixed)",
           "items": [
-            "1 cup (about 80 g) thick fov (thick flattened rice) — jaadi/brown fov is traditional; thin poha turns to paste",
-            "1/2 cup (45 g) freshly grated coconut — fresh only; desiccated coconut does not moisten the fov",
-            "1/4 cup (50 g) grated jaggery — soft, clean jaggery that dissolves with a few drops of water",
+            "1 cup (about 80 g) thick fov (thick flattened rice) — jaadi/brown fov is traditional. Thin poha turns to paste",
+            "1/2 cup (45 g) freshly grated coconut — fresh only. Desiccated coconut does not make the fov moist",
+            "1/4 cup (50 g) grated jaggery — soft, clean jaggery that melts with a few drops of water",
             "1/4 tsp cardamom powder — freshly ground",
-            "1 pinch salt — lifts the sweetness"
+            "1 pinch salt — brings out the sweetness"
           ]
         },
         {
@@ -720,7 +720,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
           "items": [
             "1 cup (about 80 g) thick fov",
             "1 cup (90 g) freshly grated coconut — ground and squeezed for milk",
-            "1 cup (240 ml) warm water — to grind the coconut; gives about 1 1/4 cups (275 ml) thick milk",
+            "1 cup (240 ml) warm water — to grind the coconut. It gives about 1 1/4 cups (275 ml) thick milk",
             "1/4 cup (50 g) grated jaggery — melted with 2 tbsp water",
             "1/4 tsp cardamom powder",
             "1 pinch salt"
@@ -728,103 +728,103 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         }
       ],
       "mise": [
-        "Soak each portion of fov separately in cool water for 2–3 minutes, then drain well in a sieve; never longer.",
+        "Soak each portion of fov separately in cool water for 2–3 minutes. Then drain well in a sieve. Never soak for longer.",
         "Grate all the coconut (1 1/2 cups in total) and divide it as above.",
-        "Melt the 2 portions of jaggery separately (see method) and strain out grit.",
-        "Have two clean serving bowls ready, one for each version."
+        "Melt the 2 portions of jaggery separately (see method) and strain out any grit.",
+        "Keep two clean serving bowls ready, one for each version."
       ],
       "method": [
         {
           "title": "Soak and drain the fov for both versions",
-          "text": "Put each cup of fov in a bowl, cover with cool water for 2–3 minutes, then drain in a sieve and leave 5 minutes. Published recipes soak thick fov for about 3–5 minutes; thin poha needs only a quick rinse.",
-          "why": "Thick fov is hard; a short soak softens it while the core stays firm, so it does not turn pasty.",
-          "cue": "The flakes feel damp and pliable, not wet or slimy."
+          "text": "Put each cup of fov in a bowl and cover it with cool water for 2–3 minutes. Then drain it in a sieve and leave it for 5 minutes. Published recipes soak thick fov for about 3–5 minutes. Thin poha needs only a quick rinse.",
+          "why": "Thick fov is hard. A short soak makes it soft, but the centre stays firm. So it does not turn to paste.",
+          "cue": "The flakes feel damp and bend easily. They are not wet or slimy."
         },
         {
-          "title": "Dissolve the jaggery",
-          "text": "For the kalayle fov, sprinkle 1 tablespoon of water over 1/4 cup (50 g) jaggery in a small pan and warm on the lowest heat for 2 minutes, stirring, until a loose syrup forms. For the rosantle fov, melt the second 1/4 cup (50 g) jaggery with 2 tablespoons of water the same way and strain it.",
-          "why": "A pre-melted syrup coats the fov evenly; raw grated jaggery leaves sweet and bland patches.",
-          "cue": "The syrup is fully liquid, pourable, with no lumps."
+          "title": "Melt the jaggery",
+          "text": "For the kalayle fov, put 1/4 cup (50 g) jaggery in a small pan and sprinkle 1 tablespoon of water over it. Warm it on the lowest heat for 2 minutes and stir, until it becomes a loose syrup. For the rosantle fov, melt the second 1/4 cup (50 g) jaggery with 2 tablespoons of water in the same way. Strain it.",
+          "why": "Jaggery melted into a syrup coats the fov evenly. Raw grated jaggery leaves some patches sweet and some patches plain.",
+          "cue": "The syrup is fully liquid and pours easily. It has no lumps."
         },
         {
           "title": "Make the kalayle fov",
-          "text": "Put the drained fov in a bowl, add the coconut, cardamom and salt, pour over the jaggery syrup and toss with your fingertips, lifting from the bottom for about 1 minute. Cover and rest 10 minutes.",
-          "why": "The resting time lets the flakes drink the syrup; eaten at once, the fov is hard and the sweetness sits on the outside.",
-          "cue": "The flakes are glossy, softened, and clump lightly in a squeezed fist."
+          "text": "Put the drained fov in a bowl. Add the coconut, cardamom and salt. Pour the jaggery syrup over it. Mix with your fingertips for about 1 minute, lifting from the bottom. Cover and rest for 10 minutes.",
+          "why": "During the rest, the flakes soak up the syrup. If you eat the fov at once, it is hard and the sweetness stays on the outside.",
+          "cue": "The flakes are shiny and soft. They stick together lightly when you squeeze them in your fist."
         },
         {
-          "title": "Extract the coconut milk",
-          "text": "Grind the 1 cup (90 g) coconut with 1 cup (240 ml) warm water in a blender for 1 minute. Squeeze through muslin, pressing hard, to get about 1 1/4 cups (275 ml) of thick milk.",
-          "why": "Thin, watery milk makes a soupy dish; this rosantle is meant to be creamy.",
-          "cue": "The milk is opaque white and coats the back of a spoon."
+          "title": "Squeeze out the coconut milk",
+          "text": "Grind the 1 cup (90 g) coconut with 1 cup (240 ml) warm water in a blender for 1 minute. Squeeze it through muslin and press hard. You will get about 1 1/4 cups (275 ml) of thick milk.",
+          "why": "Thin, watery milk makes the dish like soup. This rosantle should be creamy.",
+          "cue": "The milk is solid white, and you cannot see through it. It coats the back of a spoon."
         },
         {
           "title": "Sweeten the milk",
-          "text": "Stir the melted jaggery, cardamom and salt into the coconut milk. Taste: it should be clearly sweet, as the fov will dilute it.",
-          "why": "Seasoning the milk first lets you correct it before the fov absorbs it.",
-          "cue": "Smooth, pale caramel-coloured milk with a cardamom scent."
+          "text": "Stir the melted jaggery, cardamom and salt into the coconut milk. Taste it. It should be clearly sweet, because the fov will make it less sweet.",
+          "why": "If you flavour the milk first, you can correct the taste before the fov soaks it up.",
+          "cue": "The milk is smooth and pale brown, and it smells of cardamom."
         },
         {
           "title": "Soak the fov in the milk",
-          "text": "Add the drained fov to the milk, fold once, and leave 10–15 minutes without stirring more.",
-          "why": "The flakes must plump slowly; stirring breaks them.",
-          "cue": "The flakes have swollen and absorbed most of the milk, but still hold a little bite."
+          "text": "Add the drained fov to the milk and fold it in once. Leave it for 10–15 minutes and do not stir any more.",
+          "why": "The flakes must swell slowly. Stirring breaks them.",
+          "cue": "The flakes have swollen and taken in most of the milk. But they still have a little bite."
         },
         {
           "title": "Serve at once",
-          "text": "Serve the kalayle fov at room temperature and the rosantle fov at room temperature or slightly chilled, in small bowls, after the offering.",
-          "why": "Both stiffen within an hour; the rosantle keeps drinking milk and goes thick.",
-          "cue": "If the rosantle has thickened, loosen with 2 tablespoons of coconut milk or water."
+          "text": "Serve after the offering, in small bowls. Serve the kalayle fov at room temperature. Serve the rosantle fov at room temperature or slightly chilled.",
+          "why": "Both become stiff within an hour. The rosantle keeps soaking up milk and goes thick.",
+          "cue": "If the rosantle has thickened, loosen it with 2 tablespoons of coconut milk or water."
         }
       ],
-      "offering": "Offered after the morning puja on Diwali morning, in small bowls, and eaten as the Diwali breakfast. Some households also place a portion outside for ancestors.",
+      "offering": "The fov is offered in small bowls after the morning puja on Diwali morning. Then it is eaten as the Diwali breakfast. Some households also place a portion outside for ancestors.",
       "ritual": [
-        "After the oil bath and morning prayers, place a small bowl each of kalayle fov and rosantle fov before the household deity with a lamp lit, if your family does so.",
+        "After the oil bath and morning prayers, place a small bowl each of kalayle fov and rosantle fov before the household deity. Light a lamp. Do this if it is your family's custom.",
         "Some Goan households place some prepared fov outside as an offering to ancestors.",
-        "Separately, on tulsi lagin (a later day, also called vhadli Diwali), dry fov, sugarcane, raw tamarind, amla and coconut pieces are mixed and thrown towards the tulsi plant while children try to catch them, and the rest is shared as prasad. Follow your own family's practice.",
+        "There is a separate custom on tulsi lagin, a later day that is also called vhadli Diwali. Dry fov, sugarcane, raw tamarind, amla and coconut pieces are mixed and thrown towards the tulsi plant. Children try to catch them. The rest is shared as prasad. Follow your own family's practice.",
         "Serve elders first, then everyone."
       ],
       "serving": "Serve in small bowls as a breakfast course with tea. Set the dry and the milk versions side by side.",
-      "storage": "Best within 2–3 hours. Leftover fov can be soaked overnight in coconut milk and jaggery and eaten next morning, as kitkitayille fov. Do not keep the kalayle version more than a day; fresh coconut spoils quickly in warm weather.",
+      "storage": "It is best within 2–3 hours. You can soak leftover fov overnight in coconut milk and jaggery. Eat it the next morning, as kitkitayille fov. Do not keep the kalayle version for more than a day. Fresh coconut spoils quickly in warm weather.",
       "troubleshooting": [
         {
           "problem": "The fov is hard in the middle.",
-          "fix": "The fov was too thick or the rest was too short. Rest another 10 minutes, or sprinkle 1–2 tablespoons of warm milk or water and toss."
+          "fix": "The fov was too thick or the rest was too short. Rest it for another 10 minutes. Or sprinkle 1–2 tablespoons of warm milk or water and mix."
         },
         {
-          "problem": "The rosantle fov is soupy.",
-          "fix": "The coconut milk was too thin or the fov too wet. Next time grind with less water, or let it stand 10 more minutes; the fov will take up more liquid."
+          "problem": "The rosantle fov is like soup.",
+          "fix": "The coconut milk was too thin or the fov was too wet. Next time grind with less water. Or let it stand for 10 more minutes, and the fov will take up more liquid."
         },
         {
-          "problem": "The fov turned pasty.",
-          "fix": "Thin poha or too long a soak. Use thick fov and soak no more than 3 minutes."
+          "problem": "The fov turned to paste.",
+          "fix": "You used thin poha or soaked it too long. Use thick fov and soak for no more than 3 minutes."
         }
       ],
       "variations": [
-        "Cooked rosantle: simmer 1 cup fov with about 400 ml coconut milk and 4 tbsp jaggery, adding cardamom and a pinch of salt as it boils, and serve warm (one published method).",
-        "Batat fov for the savoury side of the plate: a tempering of mustard seeds, green chilli, coriander and curry leaves with boiled potato and coconut. This is not jain.",
-        "Doodhantle fov: 1 cup fov in 2 1/2 cups milk with 4 tsp sugar, 4 crushed cardamoms and a pinch of salt, served warm or cold (Goya recipe). Not vegan."
+        "Cooked rosantle: simmer (cook on low heat with small bubbles) 1 cup fov with about 400 ml coconut milk and 4 tbsp jaggery. Add cardamom and a pinch of salt as it boils. Serve warm (one published method).",
+        "Batat fov for the savoury side of the plate: fry mustard seeds, green chilli, coriander and curry leaves in hot oil as a tempering. Add boiled potato and coconut. This is not jain.",
+        "Doodhantle fov: 1 cup fov in 2 1/2 cups milk with 4 tsp sugar, 4 crushed cardamoms and a pinch of salt. Serve warm or cold (Goya recipe). Not vegan."
       ],
       "tips": [
         "Fresh coconut matters more than anything else here.",
-        "Serve within hours; fov stiffens as it stands.",
+        "Serve within hours. Fov becomes stiff as it stands.",
         "Do not use thin poha for a long soak."
       ],
-      "differs": "Goa's Diwali breakfast is built on flattened rice (fov) in fresh-coconut and jaggery forms, not fried faral."
+      "differs": "Goa's Diwali breakfast is based on flattened rice (fov), made with fresh coconut and jaggery. It is not fried faral."
     },
     {
       "id": "goa-tikshe-fov",
       "region": "Goa",
       "culture": "Goan Hindu households — Diwali faral",
       "title": "Tikshe Fov (Chikkiche Godh Fov)",
-      "intro": "Goa's answer to chivda: crisp fried flattened rice bound with a peppery, chilli-hot jaggery caramel, then loaded with peanuts, roasted chana dal, sesame and dry coconut. It is sticky, sweet and sharp at once, and keeps for weeks.",
-      "story": "Tikshe fov (tikshe means spicy or sharp) is described by Goan food writers as a sticky, spicy, jaggery-based fov, in high demand at Diwali, which home cooks make and sell with other faral items. Goya's feature calls it a favourite and lists it among the Diwali fov preparations.\n\nIt is made by frying thick fov until it puffs, then folding it with roasted chana dal, peanuts, sesame and coconut into a chilli-and-pepper jaggery syrup cooked to a firm ball. The proportions here follow the home recipe published by Goya (Manorathi Madkaikar), which also appears on Bongong; it notes that Goan sticky jaggery (chikki godh) cannot be replaced with ordinary jaggery.",
+      "intro": "This is Goa's own kind of chivda. Crisp fried flattened rice is held together with a thick cooked jaggery syrup, hot with pepper and chilli. Then lots of peanuts, roasted chana dal, sesame and dry coconut are mixed in. It is sticky, sweet and sharp all at once, and it keeps for weeks.",
+      "story": "Tikshe means spicy or sharp. Goan food writers describe tikshe fov as a sticky, spicy fov made with jaggery. Many people want it at Diwali. Home cooks make it and sell it with other faral items. Goya's article calls it a favourite and lists it among the Diwali fov dishes.\n\nTo make it, thick fov is fried until it puffs. A jaggery syrup with chilli and pepper is cooked until it forms a firm ball. Then the fov is mixed into the syrup with roasted chana dal, peanuts, sesame and coconut. The proportions here follow the home recipe published by Goya (Manorathi Madkaikar). This recipe also appears on Bongong. It notes that you cannot use ordinary jaggery in place of Goan sticky jaggery (chikki godh).",
       "serves": "12–15 people (about 4 cups)",
       "prep": "20 min",
       "cook": "50 min",
       "equipment": [
         "Deep kadai — to fry the fov in 2 cups of oil",
-        "Heavy-bottomed wide pan — jaggery with spices catches quickly",
+        "Heavy-bottomed wide pan — jaggery with spices sticks and burns quickly",
         "Small grinder or mortar — for the chilli paste",
         "Bowl of cold water — to test the jaggery"
       ],
@@ -837,13 +837,13 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
             "1/2 cup roasted, peeled peanuts (about 70 g)",
             "1/4 cup (35 g) sesame seeds — toasted if raw",
             "1/2 cup (40 g) dry desiccated coconut",
-            "2 cups (480 ml) oil — for frying the fov; most is drained away"
+            "2 cups (480 ml) oil — for frying the fov. Most of it is drained away"
           ]
         },
         {
           "group": "Spice paste and jaggery",
           "items": [
-            "10 dried red chillies — reduce to 5–6 for a milder snack",
+            "10 dried red chillies — use only 5–6 for a milder snack",
             "1/2 tsp black peppercorns",
             "1/4 tsp methi (fenugreek) seeds",
             "5 g raw asafoetida (a small lump) — or 1/4 tsp powder",
@@ -856,88 +856,88 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         }
       ],
       "mise": [
-        "Roast the chana dal and peanuts and cool; peel the peanuts.",
+        "Roast the chana dal and peanuts and let them cool. Peel the peanuts.",
         "Grate or break the jaggery into small pieces.",
-        "Have the grinder, a bowl of cold water, a lined tray and a clean spoon ready before you start the jaggery.",
+        "Before you start the jaggery, keep the grinder, a bowl of cold water, a lined tray and a clean spoon ready.",
         "Slit the green chillies lengthwise."
       ],
       "method": [
         {
           "title": "Fry the fov until puffed",
-          "text": "Heat 2 cups of oil in a kadai to 170–180 degrees C (a flake rises in 2 seconds). Fry the fov in two or three batches for 5–10 seconds each until it puffs and turns pale. Drain on paper towels.",
-          "why": "The fov must puff and dry out so it stays crisp inside the sticky syrup.",
-          "cue": "The flakes swell, float and turn white; a fried flake snaps clean."
+          "text": "Heat 2 cups of oil in a kadai to 170–180 degrees C (a flake rises in 2 seconds). Fry the fov in two or three batches, for 5–10 seconds each. It should puff and turn pale. Drain on paper towels.",
+          "why": "The fov must puff and dry out. Then it stays crisp inside the sticky syrup.",
+          "cue": "The flakes swell, float and turn white. A fried flake breaks with a clean snap."
         },
         {
           "title": "Fry the spices",
-          "text": "In 1 tbsp of the same oil, fry the dried red chillies, peppercorns, fenugreek and asafoetida on low heat for about 1 minute until fragrant, taking care not to burn the fenugreek.",
-          "why": "Frying releases the spices' oil-soluble flavour and mellows the raw chilli.",
-          "cue": "A sharp, toasted smell rises and the chillies darken slightly."
+          "text": "Take 1 tbsp of the same oil. Fry the dried red chillies, peppercorns, fenugreek and asafoetida in it on low heat for about 1 minute, until they smell nice. Take care not to burn the fenugreek.",
+          "why": "Frying brings the taste of the spices out into the oil. It also softens the raw taste of the chilli.",
+          "cue": "A sharp, roasted smell rises and the chillies turn a little darker."
         },
         {
           "title": "Grind to a paste",
           "text": "Grind the fried spices with 1/4 cup (60 ml) water to a fine paste.",
-          "why": "A smooth paste distributes evenly through the jaggery; coarse bits burn.",
+          "why": "A smooth paste spreads evenly through the jaggery. Rough bits burn.",
           "cue": "A thick, brick-red paste."
         },
         {
           "title": "Fry the green chillies and melt the jaggery",
-          "text": "In a heavy pan, heat 1 tbsp oil and fry the slit green chillies until slightly brown. Lower the heat, add the jaggery and stir until melted.",
-          "why": "Browned chillies add a roasted heat to the syrup.",
+          "text": "Heat 1 tbsp oil in a heavy pan. Fry the slit green chillies until slightly brown. Lower the heat, add the jaggery and stir until it melts.",
+          "why": "Browned chillies give the syrup a roasted, hot taste.",
           "cue": "The jaggery is a smooth liquid with no lumps."
         },
         {
           "title": "Cook the spiced jaggery",
-          "text": "Add the spice paste, turmeric and salt and cook on low heat for 20–30 minutes, stirring often, until sticky. Test: drop a little into cold water. It should form a ball without dissolving. If it dissolves, keep cooking.",
-          "why": "The syrup must reach hard-ball stage; if undercooked, the snack stays tacky and never crisps.",
-          "cue": "A dropped bead forms a firm ball that does not melt in water."
+          "text": "Add the spice paste, turmeric and salt. Cook on low heat for 20–30 minutes, stirring often, until sticky. To test, drop a little into cold water. It should form a ball and not melt away. If it melts away, keep cooking.",
+          "why": "The syrup must reach the hard-ball stage. If it is not cooked enough, the snack stays sticky and never turns crisp.",
+          "cue": "A drop in water forms a firm ball that does not melt."
         },
         {
           "title": "Finish the syrup",
-          "text": "Stir in the lime juice and desiccated coconut and cook 2–3 minutes. Switch off the heat.",
-          "why": "Lime cuts the sweetness and keeps the syrup loose enough to coat.",
-          "cue": "The mixture is thick, glossy and drags slowly off the spoon."
+          "text": "Stir in the lime juice and desiccated coconut and cook for 2–3 minutes. Switch off the heat.",
+          "why": "Lime balances the sweetness. It also keeps the syrup loose enough to coat everything.",
+          "cue": "The mixture is thick and shiny. It falls slowly off the spoon."
         },
         {
-          "title": "Fold in the add-ins",
-          "text": "Immediately add the sesame, chana dal and peanuts, then the fried fov. Fold quickly with a flat spoon until everything is coated. Spread on a lined tray and cool completely, breaking into clusters.",
-          "why": "The syrup sets as it cools. Fold fast, or it hardens in lumps.",
-          "cue": "Everything is coated and the clusters crisp as they cool."
+          "title": "Mix in the nuts, dal and fov",
+          "text": "At once add the sesame, chana dal and peanuts, and then the fried fov. Mix quickly with a flat spoon until everything is coated. Spread on a lined tray and cool completely. Break it into small lumps.",
+          "why": "The syrup sets as it cools. Mix fast, or it hardens in lumps.",
+          "cue": "Everything is coated. The small lumps turn crisp as they cool."
         }
       ],
-      "offering": "Placed on the faral platter and shared with family and visitors; offer it before the household deity if your family does so.",
+      "offering": "It is placed on the faral platter and shared with family and visitors. Offer it before the household deity if that is your family's custom.",
       "ritual": [
         "Set a small portion of tikshe fov on the faral plate with the other sweets and savouries.",
         "Offer the plate before the household deity with a lamp, if that is your family's custom.",
         "Share the faral with family first, then neighbours and visitors."
       ],
-      "serving": "Serve in small bowls on the faral platter with tea. Eat in small portions; it is hot and sweet.",
-      "storage": "Cool completely and store in an airtight tin for up to a month in a cool place, as the source recipe says.",
+      "serving": "Serve in small bowls on the faral platter with tea. Eat only a little at a time. It is hot and sweet.",
+      "storage": "Cool it completely. Store it in an airtight tin in a cool place for up to a month, as the source recipe says.",
       "troubleshooting": [
         {
           "problem": "The fov turns soft and sticky.",
-          "fix": "The jaggery was undercooked or the fov was not fried dry. Cook the jaggery to firm-ball stage and fry the fov until crisp."
+          "fix": "The jaggery was not cooked enough or the fov was not fried dry. Cook the jaggery to the firm-ball stage and fry the fov until crisp."
         },
         {
           "problem": "It is too hot.",
-          "fix": "Use 5–6 dried chillies and 1–2 green; the full quantity is very hot."
+          "fix": "Use 5–6 dried chillies and 1–2 green chillies. The full quantity is very hot."
         },
         {
           "problem": "The jaggery hardened before mixing.",
-          "fix": "Warm the pan on low heat for 30 seconds and fold fast; have everything measured before starting."
+          "fix": "Warm the pan on low heat for 30 seconds and mix fast. Measure everything before you start."
         }
       ],
       "variations": [
-        "Reduce the chillies for children.",
+        "Use fewer chillies for children.",
         "Add cashews or raisins at the end (not in the published recipe)."
       ],
       "tips": [
-        "Test the jaggery in cold water; do not go by time alone.",
-        "Have all add-ins ready before the syrup is done.",
-        "Use Goan chikki godh or another hard, sticky jaggery; soft jaggery stays tacky.",
-        "Hot jaggery burns badly: keep children away while it cooks."
+        "Test the jaggery in cold water. Do not go by time alone.",
+        "Keep everything you will mix in ready before the syrup is done.",
+        "Use Goan chikki godh or another hard, sticky jaggery. Soft jaggery stays sticky.",
+        "Hot jaggery burns the skin badly. Keep children away while it cooks."
       ],
-      "differs": "Goa's tikshe fov binds fried flattened rice in chilli-spiked jaggery, a sticky counterpart to dry chivda."
+      "differs": "Goa's tikshe fov holds fried flattened rice together with jaggery made hot with chilli. It is the sticky relative of dry chivda."
     }
   ],
   "sunthavda": [

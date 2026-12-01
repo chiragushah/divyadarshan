@@ -4,17 +4,17 @@ import type { DishInfo, VariantInfo } from './enrichment'
 // Nutrition is an approximate estimate from standard food-composition tables.
 export const DISH_INFO: Record<string, DishInfo> = {
   "kheer-payasam": {
-    "origin": "Milk-and-rice dishes are old in Indian literature. The names come from Sanskrit kshira (milk) and payasa, and the food historian K. T. Achaya, as cited on Wikipedia, describes payasam as a staple of temple prasada. In the Valmiki Ramayana (Bala Kanda, sarga 16) a divine being rises from King Dasharatha's sacrificial fire carrying a vessel of payasa, which the king divides among his queens. The milk-rice that the village woman Sujata offered the Buddha just before his Enlightenment is told in Pali sources; the IGNCA's Jataka pages cite the Sutta Nipata and Dhammapada commentaries.\n\nTemple kitchens keep their own forms. The Orissa Review lists Bhoga Kshiri, a liquid of rice, milk, sugar and spices, in the evening offering at the Jagannath temple in Puri, and Bundia Khiri among its daily bhogas. At Ambalappuzha in Kerala, Kerala Tourism calls palpayasam the temple's main offering. Local legend explains its origin as either a chess game with Krishna or a debt of rice; no dated record was found for either version.",
+    "origin": "Milk-and-rice dishes are old in Indian literature. The names come from Sanskrit kshira (milk) and payasa. The food historian K. T. Achaya, as cited on Wikipedia, describes payasam as a regular part of temple prasada. The Valmiki Ramayana (Bala Kanda, sarga 16) tells of a divine being who rises from King Dasharatha's sacrificial fire. The being carries a vessel of payasa, and the king shares it among his queens. Pali sources tell of the milk-rice that the village woman Sujata offered the Buddha just before his Enlightenment. The IGNCA's Jataka pages cite the Sutta Nipata and Dhammapada commentaries for this story.\n\nTemple kitchens keep their own forms. The Orissa Review lists Bhoga Kshiri in the evening offering at the Jagannath temple in Puri. It is a liquid dish of rice, milk, sugar and spices. The same review lists Bundia Khiri among the temple's daily bhogas. At Ambalappuzha in Kerala, Kerala Tourism calls palpayasam the temple's main offering. Local legend gives two stories of how it began. One is a chess game with Krishna, and the other is a debt of rice. No dated record was found for either story.",
     "temples": [
       {
         "name": "Ambalappuzha Sree Krishna Swamy Temple",
         "place": "Ambalappuzha, Alappuzha district, Kerala",
-        "note": "Kerala Tourism calls palpayasam, a sweet milk-and-rice porridge, the temple's main offering; the Travancore Devaswom Board's page mentions a daily Palpayasa Nedyam."
+        "note": "Kerala Tourism calls palpayasam the temple's main offering. Palpayasam is a sweet porridge of milk and rice. The Travancore Devaswom Board's page mentions a daily Palpayasa Nedyam."
       },
       {
         "name": "Shri Jagannath Temple",
         "place": "Puri, Odisha",
-        "note": "The Orissa Review lists Bhoga Kshiri (rice, milk, sugar and spices) in the evening Badasinhara Dhupa and Bundia Khiri among the daily bhogas."
+        "note": "The Orissa Review lists Bhoga Kshiri (rice, milk, sugar and spices) in the evening Badasinhara Dhupa. It also lists Bundia Khiri among the daily bhogas."
       }
     ],
     "sources": [
@@ -29,12 +29,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "laddu": {
-    "origin": "Laddu-type sweets are offered at many temples, but the best documented case is Tirumala. Temple officials date the laddu offering at the Venkateswara temple to 2 August 1715 (The Quint, 2015). The temple's own news site instead points to inscriptions that mention a laddu-like offering called manoharam in 1480, says loose boondi prasadam was known from about 1803, and says the present ball form emerged in 1940. Almonds, cashews and raisins were added in later days.\n\nThe laddus are still prepared by hand by the Vaikhanasa sect of Brahmins in the temple's potu, while boondi is mass-produced in frying units outside the temple. TTD has said, as reported by The Hans India in 2022, that its laddus weigh 160 to 180 grams. The Tirupati laddu holds a registered Geographical Indication; TTD applied in 2009. The boondi laddu of North Indian Hanuman temples is a separate tradition for which no dated source was found.",
+    "origin": "Many temples offer laddu-type sweets, but the best recorded case is Tirumala. Temple officials say the laddu offering at the Venkateswara temple began on 2 August 1715 (The Quint, 2015). The temple's own news site gives a different account. It points to inscriptions that mention a laddu-like offering called manoharam in 1480. It says loose boondi prasadam was known from about 1803. It says the present ball shape came in 1940. Almonds, cashews and raisins were added in later days.\n\nThe Vaikhanasa sect of Brahmins still makes the laddus by hand in the temple's potu (kitchen). The boondi is made in large amounts in frying units outside the temple. TTD has said, as reported by The Hans India in 2022, that its laddus weigh 160 to 180 grams. The Tirupati laddu holds a registered Geographical Indication. TTD applied for it in 2009. The boondi laddu of North Indian Hanuman temples is a separate tradition. No dated source was found for it.",
     "temples": [
       {
         "name": "Sri Venkateswara Swamy Temple (Tirumala Tirupati Devasthanams)",
         "place": "Tirumala, Andhra Pradesh",
-        "note": "The laddu is the temple's prasadam, made by hand in the potu by Vaikhanasa Brahmins; TTD states a weight of 160 to 180 grams for the standard laddu and a larger 700 g laddu in its own specification."
+        "note": "The laddu is the temple's prasadam. Vaikhanasa Brahmins make it by hand in the potu. TTD states a weight of 160 to 180 grams for the standard laddu. Its own specification also lists a larger 700 g laddu."
       }
     ],
     "sources": [
@@ -47,12 +47,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "aravana-payasam": {
-    "origin": "Aravana is the payasam of the Sabarimala Ayyappa temple. Onmanorama reports that among temple payasams it is Sabarimala's aravana that is the most popular; it uses almost the same ingredients as the others but is prepared differently, which gives it a distinct taste. A 2025 Onmanorama feature says it is cooked for the noon Uchha Pooja and is made available for devotees to take home in cans. No dated early reference to aravana was found in the sources opened, so its beginnings are not stated here.\n\nThe name became a legal question in 2018. The Travancore Devaswom Board's commissioner, N. Vasu, said aravana is not a brand but the blessing given to the Ayyappa devotee. This followed reports that a company had applied for a trademark in 2007; the Board had said then that it would file its own application, which the report says it never did. The same report puts sales of aravana and appam over the two-month season at over Rs 100 crore.",
+    "origin": "Aravana is the payasam of the Sabarimala Ayyappa temple. Onmanorama reports that Sabarimala's aravana is the most popular of the temple payasams. It uses almost the same ingredients as the others. But it is prepared differently, and this gives it its own taste. A 2025 Onmanorama feature says it is cooked for the noon Uchha Pooja. Devotees can get it in cans to take home. No dated early mention of aravana was found in the sources opened. So its beginnings are not stated here.\n\nThe name became a legal question in 2018. The Travancore Devaswom Board's commissioner, N. Vasu, said aravana is not a brand. He said it is the blessing given to the Ayyappa devotee. This came after reports that a company had applied for a trademark in 2007. The Board had said then that it would file its own application. The report says it never did. The same report says sales of aravana and appam in the two-month season are over Rs 100 crore.",
     "temples": [
       {
         "name": "Sabarimala Sree Dharma Sastha (Ayyappa) Temple",
         "place": "Sabarimala, Pathanamthitta district, Kerala",
-        "note": "Onmanorama (2025) says aravana is cooked for the noon Uchha Pooja and is made available in cans for devotees to take home."
+        "note": "Onmanorama (2025) says aravana is cooked for the noon Uchha Pooja. Devotees can get it in cans to take home."
       }
     ],
     "sources": [
@@ -61,12 +61,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "khaja": {
-    "origin": "Khaja is part of the Jagannath temple's food offerings at Puri. The Orissa Review lists Khaja and Gaja among the daily bhogas, and a list of the temple's 56 items on shreekhetra.com describes khaja as layered maida fritters soaked in sugar syrup, separate from gaja, a fried wheat sweet in syrup. A Wikipedia summary adds that gaja is among the dry Mahaprasad items sent out as takeaways, and that Mahaprasad is sold at the temple's Ananda Bazaar.\n\nKhaja is also a sweet of Silao in Nalanda district, Bihar. Incredible India calls Silao khaja a traditional delicacy of Nalanda with the Geographical Indication tag, built of twelve to sixteen very thin sheets of dough, and notes the popular belief that the Buddha was served it by the people of Silao. Popular articles claim much older roots for khaja, but they cite no passages, so none are repeated here. No dated record of when khaja entered the Puri kitchens was found.",
+    "origin": "Khaja is part of the Jagannath temple's food offerings at Puri. The Orissa Review lists Khaja and Gaja among the daily bhogas. A list of the temple's 56 items on shreekhetra.com describes khaja as layered maida fritters soaked in sugar syrup. It lists gaja separately, as a fried wheat sweet in syrup. A Wikipedia summary adds that gaja is one of the dry Mahaprasad items sent out as takeaways. It also says Mahaprasad is sold at the temple's Ananda Bazaar.\n\nKhaja is also a sweet of Silao in Nalanda district, Bihar. Incredible India calls Silao khaja a special traditional food of Nalanda with the Geographical Indication tag. It is made of twelve to sixteen very thin sheets of dough. The site also notes the popular belief that the people of Silao served it to the Buddha. Popular articles say khaja is much older. But they do not quote any text, so these claims are not repeated here. No dated record of when khaja entered the Puri kitchens was found.",
     "temples": [
       {
         "name": "Shri Jagannath Temple",
         "place": "Puri, Odisha",
-        "note": "The Orissa Review lists Khaja and Gaja among the daily bhogas offered to the deities; gaja is described as a dry Mahaprasad item given as takeaway."
+        "note": "The Orissa Review lists Khaja and Gaja among the daily bhogas offered to the deities. Gaja is described as a dry Mahaprasad item given as takeaway."
       }
     ],
     "sources": [
@@ -83,12 +83,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "tahiri-akha": {
-    "origin": "Tahiri's festival role is tied to Cheti Chand, the Sindhi new year, observed as the birthday of Jhulelal (Uderolal). Sindhi tradition places his birth in Vikram Samvat 1007 (Deccan Herald). NPR's 2017 account describes sweet tahri, also written tairi, served at the communal langar that closes a Cheti Chand celebration, and the Sindhi culture site jhulelal.com recalls big pots of taahri (sweet rice) shared on Janmashtami, Ram Navami and Shivratri. It spells the related offering Akho and says it is made on Cheti Chand with rice, milk and flour. No early text or temple record naming tahiri as an offering was found.\n\nWriters on Sindhi food link the sweet version with Sindh's place on the Silk Road, citing Persian, Arab and Central Asian influences and Mughal-era luxuries such as saffron and pistachios (NPR). Many Sindhi Hindus left newly formed Pakistan in 1947 for India and elsewhere, carrying their food traditions with them.",
+    "origin": "Tahiri is a festival food of Cheti Chand, the Sindhi new year. The day is kept as the birthday of Jhulelal (Uderolal). Sindhi tradition places his birth in Vikram Samvat 1007 (Deccan Herald). NPR's 2017 account describes sweet tahri, also written tairi. It is served at the shared langar that ends a Cheti Chand celebration. The Sindhi culture site jhulelal.com recalls big pots of taahri (sweet rice) shared on Janmashtami, Ram Navami and Shivratri. The site spells the related offering Akho. It says Akho is made on Cheti Chand with rice, milk and flour. No early text or temple record naming tahiri as an offering was found.\n\nWriters on Sindhi food link the sweet version with Sindh's place on the Silk Road. They point to Persian, Arab and Central Asian influences. They also point to costly Mughal-era foods such as saffron and pistachios (NPR). In 1947 many Sindhi Hindus left newly formed Pakistan for India and other places. They carried their food traditions with them.",
     "temples": [
       {
         "name": "Ved Mandir",
         "place": "Milltown, New Jersey, USA",
-        "note": "A 2017 NPR account of a family's yearly Cheti Chand celebration at Ved Mandir, a temple in central New Jersey, describes sweet tahri served at the closing langar."
+        "note": "A 2017 NPR account describes a family's yearly Cheti Chand celebration at Ved Mandir, a temple in central New Jersey. It says sweet tahri is served at the closing langar."
       }
     ],
     "sources": [
@@ -104,7 +104,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "puran-poli": {
-    "origin": "The earliest references found are medieval. The Sanskrit encyclopedia Manasollasa was completed in 1129 CE under the Western Chalukya king Someshvara III (r. 1127-1138), and a popular history article on its food chapter lists a bread called polika, which it equates with puran poli. K. T. Achaya's The Story of Our Food (2003, p. 85), as cited on Wikipedia, likewise says the text refers to the dish.\n\nThe same Achaya reference says the Telugu encyclopaedic work Manucharitra, attributed to Allasani Peddana, gives the recipe under the name bakshyam, which fits the Telugu names bakshalu and bobbatlu still in use. The dish therefore carries different names across languages.\n\nIn festival practice, The Better India lists puran poli among foods made at Holi, Gudhi Padwa and Ugadi, and Lokmat Times reports that in Maharashtra it is offered as naivedya to Holika before Holika Dahan. These are press accounts, not temple or museum records.",
+    "origin": "The earliest mentions found are from medieval times. The Sanskrit encyclopedia Manasollasa was completed in 1129 CE under the Western Chalukya king Someshvara III (r. 1127-1138). A popular history article on its food chapter lists a bread called polika. The article says polika is the same as puran poli. K. T. Achaya's The Story of Our Food (2003, p. 85), as cited on Wikipedia, also says the text mentions the dish.\n\nThe same Achaya reference speaks of the Telugu encyclopaedic work Manucharitra, attributed to Allasani Peddana. It says this work gives the recipe under the name bakshyam. This fits the Telugu names bakshalu and bobbatlu, which are still in use. So the dish has different names in different languages.\n\nFor festivals, The Better India lists puran poli among the foods made at Holi, Gudhi Padwa and Ugadi. Lokmat Times reports that in Maharashtra it is offered as naivedya to Holika before Holika Dahan. These are press reports, not temple or museum records.",
     "sources": [
       "https://livehistoryindia.com/story/snapshort-histories/what-indians-ate-in-the-12th-century",
       "https://en.wikipedia.org/wiki/Puran_poli",
@@ -116,17 +116,17 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "chhappan-bhog": {
-    "origin": "No dated early text, inscription or temple record for the number 56 was found, so the Govardhan account is best treated as a tradition retold by temples and writers, not a documented origin. What the sources do document is current practice.\n\nAt Nathdwara in Rajasthan, Open magazine reports that the Shrinathji image left Mathura in 1670 and settled in 1672 at Sinhad, which grew into Nathdwara, under Mewar's Sisodia rulers, in the time of Aurangzeb. A heritage article says Chhappan Bhog is part of the regular offering there and is especially grand at Janmashtami, Diwali, Holi and Annakut. A Pushtimarg site describes the Annakut at Nathdwara and mentions a chappan-bhog festival that inspired an early 19th-century painting.\n\nAt Puri, shreekhetra.com says 56 items are prepared every day for the Jagannath temple, offered in six sets of meals, and Outlook Traveller describes the daily offering as no fewer than 56 dishes. Lists differ by temple; Puri's includes khaja, khira and dalama.",
+    "origin": "No dated early text, inscription or temple record for the number 56 was found. So it is best to treat the Govardhan account as a tradition retold by temples and writers. It is not a recorded origin. What the sources do record is present-day practice.\n\nOpen magazine reports on Nathdwara in Rajasthan. It says the Shrinathji image left Mathura in 1670. In 1672 it settled at Sinhad, under Mewar's Sisodia rulers. Sinhad later grew into Nathdwara. This was in the time of Aurangzeb. A heritage article says Chhappan Bhog is part of the regular offering there. It is extra grand at Janmashtami, Diwali, Holi and Annakut. A Pushtimarg site describes the Annakut at Nathdwara. It also mentions a chappan-bhog festival that inspired an early 19th-century painting.\n\nAt Puri, shreekhetra.com says 56 items are prepared every day for the Jagannath temple. They are offered in six sets of meals. Outlook Traveller describes the daily offering as no fewer than 56 dishes. The lists differ from temple to temple. Puri's list includes khaja, khira and dalama.",
     "temples": [
       {
         "name": "Shrinathji Temple",
         "place": "Nathdwara, Rajasthan",
-        "note": "A heritage article reports Chhappan Bhog as part of the temple's regular offering, especially grand at Janmashtami, Diwali, Holi and Annakut; pushti-marg.net describes the Annakut display there."
+        "note": "A heritage article reports Chhappan Bhog as part of the temple's regular offering. It is extra grand at Janmashtami, Diwali, Holi and Annakut. The site pushti-marg.net describes the Annakut display there."
       },
       {
         "name": "Shri Jagannath Temple",
         "place": "Puri, Odisha",
-        "note": "shreekhetra.com says 56 food items are prepared daily and offered in six sets of meals; Outlook Traveller says the daily offering has no fewer than 56 dishes."
+        "note": "shreekhetra.com says 56 food items are prepared daily and offered in six sets of meals. Outlook Traveller says the daily offering has no fewer than 56 dishes."
       }
     ],
     "sources": [
@@ -142,12 +142,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "panchamrit": {
-    "origin": "The word panchamrita is Sanskrit for the \"five amritas\"; Apte's dictionary (1965), cited on Wikipedia, defines it as a collection of five sweet things used in worshipping deities. The same page describes the abhisheka as starting with ghee poured on the idol's head, followed by milk, curd, honey and sugar. No dated Vedic, Puranic or Agamic reference was found in the sources opened, so no early date is claimed.\n\nPalani's panchamirtham is a distinct temple tradition. The News Minute calls it an abhisheka prasadam of the Arulmigu Dhandayuthapani Swamy Temple. The temple's Joint Commissioner applied for a Geographical Indication in June 2016, and the Press Information Bureau announced in August 2019 that it was the first time a temple prasadam from Tamil Nadu had received a GI tag. The PIB lists banana, jaggery, cow ghee, honey and cardamom in a fixed proportion; dates and sugar candy are added. It was first made on the hill and a production centre opened at the foothills in 2008, under the guidance of CFTRI Mysuru.",
+    "origin": "The word panchamrita is Sanskrit for the \"five amritas\". Apte's dictionary (1965), cited on Wikipedia, defines it as a set of five sweet things used in the worship of deities. The same page describes the abhisheka. It starts with ghee poured on the idol's head. Milk, curd, honey and sugar follow. No dated Vedic, Puranic or Agamic reference was found in the sources opened. So no early date is claimed.\n\nPalani's panchamirtham is a separate temple tradition. The News Minute calls it an abhisheka prasadam of the Arulmigu Dhandayuthapani Swamy Temple. The temple's Joint Commissioner applied for a Geographical Indication in June 2016. In August 2019 the Press Information Bureau announced the GI tag. It said this was the first time a temple prasadam from Tamil Nadu had received one. The PIB lists banana, jaggery, cow ghee, honey and cardamom in a fixed proportion. Dates and sugar candy are added. It was first made on the hill. In 2008 a production centre opened at the foothills, under the guidance of CFTRI Mysuru.",
     "temples": [
       {
         "name": "Arulmigu Dhandayuthapani Swamy Temple",
         "place": "Palani, Tamil Nadu",
-        "note": "Palani Panchamirtham, made from banana, jaggery, cow ghee, honey and cardamom, is the temple's abhisheka prasadam for devotees; the PIB reported it as the first Tamil Nadu temple prasadam to receive a GI tag (2019)."
+        "note": "Palani Panchamirtham is the temple's abhisheka prasadam for devotees. It is made from banana, jaggery, cow ghee, honey and cardamom. The PIB reported it as the first Tamil Nadu temple prasadam to receive a GI tag (2019)."
       }
     ],
     "sources": [
@@ -157,12 +157,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "dalma": {
-    "origin": "Dalma is Odisha's lentil-and-vegetable dish. Dalama appears by name in the Orissa Review's list of the Jagannath temple's daily bhogas, and shreekhetra.com's list of the temple's 56 items describes it as a typical Odia dish combining several dals with vegetables such as eggplant, pumpkin, sweet potato and coconut. Wikipedia's Mahaprasad page lists dali (lentils) among the cooked items offered in earthen pots. No dated early reference to dalma was found, so its age is not claimed.\n\nTemple and home versions differ. Sources on the Puri kitchen say onion, garlic, potato and tomato are not used, and several also exclude chillies: shreekhetra.com lists green and red chilli among items prohibited for Mahaprasad, and Outlook Traveller says no chillies or spices and no papaya. Free Press Journal says the spices are limited to cumin, black pepper, cardamom, clove and cinnamon. Home dalma is described more broadly: The Pioneer lists raw banana, pumpkin, papaya, brinjal, yam or drumstick, often finished with roasted cumin and ghee, and Slurrp says home versions vary by family.",
+    "origin": "Dalma is Odisha's lentil-and-vegetable dish. The name Dalama appears in the Orissa Review's list of the Jagannath temple's daily bhogas. The list of the temple's 56 items on shreekhetra.com describes it as a typical Odia dish. It mixes several dals with vegetables such as eggplant, pumpkin, sweet potato and coconut. Wikipedia's Mahaprasad page lists dali (lentils) among the cooked items offered in earthen pots. No dated early reference to dalma was found, so its age is not claimed.\n\nTemple and home versions differ. Sources on the Puri kitchen say onion, garlic, potato and tomato are not used. Several sources also leave out chillies. The site shreekhetra.com lists green and red chilli among the items not allowed for Mahaprasad. Outlook Traveller says no chillies or spices and no papaya. Free Press Journal says the only spices used are cumin, black pepper, cardamom, clove and cinnamon. Home dalma is described more freely. The Pioneer lists raw banana, pumpkin, papaya, brinjal, yam or drumstick. It says roasted cumin and ghee are often added at the end. Slurrp says home versions change from family to family.",
     "temples": [
       {
         "name": "Shri Jagannath Temple",
         "place": "Puri, Odisha",
-        "note": "The Orissa Review names Dalama among the daily bhogas, and shreekhetra.com describes it as dal with vegetables such as brinjal, pumpkin, sweet potato and coconut; the temple kitchen's excluded-ingredient lists in the sources opened include chillies."
+        "note": "The Orissa Review names Dalama among the daily bhogas. The site shreekhetra.com describes it as dal with vegetables such as brinjal, pumpkin, sweet potato and coconut. In the sources opened, the lists of ingredients the temple kitchen does not use include chillies."
       }
     ],
     "sources": [
@@ -179,7 +179,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "labra": {
-    "origin": "No dated or scholarly reference to labra was found, so its age is not claimed. A 16th-century origin appears in one food article, but its editor's note describes it as a household narrative and it cites nothing, so it is not repeated here.\n\nWhat is documented is its place at the bhog. Outlook Traveller's account of the Durga Puja bhog names labra, mixed vegetables laced with panch phoron, among the dishes served with khichuri. The Federal describes khichuri at neighbourhood (sarbojanin) pujas, where giant cauldrons feed hundreds or thousands, served with labra or torkari, with onion and garlic kept out as part of sattvik preparation. The Cuisine India Society says labra is often offered as bhog at Durga Puja, and The Hans India calls it indispensable at Saraswati Puja. The Daily Star (Dhaka) also lists labra as a mixed vegetable dish cooked through the year, so it is not confined to puja.",
+    "origin": "No dated or scholarly mention of labra was found, so its age is not claimed. One food article gives a 16th-century origin. But its editor's note calls this a household story, and the article cites nothing. So it is not repeated here.\n\nWhat is recorded is its place at the bhog. Outlook Traveller's account of the Durga Puja bhog names labra among the dishes served with khichuri. It describes labra as mixed vegetables flavoured with panch phoron. The Federal describes khichuri at neighbourhood (sarbojanin) pujas. There, very big pots feed hundreds or thousands of people. The khichuri is served with labra or torkari. Onion and garlic are kept out as part of sattvik cooking. The Cuisine India Society says labra is often offered as bhog at Durga Puja. The Hans India says it is a must at Saraswati Puja. The Daily Star (Dhaka) also lists labra as a mixed vegetable dish cooked all through the year. So it is not only a puja dish.",
     "sources": [
       "https://outlooktraveller.com/explore/food-and-drink/what-goes-into-the-durga-pujo-bhog",
       "https://thefederal.com/category/features/how-simple-plate-khichuri-symbol-of-bengal-durga-puja-259941",
@@ -190,7 +190,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "ugadi-pachadi": {
-    "origin": "Ugadi (Yugadi) is the new year of the Telugu and Kannada regions, falling on the first day of Chaitra in March-April; Maharashtra and Goa keep the same day as Gudi Padwa. Britannica notes that, according to some Hindu texts, it is the day Brahma created the universe.\n\nBritannica calls the pachadi the holiday's central dish: a chutney of tamarind, neem flowers, jaggery, salt, chilli and raw mango, each standing for an emotion expected in the year ahead. In Karnataka it is called bevu-bella, \"neem-jaggery\". Present-day readings add a seasonal rationale; a nutritionist quoted by Deccan Chronicle describes it as Ayurveda-based and as preparing the body for the change of season, but that is a modern explanation, not a dated record.\n\nNo early text or inscription naming the six-taste mixture was found, so its age is not stated here.",
+    "origin": "Ugadi (Yugadi) is the new year of the Telugu and Kannada regions. It falls on the first day of Chaitra, in March-April. Maharashtra and Goa keep the same day as Gudi Padwa. Britannica notes that, according to some Hindu texts, it is the day Brahma created the universe.\n\nBritannica calls the pachadi the main dish of the holiday. It is a chutney of tamarind, neem flowers, jaggery, salt, chilli and raw mango. Each one stands for a feeling that the coming year is expected to bring. In Karnataka it is called bevu-bella, \"neem-jaggery\". Present-day writers also give a reason linked to the season. A nutritionist quoted by Deccan Chronicle describes it as Ayurveda-based. The nutritionist says it prepares the body for the change of season. But that is a modern explanation, not a dated record.\n\nNo early text or inscription naming the six-taste mixture was found, so its age is not stated here.",
     "sources": [
       "https://www.britannica.com/topic/Ugadi",
       "https://deccanchronicle.com/southern-states/andhra-pradesh/ritualistic-ugadi-pachadi-readies-one-for-seasonal-shift-1869163",
@@ -205,17 +205,17 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "kanya-pujan": {
-    "origin": "Worship of young girls as forms of the Goddess belongs to both the Chaitra and Sharad Navratris. Kanjak or Kanya Puja is observed particularly on Ashtami and Navami, and the meal is usually puri, kala chana and halwa, according to the Free Press Journal.\n\nIn Bengal and eastern India the rite is called Kumari Puja and is held mainly on Maha Ashtami, sometimes on Navami. At Belur Math, near Kolkata, Swami Vivekananda is reported to have started the ritual in 1901 as part of the Durga Puja he began there; the monastery still performs it on Ashtami.\n\nNo early text, temple record or inscription was found that fixes when halwa, puri and kala chana became the standard meal. Present-day writers offer symbolic readings of the trio, but these are explanations rather than dated evidence.",
+    "origin": "The worship of young girls as forms of the Goddess is part of both the Chaitra and Sharad Navratris. According to the Free Press Journal, Kanjak or Kanya Puja is kept mainly on Ashtami and Navami. It says the meal is usually puri, kala chana and halwa.\n\nIn Bengal and eastern India the rite is called Kumari Puja. It is held mainly on Maha Ashtami, and sometimes on Navami. At Belur Math, near Kolkata, Swami Vivekananda is reported to have started the ritual in 1901. It was part of the Durga Puja he began there. The monastery still performs it on Ashtami.\n\nNo early text, temple record or inscription was found that tells when halwa, puri and kala chana became the usual meal. Present-day writers give symbolic meanings for the three foods. But these are explanations, not dated evidence.",
     "temples": [
       {
         "name": "Jhandewalan Temple",
         "place": "Jhandewalan Road, Central Delhi",
-        "note": "A priest quoted by Slurrp says that on Navami during Navratri the temple offers halwa, chana, coconut and poori to the goddess, and that devotees can donate or sponsor bhog such as halwa-chana. This is the temple's Navami bhog, not a described Kanya Pujan meal."
+        "note": "A priest quoted by Slurrp says the temple offers halwa, chana, coconut and poori to the goddess on Navami during Navratri. He says devotees can donate or pay for bhog such as halwa-chana. This is the temple's Navami bhog. It is not described as a Kanya Pujan meal."
       },
       {
         "name": "Chhatarpur Temple (Shri Adhya Katyayani Shakti Peeth Mandir)",
         "place": "Chhatarpur, South Delhi",
-        "note": "A sewadar quoted by Slurrp says a large langar during Navratri serves halwa, puri, aloo sabzi and pumpkin sabzi, offered first to the goddess and then distributed; the temple's own site describes free food and prasad (langar) during the Navratras. Chana is not mentioned and the langar is not described as Kanya Pujan."
+        "note": "A sewadar quoted by Slurrp says a large langar during Navratri serves halwa, puri, aloo sabzi and pumpkin sabzi. The food is offered first to the goddess and then given out. The temple's own site describes free food and prasad (langar) during the Navratras. Chana is not mentioned, and the langar is not described as Kanya Pujan."
       }
     ],
     "sources": [
@@ -230,7 +230,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "panjiri": {
-    "origin": "Ayurvedic literature describes a preparation called panchajiraka paka for the postnatal period (sutika kala). A 2019 review in AYUSHDHARA (Anumol et al.) notes that it is mentioned in the Bhavaprakasha. The name panjiri is commonly traced to this term, from pancha (five) and jiraka (cumin or similar spices), and a Marathi dictionary of 1857 defines a sweetmeat of five ingredients; no page I opened proves a direct line from the old formulation to the festive sweet.\n\nAs a festival food, Outlook Traveller lists panjiri among the prasad sweets of Janmashtami, describing a dry, nutty version made with coriander seeds and mewa. The Daily Pioneer calls dhaniya panjiri common in households that avoid grain during the fast.\n\nI found no dated temple record showing when panjiri entered worship.",
+    "origin": "Ayurvedic texts describe a preparation called panchajiraka paka for the time after childbirth (sutika kala). A 2019 review in AYUSHDHARA (Anumol et al.) notes that it is mentioned in the Bhavaprakasha. The name panjiri is commonly traced to this term, from pancha (five) and jiraka (cumin or similar spices). A Marathi dictionary of 1857 defines a sweet of five ingredients. But no page I opened proves a direct line from the old preparation to the festival sweet.\n\nAs a festival food, Outlook Traveller lists panjiri among the prasad sweets of Janmashtami. It describes a dry, nutty version made with coriander seeds and mewa. The Daily Pioneer says dhaniya panjiri is common in homes that avoid grain during the fast.\n\nI found no dated temple record showing when panjiri became part of worship.",
     "sources": [
       "https://wisdomlib.org/uploads/journals/ayushdhara/vol-6-issue-6-november-december-2019/499-432-1141.pdf",
       "https://en.wikipedia.org/wiki/Panjiri",
@@ -244,7 +244,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "diwali-faral": {
-    "origin": "DNA India describes faral as the festive sweets and savouries of Diwali. Its report on the Maharashtrian platter names chivda, chakli and karanji among the usual items, and anarsa, kadboli and chiroti as dishes in decline. Every item used to be made at home, but busy households now often buy them from home chefs or local sweet shops. Anarsa, the report says, takes 10-12 days to prepare.\n\nNo early text, inscription or temple record that documents faral, or the date when poha chivda became a Diwali staple, was found, so no age is claimed here. A Pune chivda maker says that when faral tins were once sent by post or bus, chivda stayed crisp longest; that is a business's own account and carries no source or date, but it fits why dry, fried foods suit a festival that is prepared for days in advance.",
+    "origin": "DNA India describes faral as the festival sweets and savoury snacks of Diwali. Its report on the Maharashtrian platter names chivda, chakli and karanji among the usual items. It names anarsa, kadboli and chiroti as dishes that are now made less often. Earlier every item was made at home. Now busy families often buy them from home chefs or local sweet shops. The report says anarsa takes 10-12 days to prepare.\n\nNo early text, inscription or temple record of faral was found. Nothing was found either on the date when poha chivda became a regular Diwali food. So no age is claimed here. A Pune chivda maker speaks of the time when faral tins were sent by post or bus. The maker says chivda stayed crisp the longest. This is a business's own account, and it gives no source or date. But it fits the reason why dry, fried foods suit this festival. People prepare for it many days in advance.",
     "sources": [
       "https://www.dnaindia.com/just-before-monday/report-the-lesser-known-faral-2682346",
       "https://babuslaxminarayanchiwda.com/how-patal-poha-chiwda-became-a-diwali-staple",
@@ -252,7 +252,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "lohri-til-rewari": {
-    "origin": "Lohri is the celebration of longer days after the winter solstice, and is also linked to the rabi (winter) crop harvest. It is celebrated mainly in Punjab, and also in Jammu, Haryana, Himachal Pradesh and Delhi; Sindhis call it Lal Loi. After sunset people circle a bonfire and pour in offerings such as sesame, jaggery, sugar candy, popcorn, rewaries and gajjak, which is believed to carry prayers to the Sun for a good harvest and the end of winter.\n\nThe earliest dated records found are accounts by European visitors to Maharaja Ranjit Singh's court at Lahore: a visit in 1832, gift-giving on Lohri day noted in 1836, and a large night bonfire at court in 1844. Folklore centres on Dulla Bhatti, a Punjabi hero said to have rescued girls in Akbar's reign; Lohri songs are built around him, but this is legend, not history.\n\nNo early text describing rewari or gajak specifically as offerings was found.",
+    "origin": "Lohri celebrates the longer days after the winter solstice (the shortest day of the year). It is also linked to the harvest of the rabi (winter) crop. It is celebrated mainly in Punjab, and also in Jammu, Haryana, Himachal Pradesh and Delhi. Sindhis call it Lal Loi. After sunset people walk around a bonfire. They pour in offerings such as sesame, jaggery, sugar candy, popcorn, rewaries and gajjak. People believe this carries prayers to the Sun for a good harvest and the end of winter.\n\nThe earliest dated records found are accounts by European visitors to Maharaja Ranjit Singh's court at Lahore. They tell of a visit in 1832, of gift-giving on Lohri day noted in 1836, and of a large night bonfire at court in 1844. The folk stories are about Dulla Bhatti. He is a Punjabi hero who is said to have rescued girls in Akbar's reign. Lohri songs are built around him. But this is legend, not history.\n\nNo early text describing rewari or gajak specifically as offerings was found.",
     "sources": [
       "https://en.wikipedia.org/wiki/Lohri",
       "https://ic.nvli.in/cuisine/lohri-honouring-harvest",
@@ -260,7 +260,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "gujiya": {
-    "origin": "Gujiya belongs to a wide family of stuffed, fried dumplings found across India. Wikipedia says gujhia is especially popular in Uttar Pradesh, Rajasthan, Gujarat and the Bihar-Bhojpuri region, where it is made for Chhath, Holi and Diwali. Related forms carry regional names: gughra in Gujarat, karanji in Maharashtra, kajjikayalu in Andhra Pradesh, garijalu in Telangana, karjikayi or kadubu in Karnataka, and neureo in Goa.\n\nBihar makes two kinds of pedakiya, one of khoa and one of roasted semolina (suji) with sugar, nuts and cardamom; the dry versions are especially eaten during Chhath.\n\nA popular claim dates the earliest gujiya to the 13th century, a jaggery-and-honey filling in wheat flour, sun-dried. Wikipedia carries it under a verification warning and the other accounts cite no source, so it is not repeated as fact here.",
+    "origin": "Gujiya belongs to a wide family of stuffed, fried dumplings found across India. Wikipedia says gujhia is very popular in Uttar Pradesh, Rajasthan, Gujarat and the Bihar-Bhojpuri region. There it is made for Chhath, Holi and Diwali. Related forms have local names. They are gughra in Gujarat, karanji in Maharashtra, kajjikayalu in Andhra Pradesh, garijalu in Telangana, karjikayi or kadubu in Karnataka, and neureo in Goa.\n\nBihar makes two kinds of pedakiya. One has khoa. The other has roasted semolina (suji) with sugar, nuts and cardamom. The dry versions are eaten most during Chhath.\n\nA popular claim says the earliest gujiya is from the 13th century. It is said to have been a jaggery-and-honey filling in wheat flour, dried in the sun. Wikipedia marks this claim with a verification warning. The other accounts cite no source. So it is not repeated as fact here.",
     "sources": [
       "https://en.wikipedia.org/wiki/Gujhia",
       "https://www.outlooktraveller.com/explore/food-and-drink/story-behind-gujiya",
@@ -268,22 +268,22 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "puliyodarai": {
-    "origin": "Tamarind rice is a long-standing temple offering in the Tamil, Telugu and Kannada country, though dated documentation for this dish is thin. A DT Next feature reports that Tirumala has one of the most comprehensive sets of food-related inscriptions and lists puliyodharai among the offerings. It adds that recipe inscriptions are rare, perhaps no more than ten across all temples, dating from the Chola and Nayaka periods, though it does not date the Tirumala records themselves. I could not confirm this from a primary inscription.\n\nTamarind rice is served through the day at the Ranganathaswamy temple in Srirangam, where much of it is sold at a prasadam stall, and is a daily offering at the Appakkudathan Perumal temple at Koviladi. At Melukote it is described as the signature dish of the temple town's Iyengar community.",
+    "origin": "Tamarind rice is an old temple offering in the Tamil, Telugu and Kannada country. But there are few dated records for this dish. A DT Next feature reports that Tirumala has one of the fullest sets of inscriptions about food. It lists puliyodharai among the offerings. It adds that inscriptions with recipes are rare. There are perhaps no more than ten across all temples, and they date from the Chola and Nayaka periods. But it does not give a date for the Tirumala records themselves. I could not confirm this from an original inscription.\n\nTamarind rice is served through the day at the Ranganathaswamy temple in Srirangam. Much of it is sold there at a prasadam stall. It is also a daily offering at the Appakkudathan Perumal temple at Koviladi. At Melukote it is described as the best-known dish of the temple town's Iyengar community.",
     "temples": [
       {
         "name": "Sri Ranganathaswamy Temple",
         "place": "Srirangam, Tiruchirappalli, Tamil Nadu",
-        "note": "Open magazine reports puliogare among the dishes served through the day, with a prasadam stall where much of it can be bought."
+        "note": "Open magazine reports puliogare among the dishes served through the day. There is a prasadam stall where much of it can be bought."
       },
       {
         "name": "Cheluvanarayana Swamy Temple",
         "place": "Melukote (Melkote), Mandya district, Karnataka",
-        "note": "The Karnataka tourism site lists Thuni Thengol and Puliyogare as popular prasadams of the temple; Lonely Planet singles out the Melkote temple's puliyogare as a distinctive version of tamarind rice."
+        "note": "The Karnataka tourism site lists Thuni Thengol and Puliyogare as popular prasadams of the temple. Lonely Planet picks out the Melkote temple's puliyogare as a special version of tamarind rice."
       },
       {
         "name": "Appakkudathan Perumal Temple",
         "place": "Koviladi, Tamil Nadu",
-        "note": "Open magazine says puliogare (tamarind rice) is carried to the deity as a daily offering at the 6 pm evening puja, together with seven appams."
+        "note": "Open magazine says puliogare (tamarind rice) is carried to the deity as a daily offering at the 6 pm evening puja. Seven appams go with it."
       }
     ],
     "sources": [
@@ -297,12 +297,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "pinda": {
-    "origin": "Pinda, a ball of cooked rice offered to departed ancestors, belongs to the shraddha rites of the Dharmashastra and Puranic literature. Wikipedia's article, citing P. V. Kane's History of Dharmasastra, names the Garuda and Matsya Puranas and the Vishnu Smriti, and notes that the Tamil anthology Purananuru mentions a rice ball called pindam. I could verify these only through that article, not the primary texts.\n\nThe ingredients described are cooked rice with black sesame seeds and ghee, with barley flour in some accounts and ghee or honey as the binder. Details differ by family tradition, so families follow their own priest's guidance.\n\nGaya, in Bihar, is a major site for pind daan. Bihar Tourism says the Vishnupad Temple, on the bank of the Phalgu River, was erected in 1787 by Queen Ahilyabai, and that Rama is said to have performed pind daan at Gaya for his father Dasharatha.",
+    "origin": "Pinda is a ball of cooked rice offered to ancestors who have passed away. It belongs to the shraddha rites of the Dharmashastra and Puranic texts. Wikipedia's article, citing P. V. Kane's History of Dharmasastra, names the Garuda and Matsya Puranas and the Vishnu Smriti. It also notes that the Tamil anthology Purananuru mentions a rice ball called pindam. I could check these only through that article, not in the original texts.\n\nThe ingredients described are cooked rice with black sesame seeds and ghee. Some accounts add barley flour. Ghee or honey holds the ball together. The details differ from family to family, so families follow the guidance of their own priest.\n\nGaya, in Bihar, is a major place for pind daan. Bihar Tourism says Queen Ahilyabai built the Vishnupad Temple in 1787, on the bank of the Phalgu River. It adds that Rama is said to have performed pind daan at Gaya for his father Dasharatha.",
     "temples": [
       {
         "name": "Vishnupad Temple",
         "place": "Gaya, Bihar",
-        "note": "Bihar Tourism calls it a major site for pind daan, on the bank of the Phalgu River, known for a sacred footprint of Vishnu set into rock; it says the temple was erected in 1787 by Queen Ahilyabai."
+        "note": "Bihar Tourism calls it a major place for pind daan, on the bank of the Phalgu River. It is known for a sacred footprint of Vishnu set into rock. Bihar Tourism says Queen Ahilyabai built the temple in 1787."
       }
     ],
     "sources": [
@@ -311,7 +311,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "ghewar": {
-    "origin": "Ghewar (ghevar) is a Rajasthani sweet associated with the monsoon month of Shravana and the festivals of Teej and Raksha Bandhan; Slurrp describes it as long linked with those festivals, and an Amar Chitra Katha feature says it is prepared in July and August. Accounts say it began in the royal courts of Rajasthan, and the Cuisine India Society links it to Jaipur, where it says confectioners perfected its crisp, airy texture. No document giving a date or a place of first making was found, and these accounts cite no sources.\n\nThe custom is better attested. Slurrp reports that on Sinjara, the day before Gangaur, parents send gifts to newly married daughters, including ghevar, and calls it a staple of the day. In Jaipur, ghevar boxes are exchanged as gifts at Teej.",
+    "origin": "Ghewar (ghevar) is a Rajasthani sweet. It is linked to the monsoon month of Shravana and to the festivals of Teej and Raksha Bandhan. Slurrp describes it as long linked with those festivals. An Amar Chitra Katha feature says it is prepared in July and August. Accounts say it began in the royal courts of Rajasthan. The Cuisine India Society links it to Jaipur. It says sweet-makers there perfected its crisp, airy texture. No document giving a date or a place of first making was found. These accounts cite no sources.\n\nThe custom is better recorded. Slurrp reports on Sinjara, the day before Gangaur. On that day parents send gifts, including ghevar, to newly married daughters. Slurrp calls ghevar a regular part of the day. In Jaipur, people give each other boxes of ghevar as gifts at Teej.",
     "sources": [
       "https://www.slurrp.com/article/gangaur-and-ghevar-a-rajasthani-festivals-sweetest-tradition-1742214655434",
       "https://www.cuisineindiasociety.in/?p=1109",
@@ -320,12 +320,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "makhan-mishri": {
-    "origin": "The child Krishna's butter-stealing is part of the Bhagavata Purana's account of his Gokul childhood: verse 10.8.29, in a translation on Vedabase, says he devises ways to steal curd, butter and milk and then eats and drinks them. In Mathura, Vrindavan and Gokul he is remembered as Makhan Chor, and the Daily Pioneer describes fresh white butter mixed with mishri crystals as an offering to Bal Krishna, closely tied to Mathura and Vrindavan. It is a devotional practice, not a dish with a dated invention.\n\nAt Nathdwara, in the Pushtimarg tradition, Inditales and a Hindu-blog article on Gwal seva describe the Gwal darshan, when Shrinathji is told that his cows are well and is offered makhan mishri and other milk-based foods. I found no inscription or early text recording the specific pairing of butter and mishri.",
+    "origin": "The story of the child Krishna stealing butter is part of the Bhagavata Purana's account of his childhood in Gokul. Verse 10.8.29, in a translation on Vedabase, says he thinks of ways to steal curd, butter and milk. Then he eats and drinks them. In Mathura, Vrindavan and Gokul he is remembered as Makhan Chor. The Daily Pioneer describes fresh white butter mixed with mishri crystals as an offering to Bal Krishna. It says the offering is closely tied to Mathura and Vrindavan. This is a practice of devotion. It is not a dish with a dated beginning.\n\nAt Nathdwara, in the Pushtimarg tradition, there is the Gwal darshan. Inditales and a Hindu-blog article on Gwal seva describe it. At this darshan Shrinathji is told that his cows are well. He is offered makhan mishri and other milk-based foods. I found no inscription or early text that records the pairing of butter and mishri itself.",
     "temples": [
       {
         "name": "Shrinathji Temple",
         "place": "Nathdwara, Rajasthan",
-        "note": "At the Gwal darshan the deity is told that the cows in his cowshed are well, and he is offered makhan mishri and other milk-based foods (Inditales); another account lists puri, batashe and dahi alongside it (hindu-blog)."
+        "note": "At the Gwal darshan the deity is told that the cows in his cowshed are well. He is offered makhan mishri and other milk-based foods (Inditales). Another account lists puri, batashe and dahi along with it (hindu-blog)."
       }
     ],
     "sources": [
@@ -341,17 +341,17 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "halwa-sheera": {
-    "origin": "Karah prasad is the sacrament shared at the end of Sikh services. The Sikh Encyclopedia says the custom of offering it in the gurdwara is traced back to Guru Arjan, and gives no date. Ghee, wheat flour and sugar are weighed in equal amounts, and the word karah comes from a Sanskrit term for a large boiling pan. One scholarly view quoted on Wikipedia, W. H. McLeod's, is that the Sikh practice was presumably taken from the Hindu custom of offering prasad in temples.\n\nAt Harmandir Sahib, cooks told The Tribune they use one kilogram each of ghee, atta and sugar with six litres of water, and make it fresh. At Annavaram, where the idol was consecrated on 6 August 1891, The Hans India describes the prasad as wheat flour cooked with sugar, ghee and cardamom and packed in leaves, and reports ISO certification in 2019, later FSSAI certification. A recipe site says Maharashtrian puja sheera is traditionally made in savva (1¼) proportion but gives no reason.",
+    "origin": "Karah prasad is the sacred food shared at the end of Sikh services. The Sikh Encyclopedia says the custom of offering it in the gurdwara is traced back to Guru Arjan. It gives no date. Ghee, wheat flour and sugar are weighed in equal amounts. The word karah comes from a Sanskrit word for a large boiling pan. Wikipedia quotes one scholar's view, that of W. H. McLeod. He says the Sikh practice was presumably taken from the Hindu custom of offering prasad in temples.\n\nAt Harmandir Sahib, cooks told The Tribune they use one kilogram each of ghee, atta and sugar with six litres of water. They make it fresh. At Annavaram, the idol was consecrated (installed with rites) on 6 August 1891. The Hans India describes the prasad there as wheat flour cooked with sugar, ghee and cardamom and packed in leaves. It reports ISO certification in 2019 and FSSAI certification later. A recipe site says Maharashtrian puja sheera is traditionally made in savva (1¼) proportion but gives no reason.",
     "temples": [
       {
         "name": "Sri Harmandir Sahib (Golden Temple)",
         "place": "Amritsar, Punjab",
-        "note": "Karah prasad of atta, ghee and sugar is cooked in a hall attached to a kitchen along the parikrama and sold by coupon, according to The Tribune."
+        "note": "According to The Tribune, karah prasad of atta, ghee and sugar is cooked in a hall attached to a kitchen along the parikrama. It is sold by coupon."
       },
       {
         "name": "Sri Veera Venkata Satyanarayana Swamy Temple",
         "place": "Annavaram, Andhra Pradesh",
-        "note": "The Hans India describes the temple's prasad as a wheat-flour sweet made with sugar, ghee and cardamom, packed hot in addaku (wild) leaves, and certified by FSSAI; the grain is reported as wheat flour, not rava."
+        "note": "The Hans India describes the temple's prasad as a wheat-flour sweet made with sugar, ghee and cardamom. It is packed hot in addaku (wild) leaves and is certified by FSSAI. The grain is reported as wheat flour, not rava."
       }
     ],
     "sources": [
@@ -367,17 +367,17 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "sweet-pongal": {
-    "origin": "Britannica describes Pongal as a harvest festival in which rice is boiled in milk, usually around 14 January when the Sun enters Makara, and the Tamil Nadu tourism site derives the name from the Tamil word for boiling over. One article on tamilculture.com notes that early Tamil literature has no direct reference to Pongal. It points to Purananooru 22, which mentions a dish called pulukal that scholars compare to pongal, and says the word itself first appears in the 9th-century Civaka Cintamani. These are one writer's claims and are best treated as leads.\n\nAs a temple offering, akkaravadisal, a milk, rice, moong dal and jaggery sweet comparable to sakkarai pongal, is prepared as prasadam for Andal. A heritage article places it in Margazhi at Srivilliputhur; the Auroville Society says it marks the close of the Margazhi vow on the first day of Thai. It is also offered at Kallazhagar temple near Madurai on the 27th day of Margazhi. No early record of the Andhra or Karnataka forms was found.",
+    "origin": "Britannica describes Pongal as a harvest festival in which rice is boiled in milk. It usually comes around 14 January, when the Sun enters Makara. The Tamil Nadu tourism site says the name comes from the Tamil word for boiling over. One article on tamilculture.com notes that early Tamil literature does not mention Pongal directly. It points to Purananooru 22, which mentions a dish called pulukal. Scholars compare pulukal to pongal. The article says the word itself first appears in the 9th-century Civaka Cintamani. These are one writer's claims. It is best to treat them as leads to check.\n\nAs a temple offering, akkaravadisal is prepared as prasadam for Andal. It is a sweet of milk, rice, moong dal and jaggery, and it is like sakkarai pongal. A heritage article places it in Margazhi at Srivilliputhur. The Auroville Society says it marks the end of the Margazhi vow on the first day of Thai. It is also offered at Kallazhagar temple near Madurai on the 27th day of Margazhi. No early record of the Andhra or Karnataka forms was found.",
     "temples": [
       {
         "name": "Andal Temple (Srivilliputhur Divya Desam)",
         "place": "Srivilliputhur, Tamil Nadu",
-        "note": "Akkaravadisal (akkara adisil), a milk, rice, moong dal and jaggery sweet comparable to sakkarai pongal, is prepared as prasadam for Andal; sources differ on timing, Margazhi (heritage article) or the first day of Thai (Auroville Society article). The temple is a Divya Desam and the birthplace of Andal (Incredible India)."
+        "note": "Akkaravadisal (akkara adisil) is prepared as prasadam for Andal. It is a sweet of milk, rice, moong dal and jaggery, like sakkarai pongal. Sources differ on the time. It is either Margazhi (heritage article) or the first day of Thai (Auroville Society article). The temple is a Divya Desam and the birthplace of Andal (Incredible India)."
       },
       {
         "name": "Kallazhagar Temple (Alagar Koil)",
         "place": "Madurai, Tamil Nadu",
-        "note": "Akkaravadisal, made with rice, moong dal, milk, jaggery and ghee, is offered on the 27th day of Margazhi, linked to Andal's vow in Nachiyar Thirumozhi 9.6, per a temple-offerings blog (single source)."
+        "note": "According to a temple-offerings blog (single source), akkaravadisal is offered on the 27th day of Margazhi. It is made with rice, moong dal, milk, jaggery and ghee. The offering is linked to Andal's vow in Nachiyar Thirumozhi 9.6."
       }
     ],
     "sources": [
@@ -392,7 +392,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "sev-ravo": {
-    "origin": "Homegrown says the Zoroastrians who became the Parsis left Persia in the 7th century CE and settled on the Gujarat coast, where they began to absorb local sweet traditions, including semolina-based ravo, a ceremonial sweet served on joyous occasions. The same article reports an enduring oral tradition in which the Parsi high priest poured a spoonful of sugar into the king's cup of milk. Encyclopaedia Iranica notes the story comes from the Qesse-ye Sanjan, written down in 1600, and that scholars give no firm arrival date.\n\nOn Navroz, the Parsi New Year, Zee Zest says breakfast is usually sev with dahi and that ravo is another popular sweet for breakfast, and parsicuisine.com also lists both under breakfast. Indian Parsis follow the Shahenshahi calendar, which has no leap years, so their Navroz falls about 200 days away from the spring equinox date, according to The Better India.",
+    "origin": "Homegrown says the Zoroastrians who became the Parsis left Persia in the 7th century CE. They settled on the Gujarat coast. There they began to take up local sweet traditions. One of these was ravo, a semolina sweet for ceremonies, served on happy occasions. The same article reports a story that people still tell. In it the Parsi high priest poured a spoonful of sugar into the king's cup of milk. Encyclopaedia Iranica notes that the story comes from the Qesse-ye Sanjan, written down in 1600. It also notes that scholars give no firm date for the arrival.\n\nZee Zest says that on Navroz, the Parsi New Year, breakfast is usually sev with dahi. It says ravo is another popular sweet for breakfast. The site parsicuisine.com also lists both under breakfast. According to The Better India, Indian Parsis follow the Shahenshahi calendar, which has no leap years. So their Navroz falls about 200 days away from the date of the spring equinox.",
     "sources": [
       "https://homegrown.co.in/homegrown-explore/sugar-milk-magic-how-migration-assimilation-shaped-parsi-desserts",
       "https://iranicaonline.org/articles/parsi-communities-i-early-history",
@@ -403,7 +403,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "gopalkala": {
-    "origin": "Gopalkala is a Maharashtrian dish tied to Gokulashtami and the Dahi Handi pot-breaking. Amar Chitra Katha says the pot holds a specially made festive dish called gopalkala, and describes it as traditionally potluck-style, with neighbours or community members each bringing one or two ingredients that are mixed together. Common items such as flattened rice and spices let families of different means take part. Dairy has pride of place because Krishna is believed to have favoured it, and the recipe is not fixed: curd, milk, puffed or flattened rice, cucumber, fruit and pickles are all listed.\n\nSlurrp says it is served as bhog during Janmashtami and that the same mixture fills the pot hung high for Dahi Handi, but its explanation rests on tradition and folklore and cites no scripture. No temple record or early text naming gopalkala was found, so its age is uncertain.",
+    "origin": "Gopalkala is a Maharashtrian dish linked to Gokulashtami and the Dahi Handi pot-breaking. Amar Chitra Katha says the pot holds a specially made festival dish called gopalkala. It describes the dish as traditionally made potluck-style. Neighbours or community members each bring one or two ingredients, and these are mixed together. Common items such as flattened rice and spices let families with more or less money all take part. Dairy foods have the place of honour because Krishna is believed to have loved them. The recipe is not fixed. Curd, milk, puffed or flattened rice, cucumber, fruit and pickles are all listed.\n\nSlurrp says it is served as bhog during Janmashtami. It says the same mixture fills the pot hung high for Dahi Handi. But its explanation rests on tradition and folklore, and it cites no scripture. No temple record or early text naming gopalkala was found, so its age is not certain.",
     "sources": [
       "https://www.amarchitrakatha.com/history_details/the-significance-of-gopalkala/",
       "https://www.slurrp.com/article/janmashtami-2022-why-gopalkala-is-integral-to-this-festival-1660284839013",
@@ -411,7 +411,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "narali-bhat": {
-    "origin": "Narali Purnima falls on the Shravan full moon and is observed by Hindu fishing communities on the Konkan coast and in Mumbai, according to Incredible India. At Versova Koliwada, the Jio Institute exhibit describes processions carrying coconuts in a water-filled pot, offered to Varuna, whom the Kolis call Darya Raja, for safety on long sea voyages. It says the festival marks the end of the monsoon and the start of the new fishing season, after a two-month government ban on fishing.\n\nNarali bhat is one of the festival's naivedya items. The Jio exhibit describes it as coconut milk with rice and dry fruits, while eSamskriti describes it as a festive rice dish flavoured with coconut and jaggery, prepared for offerings and for community feasts. No early written record of narali bhat itself was found.",
+    "origin": "According to Incredible India, Narali Purnima falls on the Shravan full moon. Hindu fishing communities on the Konkan coast and in Mumbai keep it. The Jio Institute exhibit describes processions at Versova Koliwada. People carry coconuts in a pot filled with water. They offer these to Varuna, whom the Kolis call Darya Raja, for safety on long sea journeys. It says the festival marks the end of the monsoon and the start of the new fishing season. This comes after a two-month government ban on fishing.\n\nNarali bhat is one of the festival's naivedya items. The Jio exhibit describes it as coconut milk with rice and dry fruits. The site eSamskriti describes it as a festival rice dish flavoured with coconut and jaggery. It says the dish is prepared for offerings and for community feasts. No early written record of narali bhat itself was found.",
     "sources": [
       "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/narali-pournima",
       "https://exhibits.jioinstitute.edu.in/spotlight/the-koli-festival-of-narali-purnima",
@@ -421,12 +421,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "khichdi-bhog": {
-    "origin": "Rice and lentils cooked together is an everyday meal, so its place in worship is a set of regional customs rather than a single origin. In Puri, the Orissa Review (2006) says Pahili Bhoga, the first food offered early in the morning in the month of Pausa, is a khechedi preparation, linked in an account to Yashoda cooking it for her son. A 2009 Orissa Review article lists kanika khechudi, with dal and vegetable curries, in the temple's morning meal and says the daily ritual system is believed to date from the 13th century, in the reign of Anangabhima Dev.\n\nIn Bengal, The Federal says bhoger khichuri is served on Ashtami of Durga Puja, offered to the goddess first, and cooked in large batches at community pujas. Slurrp reports the author Rinku Ghosh tracing sarbojonin (public) Durga Puja bhog to the 1943 famine, when a Howrah family began distributing bhog to the public. No source found names khichdi as a fixed Datta offering.",
+    "origin": "Rice and lentils cooked together is an everyday meal. So its place in worship comes from many regional customs, not from one single origin. In Puri, the Orissa Review (2006) writes about Pahili Bhoga. This is the first food offered early in the morning in the month of Pausa. The review says it is a khechedi dish. One account links it to Yashoda cooking it for her son. A 2009 Orissa Review article lists kanika khechudi, with dal and vegetable curries, in the temple's morning meal. It says the daily ritual system is believed to date from the 13th century, in the reign of Anangabhima Dev.\n\nIn Bengal, The Federal says bhoger khichuri is served on Ashtami of Durga Puja. It is offered to the goddess first. At community pujas it is cooked in large amounts. Slurrp reports that the author Rinku Ghosh traces sarbojonin (public) Durga Puja bhog to the 1943 famine. At that time a Howrah family began to give bhog to the public. No source that was found names khichdi as a fixed Datta offering.",
     "temples": [
       {
         "name": "Shree Jagannath Temple",
         "place": "Puri, Odisha",
-        "note": "The Orissa Review lists khechedi as the Pahili Bhoga offered in Pausa (December) and kanika khechudi in the morning meal (Sakal Dhupa)."
+        "note": "The Orissa Review lists khechedi as the Pahili Bhoga offered in Pausa (December). It lists kanika khechudi in the morning meal (Sakal Dhupa)."
       }
     ],
     "sources": [
