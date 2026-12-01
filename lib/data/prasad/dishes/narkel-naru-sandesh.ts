@@ -7,7 +7,7 @@ const recipe: PrasadRecipe = {
   category: 'Sweet',
   summary: 'Bengal’s coconut-jaggery laddu and its fresh-cheese sweet, offered to Lakshmi and exchanged on Bhai Phonta.',
   meaning:
-    'Bengali Lakshmi Puja, Kali Puja and Bhai Phonta bring out two sweets that cannot be missed: narkel naru, a chewy ball of fresh coconut and jaggery, and sandesh, a soft sweet made of chhena (fresh curdled milk solids). Together they represent two kinds of Bengali sweetness — the rustic, harvest-linked sweet of coconut and gur, and the refined milk sweet of the city confectioner. Both are offered in small bowls to the Goddess, then given to the visiting sister or brother. Naru in particular is associated with Lakshmi Puja on the full moon after Durga Puja, when each household makes dozens to give away.',
+    'Bengali Lakshmi Puja, Kali Puja and Bhai Phonta bring out two sweets that cannot be missed: narkel naru, a chewy ball of fresh coconut and jaggery, and sandesh, a soft sweet made of chhena (fresh curdled milk solids). The same fresh milk curd has a different name in each region: chhana (ছানা) in West Bengal and Bangladesh, chhena (ଛେନା) in Odisha, sana (ছানা, said with an 's' sound) in Assam, and chhena (छेना) across the Hindi-speaking north. Because it is made from milk, sandesh is not vegan; of the versions on this page, only the Assam Narikol Laru, which is coconut and sugar alone, is vegan. Together they represent two kinds of Bengali sweetness — the rustic, harvest-linked sweet of coconut and gur, and the refined milk sweet of the city confectioner. Both are offered in small bowls to the Goddess, then given to the visiting sister or brother. Naru in particular is associated with Lakshmi Puja on the full moon after Durga Puja, when each household makes dozens to give away.',
   variants: [
     {
       id: 'bengal',
@@ -15,7 +15,7 @@ const recipe: PrasadRecipe = {
       culture: 'Bengali households — Lakshmi Puja, Kali Puja, Bhai Phonta',
       title: 'Narkel Naru and Sandesh',
       intro:
-        'Narkel naru uses fresh coconut and gur (date-palm jaggery); sandesh uses chhena kneaded with a little sugar until silky. Both are shaped by hand or moulded and decorated with a pistachio sliver.',
+        'Narkel naru uses fresh coconut and gur (date-palm jaggery); sandesh uses chhena (called chhana in Bengali) kneaded with a little sugar until silky. This version contains milk and ghee, so it is not vegan. Both are shaped by hand or moulded and decorated with a pistachio sliver.',
       story:
         'Bengal’s sweet tradition rests on two ingredients that other regions use less: date-palm jaggery (nolen gur or patali), which appears in winter, and chhena, which entered Bengali cooking when milk-curdling became acceptable in sweet-making. Naru, from the Sanskrit “laddu”, is the older of the two, a farmhouse sweet that keeps for weeks and travels well; every Bengali kitchen has a tin of narkel naru around Lakshmi Puja and Kali Puja.\n\nSandesh is the confectioner’s art. Its name is related to the word for “news” or “message”, because it was once exchanged as a token of good tidings. A good sandesh is not hard or rubbery; it melts in the mouth because the chhena is kneaded until the milk proteins turn smooth and slightly oily. Households that cannot visit a sweet shop make a simple kachha-golla or pak-style sandesh at home for the Bhai Phonta tilak, when the sister marks her brother’s forehead and feeds him a sweet.\n\nTogether, a plate of narkel naru and sandesh is the minimum a Bengali home offers on these festivals. The coconut naru stands for the earth’s abundance; the sandesh stands for the household’s hospitality and the sister’s love.',
       serves: '12 naru + 12 sandesh',
@@ -151,7 +151,7 @@ const recipe: PrasadRecipe = {
         'Some families add a pinch of dry ginger powder to the naru for a winter warmth.',
         'Nolen gur sandesh uses 3 tablespoons of date-palm jaggery in place of sugar and is a seasonal winter favourite.',
         'For a quicker sandesh, use ricotta or paneer crumbled and kneaded, though the texture is slightly less fine.',
-        'For a vegan version, make only the naru, using coconut oil instead of ghee.',
+        'This recipe is not vegan: the sandesh is made from milk. For a vegan offering, make only the naru with coconut oil instead of ghee, or follow the Assam Narikol Laru version on this page.',
         'Jain families may avoid the lemon-curdled chhena and offer only the coconut naru, with fruit.',
       ],
       tips: [

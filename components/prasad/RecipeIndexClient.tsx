@@ -83,6 +83,11 @@ export default function RecipeIndexClient({ dishes, order }: { dishes: IndexDish
                     <span className="font-serif" style={{ fontSize: 19, fontWeight: 600, color: 'var(--ink)' }}>{r.name}</span>
                   </Link>
                   <p style={{ fontSize: 13.5, color: 'var(--muted)', lineHeight: 1.55, margin: 0 }}>{r.summary}</p>
+                  {on.length > 0 && r.vs.length < r.variants.length && (
+                    <p style={{ fontSize: 12.5, color: '#166534', fontWeight: 600, lineHeight: 1.5, margin: 0 }}>
+                      Only the {r.vs.map(v => v.region.split(' (')[0]).join(' and ')} {r.vs.length === 1 ? 'version fits' : 'versions fit'} your filter. The other {r.variants.length - r.vs.length === 1 ? 'version does' : 'versions do'} not.
+                    </p>
+                  )}
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 4 }}>
                     {r.vs.map(v => (
                       <Link key={v.id} href={`/festivals/prasad/${r.id}?v=${v.id}`} style={{ textDecoration: 'none', fontSize: 11.5, fontWeight: 600, color: 'var(--crimson)', background: '#8B1A1A12', border: '1px solid #8B1A1A33', borderRadius: 100, padding: '2px 9px' }}>

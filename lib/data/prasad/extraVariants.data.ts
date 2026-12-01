@@ -588,7 +588,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "region": "Assam",
       "culture": "Assamese households — Magh (Bhogali) Bihu",
       "title": "Narikol Laru",
-      "intro": "Assam's coconut laddu is the simplest of the family: fresh coconut dry-roasted in an open pan, sweetened with sugar and rolled while warm. There is no khoa and no flour; it is pale, soft and tastes of coconut.",
+      "intro": "Assam's coconut laddu is the simplest of the family: fresh coconut dry-roasted in an open pan, sweetened with sugar and rolled while warm. There is no khoa, no chhena and no flour; it is pale, soft and tastes of coconut. Made without the optional ghee, it is the only vegan version of this dish.",
       "story": "Narikol means coconut in Assamese and laru is the Assamese form of laddu. Laru is among the foods typically made for Magh Bihu, the mid-January harvest festival also called Bhogali Bihu (bhog means feast); on Uruka, the eve, homes prepare laru, pitha, chira and curd for the next day. Narikol laru is also described as made regularly in Assamese homes, not only at Bihu.\n\nOn Bihu morning the meji, a stack of logs, bamboo or hay, is lit and prayers are offered for a safe hearth and a good year; published accounts list pitha and other foods among the offerings. No source we found describes a specific rite for laru, so the offering below is left to your family's custom.\n\nPublished recipes use grated coconut and sugar (one adds optional semolina); a jaggery version is a common home swap but we did not find it documented, so it is given only as an untested variation.",
       "serves": "14–16 laru",
       "prep": "15 min",
