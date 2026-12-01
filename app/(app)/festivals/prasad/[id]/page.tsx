@@ -5,7 +5,8 @@ import { ArrowLeft, ChefHat, Clock, Users, Flame, Lightbulb, MapPin, Scale, Book
 import { FESTIVALS, getFestival } from '@/lib/data/festivals'
 import { PRASAD_RECIPES, getRecipe, getVariant, festivalsFor, recipeHref } from '@/lib/data/prasad'
 import { prasadImage } from '@/lib/data/prasad/images'
-import { dietFor, DIET_LABEL } from '@/lib/data/prasad/diet'
+import { dietFor, DIET_LABEL, type DietTag } from '@/lib/data/prasad/diet'
+import { glossaryFor } from '@/lib/data/prasad/glossary'
 import { shlokasFor } from '@/lib/data/prasad/shlokas'
 import { dishInfo, variantInfo } from '@/lib/data/prasad/enrichment'
 import { baseServings } from '@/lib/prasad/scale'
@@ -52,6 +53,13 @@ export default function PrasadRecipePage({ params, searchParams }: Props) {
   const groups = offeredAt.map(x => x.f.deityGroup)
   const shlokas = shlokasFor(groups, fromFestival?.deityGroup)
   const tags = dietFor(recipe.id, variant.id)
+  // Diet across every regional version of this dish, so nobody assumes one version's tag applies to all.
+  const dietRows = recipe.variants.map(v => ({ id: v.id, region: v.region.split(' (')[0], title: v.title, tags: dietFor(recipe.id, v.id) }))
+  const DIET_ORDER: DietTag[] = ['vegan', 'jain', 'vrat', 'no-onion-garlic']
+  const mixed = DIET_ORDER.filter(t => dietRows.some(r => r.tags.includes(t)) && dietRows.some(r => !r.tags.includes(t)))
+  const veganOthers = dietRows.filter(r => r.id !== variant.id && r.tags.includes('vegan'))
+  const ingredientText = JSON.stringify(variant.ingredients)
+  const glossary = glossaryFor(ingredientText)
   const info = dishInfo(recipe.id)
   const vinfo = variantInfo(recipe.id, variant.id)
   const steps = variant.method.map(st => (typeof st === 'string' ? { title: '', text: st } : st))
@@ -168,6 +176,19 @@ export default function PrasadRecipePage({ params, searchParams }: Props) {
               ))}
             </div>
           )}
+          {!tags.includes('vegan') && veganOthers.length > 0 && (
+            <p style={{ fontSize: 13.5, lineHeight: 1.6, margin: '0 0 8px', color: '#8A4B08', background: '#FFF8EC', border: '1px solid #E7C9A0', borderRadius: 10, padding: '8px 12px' }}>
+              This version is not vegan. Vegan {veganOthers.length === 1 ? 'version' : 'versions'} of this dish:{' '}
+              {veganOthers.map((r, i) => (
+                <span key={r.id}>{i > 0 ? ', ' : ''}<Link href={`/festivals/prasad/${recipe.id}?v=${r.id}`} style={{ color: '#166534', fontWeight: 700 }}>{r.title} ({r.region})</Link></span>
+              ))}.
+            </p>
+          )}
+          {tags.includes('vegan') && dietRows.length > 1 && dietRows.some(r => !r.tags.includes('vegan')) && (
+            <p style={{ fontSize: 13.5, lineHeight: 1.6, margin: '0 0 8px', color: '#166534', background: '#16653410', border: '1px solid #16653433', borderRadius: 10, padding: '8px 12px' }}>
+              {dietRows.filter(r => r.tags.includes('vegan')).length === 1 ? 'This is the only vegan version of this dish.' : `Vegan as written. ${dietRows.filter(r => !r.tags.includes('vegan')).length} other ${dietRows.filter(r => !r.tags.includes('vegan')).length === 1 ? 'version is' : 'versions are'} not.`}
+            </p>
+          )}
           <h2 className="font-serif" style={{ fontSize: 'clamp(24px, 4vw, 30px)', fontWeight: 600, marginBottom: 10 }}>{variant.title}</h2>
           <p style={{ fontSize: 15.5, color: 'var(--ink2)', lineHeight: 1.8, marginBottom: 20 }}>{variant.intro}</p>
 
@@ -211,6 +232,48 @@ export default function PrasadRecipePage({ params, searchParams }: Props) {
             offering={variant.offering}
             ritual={variant.ritual || []}
           />
+
+          {glossary.length > 0 && (
+            <div style={{ margin: '22px 0 4px' }}>
+              <h3 className="font-serif" style={{ fontSize: 20, fontWeight: 600, marginBottom: 6 }}>What the ingredients are called in other regions</h3>
+              <p style={{ fontSize: 13, color: 'var(--muted)', margin: '0 0 10px', lineHeight: 1.55 }}>Everyday names, written as they sound. Spellings vary between families and regions.</p>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 10 }}>
+                {glossary.map(g => (
+                  <div key={g.key} style={{ border: '1px solid var(--ivory3)', borderRadius: 12, padding: '10px 12px' }}>
+                    <div style={{ fontWeight: 700, fontSize: 14, marginBottom: 4 }}>{g.english}</div>
+                    <div style={{ fontSize: 13.5, lineHeight: 1.65, color: 'var(--ink2)' }}>
+                      {g.names.map(([where, name], i) => <span key={where}>{i > 0 ? ' · ' : ''}<em>{name}</em> <span style={{ color: 'var(--muted2)' }}>({where})</span></span>)}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {mixed.length > 0 && (
+            <div style={{ margin: '22px 0 4px' }}>
+              <h3 className="font-serif" style={{ fontSize: 20, fontWeight: 600, marginBottom: 6 }}>Diet across the versions of this dish</h3>
+              <p style={{ fontSize: 13, color: 'var(--muted)', margin: '0 0 10px', lineHeight: 1.55 }}>A tag applies only to the version it is shown against, as that recipe is written.</p>
+              <div style={{ overflowX: 'auto' }}>
+                <table style={{ borderCollapse: 'collapse', fontSize: 13.5, minWidth: 420 }}>
+                  <thead>
+                    <tr style={{ textAlign: 'left', color: 'var(--muted2)', fontSize: 12 }}>
+                      <th style={{ padding: '6px 12px 6px 0', fontWeight: 600 }}>Version</th>
+                      {DIET_ORDER.map(t => <th key={t} style={{ padding: '6px 10px', fontWeight: 600 }}>{DIET_LABEL[t].split(' (')[0]}</th>)}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {dietRows.map(r => (
+                      <tr key={r.id} style={{ borderTop: '1px solid #00000012', fontWeight: r.id === variant.id ? 700 : 400 }}>
+                        <td style={{ padding: '7px 12px 7px 0' }}><Link href={`/festivals/prasad/${recipe.id}?v=${r.id}`} style={{ color: 'inherit', textDecoration: 'none' }}>{r.title} <span style={{ color: 'var(--muted2)', fontWeight: 400 }}>({r.region})</span></Link></td>
+                        {DIET_ORDER.map(t => <td key={t} style={{ padding: '7px 10px', color: r.tags.includes(t) ? '#166534' : 'var(--muted2)' }}>{r.tags.includes(t) ? 'Yes' : 'No'}</td>)}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          )}
 
           {variant.mise && variant.mise.length > 0 && (
             <div style={{ marginBottom: 28 }}>
