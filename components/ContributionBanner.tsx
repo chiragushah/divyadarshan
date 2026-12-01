@@ -26,12 +26,12 @@ export default function ContributionBanner() {
         <Heart size={16} />
         Contribute to DivyaDarshanam
       </button>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @keyframes pulse-btn {
           0%, 100% { box-shadow: 0 4px 20px rgba(139,26,26,0.35); }
           50% { box-shadow: 0 4px 32px rgba(192,87,10,0.55); transform: translateY(-2px); }
         }
-      `}</style>
+      ` }} />
       {open && <ContributionModal onClose={() => setOpen(false)} />}
     </>
   )

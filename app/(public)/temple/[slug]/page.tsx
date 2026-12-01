@@ -112,7 +112,7 @@ export default async function TemplePage({ params }: Props) {
 
   return (
     <>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .fac-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:10px; }
         .fac-item { background:#fff; border:1.5px solid var(--border); border-radius:10px; padding:12px; }
         .fac-item.yes { border-color:rgba(22,163,74,.25); background:rgba(22,163,74,.03); }
@@ -130,7 +130,7 @@ export default async function TemplePage({ params }: Props) {
         .book-btn { display:flex; align-items:center; gap:10px; padding:10px 12px; border:1.5px solid var(--border); border-radius:10px; text-decoration:none; transition:border-color .2s; }
         .book-btn:hover { border-color:var(--crimson); }
         @media(max-width:600px){ .fac-grid { grid-template-columns:1fr; } }
-      `}</style>
+      ` }} />
 
       <div className="max-w-5xl mx-auto px-6 py-10">
         {/* Breadcrumb */}
@@ -331,7 +331,7 @@ export default async function TemplePage({ params }: Props) {
                 <p className="text-sm mb-4" style={{ color:'var(--muted2)' }}>
                   Extend your visit — temples, heritage, nature and more
                 </p>
-                <style>{`
+                <style dangerouslySetInnerHTML={{ __html: `
                   .nearby-type-temple   { background:rgba(192,87,10,.1);  color:#7a3a08; }
                   .nearby-type-heritage { background:rgba(109,40,217,.1); color:#4c1d95; }
                   .nearby-type-nature   { background:rgba(22,163,74,.1);  color:#166534; }
@@ -342,7 +342,7 @@ export default async function TemplePage({ params }: Props) {
                   .nearby-rich-item { display:grid; grid-template-columns:36px 1fr; gap:12px; padding:12px 0; border-bottom:1px solid var(--border); align-items:flex-start; }
                   .nearby-rich-item:last-child { border-bottom:none; }
                   .nearby-type-badge { font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:.07em; padding:2px 7px; border-radius:4px; display:inline-block; margin-bottom:3px; }
-                `}</style>
+                ` }} />
 
                 {(() => {
                   const TYPE_LABELS: Record<string,string> = {
@@ -477,7 +477,7 @@ export default async function TemplePage({ params }: Props) {
                 <p className="text-sm mb-4" style={{ color:'var(--muted2)' }}>
                   Sacred rituals this temple is known for
                 </p>
-                <style>{`
+                <style dangerouslySetInnerHTML={{ __html: `
                   .pooja-card { border:1.5px solid var(--border); border-radius:12px; padding:14px 16px; background:#fff; margin-bottom:10px; }
                   .pooja-card.famous { border-color:rgba(192,87,10,.3); background:rgba(192,87,10,.03); }
                   .pooja-badge { display:inline-block; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; padding:2px 8px; border-radius:4px; margin-bottom:6px; }
@@ -485,7 +485,7 @@ export default async function TemplePage({ params }: Props) {
                   .pooja-badge.regular { background:rgba(22,101,52,.1); color:#166534; }
                   .pooja-meta { display:flex; flex-wrap:wrap; gap:10px; margin-top:8px; }
                   .pooja-meta-item { display:flex; align-items:center; gap:4px; font-size:11px; color:var(--muted2); }
-                `}</style>
+                ` }} />
                 <div>
                   {t.poojas.map((pooja: any, i: number) => (
                     <div key={i} className={`pooja-card${pooja.is_famous ? ' famous' : ''}`}>

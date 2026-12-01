@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: 'About Us | DivyaDarshanam' }
 export default function AboutPage() {
   return (
     <>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
   @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap');
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:'Inter',sans-serif;background:#fff;color:#1A0A00}
@@ -22,7 +22,7 @@ export default function AboutPage() {
   .card p{font-size:14px;color:#6B5B4E;line-height:1.7}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
   .chip{display:inline-block;padding:5px 14px;border-radius:100px;border:1.5px solid #C0570A;color:#8B1A1A;font-size:12px;font-weight:600;margin:4px}
-`}</style>
+` }} />
       <div className="page">
         <Link href="/" className="back">← Back to Home</Link>
         <div className="label">Our Story</div>

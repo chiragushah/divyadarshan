@@ -24,7 +24,7 @@ export default function WhatsAppSubscribe({ cities, defaultCity }: { cities: str
     const r = await fetch('/api/panchang/subscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ phone, city, digest, alerts, consent }) })
     const j = await r.json().catch(() => ({}))
     setBusy(false)
-    if (r.ok) { setOn(true); setMsg('Saved. You will get WhatsApp messages from the next morning.') } else setMsg(j.error || 'Could not save')
+    if (r.ok) { setOn(true); setMsg('Saved. You will get WhatsApp messages from the next morning.') } else setMsg(j.error || "We couldn't save this right now. Please try again in a few minutes.")
   }
   const stop = async () => {
     setBusy(true)
@@ -38,8 +38,8 @@ export default function WhatsAppSubscribe({ cities, defaultCity }: { cities: str
       <h2 className="font-serif" style={{ fontSize: 21, fontWeight: 600, marginBottom: 4 }}>Get muhurats on WhatsApp</h2>
       <p style={{ fontSize: 13.5, color: 'var(--muted)', margin: '0 0 12px', lineHeight: 1.55 }}>A morning summary of the day, and optionally an alert when an important muhurat begins (Brahma, Abhijit, Rahu Kaal, best hours).</p>
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 10 }}>
-        <input value={phone} onChange={e => setPhone(e.target.value)} placeholder="WhatsApp number, e.g. 98xxxxxx12" inputMode="tel" aria-label="WhatsApp number" style={{ ...inp, flex: '1 1 220px' }} />
-        <select value={city} onChange={e => setCity(e.target.value)} aria-label="City" style={{ ...inp, flex: '0 1 180px' }}>{cities.map(c => <option key={c}>{c}</option>)}</select>
+        <input value={phone} onChange={e => setPhone(e.target.value)} placeholder="WhatsApp number, e.g. 9812345678" inputMode="tel" aria-label="WhatsApp number" style={{ ...inp, flex: '1 1 220px', minWidth: 0 }} />
+        <select value={city} onChange={e => setCity(e.target.value)} aria-label="City" style={{ ...inp, flex: '0 1 180px', minWidth: 0, maxWidth: '100%' }}>{cities.map(c => <option key={c}>{c}</option>)}</select>
       </div>
       <label style={{ display: 'flex', gap: 8, fontSize: 14, marginBottom: 6 }}><input type="checkbox" checked={digest} onChange={e => setDigest(e.target.checked)} /> Morning summary every day</label>
       <label style={{ display: 'flex', gap: 8, fontSize: 14, marginBottom: 6 }}><input type="checkbox" checked={alerts} onChange={e => setAlerts(e.target.checked)} /> Alert when a key muhurat begins (a few messages a day)</label>

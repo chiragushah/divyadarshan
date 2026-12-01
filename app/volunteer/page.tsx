@@ -12,7 +12,7 @@ const ROLES = [
 export default function VolunteerPage() {
   return (
     <>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap');
         *{box-sizing:border-box;margin:0;padding:0}
         body{font-family:'Inter',sans-serif;background:#fff;color:#1A0A00}
@@ -22,7 +22,7 @@ export default function VolunteerPage() {
         .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px;margin-bottom:48px}
         .card{background:#fff;border:1.5px solid #F0EDE8;border-radius:16px;padding:28px;transition:all .2s}
         .card:hover{border-color:rgba(192,87,10,0.3);transform:translateY(-2px)}
-      `}</style>
+      ` }} />
       <div className="page">
         <Link href="/" className="back">← Back to Home</Link>
         <div style={{fontSize:11,fontWeight:700,letterSpacing:'.18em',textTransform:'uppercase',color:'#C0570A',marginBottom:10}}>Join Us</div>

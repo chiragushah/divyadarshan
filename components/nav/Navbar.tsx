@@ -122,7 +122,7 @@ export default function Navbar() {
     <>
       <GaneshaStrip />
       <nav className="dd-nav" aria-label="Main" style={{ background: "#FFFFFF", borderBottom: "1px solid #e6e1d9", position: "sticky", top: 0, zIndex: 50 }}>
-        <style>{css}</style>
+        <style dangerouslySetInnerHTML={{ __html: css }} />
         <div style={{ maxWidth: 1240, margin: "0 auto", padding: "0 24px" }}>
           <div style={{ display: "flex", alignItems: "center", height: 72 }}>
 

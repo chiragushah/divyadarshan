@@ -214,7 +214,7 @@ function GrahaCard({ g }: { g: typeof NAVAGRAHA[number] }) {
 export default function ManifestLanding() {
   return (
     <div className="sk">
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         .sk { --sk-maroon: #2A0A0A; --sk-maroon2: #3D0808; --sk-gold: #9A7535; --sk-gold-lt: #F5E6C8; --sk-line: #E6DCCB;
               max-width: 1040px; margin: 0 auto; padding: 28px 20px 72px; font-family: var(--font-sans), 'Outfit', system-ui, sans-serif; color: var(--ink, #111); }
         .sk a { color: inherit; }
@@ -311,7 +311,7 @@ export default function ManifestLanding() {
           .sk-vow { animation: sk-rise .7s ease-out both; }
           @keyframes sk-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
         }
-      `}</style>
+      ` }} />
 
       {/* The vow — the hero */}
       <section className="sk-vow" aria-labelledby="sk-vow-title">

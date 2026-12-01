@@ -234,7 +234,7 @@ export default function AdminDashboard() {
 
   return (
     <>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
         *{margin:0;padding:0;box-sizing:border-box;}
         body{background:${C.bg};color:${C.ink};font-family:'Inter',sans-serif;}
@@ -249,7 +249,7 @@ export default function AdminDashboard() {
         ::-webkit-scrollbar-thumb{background:${C.border2};border-radius:3px;}
         @keyframes spin{to{transform:rotate(360deg)}}
         .nav-btn:hover{background:${C.surface3}!important;}
-      `}</style>
+      ` }} />
 
       <div style={S.shell}>
         {/* ── SIDEBAR ── */}

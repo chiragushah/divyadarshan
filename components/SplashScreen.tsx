@@ -167,12 +167,12 @@ export default function SplashScreen() {
           {/* Bottom saffron border */}
           <div style={{position:'absolute',bottom:0,left:0,right:0,height:4,background:'linear-gradient(90deg,#C0570A,#FFD700,#8B1A1A,#FFD700,#C0570A)'}} />
 
-          <style>{`
+          <style dangerouslySetInnerHTML={{ __html: `
             @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&display=swap');
             @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
             @keyframes glow{0%,100%{opacity:.6}50%{opacity:1}}
             @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
-          `}</style>
+          ` }} />
         </div>
       )}
     </>

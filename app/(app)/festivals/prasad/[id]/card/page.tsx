@@ -28,7 +28,7 @@ export default function RecipeCardPage({ params, searchParams }: Props) {
 
   return (
     <div style={{ background: '#f5f0e8', minHeight: '100vh', padding: '24px 16px' }}>
-      <style>{`@media print { nav, header, footer, .no-print { display: none !important; } body, main { background: white !important; } #card { box-shadow: none !important; border: none !important; margin: 0 !important; max-width: none !important; padding: 0 !important; } @page { margin: 14mm; } }`}</style>
+      <style dangerouslySetInnerHTML={{ __html: `@media print { nav, header, footer, .no-print { display: none !important; } body, main { background: white !important; } #card { box-shadow: none !important; border: none !important; margin: 0 !important; max-width: none !important; padding: 0 !important; } @page { margin: 14mm; } }` }} />
       <div className="no-print" style={{ maxWidth: 760, margin: '0 auto 14px', display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'center' }}>
         <Link href={recipeHref(recipe.id, v.id)} className="btn btn-secondary">← Back to full recipe</Link>
         <PrintButton />

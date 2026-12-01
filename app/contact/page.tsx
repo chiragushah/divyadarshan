@@ -23,7 +23,7 @@ export default function ContactPage() {
 
   return (
     <>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap');
         *{box-sizing:border-box;margin:0;padding:0}
         body{font-family:'Inter',sans-serif;background:#fff;color:#1A0A00}
@@ -38,7 +38,7 @@ export default function ContactPage() {
         .btn:hover{background:#6B1212}
         .btn:disabled{opacity:.6;cursor:not-allowed}
         .field{margin-bottom:20px}
-      `}</style>
+      ` }} />
       <div className="page">
         <Link href="/" className="back">← Back to Home</Link>
         <div style={{fontSize:11,fontWeight:700,letterSpacing:'.18em',textTransform:'uppercase',color:'#C0570A',marginBottom:10}}>Get In Touch</div>

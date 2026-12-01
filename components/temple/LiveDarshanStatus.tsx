@@ -299,12 +299,12 @@ export default function LiveDarshanStatus({ liveUrl, liveSchedule, templeName, d
         </div>
       )}
 
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @keyframes pulse {
           0%,100% { opacity:1; transform:scale(1); }
           50% { opacity:0.5; transform:scale(1.4); }
         }
-      `}</style>
+      ` }} />
     </div>
   )
 }

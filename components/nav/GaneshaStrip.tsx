@@ -23,7 +23,7 @@ export default function GaneshaStrip() {
       aria-label="Shri Ganeshaya Namah"
       style={{ background: 'linear-gradient(90deg, #5c0f0f 0%, #8B1A1A 35%, #A3350F 50%, #8B1A1A 65%, #5c0f0f 100%)', borderBottom: '1px solid rgba(244,213,141,0.45)', padding: '5px 12px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 14 }}
     >
-      <style>{`@media (max-width: 520px) { .gs-flourish { display: none; } }`}</style>
+      <style dangerouslySetInnerHTML={{ __html: `@media (max-width: 520px) { .gs-flourish { display: none; } }` }} />
       <Flourish />
       <span
         lang="sa"

@@ -11,7 +11,7 @@ const STORIES = [
 export default function StoriesPage() {
   return (
     <>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
   @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap');
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:'Inter',sans-serif;background:#fff;color:#1A0A00}
@@ -31,7 +31,7 @@ export default function StoriesPage() {
         .story-card{background:#fff;border:1.5px solid #F0EDE8;border-radius:16px;padding:28px;position:relative;overflow:hidden}
         .story-card::before{content:'"';font-family:'Playfair Display',serif;font-size:100px;color:#FFF5F0;position:absolute;top:0;left:16px;line-height:1;pointer-events:none}
         .avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#8B1A1A,#C0570A);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px;flex-shrink:0}
-      `}</style>
+      ` }} />
       <div className="page">
         <Link href="/" className="back">← Back to Home</Link>
         <div className="label">Community</div>

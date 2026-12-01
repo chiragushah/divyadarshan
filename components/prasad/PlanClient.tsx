@@ -117,7 +117,7 @@ export default function PlanClient({ festivals }: { festivals: FestOpt[] }) {
 
       <div className="no-print"><ReminderBox festivals={festivals} items={items} /></div>
 
-      <style>{`@media print { .no-print, nav, header, footer { display: none !important; } #print-list { box-shadow: none !important; border: none !important; } }`}</style>
+      <style dangerouslySetInnerHTML={{ __html: `@media print { .no-print, nav, header, footer { display: none !important; } #print-list { box-shadow: none !important; border: none !important; } }` }} />
     </div>
   )
 }

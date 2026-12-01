@@ -32,7 +32,7 @@ export default function AdminLogin() {
 
   return (
     <>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap');
         * { margin:0;padding:0;box-sizing:border-box; }
         body { font-family:'Outfit',sans-serif; background:#0A0A0F; color:#F0F0F5; height:100vh; display:flex; align-items:center; justify-content:center; }
@@ -53,7 +53,7 @@ export default function AdminLogin() {
         .btn:hover:not(:disabled) { background:#9A4208;transform:translateY(-1px);box-shadow:0 6px 20px rgba(192,87,10,.35); }
         .btn:disabled { opacity:.6;cursor:not-allowed; }
         .warn { text-align:center;font-size:.68rem;color:#4A4A5A;margin-top:1.25rem; }
-      `}</style>
+      ` }} />
       <div className="card">
         <div className="logo">
           <div className="logo-icon"><Shield size={20} color="#fff"/></div>

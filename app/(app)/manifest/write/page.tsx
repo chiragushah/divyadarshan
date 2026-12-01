@@ -135,7 +135,7 @@ export default function WriteSankalpPage() {
 
   if (success) return (
     <div className="sw">
-      <style>{css}</style>
+      <style dangerouslySetInnerHTML={{ __html: css }} />
       <section className="sw-done" aria-live="polite">
         <div className="sw-flame" aria-hidden="true" />
         <h1>Your Sankalp is made.</h1>
@@ -154,7 +154,7 @@ export default function WriteSankalpPage() {
 
   return (
     <div className="sw">
-      <style>{css}</style>
+      <style dangerouslySetInnerHTML={{ __html: css }} />
       <Link href="/manifest" className="sw-back">← Back to Manifest</Link>
       <h1 className="sw-h1">Write your Sankalp</h1>
       <p className="sw-sub">Three short steps, the same way a priest helps you make a vow in a temple. Private by default.</p>

@@ -11,7 +11,7 @@ const TEAM = [
 export default function TeamPage() {
   return (
     <>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
   @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap');
   *{box-sizing:border-box;margin:0;padding:0}
   body{font-family:'Inter',sans-serif;background:#fff;color:#1A0A00}
@@ -30,7 +30,7 @@ export default function TeamPage() {
 
         .team-card{background:#fff;border:1.5px solid #F0EDE8;border-radius:16px;padding:28px;display:flex;align-items:flex-start;gap:20px}
         .avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#8B1A1A,#C0570A);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:22px;flex-shrink:0}
-      `}</style>
+      ` }} />
       <div className="page">
         <Link href="/" className="back">← Back to Home</Link>
         <div className="label">The People</div>

@@ -37,7 +37,7 @@ export default function GoogleTranslate() {
   return (
     <>
       <div id="google_translate_element" />
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         /* Hide the annoying top banner Google injects */
         .goog-te-banner-frame { display: none !important; }
         body { top: 0px !important; }
@@ -61,7 +61,7 @@ export default function GoogleTranslate() {
           display: none !important;
         }
         .goog-te-gadget img { display: none !important; }
-      `}</style>
+      ` }} />
     </>
   )
 }

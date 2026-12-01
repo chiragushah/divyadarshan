@@ -45,6 +45,9 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
   const plan = buildPlan(p)
   const best = bestSlots(plan, 3, p)
   const cautionsToday = dayCautions(p)
+  // Brahma Muhurta of this Hindu day: 96 to 48 minutes before the next sunrise (the same window the hourly rows use).
+  const nextRise = new Date(p.nextSunrise).getTime()
+  const brahma = { name: 'Brahma Muhurta', start: new Date(nextRise - 96 * 60e3).toISOString(), end: new Date(nextRise - 48 * 60e3).toISOString() }
   const abhClear = abhijitClear(p)
   const prev = addDays(y, m, d, -1)
   const next = addDays(y, m, d, 1)
@@ -66,7 +69,7 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
   })
 
   const longDate = new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
-  const span = (s: { start: string; end: string }) => `${fmtTime(s.start)} to ${fmtEnd(s.end, dateKey)}`
+  const span = (s: { start: string; end: string }) => `${fmtEnd(s.start, dateKey)} to ${fmtEnd(s.end, dateKey)}`
 
   return (
     <div>
@@ -177,8 +180,8 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
           <h2 className="font-serif" style={{ fontSize: 21, fontWeight: 600, marginBottom: 12 }}>Muhurats of the day</h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 12 }}>
             {[
-              { s: p.brahmaMuhurta, q: 'good', t: 'Quiet prayer, japa, meditation, study.' },
-              { s: p.abhijit, q: 'best', t: p.varaIndex === 3 ? 'Considered an especially favourable midday window, but not counted on Wednesday in many traditions. Check with your family pandit.' : 'Considered an especially favourable midday window. Good for starting important work.' },
+              { s: brahma, q: 'good', t: 'The last stretch before the next sunrise. Quiet prayer, japa, meditation, study.' },
+              { s: p.abhijit, q: p.varaIndex === 3 ? 'neutral' : 'best', t: p.varaIndex === 3 ? 'Considered an especially favourable midday window, but not counted on Wednesday in many traditions. Check with your family pandit.' : 'Considered an especially favourable midday window. Good for starting important work.' },
               { s: p.rahuKaal, q: 'avoid', t: 'Avoid starting new work, travel or purchases.' },
               { s: p.yamaganda, q: 'avoid', t: 'Avoid auspicious beginnings and travel.' },
               { s: p.gulika, q: 'avoid', t: 'What is begun now is believed to repeat; avoid loans and anything you would not wish repeated.' },
@@ -227,14 +230,15 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
         <section className="card card-p" style={{ marginBottom: 20 }}>
           <h2 className="font-serif" style={{ fontSize: 21, fontWeight: 600, marginBottom: 4 }}>Hour by hour: what to do when</h2>
           <p style={{ fontSize: 13.5, color: 'var(--muted)', lineHeight: 1.6, marginBottom: 14 }}>
-            Each row shows one stretch of the day with its hora (planetary hour) and Choghadiya. A new row starts whenever the hora, the Choghadiya or a muhurat changes, so the times match the cards above exactly. The rating is this app's simple combination of the two; Rahu Kaal is always marked to avoid new starts. See the day's cautions above. Hora and Choghadiya are separate systems; the rating is this app's simple combination of them. It does not consider your personal horoscope (janma nakshatra, tarabala, chandrabala) or the day's tithi, nakshatra, yoga and karana.
+            Each row shows one stretch of the day with its hora (planetary hour) and Choghadiya. A new row starts whenever the hora, the Choghadiya or a muhurat changes, so the times match the cards above exactly. The rating is this app's simple combination of the two; Rahu Kaal is always marked to avoid new starts. See the day's cautions above. It does not consider your personal horoscope (janma nakshatra, tarabala, chandrabala) or the day's tithi, nakshatra, yoga and karana.
           </p>
+          <style dangerouslySetInnerHTML={{ __html: '.hbh-cards{display:none}@media(max-width:700px){.hbh-table{display:none}.hbh-cards{display:block}}' }} />
           {[false, true].map(night => (
             <div key={String(night)} style={{ marginBottom: night ? 0 : 18 }}>
               <h3 style={{ fontSize: 14, fontWeight: 700, margin: '0 0 8px', display: 'flex', alignItems: 'center', gap: 6 }}>
                 {night ? <Moon size={15} /> : <Sun size={15} />} {night ? 'Night' : 'Day'}
               </h3>
-              <div style={{ overflowX: 'auto' }}>
+              <div className="hbh-table" style={{ overflowX: 'auto' }}>
                 <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13.5, minWidth: 640 }}>
                   <thead>
                     <tr style={{ textAlign: 'left', color: 'var(--muted2)', fontSize: 12 }}>
@@ -264,6 +268,23 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
                     ))}
                   </tbody>
                 </table>
+              </div>
+              <div className="hbh-cards">
+                {plan.filter(s => s.night === night).map(s => (
+                  <div key={s.start} style={{ borderTop: '1px solid #00000012', padding: '10px 0' }}>
+                    <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '4px 8px' }}>
+                      <strong style={{ fontSize: 14 }}>{fmtTime(s.start)} to {fmtEnd(s.end, dateKey)}</strong>
+                      <Pill q={s.rating}>{s.rating}</Pill>
+                    </div>
+                    <div style={{ fontSize: 13, color: 'var(--muted2)', margin: '3px 0' }}>
+                      {s.hora} hora · {s.choghadiya} choghadiya
+                      {s.bonus.map(b => <span key={b} style={{ color: '#1B5E20' }}> · {b}</span>)}
+                      {s.cautions.map(c => <span key={c} style={{ color: '#8B1A1A' }}> · {c}</span>)}
+                    </div>
+                    <div style={{ fontSize: 13.5, lineHeight: 1.5 }}><span style={{ color: 'var(--muted2)' }}>Good for:</span> {s.goodFor.join(', ')}</div>
+                    {s.avoid.length > 0 && <div style={{ fontSize: 13.5, lineHeight: 1.5, color: 'var(--muted)' }}><span style={{ color: 'var(--muted2)' }}>Avoid:</span> {s.avoid.join(', ')}</div>}
+                  </div>
+                ))}
               </div>
             </div>
           ))}

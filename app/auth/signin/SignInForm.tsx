@@ -74,7 +74,7 @@ export default function SignInForm() {
 
   return (
     <>
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap');
         *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
         :root {
@@ -150,6 +150,8 @@ export default function SignInForm() {
         .field label { display:block; font-size:.7rem; font-weight:700; color:var(--ink-2); letter-spacing:.06em; text-transform:uppercase; margin-bottom:.35rem; }
         .field input { width:100%; padding:.78rem 1rem; background:white; border:1.5px solid var(--border); border-radius:10px; font-family:'Inter',sans-serif; font-size:.88rem; color:var(--ink); outline:none; transition:all .2s; }
         .field input:focus { border-color:var(--crimson); box-shadow:0 0 0 3px rgba(139,26,26,.08); }
+        .field input:focus-visible { outline:2px solid var(--crimson); outline-offset:2px; }
+        button:focus-visible, a:focus-visible { outline:2px solid #8B1A1A !important; outline-offset:2px; }
         .field input::placeholder { color:#C0C0C0; }
         .btn-sub { width:100%; padding:.85rem; background:var(--crimson); color:white; border:none; border-radius:10px; font-family:'Inter',sans-serif; font-size:.9rem; font-weight:700; cursor:pointer; transition:all .25s; display:flex; align-items:center; justify-content:center; gap:.5rem; margin-top:.25rem; }
         .btn-sub:hover:not(:disabled) { background:var(--crimson-deep); transform:translateY(-1px); box-shadow:0 6px 20px rgba(139,26,26,.3); }
@@ -163,7 +165,7 @@ export default function SignInForm() {
         .bottom-bar { height:3px; background:linear-gradient(to right,var(--crimson),var(--saffron),var(--crimson)); position:fixed; bottom:0; left:0; right:0; z-index:999; }
         @media(max-width:900px){.shell{grid-template-columns:1fr;}.left{padding:2rem;border-right:none;border-bottom:1.5px solid var(--border-s);}.right{padding:2rem 2rem 4rem;}}
         @media(max-width:600px){.features{grid-template-columns:1fr;}.left{padding:1.5rem;}.right{padding:1.5rem 1.5rem 4rem;}h1{font-size:2rem;}.page-frame::before{display:none;}.corner{display:none;}}
-      `}</style>
+      ` }} />
 
       <div className="page-frame">
         {['tl','tr','bl','br'].map(pos => (

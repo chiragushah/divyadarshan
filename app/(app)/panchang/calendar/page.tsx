@@ -68,7 +68,7 @@ export default function PanchangCalendarPage({ searchParams }: { searchParams: {
           <Link href={mq(next)} aria-label="Next month" className="btn btn-ghost" style={{ padding: '6px 10px' }}><ArrowRight size={16} /></Link>
         </form>
 
-        <style>{`
+        <style dangerouslySetInnerHTML={{ __html: `
           .pcal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
           .pcal-dow-m { display: none; }
           @media (max-width: 720px) {
@@ -77,7 +77,7 @@ export default function PanchangCalendarPage({ searchParams }: { searchParams: {
             .pcal-cell { min-height: 0 !important; }
             .pcal-dow-m { display: inline; }
           }
-        `}</style>
+        ` }} />
         <div className="pcal-grid pcal-head" style={{ marginBottom: 6 }}>
           {DOW.map(x => <div key={x} style={{ fontSize: 12, fontWeight: 700, color: 'var(--muted2)', textAlign: 'center' }}>{x}</div>)}
         </div>
