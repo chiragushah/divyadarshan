@@ -5,7 +5,7 @@ import { CITIES } from '@/lib/cityCoords'
 import { FESTIVALS } from '@/lib/data/festivals'
 import { festivalDateInYear } from '@/lib/festivalDates'
 import { computePanchang, parseDateKey, todayIST, hinduToday, fmtTime, fmtEnd, tithiLabel } from '@/lib/panchang/engine'
-import { buildPlan, bestSlots } from '@/lib/panchang/plan'
+import { buildPlan, bestSlots, dayCautions, abhijitClear } from '@/lib/panchang/plan'
 import { CHOG_GUIDE, TITHI_NATURE, TITHI_NATURE_GUIDE, TITHI_DEITY, VARA_FOCUS, yogaQuality, nakshatraGuide, SPECIAL_DAY_NOTE } from '@/lib/panchang/guidance'
 import WhatsAppSubscribe from '@/components/panchang/WhatsAppSubscribe'
 import SharePanel from '@/components/panchang/SharePanel'
@@ -43,7 +43,9 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
   const { y, m, d } = dateOk ?? hinduToday(loc)
   const p = computePanchang(y, m, d, loc)
   const plan = buildPlan(p)
-  const best = bestSlots(plan)
+  const best = bestSlots(plan, 3, p)
+  const cautionsToday = dayCautions(p)
+  const abhClear = abhijitClear(p)
   const prev = addDays(y, m, d, -1)
   const next = addDays(y, m, d, 1)
   const qs = (k: string) => `/panchang?date=${k}&city=${encodeURIComponent(loc.name)}`
@@ -52,7 +54,7 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
   const t0 = p.tithis[0]
   const t0num = p.tithiAtSunrise
   const nature = TITHI_NATURE[(t0num - 1) % 5]
-  const natureGuide = TITHI_NATURE_GUIDE[t0num === 15 || t0num === 30 ? 'Purna' : nature]
+  const natureGuide = t0num === 30 ? { quality: 'neutral' as const, text: 'Favourable for tarpan, charity and japa; not for new beginnings.' } : TITHI_NATURE_GUIDE[t0num === 15 ? 'Purna' : nature]
   const deity = t0num === 15 ? 'Chandra' : t0num === 30 ? 'the Pitrus (ancestors)' : TITHI_DEITY[(t0num - 1) % 15]
   const nak0 = p.nakshatras[0]
   const nakG = nakshatraGuide(nak0.name)
@@ -146,7 +148,7 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
             </Row>
             <Row label="Yoga">
               {p.yogas.map(t => (
-                <div key={t.end}>{t.name} <Pill q={yogaQuality(t.name)}>{yogaQuality(t.name) === 'good' ? 'Auspicious' : 'Inauspicious'}</Pill> <span style={{ color: 'var(--muted2)' }}>until {fmtEnd(t.end, dateKey)}</span></div>
+                <div key={t.end}>{t.name} <Pill q={yogaQuality(t.name)}>{yogaQuality(t.name) === 'good' ? 'Auspicious' : ['Vyatipata', 'Vaidhriti'].includes(t.name) ? 'Inauspicious' : 'Caution'}</Pill> <span style={{ color: 'var(--muted2)' }}>until {fmtEnd(t.end, dateKey)}</span></div>
               ))}
             </Row>
             <Row label="Karana">
@@ -178,8 +180,8 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
               { s: p.brahmaMuhurta, q: 'good', t: 'Quiet prayer, japa, meditation, study.' },
               { s: p.abhijit, q: 'best', t: p.varaIndex === 3 ? 'Considered an especially favourable midday window, but not counted on Wednesday in many traditions. Check with your family pandit.' : 'Considered an especially favourable midday window. Good for starting important work.' },
               { s: p.rahuKaal, q: 'avoid', t: 'Avoid starting new work, travel or purchases.' },
-              { s: p.yamaganda, q: 'avoid', t: 'Avoid auspicious starts.' },
-              { s: p.gulika, q: 'avoid', t: 'Good for repeating or finishing work, not for new starts.' },
+              { s: p.yamaganda, q: 'avoid', t: 'Avoid auspicious beginnings and travel.' },
+              { s: p.gulika, q: 'avoid', t: 'What is begun now is believed to repeat; avoid loans and anything you would not wish repeated.' },
             ].map(x => (
               <div key={x.s.name} style={{ border: `1px solid ${QUALITY_COLOR[x.q].bd}`, background: QUALITY_COLOR[x.q].bg, borderRadius: 12, padding: '12px 14px' }}>
                 <div style={{ fontWeight: 600, fontSize: 14.5, color: QUALITY_COLOR[x.q].fg }}>{x.s.name}</div>
@@ -188,6 +190,22 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
               </div>
             ))}
           </div>
+          {abhClear?.trimmed && (
+            <p style={{ fontSize: 13.5, color: 'var(--muted)', marginTop: 12, lineHeight: 1.6 }}>
+              Today Abhijit overlaps a kaal. The part clear of Rahu Kaal and Yamaganda is <strong style={{ color: 'var(--ink)' }}>{fmtTime(abhClear.start)} to {fmtTime(abhClear.end)}</strong>.
+            </p>
+          )}
+          {cautionsToday.length > 0 && (
+            <div style={{ marginTop: 14, border: '1px solid #E7C9A0', background: '#FFF8EC', borderRadius: 12, padding: '10px 14px' }}>
+              <div style={{ fontWeight: 700, fontSize: 13.5, color: '#8A4B08', marginBottom: 4 }}>Cautions for the day</div>
+              {cautionsToday.map(c => <p key={c} style={{ fontSize: 13.5, lineHeight: 1.6, margin: '2px 0', color: '#5C3A12' }}>{c}</p>)}
+            </div>
+          )}
+          {best.length === 0 && (
+            <p style={{ fontSize: 14, color: 'var(--muted)', marginTop: 14, lineHeight: 1.65 }}>
+              <strong style={{ color: 'var(--ink)' }}>Best slots today:</strong> no clearly favourable window for new beginnings today. It is a good day for worship, routine work and finishing tasks.
+            </p>
+          )}
           {best.length > 0 && (
             <p style={{ fontSize: 14, color: 'var(--muted)', marginTop: 14, lineHeight: 1.65 }}>
               <strong style={{ color: 'var(--ink)' }}>Best slots today:</strong> {best.map(b => `${fmtTime(b.start)} to ${fmtEnd(b.end, dateKey)} (${b.hora} hora, ${b.choghadiya})`).join('; ')}.
@@ -209,7 +227,7 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
         <section className="card card-p" style={{ marginBottom: 20 }}>
           <h2 className="font-serif" style={{ fontSize: 21, fontWeight: 600, marginBottom: 4 }}>Hour by hour: what to do when</h2>
           <p style={{ fontSize: 13.5, color: 'var(--muted)', lineHeight: 1.6, marginBottom: 14 }}>
-            Each row is a stretch of time in which nothing changes: the same hora (planetary hour), the same Choghadiya and the same muhurat. A new row starts whenever any one of them changes, so the times here match the muhurat cards and the Choghadiya table exactly. The rating combines the hora lord and the Choghadiya; Rahu Kaal is always marked to avoid new starts. Hora and Choghadiya are separate systems; the rating is this app's simple combination of them. It does not consider your personal horoscope (janma nakshatra, tarabala, chandrabala) or the day's tithi, nakshatra, yoga and karana.
+            Each row shows one stretch of the day with its hora (planetary hour) and Choghadiya. A new row starts whenever the hora, the Choghadiya or a muhurat changes, so the times match the cards above exactly. The rating is this app's simple combination of the two; Rahu Kaal is always marked to avoid new starts. See the day's cautions above. Hora and Choghadiya are separate systems; the rating is this app's simple combination of them. It does not consider your personal horoscope (janma nakshatra, tarabala, chandrabala) or the day's tithi, nakshatra, yoga and karana.
           </p>
           {[false, true].map(night => (
             <div key={String(night)} style={{ marginBottom: night ? 0 : 18 }}>

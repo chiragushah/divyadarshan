@@ -1,6 +1,6 @@
 // Message builders for sharing the panchang (WhatsApp-style formatting: *bold*, _italic_).
 import { type PanchangDay, fmtTime, fmtEnd, tithiLabel } from './engine'
-import { buildPlan, bestSlots, type PlanSlot } from './plan'
+import { buildPlan, bestSlots, abhijitClear, dayCautions, type PlanSlot } from './plan'
 import { VARA_FOCUS } from './guidance'
 
 const DOT: Record<PlanSlot['rating'], string> = { Excellent: '🟢', Good: '🟡', Neutral: '⚪', 'Avoid new starts': '🔴' }
@@ -11,7 +11,9 @@ const dateLong = (key: string) => new Date(key + 'T12:00:00Z').toLocaleDateStrin
 export function buildDigest(p: PanchangDay, link?: string): string {
   const tl = tithiLabel(p.tithiAtSunrise)
   const plan = buildPlan(p)
-  const best = bestSlots(plan, 3)
+  const best = bestSlots(plan, 3, p)
+  const abh = abhijitClear(p)
+  const cautions = dayCautions(p)
   const n = p.nakshatras[0]
   const lines: string[] = [
     '🕉️ *DivyaDarshanam Panchang*',
@@ -24,8 +26,9 @@ export function buildDigest(p: PanchangDay, link?: string): string {
     `🔱 *Yoga:* ${p.yogas[0].name}   *Karana:* ${p.karanas[0].name}`,
   ]
   if (p.flags.length) lines.push(`🪔 *${p.flags.join(' · ')}*`)
-  lines.push('', '✅ *Auspicious times*')
-  lines.push(`• Abhijit Muhurat: ${fmtTime(p.abhijit.start)} – ${fmtTime(p.abhijit.end)}${p.varaIndex === 3 ? ' _(not counted on Wednesday in many traditions)_' : ''}`)
+  if (cautions.length) { lines.push('', '🔶 *Cautions for the day*'); for (const c of cautions) lines.push(`• ${c}`) }
+  if (abh || best.length) lines.push('', '✅ *Favourable windows (general)*')
+  if (abh) lines.push(`• Abhijit Muhurat: ${fmtTime(abh.start)} – ${fmtTime(abh.end)}${abh.trimmed ? ' _(the part clear of Rahu Kaal and Yamaganda)_' : ''}`)
   for (const b of best) lines.push(`• ${fmtTime(b.start)} – ${fmtEnd(b.end, p.dateKey)}: ${b.hora} hora, ${b.choghadiya}`)
   lines.push('', '⚠️ *Better not to begin new work*')
   lines.push(`• Rahu Kaal: ${fmtTime(p.rahuKaal.start)} – ${fmtTime(p.rahuKaal.end)}`)
@@ -42,7 +45,7 @@ export function buildHourly(p: PanchangDay, link?: string): string {
   const lines: string[] = [`🕉️ *Hour by hour · ${dateLong(p.dateKey)}* · ${p.location.name}`, '']
   for (const s of plan) {
     const tag = s.cautions.length ? ` _(${s.cautions.join(', ')})_` : s.bonus.length ? ` _(${s.bonus[0]})_` : ''
-    lines.push(`${DOT[s.rating]} ${fmtTime(s.start)} – ${fmtEnd(s.end, p.dateKey)}  *${s.hora}* · ${s.choghadiya}  ${s.goodFor[0]}${tag}`)
+    lines.push(`${DOT[s.rating]} ${fmtTime(s.start)} – ${fmtEnd(s.end, p.dateKey)}  *${s.hora}* · ${s.choghadiya}  ${s.cautions.includes('Rahu Kaal') ? 'Routine work, puja and japa' : s.goodFor[0]}${tag}`)
   }
   lines.push('', '🟢 excellent  🟡 good  ⚪ neutral  🔴 avoid new starts')
   if (link) lines.push('', `Full day with night hours: ${link}`)

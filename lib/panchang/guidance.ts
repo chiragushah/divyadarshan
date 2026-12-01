@@ -10,7 +10,7 @@ export const HORA_GUIDE: Record<string, Guide> = {
   Mars: { quality: 'avoid', goodFor: ['Property and land matters', 'Sport, exercise, strength work', 'Recovering dues', 'Hanuman or Kartikeya puja'], avoid: ['Signing partnerships', 'Starting auspicious ceremonies', 'Heated discussions'], note: 'Hora of energy and conflict. Good for bold, physical work.' },
   Mercury: { quality: 'good', goodFor: ['Studying and exams', 'Writing, accounts, contracts', 'Business deals and negotiation', 'Learning a new skill'], avoid: ['Rushing through paperwork'], note: 'Hora of intellect, speech and trade.' },
   Jupiter: { quality: 'best', goodFor: ['Puja, havan, mantra japa', 'Meeting teachers and gurus', 'Marriage talks and auspicious beginnings', 'Prudent long-term investment and charity (daan)'], avoid: [], note: 'The most benefic hora. Wisdom, dharma and growth.' },
-  Venus: { quality: 'best', goodFor: ['Lakshmi or Devi puja', 'Music, art, creative work', 'Buying clothes, jewellery, vehicles', 'Weddings and engagements, family and social visits'], avoid: ['Harsh or confrontational work'], note: 'Hora of beauty, comfort and relationships.' },
+  Venus: { quality: 'best', goodFor: ['Lakshmi or Devi puja', 'Music, art, creative work', 'Buying clothes, jewellery, vehicles', 'Engagement and wedding talks, family and social visits'], avoid: ['Harsh or confrontational work'], note: 'Hora of beauty, comfort and relationships.' },
   Saturn: { quality: 'avoid', goodFor: ['Disciplined, repetitive work', 'Cleaning, repairs, service (seva)', 'Dealing with oil, iron, labour', 'Shani or Hanuman puja'], avoid: ['Starting new auspicious work', 'Big purchases', 'Celebrations'], note: 'Hora of patience and hard work. Slow results.' },
 }
 
@@ -20,7 +20,7 @@ export const CHOG_GUIDE: Record<string, Guide> = {
   Labh: { quality: 'good', goodFor: ['Business, trade, starting studies, money matters'], avoid: [], note: 'Gain. Good for work that should bring returns.' },
   Chal: { quality: 'neutral', goodFor: ['Travel, errands, anything that involves movement'], avoid: ['Fixed, long-term commitments'], note: 'Moving. Fine for travel, not for settling things.' },
   Udveg: { quality: 'avoid', goodFor: ['Government or official work'], avoid: ['New ventures', 'Auspicious ceremonies'], note: 'Anxiety. Better kept for routine or official matters.' },
-  Rog: { quality: 'avoid', goodFor: ['Completing pending tasks'], avoid: ['New starts', 'Starting treatment or elective procedures'], note: 'Illness. Avoid fresh beginnings.' },
+  Rog: { quality: 'avoid', goodFor: ['Completing pending tasks'], avoid: ['New starts', 'New undertakings (never delay medical care for a muhurat)'], note: 'Illness. Avoid fresh beginnings.' },
   Kaal: { quality: 'avoid', goodFor: ['Quiet meditation, silent japa'], avoid: ['New starts', 'Long travel', 'Important decisions'], note: 'Traditionally considered unfavourable for new beginnings.' },
 }
 
@@ -38,7 +38,7 @@ export const TITHI_DEITY = ['Agni', 'Brahma', 'Gauri', 'Ganesha', 'the Nagas', '
 export const VARA_FOCUS: Record<string, { deity: string; text: string }> = {
   Sunday: { deity: 'Surya', text: 'Surya puja, Aditya Hridayam, offering water to the rising sun.' },
   Monday: { deity: 'Shiva', text: 'Shiva abhishek, Somvar vrat, Rudram or Om Namah Shivaya japa.' },
-  Tuesday: { deity: 'Hanuman and Kartikeya', text: 'Hanuman Chalisa, Mangalvar vrat, Sundarkand.' },
+  Tuesday: { deity: 'Ganesha, Hanuman and Kartikeya', text: 'Hanuman Chalisa, Mangalvar vrat, Sundarkand.' },
   Wednesday: { deity: 'Vishnu and Ganesha', text: 'Ganesha and Vishnu puja, Vishnu Sahasranama, study and writing.' },
   Thursday: { deity: 'Brihaspati, Vishnu, Dattatreya', text: 'Guru puja, Vishnu or Dattatreya worship, Guruvar vrat, daan to teachers.' },
   Friday: { deity: 'Lakshmi and the Devi', text: 'Lakshmi or Durga puja, Shukravar vrat, Sri Suktam.' },

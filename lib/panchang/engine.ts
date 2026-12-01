@@ -62,9 +62,11 @@ const mod = (a: number, n: number) => ((a % n) + n) % n
 const wrap180 = (a: number) => mod(a + 180, 360) - 180
 
 export function ayanamsa(d: Date): number {
-  // Lahiri: 23°51'11" at J2000, precessing ~50.29"/yr.
-  const years = (d.getTime() - Date.UTC(2000, 0, 1, 12)) / (365.25 * MS_DAY)
-  return 23.85306 + 0.01396971 * years
+  // True Lahiri (Chitrapaksha): mean value 23°51'25.5" at J2000 plus precession, plus nutation in longitude,
+  // because the Sun and Moon longitudes used here are measured from the true equinox of date.
+  const T = (d.getTime() - Date.UTC(2000, 0, 1, 12)) / (36525 * MS_DAY)
+  const dpsi = Astronomy.e_tilt(Astronomy.MakeTime(d)).dpsi   // arcseconds
+  return 23.857092 + (5028.796195 * T + 1.1054348 * T * T + dpsi) / 3600
 }
 
 const sunLon = (d: Date) => Astronomy.SunPosition(d).elon
@@ -359,7 +361,8 @@ export function computePanchang(y: number, m: number, d: number, loc: Location):
 // ── formatting (always IST) ──────────────────────────────────────────────────
 export function fmtTime(isoStr: string | null, withDate = false): string {
   if (!isoStr) return '—'
-  const d = new Date(isoStr)
+  // Rounded to the nearest minute, as printed panchangs do.
+  const d = new Date(Math.round(new Date(isoStr).getTime() / MS_MIN) * MS_MIN)
   const t = d.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }).toUpperCase()
   if (!withDate) return t
   const day = d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' })
@@ -368,7 +371,7 @@ export function fmtTime(isoStr: string | null, withDate = false): string {
 
 /** Time-with-date only when it falls outside the given civil day (IST). */
 export function fmtEnd(isoStr: string, dateKey: string): string {
-  const key = new Date(new Date(isoStr).getTime() + IST_OFFSET_MIN * MS_MIN).toISOString().slice(0, 10)
+  const key = new Date(Math.round(new Date(isoStr).getTime() / MS_MIN) * MS_MIN + IST_OFFSET_MIN * MS_MIN).toISOString().slice(0, 10)
   return fmtTime(isoStr, key !== dateKey)
 }
 

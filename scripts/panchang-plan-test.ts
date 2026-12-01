@@ -25,7 +25,11 @@ for (const c of (CITIES as any[]).slice(0, 25)) for (let d = 0; d < 366; d += 3)
   for (const ch of q.choghadiya) if (!starts.has(fmtTime(ch.start))) { bad++; if (bad < 6) console.log('CHOG', c.name, q.dateKey, f(ch)) }
   if (plan.some(s => s.cautions.includes('Rahu Kaal') && s.rating !== 'Avoid new starts')) bad++
   if (plan.some(s => s.cautions.length && s.rating === 'Excellent')) bad++
-  const b = bestSlots(plan, 3); if (!b.length) noBest++; if (b.some(x => x.cautions.length)) bad++
+  const b = bestSlots(plan, 3, q); if (!b.length) noBest++
+  if (b.some(x => x.cautions.length || /Mars|Saturn/.test(x.hora) || /Udveg|Rog|Kaal/.test(x.choghadiya))) bad++
+  if (q.flags.includes('Amavasya') && b.length) bad++
+  if (plan.some(s => /Udveg|Rog|Kaal/.test(s.choghadiya) && s.rating === 'Excellent')) bad++
+  if (plan.some(s => s.cautions.includes('Yamaganda') && (s.rating === 'Excellent' || s.rating === 'Good'))) bad++
 }
 console.log({ days: n, bad, minLenMin: minLen, avgRows: (rows / n).toFixed(1), noBest })
-if (bad || noBest) { console.error('PLAN TEST FAILED'); process.exit(1) }
+if (bad) { console.error('PLAN TEST FAILED'); process.exit(1) }

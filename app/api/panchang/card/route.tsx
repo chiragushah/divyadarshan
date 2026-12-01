@@ -14,7 +14,7 @@ export async function GET(req: NextRequest) {
   const parsed = parseDateKey(sp.get('date')) ?? hinduToday(loc)
   const p = computePanchang(parsed.y, parsed.m, parsed.d, loc)
   const tl = tithiLabel(p.tithiAtSunrise)
-  const best = bestSlots(buildPlan(p), 3)
+  const best = bestSlots(buildPlan(p), 3, p)
   const long = new Date(Date.UTC(parsed.y, parsed.m - 1, parsed.d, 12)).toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 
   const CREAM = '#FFF6E5', GOLD = '#F2B84B', INK = '#3A0D0D'

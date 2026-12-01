@@ -8,7 +8,7 @@ import { resolveCity } from './panchangUi'
 export default function FestivalPanchang({ y, m, d, accent, approx }: { y: number; m: number; d: number; accent: string; approx?: boolean }) {
   let p
   try { p = computePanchang(y, m, d, resolveCity('Mumbai')) } catch { return null }
-  const best = bestSlots(buildPlan(p), 2)
+  const best = bestSlots(buildPlan(p), 2, p)
   const tl = tithiLabel(p.tithiAtSunrise)
   const long = new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
   const cell = (label: string, value: string) => (
