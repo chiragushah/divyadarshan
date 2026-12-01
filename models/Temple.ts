@@ -1,5 +1,6 @@
 import mongoose, { Schema, model, models, Document } from 'mongoose'
 import { applyImageFix } from '@/lib/data/templeImageFixes'
+import { REMOVED_TEMPLE_SLUGS } from '@/lib/data/templeMerges'
 
 export interface IPooja {
   name: string           // e.g. "Rudrabhishek", "Sahasranamarchana"
@@ -174,6 +175,8 @@ TempleSchema.index({ lat: 1, lng: 1 })
 for (const op of ['find', 'findOne', 'countDocuments'] as const) {
   TempleSchema.pre(op, function (this: any, next: () => void) {
     if (!this.getOptions().includeHidden) this.where({ hidden: { $ne: true } })
+    // Audited duplicates are left out the same way (see lib/data/templeMerges.ts). and() adds to the query without replacing a slug filter.
+    if (!this.getOptions().includeHidden) this.and([{ slug: { $nin: REMOVED_TEMPLE_SLUGS } }])
     next()
   })
 }

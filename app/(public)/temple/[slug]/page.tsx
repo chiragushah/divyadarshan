@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
-import { notFound } from 'next/navigation'
+import { notFound, permanentRedirect } from 'next/navigation'
+import { TEMPLE_MERGES } from '@/lib/data/templeMerges'
 import Link from 'next/link'
 import { enrichTemple } from '@/lib/enrichTemple'
 import connectDB from '@/lib/mongodb/connect'
@@ -68,6 +69,8 @@ function typeIcon(type: string) {
 }
 
 export default async function TemplePage({ params }: Props) {
+  // A duplicate entry that was merged: send old links to the temple that was kept.
+  if (TEMPLE_MERGES[params.slug]) permanentRedirect(`/temple/${TEMPLE_MERGES[params.slug]}`)
   await connectDB()
   let temple = await Temple.findOne({ slug: params.slug }).lean() as any
   if (temple?.is_basic && !temple.enriched_at) {
