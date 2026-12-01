@@ -51,7 +51,7 @@ const recipe: PrasadRecipe = {
         },
       ],
       mise: [
-        'Wash the rice and soak it for 4 hours. Then drain it well in a colander (a bowl with holes) for 15 minutes, so that no extra water gets into the batter.',
+        'Wash the rice and soak it for 4 hours. Then drain it well in a colander (a bowl with holes) for 15 minutes. No extra water should get into the batter.',
         'Melt the jaggery in 1/3 cup water on low heat. Strain it through a cloth and cool it until it is just warm.',
         'Fry the coconut pieces in 1 tsp ghee until pale golden and set them aside.',
         'Heat the appakkara on low flame for a minute, so that it is warm before you add the fat.',
@@ -109,7 +109,7 @@ const recipe: PrasadRecipe = {
       offering: 'It is offered to Ayyappa and Bhagavathy, and given to the pilgrims.',
       ritual: [
         'Make the unniyappam only after a bath, in a clean kitchen, with a lamp lit in the puja room. Use fresh batter and fresh fat for each batch.',
-        'Place a handful of fresh appams on a clean banana leaf or in a bronze plate in front of the deity, with fruit and flowers. Light a lamp. If your family follows the custom, chant Ganapati or Ayyappa names before offering.',
+        'Place a handful of fresh appams on a clean banana leaf or in a bronze plate. Set it in front of the deity, with fruit and flowers. Light a lamp. If your family follows the custom, chant Ganapati or Ayyappa names before offering.',
         'Offer the appams in odd numbers: 3, 5, 7 or 9. Leave them before the image for as long as the prayer lasts or the lamp burns.',
         'Give them out as prasad, first to elders and children, and share them with neighbours. Pilgrims who have kept the vratham often carry appam home in a leaf packet.',
       ],
@@ -241,7 +241,7 @@ const recipe: PrasadRecipe = {
       ],
       offering: 'It is offered with pori urundai when the Karthigai lamps are lit.',
       ritual: [
-        'Make the nei appam on the afternoon of Karthigai Deepam, after you clean the house and fill the lamps with oil or ghee.',
+        'Make the nei appam on the afternoon of Karthigai Deepam. First clean the house and fill the lamps with oil or ghee.',
         'At dusk, place the appams on a banana leaf in front of the lit lamps and the image of Shiva or Murugan. Place pori urundai, fruit, flowers and betel leaf with them.',
         'Offer camphor aarti. Chant the Karthigai Deepam prayers or Shiva stotras as your family custom says. Leave the offering there for the time of the prayer.',
         'Give out the appams as prasad, first to children and elders. Then give them to neighbours who visit to see the lamps.',

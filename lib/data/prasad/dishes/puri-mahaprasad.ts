@@ -7,7 +7,7 @@ const recipe: PrasadRecipe = {
   category: 'Full offering (bhog menu)',
   summary: 'The sacred meal of the Jagannath temple. It has rice, dalma, khechudi, kanika and khaja.',
   meaning:
-    'People say the Mahaprasad of Puri is cooked in the largest kitchen in the world. It is cooked in earthen pots stacked seven high on wood fires. The food is offered to Jagannath, and Goddess Vimala accepts it. For this reason the Mahaprasad is held to be pure for everyone, whatever their caste. The Abadha is the food made every day. During Rath Yatra it is offered at the chariots.\n\nThe tradition is a set of rules as much as a menu. The temple kitchen (Rosha Ghara) uses only the vegetables that were grown in India before the crops of the New World (the Americas) arrived. So there is no potato, tomato, cauliflower, onion or garlic, and not much chilli. Everything is cooked in new earthen pots, on wood fires. The water comes from two wells beside the kitchen. At home, you do not need to copy the temple’s 56-item spread. The aim is to cook a plain, gentle plate that smells nice, in the same spirit.',
+    'People say the Mahaprasad of Puri is cooked in the largest kitchen in the world. It is cooked in earthen pots stacked seven high on wood fires. The food is offered to Jagannath, and Goddess Vimala accepts it. For this reason the Mahaprasad is held to be pure for everyone, whatever their caste. The Abadha is the food made every day. During Rath Yatra it is offered at the chariots.\n\nThe tradition is a set of rules as much as a menu. The temple kitchen (Rosha Ghara) uses only old vegetables. These were grown in India before the crops of the New World (the Americas) arrived. So there is no potato, tomato, cauliflower, onion or garlic, and not much chilli. Everything is cooked in new earthen pots, on wood fires. The water comes from two wells beside the kitchen. At home, you do not need to copy the temple’s 56-item spread. The aim is to cook a plain, gentle plate that smells nice, in the same spirit.',
   variants: [
     {
       id: 'odisha-puri',
@@ -114,7 +114,7 @@ const recipe: PrasadRecipe = {
         {
           title: 'Cook the santula vegetables',
           text:
-            'Put the pumpkin, papaya, raw banana and beans in a pot with 2 cups of water, the turmeric and a pinch of salt. Bring to a boil. Cover and simmer (cook on low heat with small bubbles) for 10 to 12 minutes. Add the brinjal and cook for 5 minutes more. All the vegetables should be soft but still hold their shape.',
+            'Put the pumpkin, papaya, raw banana and beans in a pot. Add 2 cups of water, the turmeric and a pinch of salt. Bring to a boil. Cover and simmer (cook on low heat with small bubbles) for 10 to 12 minutes. Add the brinjal and cook for 5 minutes more. All the vegetables should be soft but still hold their shape.',
           why:
             'The firmer vegetables go in first. The brinjal goes in last because it turns soft very quickly. Gentle boiling in plain water is the temple method. There is no oil and no frying, so you taste the vegetables themselves.',
           cue:

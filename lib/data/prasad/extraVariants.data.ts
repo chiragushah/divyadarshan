@@ -946,14 +946,14 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "region": "Maharashtra",
       "culture": "Marathi households - Janmashtami (Gokulashtami) and pooja naivedya",
       "title": "Sunthwada (dry-powder kind)",
-      "intro": "A fine, ghee-free dry mix: dry ginger, roasted fennel, sesame, poppy seeds and coriander seed ground with dry dates, nuts and two kinds of sugar, then tossed with crushed dry coconut and raisins. It is a fragrant, sandy-soft powder, spooned out rather than rolled, and noticeably lighter and less greasy than the ghee-roasted crumble.",
-      "story": "In Maharashtra, home cooks describe sunthwada as a customary naivedya for Krishna's Janmashtami puja, sometimes said to be incomplete without it, and it is served in small amounts because dry ginger is strong.\n\nThis form is built from roasted whole spices and seeds rather than from ginger fried in ghee. Everything is roasted separately, cooled, ground and mixed, so the whole mix keeps for weeks and can be made days before the festival. Because it uses dry dates (kharik) and rock sugar, it is gently sweet.\n\nProportions of ginger, seeds and sugar differ between households; the quantities below blend the two published home versions into a mild, balanced mix.",
+      "intro": "This is a fine, dry mix with no ghee. Dry ginger, roasted fennel, sesame, poppy seeds and coriander seed are ground with dry dates, nuts and two kinds of sugar. Then crushed dry coconut and raisins are mixed in. It is a soft, sandy powder that smells nice. You serve it with a spoon and do not roll it. It is clearly lighter and less oily than the crumble roasted in ghee.",
+      "story": "In Maharashtra, home cooks describe sunthwada as a customary naivedya for Krishna's Janmashtami puja. Some say the puja is not complete without it. It is served in small amounts because dry ginger is strong.\n\nThis form is made from roasted whole spices and seeds, not from ginger fried in ghee. Everything is roasted separately, cooled, ground and mixed. So the whole mix keeps for weeks, and you can make it days before the festival. It uses dry dates (kharik) and rock sugar, so it is gently sweet.\n\nEach household uses different amounts of ginger, seeds and sugar. The quantities below join the two published home versions into a mild, balanced mix.",
       "serves": "15-20 small spoonfuls (about 175 g / 1 1/4 cups)",
       "prep": "15 min",
       "cook": "12 min",
       "equipment": [
-        "Heavy dry pan or tawa - for roasting each ingredient separately on low heat",
-        "Spice grinder or mixer jar - to powder the seeds, ginger and sugar; use short pulses so the dates do not turn to paste",
+        "Heavy dry pan or tawa - to roast each ingredient separately on low heat",
+        "Spice grinder or mixer jar - to powder the seeds, ginger and sugar. Grind in short bursts so that the dates do not turn to paste",
         "Wide plate - to cool every roasted ingredient fully before grinding",
         "Airtight steel or glass jar - the mix is dry and must stay dry"
       ],
@@ -963,9 +963,9 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
           "items": [
             "8 almonds - whole",
             "8 cashews - whole",
-            "1/4 cup (40 g) dry dates (kharik), pitted and chopped - they soften and puff slightly; they give sweetness and bind the powder",
-            "1 tbsp fennel seeds (saunf) - the mildest sweet aroma in the mix",
-            "1 tbsp poppy seeds (khaskhas) - white; roast until just fragrant",
+            "1/4 cup (40 g) dry dates (kharik), pitted and chopped - they turn soft and puff a little. They give sweetness and hold the powder together",
+            "1 tbsp fennel seeds (saunf) - the mildest sweet smell in the mix",
+            "1 tbsp poppy seeds (khaskhas) - white. Roast only until they begin to smell nice",
             "1 tsp sesame seeds",
             "1 tsp coriander seeds",
             "1/2 cup (40 g) dry desiccated or sliced dry coconut (kopra) - kept coarse, not ground"
