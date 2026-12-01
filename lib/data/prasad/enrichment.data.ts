@@ -518,12 +518,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "annakut": {
-    "origin": "Annakut belongs to Govardhan Puja, kept on the first day of the bright half of Kartika, the day after Diwali; Britannica adds that the day also opens the new year in the Vikrama calendar. In the story told in Hindu tradition, Krishna lifted Govardhan hill to shelter the people of Braj from storms sent by Indra, and the heaped food recalls that episode.\n\nAt Nathdwara in Rajasthan, the seat of Shrinathji in the Pushtimarg tradition, Annakut is among the temple's major festivals. A heritage account says the image was moved from Govardhan and installed at Nathdwara in 1672. A local news report describes huge quantities of rice and other dishes made from the new crop being offered, after which Bhil families take heaps of the rice home as prasad. BAPS Swaminarayan temples also hold Annakut; BAPS reports a Guinness record of 1,247 dishes at its Neasden mandir in London in 2000. No dated record of the first Annakut was found.",
+    "origin": "Annakut belongs to Govardhan Puja. This is kept on the first day of the bright half of Kartika, the day after Diwali. Britannica adds that the day also opens the new year in the Vikrama calendar. Hindu tradition tells the story of how Krishna lifted Govardhan hill. He did this to shelter the people of Braj from storms sent by Indra. The heaped food recalls that event.\n\nNathdwara in Rajasthan is the seat of Shrinathji in the Pushtimarg tradition. Annakut is among the temple's major festivals there. A heritage account says the image was moved from Govardhan and installed at Nathdwara in 1672. A local news report describes very large amounts of rice and other dishes made from the new crop being offered. After that, Bhil families take heaps of the rice home as prasad. BAPS Swaminarayan temples also hold Annakut. BAPS reports a Guinness record of 1,247 dishes at its Neasden mandir in London in 2000. No dated record of the first Annakut was found.",
     "temples": [
       {
         "name": "Shrinathji Temple",
         "place": "Nathdwara, Rajasthan",
-        "note": "Annakut is listed among the temple's major festivals, when thousands of food items are offered to Shrinathji. A local news report describes rice and other dishes from the new crop offered, with Bhil families taking heaps of the rice home as prasad."
+        "note": "Annakut is listed among the temple's major festivals, when thousands of food items are offered to Shrinathji. A local news report describes rice and other dishes from the new crop being offered. Bhil families then take heaps of the rice home as prasad."
       },
       {
         "name": "BAPS Shri Swaminarayan Mandir",
@@ -543,7 +543,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "kheel-batasha": {
-    "origin": "Kheel (puffed rice) and batasha (sugar drops) are offered at Diwali, and food writers link the pairing to the autumn harvest, when rice and sugarcane are freshly cut. One writer recalls them as the offerings made to rows of lit lamps at her family's Lakshmi puja, and says she cannot tell how old the practice is. The International Rice Research Institute's Rice Today describes kheel batasha as puffed rice and sugar, often served at religious occasions such as Diwali and mostly offered to Hindu deities.\n\nWe found no dated text, inscription or temple record for kheel and batasha, so no early history is claimed. The jaggery-bound puffed-rice ball moa is a separate regional preparation; its offering at Lakshmi Puja or Poush Sankranti was not confirmed from a reliable source, so it is not described here.",
+    "origin": "Kheel (puffed rice) and batasha (sugar drops) are offered at Diwali. Food writers link the pair to the autumn harvest, when rice and sugarcane are freshly cut. One writer remembers them as the offerings made to rows of lit lamps at her family's Lakshmi puja. She says she cannot tell how old the practice is. Rice Today, from the International Rice Research Institute, describes kheel batasha as puffed rice and sugar. It says they are often served at religious occasions such as Diwali and mostly offered to Hindu deities.\n\nWe found no dated text, inscription or temple record for kheel and batasha, so no early history is claimed. Moa, the puffed-rice ball held together with jaggery, is a separate regional preparation. Its offering at Lakshmi Puja or Poush Sankranti was not confirmed from a reliable source. So it is not described here.",
     "sources": [
       "https://scroll.in/magazine/854531/scroll_in",
       "https://ricetoday.irri.org/rice-on-twitter-kheel-batasha",
@@ -552,7 +552,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "thandai": {
-    "origin": "The origin of thandai is not firmly documented. Popular belief links it to Shiva, saying Parvati gave him a cooling drink after he swallowed the poison from the churning of the ocean, but writers present this as legend, not history. The name comes from thanda, 'cool'.\n\nOne account traces thandai to sardai, a milk-and-nut drink of the Nihang Sikh community, sometimes made with bhang, and mentions a thandai mix served at the Patiala court in winter; these claims come from chefs and a nutritionist quoted in Deccan Herald, not from written records. A Hindustan Times feature dates the original recipe to the early 20th century. Newspapers report bhang offered as prasad to Baba Vishwanath in Varanasi at Mahashivaratri and thandai sold across the city, but we found no temple record naming plain thandai as an offering. This page gives the bhang-free form.",
+    "origin": "The origin of thandai is not firmly recorded. Popular belief links it to Shiva. It says Parvati gave him a cooling drink after he swallowed the poison from the churning of the ocean. But writers present this as legend, not history. The name comes from thanda, 'cool'.\n\nOne account traces thandai to sardai, a milk-and-nut drink of the Nihang Sikh community, sometimes made with bhang. It also mentions a thandai mix served at the Patiala court in winter. These claims come from chefs and a nutritionist quoted in Deccan Herald, not from written records. A Hindustan Times feature dates the original recipe to the early 20th century. Newspapers report that bhang is offered as prasad to Baba Vishwanath in Varanasi at Mahashivaratri, and that thandai is sold across the city. But we found no temple record naming plain thandai as an offering. This page gives the form without bhang.",
     "sources": [
       "https://www.deccanherald.com/features/thandai-the-godly-good-ambrosia-1089960.html",
       "https://pressreader.com/india/ht-cafe/20200309/281938839972622",
@@ -562,12 +562,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "pana": {
-    "origin": "Pana Sankranti, also called Maha Bishuba Sankranti, is the Odia new year, when the Sun enters Mesha (Aries), around 13 or 14 April; a new Odia almanac (panji) takes effect that day. The day is also observed as Hanuman's birthday, and devotees spend it visiting temples.\n\nPana is a cold sweet drink, described in Odisha media as made with wood apple, jaggery and seasonal fruits, offered to deities and shared with the community. A cultural article describes hanging a small earthen pot with a hole in its base over the tulsi plant, filled with water or pana so that it drips onto the plant, and refilled daily through the month. OdishaTV reports that at Puri's Srimandir on the day a special pana of chhena, jaggery, banana, milk, cardamom, pepper and chhatua is offered as bhog, in the context of the Hanuman rituals at Singhadwara. No early textual record of pana was found, so no antiquity is claimed.",
+    "origin": "Pana Sankranti, also called Maha Bishuba Sankranti, is the Odia new year. It comes when the Sun enters Mesha (Aries), around 13 or 14 April. A new Odia almanac (panji) starts on that day. The day is also kept as Hanuman's birthday, and devotees spend it visiting temples.\n\nPana is a cold sweet drink. Odisha media describe it as made with wood apple, jaggery and seasonal fruits. It is offered to deities and shared with the community. A cultural article describes a small earthen pot with a hole in its base, hung over the tulsi plant. The pot is filled with water or pana so that it drips onto the plant. It is refilled daily through the month. OdishaTV reports on a special pana at Puri's Srimandir on the day. It is made of chhena, jaggery, banana, milk, cardamom, pepper and chhatua, and it is offered as bhog. The report places this within the Hanuman rituals at Singhadwara. No early written record of pana was found, so no great age is claimed.",
     "temples": [
       {
         "name": "Shri Jagannath Temple (Srimandir)",
         "place": "Puri, Odisha",
-        "note": "On Maha Bishuba Sankranti a special pana of chhena, jaggery, banana, milk, cardamom, pepper and chhatua is reported as offered as bhog, in the context of the Hanuman rituals at Singhadwara; the report does not say who receives it (OdishaTV, 2023)."
+        "note": "On Maha Bishuba Sankranti a special pana is reported as offered as bhog. It is made of chhena, jaggery, banana, milk, cardamom, pepper and chhatua. The report places this within the Hanuman rituals at Singhadwara. It does not say who receives it (OdishaTV, 2023)."
       }
     ],
     "sources": [
@@ -579,12 +579,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "panakam": {
-    "origin": "Panakam is jaggery water, flavoured in different regions with ginger, pepper, cardamom or lemon. Its best-documented temple home is the Panakala Lakshmi Narasimha Swamy temple at Mangalagiri in Andhra Pradesh, where the deity is named for the offering. The Guntur district tourism page and a travel guide say devotees' jaggery water is poured into the deity's mouth, and that about half is believed to be returned and given back as prasad.\n\nPanakam is also reported as a traditional Rama Navami drink, commonly taken with kosambari at that festival, and as a drink served in temples and homes. We found no dated early text or inscription for panakam, so its antiquity is not stated here. Temple accounts of legends around the Mangalagiri hill are belief rather than documented history.",
+    "origin": "Panakam is jaggery water. Different regions flavour it with ginger, pepper, cardamom or lemon. Its best-recorded temple home is the Panakala Lakshmi Narasimha Swamy temple at Mangalagiri in Andhra Pradesh. There the deity is named after the offering. The Guntur district tourism page and a travel guide say devotees' jaggery water is poured into the deity's mouth. They say about half is believed to be returned, and this is given back as prasad.\n\nPanakam is also reported as a traditional Rama Navami drink, commonly taken with kosambari at that festival. It is reported too as a drink served in temples and homes. We found no dated early text or inscription for panakam, so its age is not stated here. Temple accounts of legends around the Mangalagiri hill are belief, not recorded history.",
     "temples": [
       {
         "name": "Sri Panakala Lakshmi Narasimha Swamy Temple",
         "place": "Mangalagiri, Guntur district, Andhra Pradesh",
-        "note": "Devotees' jaggery water (panakam) is poured into the mouth of the deity; about half is believed to be returned and given back as prasad (Guntur district tourism page; MapsOfIndia)."
+        "note": "Devotees' jaggery water (panakam) is poured into the mouth of the deity. About half is believed to be returned and given back as prasad (Guntur district tourism page and MapsOfIndia)."
       }
     ],
     "sources": [
@@ -597,17 +597,17 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "appam": {
-    "origin": "Unniyappam is best documented in Kerala temple offerings. Kerala Tourism describes the Kottarakkara Mahaganapathi temple as famous for its unniyappam offering, and the temple's own account of its origin tells of a Thampuran who vowed to cover the idol entirely with unniyappam; this is temple legend, not documented history.\n\nAt Sabarimala, appam and aravana are the major offerings, sold by the Travancore Devaswom Board, with record sales in the Mandalam-Makaravilakku season that runs from November to January. A food article describes the appam as a batter of rice flour, very ripe bananas, jaggery, coconut, sesame and cardamom, fried in a cast-iron pan with semicircular hollows. In 2018 the Board enlisted the Central Food Technological Research Institute (CFTRI) to improve the appam and aravana's quality, taste and shelf-life. No dated early reference was found for the Kerala form, and nothing was confirmed for the Tamil Karthigai nei appam.",
+    "origin": "Unniyappam is best recorded in Kerala temple offerings. Kerala Tourism describes the Kottarakkara Mahaganapathi temple as famous for its unniyappam offering. The temple's own account of its origin tells of a Thampuran who vowed to cover the idol fully with unniyappam. This is temple legend, not recorded history.\n\nAt Sabarimala, appam and aravana are the major offerings, and the Travancore Devaswom Board sells them. Sales reach record levels in the Mandalam-Makaravilakku season, which runs from November to January. A food article describes the appam as a batter of rice flour, very ripe bananas, jaggery, coconut, sesame and cardamom. It is fried in a cast-iron pan with half-round hollows. In 2018 the Board asked the Central Food Technological Research Institute (CFTRI) to help. The aim was to improve the quality, taste and shelf-life of the appam and aravana. No dated early reference was found for the Kerala form. Nothing was confirmed for the Tamil Karthigai nei appam.",
     "temples": [
       {
         "name": "Sabarimala Sree Dharma Sastha (Ayyappa) Temple",
         "place": "Sabarimala, Kerala",
-        "note": "Appam and aravana are the major offerings, sold by the Travancore Devaswom Board; sales are heaviest in the Mandalam-Makaravilakku season, November to January."
+        "note": "Appam and aravana are the major offerings, sold by the Travancore Devaswom Board. Sales are heaviest in the Mandalam-Makaravilakku season, November to January."
       },
       {
         "name": "Kottarakkara Sree Mahaganapathi Temple",
         "place": "Kottarakkara, Kollam district, Kerala",
-        "note": "Kerala Tourism calls the temple famous for its unniyappam offering; the temple's own history says a Thampuran vowed to cover the idol with unniyappam (a temple legend)."
+        "note": "Kerala Tourism calls the temple famous for its unniyappam offering. The temple's own history says a Thampuran vowed to cover the idol with unniyappam (a temple legend)."
       }
     ],
     "sources": [
@@ -621,7 +621,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "kosambari": {
-    "origin": "We found no dated text or temple record for kosambari or vadapappu, so no history is claimed. What the sources do show is present-day practice. Kosambari, a salad of soaked moong dal with cucumber and coconut, is described as a Karnataka dish served as naivedyam and given as prasad in temples at Rama Navami, often as the twin of panakam. A Karnataka newspaper reports an age-old custom of handing out paanaka and kosambari at public stalls on Rama Navami. Vadapappu is its Andhra counterpart, but no reliable source for its festival role was found.",
+    "origin": "We found no dated text or temple record for kosambari or vadapappu, so no history is claimed. What the sources do show is present-day practice. Kosambari is a salad of soaked moong dal with cucumber and coconut. It is described as a Karnataka dish served as naivedyam. It is given as prasad in temples at Rama Navami, often as the pair of panakam. A Karnataka newspaper reports an age-old custom of giving out paanaka and kosambari at public stalls on Rama Navami. Vadapappu is the Andhra form of the dish. But no reliable source for its festival role was found.",
     "sources": [
       "https://www.cuisineindiasociety.in/recipes/kosambari/",
       "https://www.boldsky.com/yoga-spirituality/ram-navami-2023-panakam-and-kosambari-the-traditional-naivedyams-for-navami-145284.html",
@@ -635,7 +635,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "thekua": {
-    "origin": "Thekua is the characteristic prasad of Chhath, a festival of Sun worship observed mainly in Bihar, Jharkhand and eastern Uttar Pradesh, and also in Nepal. India's Utsav portal lists it among the prasad offerings with kheer, kasar and seasonal fruits, and Hinduism Today calls it the festival's distinctive prasad. Accounts describe it as made from wheat flour and jaggery, fried in ghee, prepared on the evening of Kharna, the second day, or the next morning. Cooks prefer whole wheat to refined flour for a crisp exterior. It is also called Thokwa.\n\nChhath is described as a post-harvest thanksgiving, and freshly cut sugarcane is among the offerings. We found no dated text, inscription or temple record that names thekua, so its age is not stated here.",
+    "origin": "Thekua is the special prasad of Chhath. Chhath is a festival of Sun worship kept mainly in Bihar, Jharkhand and eastern Uttar Pradesh, and also in Nepal. India's Utsav portal lists it among the prasad offerings with kheer, kasar and seasonal fruits. Hinduism Today calls it the festival's own special prasad. Accounts describe it as made from wheat flour and jaggery and fried in ghee. It is prepared on the evening of Kharna, the second day, or the next morning. Cooks prefer whole wheat to refined flour for a crisp outside. It is also called Thokwa.\n\nChhath is described as a thanksgiving after the harvest. Freshly cut sugarcane is among the offerings. We found no dated text, inscription or temple record that names thekua, so its age is not stated here.",
     "sources": [
       "https://thebetterindia.com/265598/bihar-chhath-puja-thekua-food-science-health-benefits-sweet",
       "https://www.hinduismtoday.com/hpi/?p=3670",
@@ -645,12 +645,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "puri-mahaprasad": {
-    "origin": "Puri's Mahaprasad is cooked in the Jagannath temple kitchen in earthen pots over firewood, and the temple is reported to offer fifty-six varieties of dishes. The Orissa Review, a state government magazine, credits the 13th-century king Anangabhima Dev with establishing the temple's daily rituals. Reports of the number of clay hearths differ widely, so no count is given here.\n\nThe name Abadha is explained locally as a-badha, 'not served': the food is offered in the pot it was cooked in, without being portioned out. After being offered to Jagannath and then Goddess Bimala it is called Mahaprasad and is carried to Ananda Bazar, at the north-east corner of the outer enclosure, where pilgrims buy wet (Sankhudi) and dry (Sukhila) types daily. Kotha Bhoga, also called Raja Bhoga, goes to servitors as their share and is not sold.",
+    "origin": "Puri's Mahaprasad is cooked in the Jagannath temple kitchen in earthen pots over firewood. The temple is reported to offer fifty-six kinds of dishes. The Orissa Review is a state government magazine. It credits the 13th-century king Anangabhima Dev with setting up the temple's daily rituals. Reports of the number of clay hearths (stoves) differ widely, so no count is given here.\n\nLocal people explain the name Abadha as a-badha, 'not served'. The food is offered in the pot it was cooked in, without being divided into portions. It is offered to Jagannath and then to Goddess Bimala. After that it is called Mahaprasad. It is carried to Ananda Bazar, at the north-east corner of the outer enclosure. There pilgrims buy the wet (Sankhudi) and dry (Sukhila) types daily. Kotha Bhoga, also called Raja Bhoga, goes to the servitors (temple servants) as their share and is not sold.",
     "temples": [
       {
         "name": "Shree Jagannath Temple",
         "place": "Puri, Odisha",
-        "note": "Mahaprasad is cooked in earthen pots on firewood in the temple kitchen, offered to Jagannath and Bimala, and sold daily at Ananda Bazar as wet (Sankhudi) and dry (Sukhila) prasad."
+        "note": "Mahaprasad is cooked in earthen pots on firewood in the temple kitchen. It is offered to Jagannath and Bimala. It is sold daily at Ananda Bazar as wet (Sankhudi) and dry (Sukhila) prasad."
       }
     ],
     "sources": [
@@ -664,12 +664,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "pitha": {
-    "origin": "Pitha is the old family of rice-flour cakes of eastern India, and Bengal's writers noticed them early. A 15th-century poet, Bipradas Pipilai, mentions pithe, and Mukundaram Chakrabarti's Chandimangal speaks of sweet rice-flour cakes cooked in milk. In Bengal they are made for Poush Parbon, the Makar Sankranti harvest festival.\n\nIn Assam pitha is central to Bihu, and til pitha, made with sesame and jaggery, belongs to Bhogali Bihu. In Odisha pithas are part of the food offered to the deities at the Jagannath temple in Puri, where arisa and kakara are listed among the Dolayatra offerings. The exact age of each regional pitha is not documented.",
+    "origin": "Pitha is the old family of rice-flour cakes of eastern India. Bengal's writers noticed them early. A 15th-century poet, Bipradas Pipilai, mentions pithe. Mukundaram Chakrabarti's Chandimangal speaks of sweet rice-flour cakes cooked in milk. In Bengal they are made for Poush Parbon, the Makar Sankranti harvest festival.\n\nIn Assam pitha is at the heart of Bihu. Til pitha, made with sesame and jaggery, belongs to Bhogali Bihu. In Odisha pithas are part of the food offered to the deities at the Jagannath temple in Puri. There arisa and kakara are listed among the Dolayatra offerings. The exact age of each regional pitha is not recorded.",
     "temples": [
       {
         "name": "Shri Jagannath Temple",
         "place": "Puri, Odisha",
-        "note": "The temple's bhoga offerings include arisa and kakara at Dolayatra (February-March), along with other pithas such as suara pitha and poda pitha, according to the Orissa Review article on bhoga offerings."
+        "note": "According to the Orissa Review article on bhoga offerings, the temple's bhoga offerings include arisa and kakara at Dolayatra (February-March). They also include other pithas such as suara pitha and poda pitha."
       }
     ],
     "sources": [
@@ -682,7 +682,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "charanamrit": {
-    "origin": "Charanamrit (charanamrita) means \"nectar of the feet\": the water in which the feet of a guru or the image of a deity have been bathed, which the devotee drinks as a sign of humility and to receive grace. The term can also be used for any liquid that stands for the deity's grace.\n\nPractice differs by tradition. Sri Vaishnava teachers describe a theertham of water with tulsi, cloves and cardamom, taken three times at the temple or at home; another description of the Vishnu-temple version adds saffron and edible camphor (pachai karpooram). Pushtimarg writings describe a charanamrit of the soil of Vraj, Yamuna soil and the bath water of Shrinathji, while other writers describe milk, curd, honey, ghee, tulsi and Ganga water. A dated origin is not documented.",
+    "origin": "Charanamrit (charanamrita) means \"nectar of the feet\". It is the water in which the feet of a guru or the image of a deity have been bathed. The devotee drinks it as a sign of humility and to receive grace. The word can also be used for any liquid that stands for the deity's grace.\n\nThe practice differs from tradition to tradition. Sri Vaishnava teachers describe a theertham of water with tulsi, cloves and cardamom. It is taken three times, at the temple or at home. Another description of the Vishnu-temple version adds saffron and edible camphor (pachai karpooram). Pushtimarg writings describe a charanamrit of the soil of Vraj, Yamuna soil and the bath water of Shrinathji. Other writers describe milk, curd, honey, ghee, tulsi and Ganga water. No dated origin is recorded.",
     "sources": [
       "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/C/Charanamrta",
       "https://chinnajeeyar.org/?p=59299",
@@ -693,12 +693,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "krishna-snacks": {
-    "origin": "Krishna Janmashtami snacks follow the picture of the child Krishna of Gokul, a butter-and-curd thief who is a favourite subject of Bhagavata Purana paintings, such as a Punjab Hills folio of about 1780 at the Metropolitan Museum. In Tamil Nadu, tiny footprints of rice-flour paste are drawn from the entrance towards the puja room to welcome the baby god, and the offerings include uppu seedai, vella seedai and kai murukku.\n\nIn Udupi, the Sri Krishna Matha, said to have been established around 1238 CE by Madhvacharya, still prepares chakli (chakkuli) and laddus in lakhs as Janmashtami prasad, distributed on Vittal Pindi day. No dated origin for the snacks themselves is documented.",
+    "origin": "Krishna Janmashtami snacks follow the picture of the child Krishna of Gokul, who steals butter and curd. He is a favourite subject of Bhagavata Purana paintings. One example is a Punjab Hills folio of about 1780 at the Metropolitan Museum. In Tamil Nadu, people draw tiny footprints in rice-flour paste to welcome the baby god. The footprints go from the entrance towards the puja room. The offerings include uppu seedai, vella seedai and kai murukku.\n\nIn Udupi, the Sri Krishna Matha is said to have been set up around 1238 CE by Madhvacharya. It still prepares chakli (chakkuli) and laddus in lakhs as Janmashtami prasad. These are given out on Vittal Pindi day. No dated origin for the snacks themselves is recorded.",
     "temples": [
       {
         "name": "Sri Krishna Matha",
         "place": "Udupi, Karnataka",
-        "note": "Chakli (chakkuli) and laddus are prepared in lakhs as prasad for Janmashtami and distributed on Vittal Pindi day; Deccan Chronicle and Deccan Herald report around 1 to 1.5 lakh chaklis each year. Kodubale and avalakki are not mentioned in these reports."
+        "note": "Chakli (chakkuli) and laddus are prepared in lakhs as prasad for Janmashtami. They are given out on Vittal Pindi day. Deccan Chronicle and Deccan Herald report around 1 to 1.5 lakh chaklis each year. Kodubale and avalakki are not mentioned in these reports."
       }
     ],
     "sources": [
@@ -711,12 +711,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "ven-pongal": {
-    "origin": "Ven pongal is a staple of Tamil temple kitchens: the Tamil Nadu tourism site lists \"Venn Pongal\" among common temple dishes, and Open magazine describes temple pongal as a khichdi of rice, moong dal and spices. A dated origin for the plain white version is not documented.\n\nThe best-told story is from Thirukkannapuram in Nagapattinam district. There, a butter pongal of rice, green gram and freshly melted butter is part of the Sowriraja Perumal temple's last offering of the day at 10 pm. Local tradition holds that Muniyodaran, a Chola-era tax official, gave tax collections to the temple to feed people during a famine, which angered the king, and that after his release he offered this pongal to the deity. In Karnataka the savoury version is called khara pongal, made with rice, moong dal, pepper, cumin, ginger and curry leaves and served with coconut chutney.",
+    "origin": "Ven pongal is a regular dish of Tamil temple kitchens. The Tamil Nadu tourism site lists \"Venn Pongal\" among common temple dishes. Open magazine describes temple pongal as a khichdi of rice, moong dal and spices. No dated origin for the plain white version is recorded.\n\nThe best-told story is from Thirukkannapuram in Nagapattinam district. There, a butter pongal is part of the Sowriraja Perumal temple's last offering of the day at 10 pm. It is made of rice, green gram and freshly melted butter. Local tradition tells of Muniyodaran, a tax official of the Chola period. It says he gave tax collections to the temple to feed people during a famine, and this angered the king. It says that after his release he offered this pongal to the deity. In Karnataka the savoury version is called khara pongal. It is made with rice, moong dal, pepper, cumin, ginger and curry leaves, and it is served with coconut chutney.",
     "temples": [
       {
         "name": "Sowriraja Perumal Temple",
         "place": "Thirukkannapuram, Tamil Nadu",
-        "note": "A butter pongal of rice, green gram and melted butter is offered in the nightly ritual at about 10 pm, per Open magazine; this is a butter pongal, related to but not identical with the ven pongal here."
+        "note": "According to Open magazine, a butter pongal of rice, green gram and melted butter is offered in the nightly ritual at about 10 pm. This is a butter pongal. It is related to the ven pongal here, but it is not the same."
       }
     ],
     "sources": [
@@ -729,12 +729,12 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "sunthavda": {
-    "origin": "Sunthavda appears in the Sai Satcharita, the account of Sai Baba of Shirdi written by the devotee Hemadpant. In the chapter on the first Rama Navami festival at Shirdi, held in the early 1910s, a devotee named Radhakrishnabai is to prepare sunthavada (written sunthwada in the Sansthan's English text), described as sweetmeats of ginger-powder mixed with sugar, for the celebration.\n\nThis is the earliest written mention found. Earlier history is not well documented, and recipes vary from household to household.",
+    "origin": "Sunthavda appears in the Sai Satcharita. This is the account of Sai Baba of Shirdi written by the devotee Hemadpant. One chapter tells of the first Rama Navami festival at Shirdi, held in the early 1910s. In it a devotee named Radhakrishnabai is to prepare sunthavada for the celebration. The Sansthan's English text writes it as sunthwada. It describes it as sweetmeats of ginger-powder mixed with sugar.\n\nThis is the earliest written mention found. The earlier history is not well recorded, and recipes differ from home to home.",
     "temples": [
       {
         "name": "Sai Baba Temple (Shirdi Sansthan)",
         "place": "Shirdi, Maharashtra",
-        "note": "The Sai Satcharita records sunthavada (ginger powder with sugar) prepared as sweet for the first Rama Navami celebration at Shirdi; current distribution at the temple is not confirmed here."
+        "note": "The Sai Satcharita records that sunthavada (ginger powder with sugar) was prepared as a sweet for the first Rama Navami celebration at Shirdi. Whether it is given out at the temple today is not confirmed here."
       }
     ],
     "sources": [

@@ -974,104 +974,104 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         {
           "group": "Grind and mix",
           "items": [
-            "1 1/2 tbsp dry ginger powder (sunth) - fresh, strongly scented powder; stale powder tastes dusty",
-            "2 tbsp powdered sugar - fine, so it blends with the seeds",
-            "1 tbsp rock sugar (mishri), broken - grinds to a crisp, cool sweetness",
-            "5 green cardamom pods, seeds only (about 1/2 tsp) - softens the ginger",
+            "1 1/2 tbsp dry ginger powder (sunth) - fresh powder with a strong smell. Old powder tastes dusty",
+            "2 tbsp powdered sugar - fine, so that it mixes well with the seeds",
+            "1 tbsp rock sugar (mishri), broken - when ground it gives a crisp, cool sweetness",
+            "5 green cardamom pods, seeds only (about 1/2 tsp) - softens the sharp taste of ginger",
             "1 tbsp raisins - added whole at the end",
-            "1 tsp chironji (charoli) - optional; whole, added at the end"
+            "1 tsp chironji (charoli) - optional. Whole, added at the end"
           ]
         }
       ],
       "mise": [
-        "Remove the date pits and chop the dates; wash and dry the raisins.",
-        "Break the rock sugar into small pieces so the grinder blade bites it.",
-        "Keep six small plates ready: each ingredient is roasted and cooled separately.",
-        "Wipe the grinder jar completely dry - any moisture will make the powder clump."
+        "Remove the date pits and chop the dates. Wash and dry the raisins.",
+        "Break the rock sugar into small pieces, so that the grinder blade can catch it.",
+        "Keep six small plates ready. Each ingredient is roasted and cooled separately.",
+        "Wipe the grinder jar completely dry. Any water will make the powder form lumps."
       ],
       "method": [
         {
           "title": "Roast the nuts",
-          "text": "Heat the dry pan on low. Roast the almonds and cashews together for 3-4 minutes, shaking the pan, until they smell toasty and the cashews turn pale gold. Tip onto a plate.",
-          "why": "Roasting deepens the nut flavour and makes them dry enough to grind to powder instead of oily paste.",
-          "cue": "The cashews are light gold and the almonds make a faint crackle when pressed."
+          "text": "Heat the dry pan on low. Roast the almonds and cashews together for 3-4 minutes and shake the pan. Stop when they smell roasted and the cashews turn pale gold. Tip them onto a plate.",
+          "why": "Roasting makes the taste of the nuts stronger. It also dries them, so they grind to a powder and not to an oily paste.",
+          "cue": "The cashews are light gold. The almonds make a soft cracking sound when you press them."
         },
         {
           "title": "Roast the dates",
-          "text": "In the same pan on low, stir the chopped dates for about 2 minutes until they soften, puff slightly and smell caramel-sweet. Move to a plate.",
-          "why": "Warm dates grind more evenly and lose their raw stickiness; if overheated they harden and burn.",
-          "cue": "The pieces are soft and glossy, not dark or hard."
+          "text": "Use the same pan on low heat. Stir the chopped dates for about 2 minutes. They should turn soft, puff a little and smell sweet like cooked sugar. Move them to a plate.",
+          "why": "Warm dates grind more evenly and are less sticky. If they get too hot, they turn hard and burn.",
+          "cue": "The pieces are soft and shiny, not dark or hard."
         },
         {
           "title": "Roast the seeds",
-          "text": "Roast fennel, coriander seed, sesame and poppy seeds one after the other, each for 30-60 seconds on low heat, stirring constantly. Poppy and sesame take the least time. Cool each on a plate.",
-          "why": "Each seed turns fragrant at a different moment; mixing them in one go burns the small ones before the large ones are ready.",
-          "cue": "Fennel and coriander smell sweet and warm, sesame is pale gold, poppy seeds begin to crackle faintly."
+          "text": "Roast the fennel, coriander seed, sesame and poppy seeds one after the other. Roast each for 30-60 seconds on low heat and stir all the time. Poppy and sesame take the least time. Cool each on a plate.",
+          "why": "Each seed begins to smell nice at a different time. If you roast them all together, the small ones burn before the large ones are ready.",
+          "cue": "Fennel and coriander smell sweet and warm. Sesame is pale gold. Poppy seeds begin to crackle softly."
         },
         {
           "title": "Roast the coconut",
-          "text": "Roast the dry coconut for 1-2 minutes on low until very faintly golden. Cool on a plate and crush it between your palms into small flakes; keep it aside.",
-          "why": "A light roast brings out sweetness; coconut darkens quickly and turns bitter.",
-          "cue": "The flakes are cream-gold and smell of toasted coconut."
+          "text": "Roast the dry coconut for 1-2 minutes on low heat, until it is only just golden. Cool it on a plate. Crush it between your palms into small flakes and keep it aside.",
+          "why": "A light roast brings out the sweetness. Coconut turns dark quickly and becomes bitter.",
+          "cue": "The flakes are cream-gold and smell of roasted coconut."
         },
         {
           "title": "Grind the base",
-          "text": "When everything is fully cool, put the nuts, fennel, coriander seed, sesame, poppy seeds, cardamom seeds, dry ginger, rock sugar and powdered sugar in the grinder. Pulse in 4-5 short bursts until the mix is a fine, sandy powder. Add the roasted dates and pulse 2-3 times more, just to break them in.",
-          "why": "Sugar and seeds grind best together; adding the dates last stops them clumping the powder. Short pulses prevent the nuts releasing oil.",
-          "cue": "The powder is evenly pale brown, dry to the touch, with tiny date flecks and no damp lumps."
+          "text": "Wait until everything is fully cool. Put the nuts, fennel, coriander seed, sesame, poppy seeds, cardamom seeds, dry ginger, rock sugar and powdered sugar in the grinder. Grind in 4-5 short bursts until the mix is a fine, sandy powder. Add the roasted dates and grind 2-3 times more, only to break them in.",
+          "why": "Sugar and seeds grind best together. Add the dates last, so that they do not make the powder lumpy. Short bursts stop the nuts from giving out oil.",
+          "cue": "The powder is an even pale brown and feels dry. It has tiny bits of date and no damp lumps."
         },
         {
           "title": "Mix in the coconut and raisins",
-          "text": "Tip the powder into a wide bowl. Add the crushed coconut, raisins and chironji, and mix thoroughly with a dry spoon for a minute.",
-          "why": "The coconut and raisins give texture against the fine powder.",
+          "text": "Tip the powder into a wide bowl. Add the crushed coconut, raisins and chironji. Mix well with a dry spoon for a minute.",
+          "why": "The coconut and raisins give some bite in the fine powder.",
           "cue": "Raisins and coconut flakes are spread evenly through the mix."
         },
         {
           "title": "Taste and balance",
-          "text": "Taste a pinch. If the ginger bites too hard, stir in another 1-2 tablespoons of crushed coconut or a teaspoon of powdered sugar. Store the mix in a dry jar.",
-          "why": "Dry ginger varies greatly in strength between packets; the ginger should warm, not sting.",
-          "cue": "The first taste is sweet and nutty with a slow, gentle warmth at the end."
+          "text": "Taste a pinch. If the ginger is too sharp, stir in another 1-2 tablespoons of crushed coconut or a teaspoon of powdered sugar. Store the mix in a dry jar.",
+          "why": "Dry ginger can be much stronger in one packet than in another. The ginger should warm the mouth, not sting.",
+          "cue": "The first taste is sweet and nutty. A slow, gentle warmth comes at the end."
         }
       ],
-      "offering": "Offered as naivedya during the Janmashtami puja alongside other Krishna foods, then distributed in small spoonfuls.",
+      "offering": "It is offered as naivedya during the Janmashtami puja, with other Krishna foods. Then it is given out in small spoonfuls.",
       "ritual": [
         "Make the sunthwada a day ahead and keep it covered in its jar.",
-        "On Janmashtami, spoon about 2-3 tablespoons into a small clean bowl and place it before Krishna with the other naivedya.",
-        "After the offering, give each person a small spoonful in the palm; keep portions small because of the dry ginger."
+        "On Janmashtami, spoon about 2-3 tablespoons into a small clean bowl. Place it before Krishna with the other naivedya.",
+        "After the offering, give each person a small spoonful in the palm. Keep the portions small because of the dry ginger."
       ],
-      "serving": "Serve one teaspoon to one tablespoon per person on a leaf, in a small cup or directly in the palm. No accompaniment is needed.",
-      "storage": "Keeps 2 weeks in an airtight jar at room temperature, away from moisture and sun. Do not refrigerate - condensation makes it clump.",
+      "serving": "Serve one teaspoon to one tablespoon per person on a leaf, in a small cup or straight into the palm. Nothing needs to be served with it.",
+      "storage": "It keeps for 2 weeks in an airtight jar at room temperature, away from damp and sun. Do not keep it in the fridge. Water drops form there and make it lumpy.",
       "troubleshooting": [
         {
-          "problem": "The powder is clumpy and oily.",
-          "fix": "The nuts were ground too long or the dates were added too early. Pulse in short bursts, add dates last, and fold in 1 tbsp more crushed coconut to absorb oil."
+          "problem": "The powder is lumpy and oily.",
+          "fix": "The nuts were ground too long or the dates were added too early. Grind in short bursts and add the dates last. Mix in 1 tbsp more crushed coconut to soak up the oil."
         },
         {
           "problem": "It is too hot with ginger.",
-          "fix": "Add crushed coconut and powdered sugar to dilute; next time use 1 tbsp ginger."
+          "fix": "Add crushed coconut and powdered sugar to make it milder. Next time use 1 tbsp ginger."
         },
         {
-          "problem": "It tastes flat.",
-          "fix": "Spices were under-roasted or the ginger is old. Dry-roast the fennel a little longer and buy fresh ginger powder."
+          "problem": "It has little taste.",
+          "fix": "The spices were not roasted enough or the ginger is old. Dry-roast the fennel a little longer and buy fresh ginger powder."
         },
         {
           "problem": "It has gone soft after a few days.",
-          "fix": "Moisture got in. Re-roast the powder on a dry pan for a minute on low heat, cool fully, and store in a drier jar."
+          "fix": "Damp got in. Roast the powder again on a dry pan for a minute on low heat. Cool it fully and store it in a drier jar."
         }
       ],
       "variations": [
-        "Sugar only (no mishri) is acceptable; use 3 tbsp powdered sugar in total.",
-        "Add 1 tbsp dried watermelon seeds or pistachios as published in other home versions.",
-        "Replace cashews with extra almonds if preferred.",
-        "Contains no onion, garlic, grain or ghee, so it suits fasting households whose rules allow dry ginger, dates and nuts."
+        "You can use sugar only (no mishri). Use 3 tbsp powdered sugar in total.",
+        "Add 1 tbsp dried watermelon seeds or pistachios, as published in other home versions.",
+        "Use extra almonds in place of cashews if you like.",
+        "It has no onion, garlic, grain or ghee. So it suits fasting households whose rules allow dry ginger, dates and nuts."
       ],
       "tips": [
-        "Cool every roasted item completely before grinding - warm seeds turn the powder pasty.",
-        "Keep the coconut coarse, not powdered, so the mix has some bite.",
-        "Use short pulses; the grinder jar heats and turns nuts oily.",
-        "Serve small portions - dry ginger is strong."
+        "Cool every roasted item completely before grinding. Warm seeds turn the powder into a paste.",
+        "Keep the coconut coarse, not powdered, so that the mix has some bite.",
+        "Grind in short bursts. The grinder jar heats up and turns the nuts oily.",
+        "Serve small portions, because dry ginger is strong."
       ],
-      "differs": "Dry-ground and ghee-free, built on roasted seeds, dates and two sugars rather than ginger roasted in ghee with jaggery."
+      "differs": "This kind is ground dry and has no ghee. It is made from roasted seeds, dates and two sugars, not from ginger roasted in ghee with jaggery."
     }
   ],
   "labra": [
