@@ -252,7 +252,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "lohri-til-rewari": {
-    "origin": "Lohri celebrates the longer days after the winter solstice (the shortest day of the year). It is also linked to the harvest of the rabi (winter) crop. It is celebrated mainly in Punjab, and also in Jammu, Haryana, Himachal Pradesh and Delhi. Sindhis call it Lal Loi. After sunset people walk around a bonfire. They pour in offerings such as sesame, jaggery, sugar candy, popcorn, rewaries and gajjak. People believe this carries prayers to the Sun for a good harvest and the end of winter.\n\nThe earliest dated records found are accounts by European visitors to Maharaja Ranjit Singh's court at Lahore. They tell of a visit in 1832, of gift-giving on Lohri day noted in 1836, and of a large night bonfire at court in 1844. The folk stories are about Dulla Bhatti. He is a Punjabi hero who is said to have rescued girls in Akbar's reign. Lohri songs are built around him. But this is legend, not history.\n\nNo early text describing rewari or gajak specifically as offerings was found.",
+    "origin": "Lohri celebrates the longer days after the winter solstice (the shortest day of the year). It is also linked to the harvest of the rabi (winter) crop. It is celebrated mainly in Punjab, and also in Jammu, Haryana, Himachal Pradesh and Delhi. Sindhis call it Lal Loi. After sunset people walk around a bonfire. They pour in offerings such as sesame, jaggery, sugar candy, popcorn, rewaries and gajjak. People believe this carries prayers to the Sun for a good harvest and the end of winter.\n\nThe earliest dated records found are accounts by European visitors to Maharaja Ranjit Singh's court at Lahore. One tells of a visit in 1832. Another notes gift-giving on Lohri day in 1836. A third tells of a large night bonfire at court in 1844. The folk stories are about Dulla Bhatti. He is a Punjabi hero who is said to have rescued girls in Akbar's reign. Lohri songs are built around him. But this is legend, not history.\n\nNo early text describing rewari or gajak specifically as offerings was found.",
     "sources": [
       "https://en.wikipedia.org/wiki/Lohri",
       "https://ic.nvli.in/cuisine/lohri-honouring-harvest",
@@ -260,7 +260,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "gujiya": {
-    "origin": "Gujiya belongs to a wide family of stuffed, fried dumplings found across India. Wikipedia says gujhia is very popular in Uttar Pradesh, Rajasthan, Gujarat and the Bihar-Bhojpuri region. There it is made for Chhath, Holi and Diwali. Related forms have local names. They are gughra in Gujarat, karanji in Maharashtra, kajjikayalu in Andhra Pradesh, garijalu in Telangana, karjikayi or kadubu in Karnataka, and neureo in Goa.\n\nBihar makes two kinds of pedakiya. One has khoa. The other has roasted semolina (suji) with sugar, nuts and cardamom. The dry versions are eaten most during Chhath.\n\nA popular claim says the earliest gujiya is from the 13th century. It is said to have been a jaggery-and-honey filling in wheat flour, dried in the sun. Wikipedia marks this claim with a verification warning. The other accounts cite no source. So it is not repeated as fact here.",
+    "origin": "Gujiya belongs to a wide family of stuffed, fried dumplings found across India. Wikipedia says gujhia is very popular in Uttar Pradesh, Rajasthan, Gujarat and the Bihar-Bhojpuri region. There it is made for Chhath, Holi and Diwali. Related forms have local names. They are gughra in Gujarat and karanji in Maharashtra. They are kajjikayalu in Andhra Pradesh and garijalu in Telangana. They are karjikayi or kadubu in Karnataka, and neureo in Goa.\n\nBihar makes two kinds of pedakiya. One has khoa. The other has roasted semolina (suji) with sugar, nuts and cardamom. The dry versions are eaten most during Chhath.\n\nA popular claim says the earliest gujiya is from the 13th century. It is said to have been a jaggery-and-honey filling in wheat flour, dried in the sun. Wikipedia marks this claim with a verification warning. The other accounts cite no source. So it is not repeated as fact here.",
     "sources": [
       "https://en.wikipedia.org/wiki/Gujhia",
       "https://www.outlooktraveller.com/explore/food-and-drink/story-behind-gujiya",
@@ -346,7 +346,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
       {
         "name": "Sri Harmandir Sahib (Golden Temple)",
         "place": "Amritsar, Punjab",
-        "note": "According to The Tribune, karah prasad of atta, ghee and sugar is cooked in a hall attached to a kitchen along the parikrama. It is sold by coupon."
+        "note": "According to The Tribune, karah prasad is made of atta, ghee and sugar. It is cooked in a hall attached to a kitchen along the parikrama. It is sold by coupon."
       },
       {
         "name": "Sri Veera Venkata Satyanarayana Swamy Temple",
@@ -552,7 +552,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "thandai": {
-    "origin": "The origin of thandai is not firmly recorded. Popular belief links it to Shiva. It says Parvati gave him a cooling drink after he swallowed the poison from the churning of the ocean. But writers present this as legend, not history. The name comes from thanda, 'cool'.\n\nOne account traces thandai to sardai, a milk-and-nut drink of the Nihang Sikh community, sometimes made with bhang. It also mentions a thandai mix served at the Patiala court in winter. These claims come from chefs and a nutritionist quoted in Deccan Herald, not from written records. A Hindustan Times feature dates the original recipe to the early 20th century. Newspapers report that bhang is offered as prasad to Baba Vishwanath in Varanasi at Mahashivaratri, and that thandai is sold across the city. But we found no temple record naming plain thandai as an offering. This page gives the form without bhang.",
+    "origin": "The origin of thandai is not firmly recorded. Popular belief links it to Shiva. It says Parvati gave him a cooling drink after he swallowed the poison from the churning of the ocean. But writers present this as legend, not history. The name comes from thanda, 'cool'.\n\nOne account traces thandai to sardai, a milk-and-nut drink of the Nihang Sikh community, sometimes made with bhang. It also mentions a thandai mix served at the Patiala court in winter. These claims come from chefs and a nutritionist quoted in Deccan Herald, not from written records. A Hindustan Times feature dates the original recipe to the early 20th century. Newspapers report that bhang is offered as prasad to Baba Vishwanath in Varanasi at Mahashivaratri. They also report that thandai is sold across the city. But we found no temple record naming plain thandai as an offering. This page gives the form without bhang.",
     "sources": [
       "https://www.deccanherald.com/features/thandai-the-godly-good-ambrosia-1089960.html",
       "https://pressreader.com/india/ht-cafe/20200309/281938839972622",
@@ -716,7 +716,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
       {
         "name": "Sowriraja Perumal Temple",
         "place": "Thirukkannapuram, Tamil Nadu",
-        "note": "According to Open magazine, a butter pongal of rice, green gram and melted butter is offered in the nightly ritual at about 10 pm. This is a butter pongal. It is related to the ven pongal here, but it is not the same."
+        "note": "According to Open magazine, a butter pongal is offered in the nightly ritual at about 10 pm. It is made of rice, green gram and melted butter. This is a butter pongal. It is related to the ven pongal here, but it is not the same."
       }
     ],
     "sources": [
@@ -734,7 +734,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
       {
         "name": "Sai Baba Temple (Shirdi Sansthan)",
         "place": "Shirdi, Maharashtra",
-        "note": "The Sai Satcharita records that sunthavada (ginger powder with sugar) was prepared as a sweet for the first Rama Navami celebration at Shirdi. Whether it is given out at the temple today is not confirmed here."
+        "note": "The Sai Satcharita records that sunthavada (ginger powder with sugar) was prepared as a sweet. It was made for the first Rama Navami celebration at Shirdi. Whether it is given out at the temple today is not confirmed here."
       }
     ],
     "sources": [
@@ -759,8 +759,8 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk",
       "Tree nuts (almonds, pistachios or chironji)"
     ],
-    "fasting": "Rice is a grain, so this is not suitable for Ekadashi or Navratri fasts as written. A kheer cooked the same way with samak (barnyard millet) rice or soaked sabudana is the usual vrat version; the milk, sugar, ghee, saffron, cardamom and nuts are all normally accepted.",
-    "diabetic": "Roughly 27 g of sugar per bowl is a high load, so keep to a small portion and avoid pairing it with other sweets. More milk and nuts and less rice or sugar make it less sharply sweet; ask your own clinician about sweets in your plan."
+    "fasting": "Rice is a grain, so this is not suitable for Ekadashi or Navratri fasts as written. For a vrat, people usually cook the kheer the same way with samak (barnyard millet) rice or soaked sabudana. The milk, sugar, ghee, saffron, cardamom and nuts are all normally accepted.",
+    "diabetic": "Roughly 27 g of sugar per bowl is a high load. Keep to a small portion, and do not eat it with other sweets. More milk and nuts and less rice or sugar make it less sharply sweet. Ask your own clinician about sweets in your plan."
   },
   "kheer-payasam/bengal-payesh": {
     "nutrition": {
@@ -775,7 +775,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk",
       "Tree nuts (cashews)"
     ],
-    "fasting": "Gobindobhog rice is a grain, so this does not suit grain-free fasts such as Ekadashi or Navratri as written. Samak rice can replace it for a vrat pudding, but the aromatic Gobindobhog character is lost; in Bengali homes payesh is more often offered in puja itself than made for a fast.",
+    "fasting": "Gobindobhog rice is a grain. So as written, this does not suit grain-free fasts such as Ekadashi or Navratri. Samak rice can replace it for a vrat pudding. But you lose the special smell of Gobindobhog rice. In Bengali homes, payesh is more often offered in the puja itself than made for a fast.",
     "diabetic": "About 23 g of sugar per serving, mostly from added sugar or gur; nolen gur is not lower in sugar than sugar. Keep to one small serving and have it after a meal rather than on an empty stomach."
   },
   "kheer-payasam/kerala-ada-pradhaman": {
@@ -791,8 +791,8 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk",
       "Tree nuts (cashews)"
     ],
-    "fasting": "Ada is made from rice, so it is not suitable for grain-free fasts, and I know of no ready substitute that gives the same pradhaman. It is a sadya and temple vazhipadu dish rather than a vrat food.",
-    "diabetic": "This is the heaviest of the payasams here, with about 35 g of sugar mostly from jaggery plus coconut fat per bowl; jaggery raises blood sugar much like sugar does. Serve a very small bowl, and treat it as an occasional festival portion."
+    "fasting": "Ada is made from rice, so it is not suitable for grain-free fasts. I know of no ready substitute that gives the same pradhaman. It is a dish for the sadya (feast) and for temple vazhipadu (offerings), not a vrat food.",
+    "diabetic": "This is the heaviest of the payasams here. Each bowl has about 35 g of sugar, mostly from jaggery, plus coconut fat. Jaggery raises blood sugar much like sugar does. Serve a very small bowl, and treat it as an occasional festival portion."
   },
   "kheer-payasam/tamil-paal-payasam": {
     "nutrition": {
@@ -807,7 +807,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk",
       "Tree nuts (cashews)"
     ],
-    "fasting": "Raw rice makes it unsuitable for grain-free fasts as written. For a vrat, paal payasam is commonly cooked with sabudana or samak rice instead, using the same slow milk method; edible camphor and cardamom are fine.",
+    "fasting": "As written, the raw rice makes it unsuitable for grain-free fasts. For a vrat, people commonly cook paal payasam with sabudana or samak rice instead. They use the same slow milk method. Edible camphor and cardamom are fine.",
     "diabetic": "About 26 g of sugar per serving; the long simmering concentrates the milk sugar as well. A smaller bowl is the practical lever; reducing the added sugar a little still works because the milk itself sweetens it."
   },
   "kheer-payasam/odisha-khiri": {
@@ -838,9 +838,9 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
     "allergens": [
       "Milk"
     ],
-    "fasting": "Rice makes it unsuitable for Ekadashi or Navratri fasts as written; samak rice cooked in milk with honey or jaggery is the usual way to adapt it. It is a Buddhist remembrance offering and not tied to a Hindu vrat.",
+    "fasting": "As written, the rice makes it unsuitable for Ekadashi or Navratri fasts. The usual way to adapt it is samak rice cooked in milk with honey or jaggery. It is a Buddhist remembrance offering and not tied to a Hindu vrat.",
     "jain": "Jain households avoid honey, so use jaggery or sugar instead; the recipe already lists jaggery as an alternative.",
-    "diabetic": "With about 14 g of sugar per bowl this is the lightest of the kheers here, but honey and jaggery still count as sugar. Take a small bowl and cool slightly before adding the sweetener so you can judge how much you need."
+    "diabetic": "With about 14 g of sugar per bowl, this is the lightest of the kheers here. But honey and jaggery still count as sugar. Take a small bowl. Let it cool slightly before you add the sweetener, so you can judge how much you need."
   },
   "laddu/north-boondi": {
     "nutrition": {
@@ -856,7 +856,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Tree nuts (cashews)"
     ],
     "fasting": "Besan is a ground pulse, so it is not suitable on Ekadashi or Navratri fasts where grains and pulses are avoided. It is prasad for Tuesdays and Saturdays; vrat laddus are a different recipe, made from rajgira or sabudana.",
-    "diabetic": "Sugar syrup and fried besan make this calorie-dense, around 10 g of sugar per laddu at this size. One laddu, not two, and eaten after a meal; a pulse flour base slows absorption a little but does not make it a low-sugar sweet."
+    "diabetic": "Sugar syrup and fried besan make this high in calories. Each laddu at this size has around 10 g of sugar. Eat one laddu, not two, and eat it after a meal. A pulse flour base slows absorption a little. But it does not make it a low-sugar sweet."
   },
   "laddu/tirupati": {
     "nutrition": {
@@ -904,7 +904,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk"
     ],
     "fasting": "Made from maida (refined wheat), so it is not suitable for fasts that exclude grains. It is a temple sweet and Mahaprasad, not a vrat food.",
-    "diabetic": "Refined flour fried in ghee and soaked in sugar syrup, about 17 g of sugar a piece; one small piece is the practical limit. It is not a slow-release sweet, so do not combine it with other sweets."
+    "diabetic": "This is refined flour fried in ghee and soaked in sugar syrup. It has about 17 g of sugar a piece. One small piece is the practical limit. It is not a slow-release sweet, so do not combine it with other sweets."
   },
   "tahiri-akha/sindhi": {
     "nutrition": {
@@ -919,8 +919,8 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk",
       "Tree nuts (almonds, cashews)"
     ],
-    "fasting": "Basmati rice and regular salt are used, so this does not suit grain-free fasts as written; rock salt can replace the pinch of salt but the rice remains. I could not verify a samak-rice version of tahiri.",
-    "jain": "The sweet tahiri fits as written. The savoury tahiri uses potato, carrot, ginger and (optionally) tomato, so a Jain household should swap potato and carrot for above-ground vegetables and omit ginger.",
+    "fasting": "This uses basmati rice and regular salt. So as written, it does not suit grain-free fasts. Rock salt can replace the pinch of salt, but the rice remains. I could not verify a samak-rice version of tahiri.",
+    "jain": "The sweet tahiri fits as written. The savoury tahiri uses potato, carrot, ginger and (optionally) tomato. So a Jain household should swap the potato and carrot for above-ground vegetables. They should also leave out the ginger.",
     "diabetic": "Sweet tahiri combines white rice and added sugar, about 24 g of sugar per serving; a small portion is best. Using less sugar than the recipe suggests and adding more nuts relative to rice can soften the load."
   },
   "puran-poli/maharashtra": {
@@ -936,8 +936,8 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk",
       "Gluten (wheat)"
     ],
-    "fasting": "Not suitable for a vrat or Ekadashi fast: both the filling (chana dal) and the dough (maida and wheat) are grains and pulses. It is a festival food for Holi, Gudi Padwa and similar days rather than a fasting dish.",
-    "diabetic": "Each poli carries roughly 22 g of sugar from jaggery plus refined flour, so a half poli is a sensible portion. Having it with a protein or vegetable-rich meal rather than alone may soften the glucose rise; jaggery is not a lower-sugar choice than sugar."
+    "fasting": "This is not suitable for a vrat or Ekadashi fast. Both the filling (chana dal) and the dough (maida and wheat) are grains and pulses. It is a festival food for Holi, Gudi Padwa and similar days, not a fasting dish.",
+    "diabetic": "Each poli carries roughly 22 g of sugar from jaggery, plus refined flour. So a half poli is a sensible portion. Eating it with a meal rich in protein or vegetables, not alone, may soften the rise in blood sugar. Jaggery is not a lower-sugar choice than sugar."
   },
   "puran-poli/karnataka-holige": {
     "nutrition": {
@@ -971,7 +971,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Sesame"
     ],
     "fasting": "Not suitable for a fast: chana dal, maida and rava are all grains or pulses. Ugadi and Varalakshmi Vratam are feast days, so it is usually offered as naivedyam and eaten afterwards, not during a strict fast.",
-    "diabetic": "Each bobbattu has about 18 g of sugar from jaggery and a good amount of oil and ghee, so it is calorie-dense for its size. A half portion with a savoury meal is more reasonable than eating it on its own."
+    "diabetic": "Each bobbattu has about 18 g of sugar from jaggery. It also has a good amount of oil and ghee, so it is high in calories for its size. A half portion with a savoury meal is more reasonable than eating it on its own."
   },
   "puran-poli/gujarat-vedmi": {
     "nutrition": {
@@ -987,7 +987,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk"
     ],
     "fasting": "Not suitable for a fast: toor dal, wheat and maida are used. It is a festive offering rather than a vrat dish.",
-    "diabetic": "Each vedmi has about 22 g of sugar and a fair amount of ghee, so a half portion is sensible. Replacing sugar with jaggery in the recipe does not reduce the sugar load; having it with plain dal or vegetables rather than alone helps blunt the rise."
+    "diabetic": "Each vedmi has about 22 g of sugar and a fair amount of ghee, so a half portion is sensible. Using jaggery in place of sugar does not reduce the sugar load. Eating it with plain dal or vegetables, not alone, helps soften the rise in blood sugar."
   },
   "chhappan-bhog/braj-pushtimarg": {
     "allergens": [
@@ -998,7 +998,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
     ],
     "fasting": "Not suitable for a fast as a whole: the plan includes rice, wheat puris, dals, kadhi and many fried savouries. A small vrat-friendly bhog can be assembled only from fruit, milk sweets and makhan-mishri, and each dish then needs its own check.",
     "jain": "Drop the aloo sabzi, replace carrot halwa with doodhi or pumpkin halwa, and use dry ginger powder in place of fresh ginger. Check that the pickle, chutney and any bought sweets carry no root vegetables or onion.",
-    "diabetic": "This is mostly sweets, fried items and refined flour, so a full plate is a very large sugar and fat load. Tasting a spoonful of two or three items and leaving the syrupy sweets for others is more practical than eating a full offering."
+    "diabetic": "This is mostly sweets, fried items and refined flour. So a full plate is a very large sugar and fat load. Do not eat a full offering. It is more practical to taste a spoonful of two or three items and leave the syrupy sweets for others."
   },
   "chhappan-bhog/south-indian": {
     "allergens": [
@@ -1007,8 +1007,8 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Tree nuts (cashews, optional)",
       "Peanuts"
     ],
-    "fasting": "Not suitable for a fast as a whole: it is built on rice, dal, semolina and fried snacks. Only the fruit, plain milk-based items and tulsi-tambulam parts could belong to a vrat, and the sweets and snacks would need separate checking.",
-    "jain": "Leave out fresh ginger and the root vegetables in the kootu, poriyal and sambar, and use dry ginger powder in the curd rice; prefer gourds, raw banana and beans. Check the sambar powder and tempering for anything beyond what your household uses.",
+    "fasting": "As a whole, this is not suitable for a fast. It is built on rice, dal, semolina and fried snacks. Only the fruit, the plain milk-based items and the tulsi-tambulam parts could belong to a vrat. The sweets and snacks would need separate checking.",
+    "jain": "Leave out fresh ginger. Leave out the root vegetables in the kootu, poriyal and sambar. Use dry ginger powder in the curd rice. Choose gourds, raw banana and beans. Check the sambar powder and tempering for anything beyond what your household uses.",
     "diabetic": "Several items are sweet and ghee-rich (kesari, laddu, payasam, Mysore pak), so keep to a small spoon of one or two. Choose the rasam, kootu, poriyal and curd rice for the main plate."
   },
   "panchamrit/north-maharashtra": {
@@ -1026,7 +1026,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
     ],
     "fasting": "Suitable for most vrats such as Ekadashi, Mondays and Janmashtami: it has no grain, pulse or salt. Use makhana rather than nuts if your household's fast restricts them, and keep the tulsi for Vishnu or Krishna offerings.",
     "jain": "Honey is not used by many Jain households; leave it out and add a little extra mishri if needed. Milk, curd and ghee are fine.",
-    "diabetic": "A spoonful has around 6 g of sugar, mostly from honey, mishri and milk, so the portion size is what matters. Using only a few spoonfuls and leaving out the extra raisins keeps it modest; honey does not lower the sugar impact compared with sugar."
+    "diabetic": "A spoonful has around 6 g of sugar, mostly from honey, mishri and milk. So the portion size is what matters. Use only a few spoonfuls and leave out the extra raisins to keep it modest. Honey does not lower the effect on blood sugar compared with sugar."
   },
   "panchamrit/palani-tamil": {
     "nutrition": {
@@ -1042,7 +1042,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
     ],
     "fasting": "Suitable for most fasts: it has no grain, pulse or salt, and Palani's own panchamirtham is a fruit-and-sugar preparation. Skip the optional dry ginger if your fast restricts it.",
     "jain": "Honey is avoided by many Jain households; leave it out and use a little extra jaggery or date. The rest fits as written.",
-    "diabetic": "A small cup holds about 34 g of sugar from banana, dates, jaggery and honey, so it is a very concentrated sweet. A teaspoon or two as prasad is more practical than a full cup; mashing less jaggery and keeping to ripe-but-not-overripe bananas lowers it a little."
+    "diabetic": "A small cup holds about 34 g of sugar from banana, dates, jaggery and honey. So it is a very concentrated sweet. A teaspoon or two as prasad is more practical than a full cup. Mash in less jaggery, and use bananas that are ripe but not overripe. This lowers the sugar a little."
   },
   "dalma/odisha": {
     "nutrition": {
@@ -1056,9 +1056,9 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
     "allergens": [
       "Milk"
     ],
-    "fasting": "Not suitable for a fast: it is built on toor and moong dal and uses ordinary salt, and the dal is not allowed on grain-free fasts. A vrat vegetable dish would be a different recipe, such as one of raw banana and pumpkin with rock salt.",
-    "jain": "Replace the elephant-foot yam or sweet potato with more pumpkin, raw banana or papaya, and use dry ginger powder instead of fresh ginger, as Jain households avoid root vegetables. Check that hing is plain and from a source your household accepts.",
-    "diabetic": "Dalma is lentil-based and vegetable-rich, with about 6 g of sugar per serving, so it is on the gentler end of this group. Going easy on the sugar or jaggery pinch and eating it with a vegetable side rather than a large amount of rice keeps the load lower."
+    "fasting": "This is not suitable for a fast. It is built on toor and moong dal and uses ordinary salt. Dal is not allowed on grain-free fasts. A vrat vegetable dish would be a different recipe, such as raw banana and pumpkin with rock salt.",
+    "jain": "Jain households avoid root vegetables. So replace the elephant-foot yam or sweet potato with more pumpkin, raw banana or papaya. Use dry ginger powder instead of fresh ginger. Check that the hing is plain and from a source your household accepts.",
+    "diabetic": "Dalma is made of lentils and many vegetables, with about 6 g of sugar per serving. So it is on the gentler end of this group. Go easy on the pinch of sugar or jaggery. Eat it with a vegetable side, not a large amount of rice. This keeps the load lower."
   },
   "labra/bengal": {
     "nutrition": {
@@ -1073,9 +1073,9 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Mustard",
       "Milk"
     ],
-    "fasting": "Not suitable for a fast as written: the panch phoron includes mustard, fenugreek and other seeds, and the recipe uses cauliflower, radish and brinjal that many Ekadashi and Navratri fasts avoid. A simpler pumpkin, raw banana and potato dish with rock salt would suit a fast better.",
-    "jain": "Leave out the potato and radish (root vegetables) and replace fresh ginger paste with dry ginger powder; use more pumpkin, beans and raw banana. Use ghee instead of mustard oil if you prefer.",
-    "diabetic": "The recipe has about 6 g of sugar per serving and is mostly non-starchy vegetables, though the potato and raw banana add starch. Using less potato and no added sugar, and taking it with a small portion of khichuri or rice, lowers the load."
+    "fasting": "As written, this is not suitable for a fast. The panch phoron includes mustard, fenugreek and other seeds. The recipe also uses cauliflower, radish and brinjal, which many Ekadashi and Navratri fasts avoid. A simpler dish of pumpkin, raw banana and potato with rock salt would suit a fast better.",
+    "jain": "Leave out the potato and radish (root vegetables). Replace the fresh ginger paste with dry ginger powder. Use more pumpkin, beans and raw banana. Use ghee instead of mustard oil if you prefer.",
+    "diabetic": "The recipe has about 6 g of sugar per serving. It is mostly non-starchy vegetables, though the potato and raw banana add starch. Use less potato and no added sugar. Eat it with a small portion of khichuri or rice. This lowers the load."
   },
   "ugadi-pachadi/andhra-telangana": {
     "nutrition": {
@@ -1086,7 +1086,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "fat_g": 0.4,
       "sugar_g": 11.6
     },
-    "fasting": "Ugadi is a feast day, not a fast, but Chaitra Navratri begins the same day, and this pachadi has no grains or pulses. For a vrat, use rock salt (sendha namak) and check whether your household accepts green chilli or pepper; the rest is fruit, jaggery and neem.",
+    "fasting": "Ugadi is a feast day, not a fast. But Chaitra Navratri begins the same day, and this pachadi has no grains or pulses. For a vrat, use rock salt (sendha namak). Check whether your household accepts green chilli or pepper. The rest is fruit, jaggery and neem.",
     "diabetic": "Jaggery and tamarind make this mostly sugar (about 12 g per serving), so keep to the traditional small spoonful. Taking it with a meal rather than alone, and trimming the jaggery, lowers the glycaemic hit."
   },
   "ugadi-pachadi/karnataka": {
@@ -1130,7 +1130,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Mustard",
       "Sesame"
     ],
-    "fasting": "No grains or pulses, so it can work for Navratri or Ekadashi if you use rock salt and skip the mustard and asafoetida tempering, which many fasting households avoid. Use ghee for tempering rather than sesame oil if you want to stay closest to common vrat practice.",
+    "fasting": "It has no grains or pulses, so it can work for Navratri or Ekadashi. Use rock salt. Skip the mustard and asafoetida tempering, which many fasting households avoid. To stay closest to common vrat practice, use ghee for the tempering, not sesame oil.",
     "diabetic": "Cooked mango plus 100 g jaggery gives about 15 g sugars per serving. Halving the jaggery and keeping to a small cupful or less, taken with a meal, reduces the sugar load."
   },
   "kanya-pujan/up-delhi": {
@@ -1147,7 +1147,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Gluten (wheat)",
       "Tree nuts (almonds)"
     ],
-    "fasting": "Not suitable for a Navratri fast: the puri use wheat, the halwa uses sooji and the chana is a pulse. This is the meal served after the fast is broken; households keeping a strict vrat usually swap to kuttu or singhara puri with a potato curry, since chana has no true vrat substitute.",
+    "fasting": "This is not suitable for a Navratri fast. The puri use wheat, the halwa uses sooji and the chana is a pulse. This is the meal served after the fast is broken. Chana has no true vrat substitute. So households keeping a strict vrat usually switch to kuttu or singhara puri with a potato curry.",
     "jain": "Leave out the fresh ginger (a root); hing, cumin and amchur still give the chana its savoury note.",
     "diabetic": "This plate is a heavy, mixed meal at nearly 600 kcal, with ghee and sugar in the halwa the main load. A smaller portion of halwa, one puri instead of two, and eating the chana first slow the glucose rise."
   },
@@ -1165,7 +1165,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Gluten (wheat)",
       "Tree nuts (almonds)"
     ],
-    "fasting": "Not suitable for a Navratri fast, since the puri and halwa are wheat and the chana is a pulse; it is served to break the fast after Ashtami puja. For a strict vrat, kuttu or singhara atta halwa and puri are the usual swaps, while the kala namak in the chana is skipped if your household avoids it.",
+    "fasting": "This is not suitable for a Navratri fast. The puri and halwa are wheat, and the chana is a pulse. It is served to break the fast after the Ashtami puja. For a strict vrat, the usual swaps are halwa and puri made with kuttu or singhara atta. Skip the kala namak in the chana if your household avoids it.",
     "jain": "Leave out the fresh ginger; use extra amchur and anardana for tang.",
     "diabetic": "The ghee-rich karah halwa and puri bring the plate to nearly 600 kcal. Taking a smaller bowl of halwa, one puri, and the chana first, and using less sugar, lowers the glycaemic hit."
   },
@@ -1199,9 +1199,9 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Gluten (wheat)",
       "Tree nuts (almonds, cashews, pistachios)"
     ],
-    "fasting": "Not suitable for a grain-free fast because the base is wheat flour. Roasted singhara or kuttu flour is a common vrat substitution, but the texture and sweetness change, so treat it as a different recipe.",
-    "jain": "Dry ginger (sonth) is accepted in some Jain households and avoided in others, so omit it if your family avoids ginger in any form.",
-    "diabetic": "Wheat flour, gond and sugar together give about 16 g carbohydrate per serving, with around 7 g sugars. A smaller spoonful, less sugar and eating it with a meal are the practical ways to lower the glycaemic hit; it is also calorie-dense because of the ghee."
+    "fasting": "This is not suitable for a grain-free fast because the base is wheat flour. Roasted singhara or kuttu flour is a common vrat swap. But the texture and sweetness change, so treat it as a different recipe.",
+    "jain": "Dry ginger (sonth) is accepted in some Jain households and avoided in others. Leave it out if your family avoids ginger in any form.",
+    "diabetic": "Wheat flour, gond and sugar together give about 16 g carbohydrate per serving, with around 7 g sugars. To lower the rise in blood sugar, take a smaller spoonful, use less sugar and eat it with a meal. It is also high in calories because of the ghee."
   },
   "diwali-faral/maharashtra": {
     "nutrition": {
@@ -1220,8 +1220,8 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Gluten (wheat)",
       "Tree nuts (almonds, cashews)"
     ],
-    "fasting": "Not suitable for a fast. Poha is rice, besan and chana dal are pulses, bhajani flour is multi-grain, and the chivda and chakli carry regular salt, mustard and hing.",
-    "diabetic": "A full plate is about 500 kcal, with fried chakli, chivda oil and ladoo ghee carrying most of it. Taking one small ladoo or a few pieces of chivda rather than the whole plate, and avoiding extra sugar, is the realistic way to lower the glycaemic hit."
+    "fasting": "This is not suitable for a fast. Poha is rice, and besan and chana dal are pulses. Bhajani flour is multi-grain. The chivda and chakli carry regular salt, mustard and hing.",
+    "diabetic": "A full plate is about 500 kcal. Most of it comes from the fried chakli, the chivda oil and the ladoo ghee. Take one small ladoo or a few pieces of chivda, not the whole plate. Avoid extra sugar. This is the realistic way to lower the rise in blood sugar."
   },
   "lohri-til-rewari/punjab": {
     "nutrition": {
@@ -1237,8 +1237,8 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Peanuts",
       "Milk"
     ],
-    "fasting": "Lohri is not a fast. As written, the rewari and gajak have no grains, pulses or salt, so they suit most fasts that allow sesame and jaggery. The popcorn is maize and is left out of strict grain-free fasts; makhana and peanuts are accepted in many but not all households.",
-    "diabetic": "These are almost entirely sugar, jaggery and oily sesame, with about 14 g sugars per share. One small piece of gajak is enough; the sesame's fat and fibre slow absorption a little, but it is still a concentrated sweet."
+    "fasting": "Lohri is not a fast. As written, the rewari and gajak have no grains, pulses or salt, so they suit most fasts that allow sesame and jaggery. The popcorn is maize, so it is left out of strict grain-free fasts. Makhana and peanuts are accepted in many but not all households.",
+    "diabetic": "These are almost entirely sugar, jaggery and oily sesame, with about 14 g sugars per share. One small piece of gajak is enough. The fat and fibre in sesame slow absorption a little. But it is still a concentrated sweet."
   },
   "gujiya/braj-up": {
     "nutrition": {
@@ -1255,7 +1255,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Tree nuts (almonds, cashews)"
     ],
     "fasting": "Not suitable for a vrat: the shell is maida and the dish is a fried flour sweet. It is a festive sweet for Holi, not a fasting food.",
-    "diabetic": "Each piece carries refined flour, khoya and added sugar plus absorbed frying ghee, so it is calorie-dense for its size. Keeping to a single small piece, eating it after a meal rather than alone, and pairing with a walk or plain protein can soften the glucose rise; sugar in the filling can be reduced."
+    "diabetic": "Each piece carries refined flour, khoya and added sugar. It also soaks up ghee during frying. So it is high in calories for its size. Keep to a single small piece, and eat it after a meal, not alone. A walk or some plain protein with it can soften the rise in blood sugar. You can also reduce the sugar in the filling."
   },
   "gujiya/bihar-pedakiya": {
     "nutrition": {
@@ -1289,7 +1289,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk"
     ],
     "fasting": "Not suitable for a fast: rava and maida form the shell. It is a Diwali faral and Ganesh Chaturthi sweet, not vrat food.",
-    "diabetic": "Fresh coconut adds fibre and fat, which slows absorption a little, but the sugar or jaggery filling and the refined-flour shell still add up; jaggery is not meaningfully lower in sugar. One small piece, less sweetener in the filling and eating it with a meal are practical ways to limit the load. Milk appears only in the optional dough liquid; use water for a dairy-free shell."
+    "diabetic": "Fresh coconut adds fibre and fat, which slows absorption a little. But the sugar or jaggery filling and the refined-flour shell still add up. Jaggery is not meaningfully lower in sugar. To limit the load, eat one small piece, use less sweetener in the filling and eat it with a meal. Milk appears only in the optional dough liquid; use water for a dairy-free shell."
   },
   "puliyodarai/tamil-nadu": {
     "nutrition": {
@@ -1305,8 +1305,8 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Sesame",
       "Mustard"
     ],
-    "fasting": "Not suitable for a standard Ekadashi or Navratri fast as written, because it uses rice, chana and urad dal, mustard and regular salt. It is usually offered and eaten as prasadam after the fast, or on non-fasting festival days.",
-    "diabetic": "Mostly white rice with tamarind, jaggery and oil, so the starch load is high for the portion. A smaller serving, extra vegetables or curd on the side, and cutting the jaggery can help; the peanuts and oil slow absorption only slightly."
+    "fasting": "As written, this is not suitable for a standard Ekadashi or Navratri fast. It uses rice, chana and urad dal, mustard and regular salt. It is usually offered and eaten as prasadam after the fast, or on non-fasting festival days.",
+    "diabetic": "This is mostly white rice with tamarind, jaggery and oil, so the starch load is high for the portion. A smaller serving can help. So can extra vegetables or curd on the side, and less jaggery. The peanuts and oil slow absorption only slightly."
   },
   "puliyodarai/andhra-pulihora": {
     "nutrition": {
@@ -1322,8 +1322,8 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Mustard",
       "Sesame"
     ],
-    "fasting": "Not suitable as written for an Ekadashi or Navratri fast: it uses rice, dals, mustard and regular salt. Samak (barnyard millet) rice is sometimes used for fasting tamarind rice, but the dals, mustard and curry-leaf tempering would still need to change, so it is a different dish.",
-    "jain": "Ginger is a root and is left out in Jain households, and hing must be checked for sourcing; extra green chilli or black pepper can replace the ginger's bite.",
+    "fasting": "As written, this is not suitable for an Ekadashi or Navratri fast. It uses rice, dals, mustard and regular salt. Samak (barnyard millet) rice is sometimes used for fasting tamarind rice. But the dals, mustard and curry-leaf tempering would still need to change, so it is a different dish.",
+    "jain": "Ginger is a root, so it is left out in Jain households. Check where the hing comes from. Extra green chilli or black pepper can replace the bite of the ginger.",
     "diabetic": "The rice dominates the carbohydrate, and jaggery here is only a teaspoon, so the main lever is portion size. Cooling the rice before mixing, adding a side of vegetables or curd, and taking a smaller serving can lower the glycaemic effect."
   },
   "puliyodarai/karnataka-puliyogare": {
@@ -1341,7 +1341,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Mustard"
     ],
     "fasting": "Not suitable for a fast as written: rice, chana and urad dal, mustard and regular salt are used. It is better kept as a prasadam to eat after a vrat.",
-    "diabetic": "The jaggery and dry coconut add a little sugar and fat on top of the rice, so one serving is a sensible limit. Reducing the jaggery, using less rice per portion and adding vegetables or curd on the side can reduce the spike."
+    "diabetic": "The jaggery and dry coconut add a little sugar and fat on top of the rice. So one serving is a sensible limit. Use less jaggery and less rice per portion. Add vegetables or curd on the side. These can reduce the sudden rise in blood sugar."
   },
   "pinda/north-gaya": {
     "nutrition": {
@@ -1372,8 +1372,8 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk",
       "Sesame"
     ],
-    "fasting": "A pinda is a ritual offering and the shraddha meal is eaten after the rite, so this is not a vrat dish and fasting substitutions do not apply.",
-    "diabetic": "The pinda itself has no added sugar and little carbohydrate per ball; the rest of the shraddha meal (rice, vada, jaggery payasam) is where the load lies. Smaller helpings of rice and payasam and extra vegetable sides help."
+    "fasting": "A pinda is a ritual offering. The shraddha meal is eaten after the rite. So this is not a vrat dish, and fasting swaps do not apply.",
+    "diabetic": "The pinda itself has no added sugar and little carbohydrate per ball. The load lies in the rest of the shraddha meal (rice, vada, jaggery payasam). Smaller helpings of rice and payasam help. Extra vegetable sides also help."
   },
   "ghewar/rajasthan": {
     "nutrition": {
@@ -1390,7 +1390,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Tree nuts (pistachios, almonds)"
     ],
     "fasting": "Not suitable for a vrat: the base is maida and it is syrup-soaked and topped with rabri. It is a festive sweet shared after the day's observances.",
-    "diabetic": "One of the heaviest items in this group: refined flour, a sugar-syrup soak, absorbed ghee and sweet rabri in one piece. A small slice shared among several people, or the plain unsoaked disc without syrup, reduces the load; it is best eaten after a balanced meal rather than alone."
+    "diabetic": "This is one of the heaviest items in this group. One piece has refined flour, a sugar-syrup soak, absorbed ghee and sweet rabri. Share a small slice among several people, or eat the plain disc without syrup. This reduces the load. It is best eaten after a balanced meal, not alone."
   },
   "makhan-mishri/braj": {
     "nutrition": {
@@ -1404,7 +1404,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
     "allergens": [
       "Milk"
     ],
-    "fasting": "Suits Ekadashi, Janmashtami and Monday fasts well as it has no grain, pulse or salt; use unsalted butter, which the recipe already specifies. Mishri is generally accepted in vrat food.",
+    "fasting": "It has no grain, pulse or salt. So it suits Ekadashi, Janmashtami and Monday fasts well. Use unsalted butter, as the recipe already says. Mishri is generally accepted in vrat food.",
     "diabetic": "Mostly fat with a little sugar; a small serving gives few carbohydrates but is high in saturated fat for its size. Using only a pinch of mishri and keeping to a spoonful keeps the sugar low."
   },
   "halwa-sheera/sikh-kada-prasad": {
@@ -1420,7 +1420,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Gluten (wheat)"
     ],
     "fasting": "Wheat is a grain, so kada prasad is not suitable for Ekadashi or Navratri fasts that avoid grains. In a gurdwara it is simply received as sacrament and is not tied to a vrat.",
-    "diabetic": "One 50 g handful carries about 8 g of sugar and a lot of ghee, so a small handful is the practical portion. Eating it after a meal rather than on an empty stomach slows the sugar rise."
+    "diabetic": "One 50 g handful carries about 8 g of sugar and a lot of ghee. So a small handful is the practical portion. Eat it after a meal, not on an empty stomach. This slows the sugar rise."
   },
   "halwa-sheera/maharashtra-gujarat-sheera": {
     "nutrition": {
@@ -1437,7 +1437,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Tree nuts (cashews)"
     ],
     "fasting": "Semolina is wheat, so this sheera is not suitable for Ekadashi or Navratri. A vrat sheera is usually made with rajgira or singhara flour instead, which is a different recipe.",
-    "diabetic": "The sava measure makes this rich, with about 32 g of sugar per serving. A smaller portion, or the lighter ghee and sugar amounts the recipe itself allows, lowers the load; a ripe banana already adds sweetness."
+    "diabetic": "The sava measure makes this rich, with about 32 g of sugar per serving. A smaller portion lowers the load. So do the lighter ghee and sugar amounts that the recipe itself allows. A ripe banana already adds sweetness."
   },
   "halwa-sheera/andhra-annavaram": {
     "nutrition": {
@@ -1454,7 +1454,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Tree nuts (cashews)"
     ],
     "fasting": "Cracked wheat is a grain, so this prasadam is not suitable for Ekadashi or Navratri fasts that avoid grains.",
-    "diabetic": "Broken wheat keeps more fibre than fine semolina, but with about 20 g of sugar per serving a small portion is still sensible. Using jaggery does not meaningfully reduce the sugar load."
+    "diabetic": "Broken wheat keeps more fibre than fine semolina. But it has about 20 g of sugar per serving, so a small portion is still sensible. Using jaggery does not meaningfully reduce the sugar load."
   },
   "sweet-pongal/tamil-sakkarai": {
     "nutrition": {
@@ -1469,7 +1469,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk",
       "Tree nuts (cashews)"
     ],
-    "fasting": "Rice and moong dal are a grain and a pulse, so this is not suitable for Ekadashi or Navratri fasts that avoid both. It belongs to the Thai Pongal feast rather than a fast.",
+    "fasting": "Rice is a grain and moong dal is a pulse. So this is not suitable for Ekadashi or Navratri fasts that avoid both. It belongs to the Thai Pongal feast, not a fast.",
     "diabetic": "About 24 g of sugar per serving, mostly from jaggery, which acts much like sugar in the body. A small portion, with the moong dal and milk already slowing digestion a little, is the practical approach."
   },
   "sweet-pongal/andhra-chakkera": {
@@ -1486,7 +1486,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Tree nuts (cashews)"
     ],
     "fasting": "It uses rice and moong dal, so it is not suitable for Ekadashi or Navratri fasts that avoid grains and pulses.",
-    "diabetic": "With about 28 g of sugar per serving this is the sweetest of the three; the recipe's own option of 3/4 cup jaggery and a small portion both help."
+    "diabetic": "With about 28 g of sugar per serving, this is the sweetest of the three. A small portion helps. So does the recipe’s own option of 3/4 cup jaggery."
   },
   "sweet-pongal/karnataka-sihi": {
     "nutrition": {
@@ -1519,7 +1519,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Tree nuts (almonds, pistachios)"
     ],
     "fasting": "Vermicelli is wheat, so sev is not suitable for Ekadashi or Navratri. It belongs to Navroz rather than a vrat.",
-    "diabetic": "About 20 g of sugar per serving. Vermicelli cooked in milk raises blood sugar fairly quickly, so a smaller portion and reduced sugar (the recipe says it can be adjusted) help."
+    "diabetic": "About 20 g of sugar per serving. Vermicelli cooked in milk raises blood sugar fairly quickly. A smaller portion helps. So does less sugar (the recipe says it can be adjusted)."
   },
   "sev-ravo/parsi-ravo": {
     "nutrition": {
