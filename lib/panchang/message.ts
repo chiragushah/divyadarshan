@@ -41,8 +41,8 @@ export function buildHourly(p: PanchangDay, link?: string): string {
   const plan = buildPlan(p).filter(s => !s.night)
   const lines: string[] = [`🕉️ *Hour by hour · ${dateLong(p.dateKey)}* · ${p.location.name}`, '']
   for (const s of plan) {
-    const tag = s.cautions.length ? ` _(${s.cautions[0]})_` : s.bonus.length ? ` _(${s.bonus[0]})_` : ''
-    lines.push(`${DOT[s.rating]} ${fmtTime(s.start)} – ${fmtEnd(s.end, p.dateKey)}  *${s.hora}*  ${s.goodFor[0]}${tag}`)
+    const tag = s.cautions.length ? ` _(${s.cautions.join(', ')})_` : s.bonus.length ? ` _(${s.bonus[0]})_` : ''
+    lines.push(`${DOT[s.rating]} ${fmtTime(s.start)} – ${fmtEnd(s.end, p.dateKey)}  *${s.hora}* · ${s.choghadiya}  ${s.goodFor[0]}${tag}`)
   }
   lines.push('', '🟢 excellent  🟡 good  ⚪ neutral  🔴 avoid new starts')
   if (link) lines.push('', `Full day with night hours: ${link}`)

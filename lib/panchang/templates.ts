@@ -1,6 +1,6 @@
 // Parameter builders for the two WhatsApp templates. Template text to submit in Meta Business Manager is in docs/whatsapp-templates.md.
 import { type PanchangDay, fmtTime, fmtEnd, tithiLabel } from './engine'
-import { buildPlan, bestSlots, type PlanSlot } from './plan'
+import { buildPlan, bestSlots, mergeWindows, type PlanSlot } from './plan'
 
 export function digestParams(p: PanchangDay): string[] {
   const tl = tithiLabel(p.tithiAtSunrise)
@@ -32,7 +32,8 @@ export function alertEvents(p: PanchangDay): AlertEvent[] {
   ]
   // No pre-dawn pings: skip Brahma Muhurta alerts that would land before 05:00 IST.
   if (new Date(Date.parse(p.brahmaMuhurta.start) + 5.5 * 3600e3).getUTCHours() < 5) ev.shift()
-  buildPlan(p).filter((s: PlanSlot) => s.rating === 'Excellent' && !s.night).forEach(s =>
-    ev.push({ key: `hora-${s.start.slice(11,16)}`, label: `${s.hora} hora begins`, start: s.start, end: s.end, rating: s.rating, goodFor: s.goodFor.slice(0, 2).join(', ') }))
+  mergeWindows(buildPlan(p), (s: PlanSlot) => s.rating === 'Excellent' && !s.night && s.cautions.length === 0 && !s.bonus.includes('Abhijit Muhurat'))
+    .filter(w => Date.parse(w.end) - Date.parse(w.start) >= 15 * 60e3)
+    .forEach(s => ev.push({ key: `win-${s.start.slice(11, 16)}`, label: `Excellent window begins (${s.hora} hora, ${s.choghadiya})`, start: s.start, end: s.end, rating: s.rating, goodFor: s.goodFor.slice(0, 2).join(', ') }))
   return ev
 }

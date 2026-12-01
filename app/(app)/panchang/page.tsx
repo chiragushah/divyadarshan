@@ -209,7 +209,7 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
         <section className="card card-p" style={{ marginBottom: 20 }}>
           <h2 className="font-serif" style={{ fontSize: 21, fontWeight: 600, marginBottom: 4 }}>Hour by hour: what to do when</h2>
           <p style={{ fontSize: 13.5, color: 'var(--muted)', lineHeight: 1.6, marginBottom: 14 }}>
-            Each row is one hora (planetary hour). The rating combines the hora lord, the Choghadiya, Rahu Kaal, Yamaganda, Gulika and Abhijit. Day horas run from sunrise to sunset, night horas from sunset to the next sunrise. Hora and Choghadiya are separate systems; the rating is this app's simple combination of them. It does not consider your personal horoscope (janma nakshatra, tarabala, chandrabala) or the day's tithi, nakshatra, yoga and karana.
+            Each row is a stretch of time in which nothing changes: the same hora (planetary hour), the same Choghadiya and the same muhurat. A new row starts whenever any one of them changes, so the times here match the muhurat cards and the Choghadiya table exactly. The rating combines the hora lord and the Choghadiya; Rahu Kaal is always marked to avoid new starts. Hora and Choghadiya are separate systems; the rating is this app's simple combination of them. It does not consider your personal horoscope (janma nakshatra, tarabala, chandrabala) or the day's tithi, nakshatra, yoga and karana.
           </p>
           {[false, true].map(night => (
             <div key={String(night)} style={{ marginBottom: night ? 0 : 18 }}>
