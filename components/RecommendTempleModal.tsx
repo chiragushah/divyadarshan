@@ -1,4 +1,5 @@
 'use client'
+import { LIVE_DARSHAN } from '@/lib/featureFlags'
 import { useState } from 'react'
 import { useSession } from 'next-auth/react'
 import { Landmark, X, Plus } from 'lucide-react'
@@ -158,11 +159,13 @@ export default function RecommendTempleModal({ onClose }: { onClose: () => void 
                   <label style={lbl}>Latitude</label>
                   <input style={inp} placeholder="e.g. 19.0176" value={form.lat} onChange={e => set('lat', e.target.value)} />
                 </div>
+                {LIVE_DARSHAN && (
                 <div style={{ gridColumn:'1/-1', display:'flex', alignItems:'center', gap:10, marginTop:4 }}>
                   <input type="checkbox" checked={form.has_live} onChange={e => set('has_live', e.target.checked)} style={{ width:16, height:16, accentColor:'#8B1A1A', cursor:'pointer' }} />
                   <span style={{ fontSize:13 }}>This temple has a live darshan stream</span>
                 </div>
-                {form.has_live && (
+                )}
+                {LIVE_DARSHAN && form.has_live && (
                   <div style={{ gridColumn:'1/-1' }}>
                     <label style={lbl}>Live Stream URL</label>
                     <input style={inp} placeholder="YouTube or website link…" value={form.live_url} onChange={e => set('live_url', e.target.value)} />

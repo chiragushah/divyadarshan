@@ -11,7 +11,7 @@ export async function GET(req: NextRequest) {
   if (!token) return NextResponse.json({ error: 'Unauthorised' }, { status: 401 })
   await connectDB()
   if (!(await (AdminSession as any).findOne({ token, expires_at: { $gt: new Date() } }).lean())) return NextResponse.json({ error: 'Unauthorised' }, { status: 401 })
-  const rows: any[] = await (Temple as any).find({}).sort({ state: 1, name: 1 }).lean()
+  const rows: any[] = await (Temple as any).find({}).setOptions({ rawImages: true }).sort({ state: 1, name: 1 }).lean()
   const has = (v: any) => (Array.isArray(v) ? v.length > 0 : v && typeof v === 'object' ? Object.keys(v).length > 0 : !!(v && String(v).trim()))
   const checks: [string, (t: any) => boolean][] = [
     ['description', t => String(t.extended_description || t.description || '').length >= 120],

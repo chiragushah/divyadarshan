@@ -179,13 +179,16 @@ for (const op of ['find', 'findOne', 'countDocuments'] as const) {
 }
 
 // Fill missing or dead images from the audited Commons list (lib/data/templeImageFixes.ts) on every read.
-TempleSchema.post('find', function (docs: any) { if (Array.isArray(docs)) docs.forEach(applyImageFix) })
+// Only plain (lean) reads are overlaid, so a hydrated document is never made dirty and cannot save the overlay.
+// Admin tools that must see what is really stored pass .setOptions({ rawImages: true }).
+const overlayOn = (q: any) => !!q.mongooseOptions?.().lean && !q.getOptions?.().rawImages
+TempleSchema.post('find', function (this: any, docs: any) { if (overlayOn(this) && Array.isArray(docs)) docs.forEach(applyImageFix) })
 TempleSchema.post('findOne', function (this: any, doc: any) {
-  if (!doc) return
+  if (!doc || !overlayOn(this)) return
+  if (typeof doc.slug === 'string') { applyImageFix(doc); return }
   // A query that selects only image fields has no slug on the result; take it from the filter.
-  const slug = typeof doc.slug === 'string' ? doc.slug : this.getFilter?.().slug
-  if (typeof slug === 'string' && typeof doc.slug !== 'string') { const tmp = applyImageFix({ ...(doc.toObject?.() ?? doc), slug }); doc.image_url = tmp.image_url; return }
-  applyImageFix(doc)
+  const slug = this.getFilter?.().slug
+  if (typeof slug === 'string') { const tmp = applyImageFix({ ...doc, slug }); doc.image_url = tmp.image_url; doc.image_credit = tmp.image_credit; doc.image_credit_url = tmp.image_credit_url }
 })
 
 export const Temple = models.Temple || model<ITemple>('Temple', TempleSchema)

@@ -44,7 +44,7 @@ export async function GET(req: NextRequest) {
 
   try {
     await connectDB()
-    const all = await Temple.find({})
+    const all = await Temple.find({}).setOptions({ rawImages: true })
       .select('slug name city state deity description timing how_to_reach poojas facilities lat lng nearby_places image_url blob_image_url has_live live_url')
       .lean() as any[]
 

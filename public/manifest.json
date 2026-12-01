@@ -1,7 +1,7 @@
 {
   "name": "DivyaDarshanam - India's Temple Explorer",
   "short_name": "DivyaDarshanam",
-  "description": "Explore 370+ temples, plan your yatra with AI, discover live darshan",
+  "description": "Explore 370+ temples, plan your yatra with AI, daily panchang and muhurat",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FDFAF6",

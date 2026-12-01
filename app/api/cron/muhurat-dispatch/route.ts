@@ -9,8 +9,9 @@ import { sendTemplate, waConfigured, normalisePhone } from '@/lib/whatsapp'
 export const dynamic = 'force-dynamic'
 export const maxDuration = 60
 
-const WINDOW_MIN = 40           // runs every 15 min; slack covers delayed or skipped runs (keys prevent repeats)
+const WINDOW_MIN = 60           // runs every 15 min; slack covers delayed or skipped runs (keys prevent repeats)
 const DIGEST_FROM_IST_HOUR = 5  // send the morning digest from 05:00 IST
+const DIGEST_UNTIL_IST_HOUR = 11 // and never after 11:59 IST (no "morning" message at night)
 
 // Called every 15 minutes. Optional ?test=<phone> sends one digest + one alert to that number only.
 export async function GET(req: NextRequest) {
@@ -26,7 +27,9 @@ export async function GET(req: NextRequest) {
   const testPhone = normalisePhone(req.nextUrl.searchParams.get('test') || '')
   if (testPhone) {
     const p = computePanchang(y, m, d, resolveCity('Pune'))
-    const ev = alertEvents(p)[1]
+    const evs = alertEvents(p)
+    const ev = evs.find(e => e.key === 'abhijit') ?? evs[0]
+    if (!ev) return NextResponse.json({ ...out, test: true, digest: await sendTemplate(testPhone, digestT, digestParams(p)), alert: null })
     const r1 = await sendTemplate(testPhone, digestT, digestParams(p))
     const r2 = await sendTemplate(testPhone, alertT, alertParams(p, ev.label, ev.start, ev.end, ev.rating, ev.goodFor))
     return NextResponse.json({ ...out, test: true, digest: r1, alert: r2 })
@@ -44,7 +47,7 @@ export async function GET(req: NextRequest) {
     let keys: string[] = (s.sent_alert_keys || []).filter((k: string) => k.startsWith(dayKey))
     let err = ''
 
-    if (s.digest && s.last_digest_date !== dayKey && istHour >= DIGEST_FROM_IST_HOUR) {
+    if (s.digest && s.last_digest_date !== dayKey && istHour >= DIGEST_FROM_IST_HOUR && istHour <= DIGEST_UNTIL_IST_HOUR) {
       const r = await sendTemplate(s.phone, digestT, digestParams(p))
       if (r.ok) { s.last_digest_date = dayKey; out.digests++ } else { out.failed++; err = r.error || 'send failed' }
     }
@@ -61,7 +64,7 @@ export async function GET(req: NextRequest) {
     }
     s.sent_alert_keys = keys
     s.last_error = err
-    await s.save()
+    try { await s.save() } catch { out.failed++ }   // one bad record must not stop the rest
   }
   return NextResponse.json(out)
 }

@@ -117,11 +117,13 @@ export function vishtiSpans(p: PanchangDay): { start: string; end: string }[] {
 }
 
 /** The part of Abhijit that is clear of Rahu Kaal and Yamaganda (null on Wednesday, or when under 15 minutes is left). */
-export function abhijitClear(p: PanchangDay): { start: string; end: string; trimmed: boolean } | null {
+export function abhijitClear(p: PanchangDay, strict = false): { start: string; end: string; trimmed: boolean } | null {
   if (p.varaIndex === 3) return null
+  // strict (used for alerts): also clear of Gulika, and not at all during Bhadra.
   let s = t(p.abhijit.start), e = t(p.abhijit.end)
   const s0 = s, e0 = e
-  for (const k of [p.rahuKaal, p.yamaganda]) {
+  if (strict && vishtiSpans(p).some(v => t(v.start) < e && t(v.end) > s)) return null
+  for (const k of strict ? [p.rahuKaal, p.yamaganda, p.gulika] : [p.rahuKaal, p.yamaganda]) {
     const ks = t(k.start), ke = t(k.end)
     if (ke <= s || ks >= e) continue
     if (ks <= s) s = Math.min(e, ke)        // kaal covers the opening part

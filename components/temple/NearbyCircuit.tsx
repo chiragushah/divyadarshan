@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { LIVE_DARSHAN } from '@/lib/featureFlags'
 import { Route, MapPin, Navigation, CalendarDays, Radio } from 'lucide-react'
 import type { Circuit } from '@/lib/nearbyCircuit'
 
@@ -49,7 +50,7 @@ export default function NearbyCircuit({ circuit, mapsUrl, anchorName, title = 'B
               <div style={{ minWidth: 0 }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 7, flexWrap: 'wrap' }}>
                   <span style={{ fontWeight: 700, fontSize: 14, color: 'var(--ink)' }}>{s.name}</span>
-                  {s.has_live && (
+                  {LIVE_DARSHAN && s.has_live && (
                     <span style={{ display: 'inline-flex', alignItems: 'center', gap: 3, fontSize: 10, fontWeight: 700, color: '#B42318' }}><Radio size={11} /> LIVE</span>
                   )}
                 </div>

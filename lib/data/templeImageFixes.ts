@@ -108,7 +108,8 @@ export function applyImageFix<T extends Record<string, any>>(t: T): T {
   const ill = t.slug in LOCAL_TEMPLE_PHOTOS
   if (!f && !ill) return t
   const cur = String(t.blob_image_url || t.image_url || '')
-  if (cur && !/wikimedia|wikipedia/.test(cur)) return t
+  // A stored own-storage image wins, and so does a Wikimedia photo an admin picked after the audit (marked #ok).
+  if (cur && (!/wikimedia|wikipedia/.test(cur) || cur.endsWith('#ok'))) return t
   if (!f) {
     ;(t as any).image_url = `/temples/${t.slug}.jpg`
     ;(t as any).image_credit = LOCAL_TEMPLE_PHOTOS[t.slug]

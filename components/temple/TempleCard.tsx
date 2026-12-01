@@ -1,5 +1,6 @@
 'use client'
 import Link from 'next/link'
+import { LIVE_DARSHAN } from '@/lib/featureFlags'
 import { useState } from 'react'
 import { Landmark, Star } from 'lucide-react'
 import type { Temple } from '@/types'
@@ -88,7 +89,7 @@ function TempleImage({
         style={{ background: 'linear-gradient(to top, rgba(0,0,0,.55), transparent)' }} />
 
       {/* Live badge */}
-      {liveLabel && (
+      {LIVE_DARSHAN && liveLabel && (
         <span className="absolute top-3 left-3 badge-live" style={{ zIndex: 2 }}>
           <span className="live-dot" /> Live
         </span>
