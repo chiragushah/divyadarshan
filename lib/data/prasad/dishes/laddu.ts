@@ -158,7 +158,7 @@ const recipe: PrasadRecipe = {
         'Use jaggery syrup in place of sugar for a simple village-style, darker laddu. This is the custom in some village temples.',
         'For a vrat version, check your family’s rules. Some fasts do not allow gram flour. Then a laddu of kuttu or singhara flour is made in its place.',
         'To use less fat, bake the boondi on a tray. But it will not feel the same as the traditional one.',
-        'Jain-friendly: all ingredients are plant-based. Use ghee or oil from a source your family trusts, and do not serve it with any side dish that has onion.',
+        'Jain-friendly: there are no root vegetables, onion or garlic in it. Use ghee or oil from a source your family trusts, and do not serve it with any side dish that has onion.',
       ],
       tips: [
         'Learn the one-string test before you start. Practise it on a spoonful of sugar syrup.',
@@ -323,7 +323,7 @@ const recipe: PrasadRecipe = {
         'Add a pinch of nutmeg or dried ginger powder along with the cardamom for a warmer smell.',
         'Make smaller laddus of 30–40 g to share among many guests.',
         'For a nut-free version, leave out the cashews and use extra raisins and melon seeds.',
-        'Jain-friendly: all ingredients are plant-based. Leave out the camphor if your family does not use it in food.',
+        'Jain-friendly: there are no root vegetables, onion or garlic in it. Leave out the camphor if your family does not use it in food.',
       ],
       tips: [
         'This is a home version in the Tirumala style. Do not call it the temple’s recipe.',
