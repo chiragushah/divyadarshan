@@ -129,7 +129,7 @@ const recipe: PrasadRecipe = {
       variations: [
         'Nine-day Golu plan, same tempering throughout: Day 1 white chickpeas — soak 8 hours, pressure cook 4 whistles. Day 2 black-eyed peas (karamani) — soak 4 hours, 3 whistles. Day 3 green gram (pachai payaru) — soak 6 hours, 2 whistles, keep whole. Day 4 peanuts (verkadalai) — boil in shell or shelled for 15 minutes with salt, no soak needed. Day 5 black chickpeas (kala chana) — soak overnight, 5 whistles. Day 6 rajma — soak overnight, 6 whistles, a little more salt. Day 7 whole masoor or kollu (horse gram) — soak 6 hours, 4 whistles, finish with pepper in place of green chilli. Day 8 green peas (pattani) — soak overnight, 3 whistles. Day 9 sweet sundal — boil the chana dal or moong 3 whistles, drain, and toss with jaggery syrup, coconut and cardamom, as a sweet finale.',
         'Add a pinch of sambar powder or a teaspoon of freshly ground pepper for a different flavour.',
-        'Substitute mango pieces (thokku mango) in summer for sweetness and sourness: add raw mango bits with the coconut.',
+        'Substitute raw mango pieces (maangai) in summer for sweetness and sourness: add raw mango bits with the coconut.',
         'Temple style: use sesame oil, omit green chilli and hing, and use only salt, mustard and curry leaf.',
         'Sweet sundal (made with a little jaggery) is made for Pongal by some families.',
         'For Jain or no-hing households, leave out the asafoetida and add a pinch of crushed pepper.',

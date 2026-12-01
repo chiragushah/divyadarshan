@@ -214,7 +214,7 @@ const recipe: PrasadRecipe = {
             '2 tbsp cashew pieces — fried in ghee until golden for crunch and richness',
             '2 tbsp raisins — fried in ghee until plump, for chewy sweetness',
             '2 tbsp melted ghee, extra — keeps the laddu moist and helps with binding',
-            '1 pinch edible camphor (pachha karpooram), optional — traditional in some South Indian sweets; use a tiny amount, as the taste is very strong',
+            '1 pinch edible camphor (pacha karpooram), optional — traditional in some South Indian sweets; use a tiny amount, as the taste is very strong',
           ],
         },
       ],
@@ -282,7 +282,7 @@ const recipe: PrasadRecipe = {
         },
       ],
       offering:
-        'Offered to Sri Venkateswara (Balaji) at home on Saturdays and during Brahmotsavam, Vaikuntha Ekadashi and Brahmotsavam-time pujas, after a ghee lamp is lit.',
+        'Offered to Sri Venkateswara (Balaji) at home on Saturdays and during Brahmotsavam and Vaikuntha Ekadashi pujas, after a ghee lamp is lit.',
       ritual: [
         'Cook with cleanliness and devotion: bathe first, tie the hair back, and keep the kitchen pure. Avoid tasting during cooking; the laddu is prepared for the Lord.',
         'Set a clean plate or banana leaf before the image of Venkateswara (Balaji) with a few tulsi leaves, and place one or more laddus on it.',

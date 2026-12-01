@@ -36,7 +36,7 @@ const recipe: PrasadRecipe = {
             '3/4 cup (150 g) grated jaggery — use a soft, golden jaggery (gur) rather than very dark, bitter jaggery; reduce to 1/2 cup if your jaggery is very sweet or your coconut is very juicy.',
             '1/2 tsp (1 g) green cardamom powder — grind the seeds fresh; pre-ground powder loses its perfume quickly.',
             '1/4 tsp nutmeg powder — a pinch of freshly grated nutmeg gives the characteristic Konkani warmth; do not use more or it becomes bitter.',
-            '1 tbsp (8 g) white poppy seeds (khus-khus) — dry-roast for a minute until they smell nutty and pop slightly; they add a gentle crunch and richness. Omit if not available or if restricted where you live.',
+            '1 tbsp (8 g) white poppy seeds (khaskhas) — dry-roast for a minute until they smell nutty and pop slightly; they add a gentle crunch and richness. Omit if not available or if restricted where you live.',
             '1 tsp (5 g) ghee — lets the coconut and jaggery cook without sticking and gives a glossy finish.',
           ],
         },
@@ -410,7 +410,7 @@ const recipe: PrasadRecipe = {
         'Over the days of the festival, offer a freshly made batch each morning if your family follows the custom of daily naivedya.',
       ],
       serving:
-        'Serve patoli hot, in the leaf, with a teaspoon of ghee or fresh coconut milk (nariyal ka doodh) on the side. Offer nevri on a plate with tea or milk. In a Goan or Konkani home the festival meal also includes sol kadhi, rice, vegetable preparations and several other sweets such as kheer and modak.',
+        'Serve patoli hot, in the leaf, with a teaspoon of ghee or fresh coconut milk (narlacho ros) on the side. Offer nevri on a plate with tea or milk. In a Goan or Konkani home the festival meal also includes sol kadhi, rice, vegetable preparations and several other sweets such as kheer and modak.',
       storage:
         'Patoli is best eaten the day it is made; it keeps for 1 day at room temperature in its leaves and 2 days in the refrigerator. Re-steam for 5 minutes. Nevri keeps for 2 weeks in an airtight tin at room temperature.',
       troubleshooting: [

@@ -3,7 +3,7 @@ import type { PrasadRecipe } from '../types'
 const recipe: PrasadRecipe = {
   id: 'thandai',
   name: 'Thandai',
-  alsoCalled: 'Sardai · Thandai · ठंडाई',
+  alsoCalled: 'Sardai · Shardai · ठंडाई',
   category: 'Drink',
   summary: 'Cooling almond-milk drink of Holi and Maha Shivaratri.',
   meaning:

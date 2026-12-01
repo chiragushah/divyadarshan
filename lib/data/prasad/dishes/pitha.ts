@@ -112,7 +112,7 @@ const recipe: PrasadRecipe = {
       offering: 'Offered to Lakshmi and household deities at Poush Sankranti.',
       ritual: [
         'Prepare a clean spot in the puja room and place a brass or banana-leaf plate in front of the images of Lakshmi and the household deities.',
-        'Arrange a selection of freshly made pithes on the plate — usually patishapta, puli, and pati — along with a small portion of nolen gur and a lit lamp.',
+        'Arrange a selection of freshly made pithes on the plate — usually patishapta, puli pithe and bhapa pithe — along with a small portion of nolen gur and a lit lamp.',
         'The eldest woman of the house offers the plate with a short prayer for the family’s prosperity and the new harvest, and a small portion is set aside in a separate bowl for the ancestors.',
         'After a few minutes, the pithes are distributed as prasad, first to elders and children, and then to neighbours and relatives who visit on Poush Sankranti.',
       ],
@@ -167,7 +167,7 @@ const recipe: PrasadRecipe = {
       cook: '25 min',
       equipment: [
         'Flat iron tava or non-stick griddle — a flat, evenly heated surface to spread and cook the thin pitha',
-        'Mortar and pestle (khal) or spice grinder — to crush the roasted sesame to a coarse powder with a little oil left in it',
+        'Mortar and pestle (ural) or spice grinder — to crush the roasted sesame to a coarse powder with a little oil left in it',
         'Heavy-bottomed pan for the laru — coconut and jaggery stick and scorch on a thin base',
         'Wet grinder or blender — to grind soaked rice to a smooth batter',
         'Flat spatula — to lift and roll the thin pitha without tearing it',

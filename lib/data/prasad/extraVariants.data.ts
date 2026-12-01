@@ -191,7 +191,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
             "1 1/2 cups (300 g) sugar - cooked to a sticky syrup",
             "3/4 cup (180 ml) water",
             "1/2 tsp cardamom powder - freshly ground",
-            "1/2 tsp aniseed (saunf) powder - the Incredible India page lists aniseed among Silao khaja's flavours",
+            "1/2 tsp fennel (saunf) powder - the Incredible India page lists aniseed among Silao khaja's flavours",
             "1 pinch black pepper powder (optional) - used in some published home versions"
           ]
         }
@@ -589,7 +589,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "culture": "Assamese households — Magh (Bhogali) Bihu",
       "title": "Narikol Laru",
       "intro": "Assam's coconut laddu is the simplest of the family: fresh coconut dry-roasted in an open pan, sweetened with sugar and rolled while warm. There is no khoa, no chhena and no flour; it is pale, soft and tastes of coconut. Made without the optional ghee, it is the only vegan version of this dish.",
-      "story": "Narikol means coconut in Assamese and laru is the Assamese form of laddu. Laru is among the foods typically made for Magh Bihu, the mid-January harvest festival also called Bhogali Bihu (bhog means feast); on Uruka, the eve, homes prepare laru, pitha, chira and curd for the next day. Narikol laru is also described as made regularly in Assamese homes, not only at Bihu.\n\nOn Bihu morning the meji, a stack of logs, bamboo or hay, is lit and prayers are offered for a safe hearth and a good year; published accounts list pitha and other foods among the offerings. No source we found describes a specific rite for laru, so the offering below is left to your family's custom.\n\nPublished recipes use grated coconut and sugar (one adds optional semolina); a jaggery version is a common home swap but we did not find it documented, so it is given only as an untested variation.",
+      "story": "Narikol means coconut in Assamese and laru is the Assamese form of laddu. Laru is among the foods typically made for Magh Bihu, the mid-January harvest festival also called Bhogali Bihu (bhog means feast); on Uruka, the eve, homes prepare laru, pitha, sira (flattened rice) and doi (curd) for the next day. Narikol laru is also described as made regularly in Assamese homes, not only at Bihu.\n\nOn Bihu morning the meji, a stack of logs, bamboo or hay, is lit and prayers are offered for a safe hearth and a good year; published accounts list pitha and other foods among the offerings. No source we found describes a specific rite for laru, so the offering below is left to your family's custom.\n\nPublished recipes use grated coconut and sugar (one adds optional semolina); a jaggery version is a common home swap but we did not find it documented, so it is given only as an untested variation.",
       "serves": "14–16 laru",
       "prep": "15 min",
       "cook": "20 min",
@@ -965,7 +965,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
             "8 cashews - whole",
             "1/4 cup (40 g) dry dates (kharik), pitted and chopped - they soften and puff slightly; they give sweetness and bind the powder",
             "1 tbsp fennel seeds (saunf) - the mildest sweet aroma in the mix",
-            "1 tbsp poppy seeds (khus-khus) - white; roast until just fragrant",
+            "1 tbsp poppy seeds (khaskhas) - white; roast until just fragrant",
             "1 tsp sesame seeds",
             "1 tsp coriander seeds",
             "1/2 cup (40 g) dry desiccated or sliced dry coconut (kopra) - kept coarse, not ground"
@@ -1080,14 +1080,14 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "region": "Bangladesh (East Bengal tradition)",
       "culture": "Bangladeshi Hindu households and puja mandaps - Durga Puja bhog",
       "title": "Bhoger Labra (Bangladesh style)",
-      "intro": "A ghee-cooked labra of gourds, papaya, pumpkin and roots, spiced with ginger and cumin-coriander paste, then finished with a separate panch phoron and red chilli chhonk. It uses more gourds and papaya than the usual Kolkata pandal labra, and some cooks add coconut.",
+      "intro": "A ghee-cooked labra of gourds, papaya, pumpkin and roots, spiced with ginger and cumin-coriander paste, then finished with a separate panch phoron and red chilli tempering (phoron). It uses more gourds and papaya than the usual Kolkata pandal labra, and some cooks add coconut.",
       "story": "Bangladeshi newspapers describe labra as a mixed vegetable dish made for puja, cooked without onion or garlic because it is a puja dish. UNB says it is offered to the goddesses as prasad; The Daily Star lists it on a puja menu with khichuri and says it is also eaten through the year, mostly at breakfast with rooti, paratha or luchi.\n\nThe two printed recipes draw on a wide range of vegetables: pumpkin, aubergine, green papaya, pointed gourd, ridge gourd, radish, cauliflower and carrot in one, and potato, sweet potato, taro, pumpkin, radish, carrot, raw banana, ridge gourd, cauliflower, cabbage, spinach and broad beans in the other. Fat is ghee in one and about 1/4 cup mustard oil with a spoon of ghee near the end in the other. Both use a cumin-based spice paste, panch phoron, bay leaf and dry red chilli, and neither uses onion or garlic.\n\nThe version below follows the first, ghee-led recipe, with coconut and mustard-oil frying from the second noted in the variations. The printed recipes give few quantities, so the amounts here are reasoned out for a family-size pot and untested.",
       "serves": "8 servings",
       "prep": "35 min",
       "cook": "40 min",
       "equipment": [
         "Wide heavy kadai or pot with a lid - the vegetables must cook in their own steam",
-        "Small tadka pan - for the final panch phoron chhonk",
+        "Small tadka pan - for the final panch phoron tempering",
         "Sharp knife and board - cut every vegetable into similar 3 cm pieces",
         "Mortar or grinder - for the ginger, cumin, coriander and optional coconut paste"
       ],
@@ -1098,7 +1098,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
             "250 g pumpkin, peeled, in 3 cm cubes - sweet, breaks down to thicken the gravy",
             "200 g brinjal (1 medium), in 3 cm cubes - soak in salt water so it keeps its colour",
             "150 g green papaya, peeled, in 3 cm cubes - mild and absorbent",
-            "150 g pointed gourd (parwal, 4 small), peeled in strips and halved - holds its shape",
+            "150 g pointed gourd (potol, 4 small), peeled in strips and halved - holds its shape",
             "150 g ridge gourd (1), peeled and cut in 3 cm pieces - releases water, so cook it last",
             "100 g radish, in thick half-moons",
             "100 g carrot (1 medium), in thick rounds",
@@ -1123,11 +1123,11 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
           ]
         },
         {
-          "group": "Fat and chhonk",
+          "group": "Fat and phoron",
           "items": [
-            "3 tbsp ghee, divided - 2 tbsp for cooking, 1 tbsp for the chhonk",
+            "3 tbsp ghee, divided - 2 tbsp for cooking, 1 tbsp for the phoron",
             "1 tsp panch phoron - equal parts fenugreek, nigella, cumin, fennel and black mustard seeds",
-            "1 dry red chilli for the chhonk",
+            "1 dry red chilli for the phoron",
             "1 tsp ghee, raw, to finish"
           ]
         }
@@ -1171,15 +1171,15 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
           "cue": "A spoon pulled through the pan leaves a clear line for a moment."
         },
         {
-          "title": "Make the chhonk",
-          "text": "In the small pan, heat 1 tbsp ghee on medium. Add the panch phoron and the remaining red chilli. When the seeds crackle and smell nutty, about 20-30 seconds, pour the chhonk straight over the labra.",
+          "title": "Make the phoron",
+          "text": "In the small pan, heat 1 tbsp ghee on medium. Add the panch phoron and the remaining red chilli. When the seeds crackle and smell nutty, about 20-30 seconds, pour the phoron straight over the labra.",
           "why": "The fresh tempering gives the aroma, which long cooking would otherwise lose.",
           "cue": "The seeds crackle in the ghee and the chilli darkens just before it burns."
         },
         {
           "title": "Finish",
           "text": "Cover and let the pot rest 2 minutes, then fold gently once. Check salt and sugar, and top with 1 tsp raw ghee.",
-          "why": "Resting lets the chhonk flavour spread; folding gently keeps the vegetables whole.",
+          "why": "Resting lets the phoron flavour spread; folding gently keeps the vegetables whole.",
           "cue": "Steam smells of ghee and toasted seeds; the vegetables remain in distinct pieces."
         }
       ],
@@ -1202,7 +1202,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
           "fix": "All were added together and overcooked. Add soft vegetables later and keep the heat low next time."
         },
         {
-          "problem": "The chhonk tastes bitter.",
+          "problem": "The phoron tastes bitter.",
           "fix": "Panch phoron burned. Cook it only 20-30 seconds on medium heat; remove the pan from the flame as soon as the seeds crackle."
         },
         {
@@ -1219,10 +1219,10 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "tips": [
         "Cut vegetables large and of similar size.",
         "Add vegetables in stages, hardest first.",
-        "Never skip the separate chhonk - that is where the fragrance comes from.",
+        "Never skip the separate phoron - that is where the fragrance comes from.",
         "Use only a little water; the vegetables supply the rest."
       ],
-      "differs": "Bangladeshi version: ghee, more gourds and papaya, cumin-coriander paste, optional coconut and a separate panch phoron chhonk, against the potato-and-cauliflower pandal labra of West Bengal."
+      "differs": "Bangladeshi version: ghee, more gourds and papaya, cumin-coriander paste, optional coconut and a separate panch phoron tempering, against the potato-and-cauliflower pandal labra of West Bengal."
     }
   ],
   "dalma": [
@@ -1231,7 +1231,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "region": "Odisha (Puri and across the state)",
       "culture": "Kartika Habisa vow - habisyalis and Odia Hindu households in the holy month of Kartika",
       "title": "Habisa Dalma",
-      "intro": "A pale, gentle moong dalma made without turmeric, potato, onion, garlic or mustard oil, cooked with raw banana, yam, arbi and pumpkin, and finished with ghee, roasted cumin and fresh coconut. The sour note, where it is available, comes from elephant apple (oou).",
+      "intro": "A pale, gentle moong dalma made without turmeric, potato, onion, garlic or mustard oil, cooked with raw banana, yam, saru and pumpkin, and finished with ghee, roasted cumin and fresh coconut. The sour note, where it is available, comes from elephant apple (oou).",
       "story": "Kartika is described as the most auspicious month for Odia Hindus. Many keep the Habisa vow, eating a single pure vegetarian meal a day, and many women, the habisyalis, travel to Puri to stay near Lord Jagannath for the month. Habisa dalma is described as the centrepiece of the Kartika meal and the trademark dish of the month.\n\nThe rules are stricter than for everyday dalma. Published accounts state that onion, garlic, mustard oil, turmeric and potato are left out; the recipes here use ghee and unroasted moong dal. The meal is built around ghee rice, a thin or semi-thick habisa dalma, boiled elephant apple with chilli (oou khata), a crushed lime-chilli relish and agasti saga bhaja.\n\nBecause the dish is meant to be plain, it relies on the vegetables for sweetness and body and on ghee and cumin for aroma. A few households temper at the start, others pour the ghee tempering over at the end; both are documented.",
       "serves": "4-5 servings",
       "prep": "20 min",
@@ -1248,8 +1248,8 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
           "items": [
             "3/4 cup (150 g) yellow moong dal, unroasted, washed 2-3 times and soaked 30 minutes - the soaked dal cooks soft with the vegetables",
             "1 medium raw banana (about 150 g), peeled, in 3 cm cubes - keep in water so it does not darken",
-            "2 arbi (taro, about 100 g), peeled, in 3 cm cubes",
-            "100 g elephant-foot yam (ole), peeled, in 3 cm cubes - rinse well",
+            "2 saru (taro, about 100 g), peeled, in 3 cm cubes",
+            "100 g elephant-foot yam (olua), peeled, in 3 cm cubes - rinse well",
             "100 g pumpkin, peeled, in 3 cm cubes",
             "2 small pieces elephant apple (oou), fresh or dried - optional; gives the traditional tang",
             "1 tsp grated ginger",
@@ -1299,8 +1299,8 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         },
         {
           "title": "Add the vegetables",
-          "text": "Add yam, arbi, raw banana, pumpkin and the elephant apple if using. Cover and cook on low for 30-35 minutes, stirring gently every 8 minutes, until the yam is fully tender.",
-          "why": "Yam and arbi are slowest; keeping the heat low lets the vegetables soften without breaking.",
+          "text": "Add yam, saru, raw banana, pumpkin and the elephant apple if using. Cover and cook on low for 30-35 minutes, stirring gently every 8 minutes, until the yam is fully tender.",
+          "why": "Yam and saru are slowest; keeping the heat low lets the vegetables soften without breaking.",
           "cue": "A fork slides into the yam and the pumpkin starts to dissolve into the dal."
         },
         {
@@ -1352,7 +1352,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         "Some households pour a ghee-cumin-chilli tempering over the finished dal instead of tempering at the start.",
         "Add a pinch of black pepper with the roasted cumin, as in the Kalinga TV version.",
         "Without elephant apple, a few drops of lime juice give a faint tang.",
-        "Not vegan (ghee); yam and arbi are roots, so it is not Jain."
+        "Not vegan (ghee); yam and saru are roots, so it is not Jain."
       ],
       "tips": [
         "Use unroasted moong dal.",
@@ -1393,7 +1393,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
           ]
         },
         {
-          "group": "Tempering (popu)",
+          "group": "Tempering (oggarane)",
           "items": [
             "2 tsp ghee",
             "1/2 tsp mustard seeds",

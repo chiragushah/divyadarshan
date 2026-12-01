@@ -3,7 +3,7 @@ import type { PrasadRecipe } from '../types'
 const recipe: PrasadRecipe = {
   id: 'kosambari',
   name: 'Kosambari & Vadapappu',
-  alsoCalled: 'Kosumalli · Soaked-moong salad · కోసంబరి',
+  alsoCalled: 'Kosumalli · Soaked-moong salad · ಕೋಸಂಬರಿ · వడపప్పు',
   category: 'Savoury',
   summary: 'Raw soaked-moong salad that accompanies panakam on Rama Navami.',
   meaning:

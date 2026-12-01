@@ -15,14 +15,14 @@ const recipe: PrasadRecipe = {
       culture: 'Malayali households and Sabarimala devotees',
       title: 'Unniyappam',
       intro:
-        'A thick batter of rice flour, ripe banana, jaggery, coconut bits and cardamom, fried in ghee or coconut oil in an appakara (a pan with round cups).',
+        'A thick batter of rice flour, ripe banana, jaggery, coconut bits and cardamom, fried in ghee or coconut oil in an appakkara (a pan with round cups).',
       story:
-        'Unniyappam is one of the most loved sweets of Kerala. The name comes from “unni”, meaning small or little one, and “appam”, and the sweet is said to be named for its small, round shape. It is traditionally offered in Kerala temples as a vazhipadu (a paid offering) to Ganapati, Bhagavathy and Shastha (Ayyappa), and it appears in the Sabarimala season among the sweets associated with the pilgrimage.\n\nThe heart of the dish is the batter: raw rice soaked and ground coarse, mixed with mashed ripe bananas and melted jaggery, and flavoured with cardamom, dry ginger, cumin and a handful of coconut bits fried in ghee. Kerala cooks prefer small, intensely sweet bananas such as njalipoovan, because they dissolve into the batter and add aroma. The batter is rested for several hours so that the rice softens and the flavours blend; some families allow a very mild fermentation, others add a pinch of baking soda or rice flour for lightness.\n\nIt is fried in a special cast-iron pan with round hollows called an appakara or unniyappa chatti, each hollow filled with a little ghee or coconut oil. Frying in a hollow gives the unniyappam its round shape, dark crisp crust and soft, almost custardy centre. Temple versions are cooked in large quantity in bronze vessels, but the home version follows the same pattern and is a staple of Onam, Vishu and Ashtami Rohini.',
+        'Unniyappam is one of the most loved sweets of Kerala. The name comes from “unni”, meaning small or little one, and “appam”, and the sweet is said to be named for its small, round shape. It is traditionally offered in Kerala temples as a vazhipadu (a paid offering) to Ganapati, Bhagavathy and Shastha (Ayyappa), and it appears in the Sabarimala season among the sweets associated with the pilgrimage.\n\nThe heart of the dish is the batter: raw rice soaked and ground coarse, mixed with mashed ripe bananas and melted jaggery, and flavoured with cardamom, dry ginger, cumin and a handful of coconut bits fried in ghee. Kerala cooks prefer small, intensely sweet bananas such as njalipoovan, because they dissolve into the batter and add aroma. The batter is rested for several hours so that the rice softens and the flavours blend; some families allow a very mild fermentation, others add a pinch of baking soda or rice flour for lightness.\n\nIt is fried in a special cast-iron pan with round hollows called an appakkara or unniyappa chatti, each hollow filled with a little ghee or coconut oil. Frying in a hollow gives the unniyappam its round shape, dark crisp crust and soft, almost custardy centre. Temple versions are cooked in large quantity in bronze vessels, but the home version follows the same pattern and is a staple of Onam, Vishu and Ashtami Rohini.',
       serves: '20 appams',
       prep: '20 min + 2 hrs resting',
       cook: '25 min',
       equipment: [
-        'Unniyappa chatti (appakara) — a cast-iron pan with 7–12 round hollows; if you do not have one, use a non-stick paniyaram pan',
+        'Unniyappa chatti (appakkara) — a cast-iron pan with 7–12 round hollows; if you do not have one, use a non-stick paniyaram pan',
         'Wet grinder or strong blender — rice must be ground to a coarse, slightly grainy paste, not a smooth batter',
         'Small frying pan — for frying the coconut bits in ghee until golden',
         'Long skewer or thin wooden stick — to turn each appam in its hollow without breaking it',
@@ -54,7 +54,7 @@ const recipe: PrasadRecipe = {
         'Wash the rice and soak it for 4 hours, then drain thoroughly in a colander for 15 minutes so no extra water gets into the batter.',
         'Melt the jaggery in 1/3 cup water over low heat, strain through a cloth and cool to lukewarm.',
         'Fry the coconut pieces in 1 tsp ghee until pale golden and set them aside.',
-        'Heat the appakara on low flame for a minute so it is warm before you add the fat.',
+        'Heat the appakkara on low flame for a minute so it is warm before you add the fat.',
       ],
       method: [
         {
@@ -82,8 +82,8 @@ const recipe: PrasadRecipe = {
           cue: 'You see golden flecks of coconut throughout the batter.',
         },
         {
-          title: 'Heat the appakara',
-          text: 'Place the appakara on medium-low heat. Add about 1/2 tsp of ghee or coconut oil into each hollow and let it heat for 1–2 minutes until the fat shimmers. Keep the heat steady; too hot burns the jaggery, too low makes the appams oily.',
+          title: 'Heat the appakkara',
+          text: 'Place the appakkara on medium-low heat. Add about 1/2 tsp of ghee or coconut oil into each hollow and let it heat for 1–2 minutes until the fat shimmers. Keep the heat steady; too hot burns the jaggery, too low makes the appams oily.',
           why: 'Properly heated fat sears the batter immediately and forms the crisp outer crust; cold fat makes the batter spread and absorb oil.',
           cue: 'A drop of batter dropped into a hollow sizzles gently and rises within seconds.',
         },
@@ -124,7 +124,7 @@ const recipe: PrasadRecipe = {
         },
         {
           problem: 'They are very oily.',
-          fix: 'The fat was not hot enough when the batter went in. Heat the appakara properly and use only 1/2 tsp of fat per hollow.',
+          fix: 'The fat was not hot enough when the batter went in. Heat the appakkara properly and use only 1/2 tsp of fat per hollow.',
         },
         {
           problem: 'The appams are hard and dense.',
@@ -132,7 +132,7 @@ const recipe: PrasadRecipe = {
         },
         {
           problem: 'The appams stick to the pan.',
-          fix: 'The pan was not seasoned or heated enough. Season an iron appakara with oil, heat it before adding batter, and use a thin skewer to loosen the edges.',
+          fix: 'The pan was not seasoned or heated enough. Season an iron appakkara with oil, heat it before adding batter, and use a thin skewer to loosen the edges.',
         },
       ],
       variations: [
@@ -148,7 +148,7 @@ const recipe: PrasadRecipe = {
         'Use very ripe bananas; underripe bananas make the appam starchy.',
         'Do not fill the hollows to the brim; the batter rises as it cooks.',
       ],
-      differs: 'Banana and coconut, fried in appakara.',
+      differs: 'Banana and coconut, fried in appakkara.',
     },
     {
       id: 'tamil-nei-appam',
@@ -273,7 +273,7 @@ const recipe: PrasadRecipe = {
         'Add 1 tbsp of roasted sesame seeds or a few fried coconut pieces to the batter for added flavour and crunch.',
         'Some families cook the appams in a paniyaram pan with a small amount of ghee in each hollow, which uses less ghee and gives rounder appams; the taste is similar but the edges are not lacy.',
         'For a vegan version, use coconut oil for frying; for a lighter version, shallow-fry in 2 tbsp ghee, turning often.',
-        'Substitute half the jaggery with palm jaggery (karupatti) for a deeper, earthier flavour typical of some southern districts.',
+        'Substitute half the jaggery with palm jaggery (karuppatti) for a deeper, earthier flavour typical of some southern districts.',
       ],
       tips: [
         'Keep the oil at medium heat so the inside cooks.',
@@ -281,7 +281,7 @@ const recipe: PrasadRecipe = {
         'Use a ripe banana; it gives sweetness and keeps the appam soft.',
         'Fry in small batches so the ghee temperature stays steady.',
       ],
-      differs: 'Deep-fried in ghee, no appakara.',
+      differs: 'Deep-fried in ghee, no appakkara.',
     },
   ],
 }

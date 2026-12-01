@@ -3,7 +3,7 @@ import type { PrasadRecipe } from '../types'
 const recipe: PrasadRecipe = {
   id: 'khaja',
   name: 'Khaja',
-  alsoCalled: 'Puri Khaja · Gaja · ଖଜା',
+  alsoCalled: 'Puri Khaja · Pheni · ଖଜା',
   category: 'Sweet',
   summary: 'Layered, syrup-soaked pastry of the Jagannath temple at Puri.',
   meaning:
@@ -119,7 +119,7 @@ const recipe: PrasadRecipe = {
         'Share the khaja among the family, first with elders; in Odisha it is customary to share Mahaprasad with all present regardless of caste or community.',
       ],
       serving:
-        'Serve at room temperature on a small plate, one or two pieces per person. It is eaten with the fingers, and the outer layers flake as you bite. Pair with a cup of tea; for temple-style Mahaprasad, serve alongside other dry sweets such as gaja and chhena poda.',
+        'Serve at room temperature on a small plate, one or two pieces per person. It is eaten with the fingers, and the outer layers flake as you bite. Pair with a cup of tea; for temple-style Mahaprasad, serve alongside other dry sweets such as gaja.',
       storage:
         'Store in an airtight tin at room temperature. Khaja keeps well for about a week in dry weather. If it softens in humid conditions, crisp it for 5 minutes in a low oven (120°C).',
       troubleshooting: [

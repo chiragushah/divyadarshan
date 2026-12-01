@@ -159,7 +159,7 @@ const recipe: PrasadRecipe = {
       intro:
         'Crisp puffed rice (muri) bound with caramelised jaggery syrup, shaped into rounds. In winter, nolen gur (date-palm jaggery) gives it a distinctive smoky aroma.',
       story:
-        'Moa is the sweet that Bengali children associate with winter and with Lakshmi Puja. The ingredients are cheap and domestic: muri, which every Bengali kitchen keeps in a tin, and jaggery, which in winter is the new date-palm gur that arrives in earthen pots. At Kojagori Lakshmi Puja on the full-moon night after Durga Puja, and again at Poush Sankranti in January, mothers make dozens of moa and give them to children and neighbours.\n\nThe Bengali moa is different from the Tamil pori urundai in that it is larger, softer and often flavoured with only a little cardamom and ghee, so that the taste of the gur shines through. In Odisha, a similar sweet called mudhi laddoo is made for Lakshmi Puja on Thursdays in the month of Margashira, and for Makar Sankranti.\n\nAs an offering, moa represents the harvest. Muri is made from the new rice, and jaggery from the winter palm, so both are the “first fruits” of the season.',
+        'Moa is the sweet that Bengali children associate with winter and with Lakshmi Puja. The ingredients are cheap and domestic: muri, which every Bengali kitchen keeps in a tin, and jaggery, which in winter is the new date-palm gur that arrives in earthen pots. At Kojagori Lakshmi Puja on the full-moon night after Durga Puja, and again at Poush Sankranti in January, mothers make dozens of moa and give them to children and neighbours.\n\nThe Bengali moa is different from the Tamil pori urundai in that it is larger, softer and often flavoured with only a little cardamom and ghee, so that the taste of the gur shines through. In Odisha, a similar sweet called mudhi muan is made for Lakshmi Puja on Thursdays in the month of Margashira, and for Makar Sankranti.\n\nAs an offering, moa represents the harvest. Muri is made from the new rice, and jaggery from the winter palm, so both are the “first fruits” of the season.',
       serves: '12 moa',
       prep: '10 min',
       cook: '15 min',
@@ -269,7 +269,7 @@ const recipe: PrasadRecipe = {
         },
       ],
       variations: [
-        'In Odisha, mudhi laddoo is often made with a pinch of black pepper or dry ginger and with chopped coconut.',
+        'In Odisha, mudhi muan is often made with a pinch of black pepper or dry ginger and with chopped coconut.',
         'Some Bengali households add roasted peanuts or sesame to the moa for crunch.',
         'A version with nolen gur and a few drops of kewra water is a winter speciality.',
         'To make a vegan version, replace ghee with coconut oil; the sweet is otherwise already vegan and fasting-friendly.',

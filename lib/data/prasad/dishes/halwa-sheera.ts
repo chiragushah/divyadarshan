@@ -3,7 +3,7 @@ import type { PrasadRecipe } from '../types'
 const recipe: PrasadRecipe = {
   id: 'halwa-sheera',
   name: 'Halwa, Sheera & Kada Prasad',
-  alsoCalled: 'Karah Prasad · Sheera · Shiro · Satyanarayana Prasadam · कड़ा प्रसाद',
+  alsoCalled: 'Karah Prasad · Sheera · Shiro · Satyanarayana Prasadam · कड़ाह प्रसाद',
   category: 'Sweet',
   summary: 'Roasted-semolina or wheat-flour halwa in ghee and sugar — the prasad of gurdwaras and Satyanarayana puja.',
   meaning:
@@ -13,7 +13,7 @@ const recipe: PrasadRecipe = {
     {
       id: 'sikh-kada-prasad',
       region: 'Punjab & Sikh gurdwaras everywhere',
-      culture: 'Sikh tradition — Baisakhi, Guru Nanak Jayanti, Hola Mohalla',
+      culture: 'Sikh tradition — Baisakhi, Gurpurab, Hola Mohalla',
       title: 'Kada (Karah) Prasad',
       intro:
         'Whole-wheat flour, desi ghee and sugar in exactly equal parts by weight, roasted until deep golden and bound with hot sugar water. It is offered at the Guru Granth Sahib and handed to every person present.',

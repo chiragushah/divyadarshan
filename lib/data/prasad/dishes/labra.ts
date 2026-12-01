@@ -35,7 +35,7 @@ const recipe: PrasadRecipe = {
             '1 medium brinjal (about 200 g), in 3 cm cubes — soak in salted water so it does not blacken; adds silky texture',
             '1 large potato, in 3 cm cubes — thickens the gravy with its starch; use a floury variety',
             '1 small cauliflower, in medium florets (about 1½ cups) — a winter vegetable; do not use tiny florets, which will dissolve',
-            '100 g radish (mooli), in thick half-moons — gives a mild peppery note that balances the sweet pumpkin',
+            '100 g radish (mulo), in thick half-moons — gives a mild peppery note that balances the sweet pumpkin',
             '100 g broad beans (sheem), strings removed, cut in 3 cm pieces — or green peas; adds freshness and colour',
             '1 small raw green banana, peeled, in 3 cm cubes — optional, a traditional filler that holds its shape',
           ],

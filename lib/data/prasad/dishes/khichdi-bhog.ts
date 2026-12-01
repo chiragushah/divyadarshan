@@ -108,7 +108,7 @@ const recipe: PrasadRecipe = {
         'Distribute as prasad on sal-leaf or banana-leaf plates, everyone sitting together, with the family serving the others first. This is the "bhog" meal of the pandal.',
       ],
       serving:
-        'Serve piping hot on a leaf plate with a spoon of ghee on top, a portion of labra, crisp begun bhaja, tomato-date chutney and a small bowl of payesh. A papad and a lemon wedge are customary. At the pandal it is eaten with the hand, sitting in rows (pangat).',
+        'Serve piping hot on a leaf plate with a spoon of ghee on top, a portion of labra, crisp begun bhaja, tomato-date chutney and a small bowl of payesh. A papad and a lemon wedge are customary. At the pandal it is eaten with the hand, sitting in rows.',
       storage:
         'Best eaten the same day. Khichuri thickens as it cools; to reheat, add a few spoons of hot water per serving and warm on low heat, stirring, with a fresh spoon of ghee. Refrigerate for no more than a day.',
       troubleshooting: [
@@ -228,7 +228,7 @@ const recipe: PrasadRecipe = {
         },
       ],
       offering:
-        'Cooked in earthen pots on wood fires in the Ananda Bazaar and offered to Jagannath; the offering is called Abadha.',
+        'Cooked in earthen pots on wood fires in the temple kitchen (Rosa Ghara) and offered to Jagannath; it is then sold to pilgrims at the Ananda Bazaar; the offering is called Abadha.',
       ritual: [
         'Cook the khechudi after a bath, in a clean kitchen, using utensils reserved for the offering; do not taste it.',
         'Transfer it to a clean earthen bowl, brass plate or banana leaf, add a spoon of ghee on top and place a tulsi leaf if you offer to Jagannath.',
@@ -276,12 +276,12 @@ const recipe: PrasadRecipe = {
     {
       id: 'maharashtra-datta',
       region: 'Maharashtra',
-      culture: 'Datta temples — Gangapur, Audumbar; Datta Jayanti',
+      culture: 'Datta temples — Ganagapur, Audumbar; Datta Jayanti',
       title: 'Datta Khichdi (bhiksha)',
       intro:
         'A simple khichdi cooked with minimal spice and offered as bhiksha (alms) in memory of Dattatreya, who is Lord of alms-seekers. It is soft, mild and gently flavoured with ghee, cumin and ginger.',
       story:
-        'Dattatreya, the combined form of Brahma, Vishnu and Shiva, is traditionally pictured as a wandering ascetic accompanied by four dogs and a cow, who lives on alms. Because of this, devotees of Datta in Maharashtra — at places such as Ganagapur, Audumbar, Narsobawadi and Girnar — keep the custom of madhukari, collecting a little cooked food from several houses, as a way to honour his life of renunciation. A simple khichdi, cooked in ghee and offered as bhiksha, is the signature dish of this tradition.\n\nOn Datta Jayanti, which falls on Margashirsha Purnima, temples and homes cook khichdi in large quantity and serve it free to all who come, as an act of annadan (gift of food). The dish is deliberately plain and gentle, because it is meant to be shared with whoever knocks at the door, and because a wandering ascetic’s food was never meant to be rich.\n\nIt resembles the Odia khechudi in its simplicity, but the Maharashtrian version uses a coarser, more rustic style and is often paired with kadhi or a sweet. It is much plainer than Bengal’s bhoger khichuri, which is a festival feast.',
+        'Dattatreya, the combined form of Brahma, Vishnu and Shiva, is traditionally pictured as a wandering ascetic accompanied by four dogs and a cow, who lives on alms. Because of this, devotees of Datta — at places such as Narsobawadi and Audumbar in Maharashtra, Ganagapur in Karnataka and Girnar in Gujarat — keep the custom of madhukari, collecting a little cooked food from several houses, as a way to honour his life of renunciation. A simple khichdi, cooked in ghee and offered as bhiksha, is the signature dish of this tradition.\n\nOn Datta Jayanti, which falls on Margashirsha Purnima, temples and homes cook khichdi in large quantity and serve it free to all who come, as an act of annadan (gift of food). The dish is deliberately plain and gentle, because it is meant to be shared with whoever knocks at the door, and because a wandering ascetic’s food was never meant to be rich.\n\nIt resembles the Odia khechudi in its simplicity, but the Maharashtrian version uses a coarser, more rustic style and is often paired with kadhi or a sweet. It is much plainer than Bengal’s bhoger khichuri, which is a festival feast.',
       serves: '5 servings',
       prep: '10 min',
       cook: '30 min',

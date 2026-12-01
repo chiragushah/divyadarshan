@@ -101,7 +101,7 @@ const recipe: PrasadRecipe = {
         },
       ],
       offering:
-        'Offered at the lighting of the Karthigai lamps with nei appam, Murugan and Shiva shrines. Distributed to children.',
+        'Offered at the lighting of the Karthigai lamps with nei appam, at home and at Murugan and Shiva shrines. Distributed to children.',
       ritual: [
         'On Karthigai Deepam evening, clean the house and place rows of earthen lamps (agal vilakku) at the threshold, windows and the prayer room, filled with sesame or ghee and a fresh cotton wick.',
         'Arrange the pori and pori urundai on a banana leaf or plate in front of the deity, along with nei appam, fruit, betel and coconut.',

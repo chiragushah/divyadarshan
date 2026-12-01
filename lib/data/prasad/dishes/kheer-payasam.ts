@@ -292,8 +292,8 @@ const recipe: PrasadRecipe = {
       ],
       variations: [
         'In Bengal’s winter, some families add a spoon of khejur gur (date-palm jaggery) syrup plus a few pieces of fresh coconut for a coconut payesh.',
-        'Some homes use mawa (khoya) crumbled into the milk, or reduce the milk by half first, for a thicker payesh called ‘ghono payesh’.',
-        'A Poila Boishakh variation uses a handful of broken vermicelli or ‘seviyan’ instead of rice, making a payesh closer to sevaiyan.',
+        'Some homes use khoa kheer (reduced milk) crumbled into the milk, or reduce the milk by half first, for a thicker payesh called ‘ghono payesh’.',
+        'A Poila Boishakh variation uses a handful of broken vermicelli or ‘semai’ instead of rice, making a payesh closer to sevaiyan.',
         'A vrat-friendly payesh can be made with makhana (fox nuts) roasted in ghee and simmered in the milk with sugar, without rice.',
         'For those avoiding refined sugar, use only nolen gur or date syrup, added at the end as described.',
       ],

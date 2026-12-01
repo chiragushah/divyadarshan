@@ -161,11 +161,11 @@ const recipe: PrasadRecipe = {
       id: 'gujarat-chikki',
       region: 'Gujarat',
       culture: 'Gujarati households — Uttarayan',
-      title: 'Til ni Chikki',
+      title: 'Tal ni Chikki',
       intro:
         'A thin crunchy brittle of roasted sesame set in jaggery caramel, cut into diamonds. Eaten during the kite festival alongside undhiyu and jalebi.',
       story:
-        'Uttarayan is Gujarat’s Makar Sankranti, and for two days Ahmedabad, Surat and Vadodara disappear under a sky of kites. The rooftops are full of families flying kites from morning until the sun goes down, and the food is eaten on the roof, with sticky fingers: undhiyu with puri, jalebi with fafda, sugarcane, boiled peanuts, and til ni chikki, the brittle of sesame and jaggery.\n\nChikki is the most portable of the festival sweets. It does not melt in the sun, it can be eaten with one hand while holding a kite string with the other, and it gives quick energy through the cold morning. Sesame is believed to warm the body in winter, and the two ingredients are bound together by nothing more than jaggery cooked to a hard crack.\n\nWhere the Maharashtrian ladoo is soft and bound with a lighter syrup, the Gujarati chikki is cooked hotter, spread thin and cracked into pieces. The success of the sweet lies entirely in reaching the right temperature and working quickly while the caramel is still hot.',
+        'Uttarayan is Gujarat’s Makar Sankranti, and for two days Ahmedabad, Surat and Vadodara disappear under a sky of kites. The rooftops are full of families flying kites from morning until the sun goes down, and the food is eaten on the roof, with sticky fingers: undhiyu with puri, jalebi with fafda, sugarcane, boiled peanuts, and tal ni chikki, the brittle of sesame and jaggery.\n\nChikki is the most portable of the festival sweets. It does not melt in the sun, it can be eaten with one hand while holding a kite string with the other, and it gives quick energy through the cold morning. Sesame is believed to warm the body in winter, and the two ingredients are bound together by nothing more than jaggery cooked to a hard crack.\n\nWhere the Maharashtrian ladoo is soft and bound with a lighter syrup, the Gujarati chikki is cooked hotter, spread thin and cracked into pieces. The success of the sweet lies entirely in reaching the right temperature and working quickly while the caramel is still hot.',
       serves: '20 pieces',
       prep: '10 min',
       cook: '15 min',
@@ -242,7 +242,7 @@ const recipe: PrasadRecipe = {
         'Offered to Surya on Uttarayan morning, and given to relatives with kites and sugarcane.',
       ritual: [
         'On the morning of Uttarayan, bathe and offer water (arghya) to the rising sun while standing facing east, with folded hands.',
-        'Place a few pieces of til ni chikki on a clean plate along with sugarcane, boiled peanuts and a piece of jaggery, and set it before the household deity or the sun image.',
+        'Place a few pieces of tal ni chikki on a clean plate along with sugarcane, boiled peanuts and a piece of jaggery, and set it before the household deity or the sun image.',
         'Offer the plate with a short prayer for good health and prosperity through the sun’s northward journey. Light a ghee lamp and show it to the deity.',
         'After the offering, distribute the chikki to everyone, starting with the eldest, and exchange pieces with neighbours on the rooftops.',
         'Many families donate grain, sesame, jaggery and blankets to those in need on this day, believing that charity at Uttarayan is multiplied; a few pieces of chikki are often included.',

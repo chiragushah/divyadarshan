@@ -3,7 +3,7 @@ import type { PrasadRecipe } from '../types'
 const recipe: PrasadRecipe = {
   id: 'puri-mahaprasad',
   name: 'Puri Mahaprasad',
-  alsoCalled: 'Anna Mahaprasad · Abadha · Kanika · ମହାପ୍ରସାଦ',
+  alsoCalled: 'Anna Mahaprasad · Abadha · ମହାପ୍ରସାଦ',
   category: 'Full offering (bhog menu)',
   summary: 'The Jagannath temple’s sacred meal — rice, dalma, khechudi, kanika and khaja.',
   meaning:
@@ -25,7 +25,7 @@ const recipe: PrasadRecipe = {
         'Earthen pots (handi) of about 2 litres, one for each dish if you have them — clay gives the temple’s smoky, sweet aroma; season new pots by soaking them in water overnight and rubbing with oil',
         'A heavy-bottomed pot with a lid as a substitute — thin pans scorch the sugar in kanika and the dal in dalma',
         'A wooden spoon or ladle — metal spoons can crack clay and can react with the milk and sugar',
-        'A mortar and pestle (or sil-batta) — for the cumin, ginger and chilli paste in santula, which tastes better crushed than ground',
+        'A mortar and pestle (or sila-pua, the Odia grinding stone) — for the cumin, ginger and chilli paste in santula, which tastes better crushed than ground',
         'Banana leaves or leaf plates, if available — the Mahaprasad is eaten from leaf plates or clay dishes',
       ],
       ingredients: [

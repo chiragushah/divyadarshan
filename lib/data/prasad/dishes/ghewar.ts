@@ -17,7 +17,7 @@ const recipe: PrasadRecipe = {
       intro:
         'A crisp honeycomb disc of flour and ghee, soaked in light sugar syrup and topped with thickened sweet cream (rabri or malai), saffron and pistachios.',
       story:
-        'Ghewar belongs to the monsoon. In Rajasthan the rains of Savan bring Teej, the festival of Parvati and Shiva’s reunion, when women wear green, swing from trees and exchange gifts, and the sweet shops of Jaipur, Jodhpur and Udaipur fill with stacks of golden ghewar. It is also sent to married daughters as sindhara, the festival gift from their parents’ home, and a ghewar is tied up with the rakhi gifts at Raksha Bandhan. At Gangaur in spring, it is offered to Gauri.\n\nThe sweet is a kind of fried lace. A batter of flour, ghee and ice-cold water is beaten until it is as thin as buttermilk, and poured in a thin stream into a deep mould of boiling ghee. The ghee rushes up through the batter, making hundreds of small holes, and the disc sets into a honeycomb. It is lifted out, drained, dipped briefly in syrup, and either eaten plain, or crowned with rabri, the thickened sweet milk, to make the famous malai ghewar.\n\nTraditional halwais use a tall cylindrical mould and a long-handled ladle, and the skill is said to take years. For a home kitchen a deep, narrow steel pot or a ring mould works. The recipe asks for patience, and it will not be perfect the first time; the first disc is the one the cook eats while the others are offered.',
+        'Ghewar belongs to the monsoon. In Rajasthan the rains of Savan bring Teej, the festival of Parvati and Shiva’s reunion, when women wear green, swing from trees and exchange gifts, and the sweet shops of Jaipur, Jodhpur and Udaipur fill with stacks of golden ghewar. It is also sent to married daughters as sinjara, the festival gift from their parents’ home, and a ghewar is tied up with the rakhi gifts at Raksha Bandhan. At Gangaur in spring, it is offered to Gauri.\n\nThe sweet is a kind of fried lace. A batter of flour, ghee and ice-cold water is beaten until it is as thin as buttermilk, and poured in a thin stream into a deep mould of boiling ghee. The ghee rushes up through the batter, making hundreds of small holes, and the disc sets into a honeycomb. It is lifted out, drained, dipped briefly in syrup, and either eaten plain, or crowned with rabri, the thickened sweet milk, to make the famous malai ghewar.\n\nTraditional halwais use a tall cylindrical mould and a long-handled ladle, and the skill is said to take years. For a home kitchen a deep, narrow steel pot or a ring mould works. The recipe asks for patience, and it will not be perfect the first time; the first disc is the one the cook eats while the others are offered.',
       serves: '6 small ghewar',
       prep: '45 min + 1 hr resting',
       cook: '45 min',
@@ -121,12 +121,12 @@ const recipe: PrasadRecipe = {
           cue: 'The rabri sits on top as a thick layer and the base remains crisp underneath.',
         },
       ],
-      offering: 'Offered to Teej Mata or Gauri at Teej and Gangaur; sent as sindhara.',
+      offering: 'Offered to Teej Mata or Gauri at Teej and Gangaur; sent as sinjara.',
       ritual: [
         'On the morning of Teej or Gangaur, place the idol or picture of Gauri/Parvati on a clean cloth in the puja area, with fresh flowers, a lamp and a kalash of water.',
         'Arrange the ghewar on a clean plate with a little fruit and sweets; the topping of malai is often added just before the offering.',
         'The women of the house offer the sweet with a prayer for the husband’s long life and the family’s wellbeing, and sing traditional Teej or Gangaur songs.',
-        'The prasad is shared among the women first, and the remaining ghewar is distributed to family and guests; a portion is sent as sindhara to married daughters.',
+        'The prasad is shared among the women first, and the remaining ghewar is distributed to family and guests; a portion is sent as sinjara to married daughters.',
       ],
       serving:
         'Serve at room temperature on a flat plate, cut into wedges with a sharp knife. The plain ghewar is eaten with a spoon of rabri; the malai ghewar is served already topped. Pair with hot milk or tea. It is best eaten within a few hours of preparation.',

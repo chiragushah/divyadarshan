@@ -120,7 +120,7 @@ const recipe: PrasadRecipe = {
         },
       ],
       offering:
-        'Offered to Perumal at the ucha-kala (noon) pooja; distributed in donnai (leaf cups) to devotees.',
+        'Offered to Perumal at the uchi kaalam (noon) pooja; distributed in donnai (leaf cups) to devotees.',
       ritual: [
         'After the rice has rested, place it in a clean brass, bronze or leaf-lined vessel reserved for the deity, and add a little ghee on top to make it shiny.',
         'Offer it at the midday pooja, on a banana leaf or a plate before the deity, along with plain rice, ghee, fruit and a small cup of water. The vessel is placed on the floor or an altar, never directly on a bare floor.',

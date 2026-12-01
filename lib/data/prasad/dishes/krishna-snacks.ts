@@ -168,7 +168,7 @@ const recipe: PrasadRecipe = {
       id: 'karnataka-chakli',
       region: 'Karnataka (Udupi)',
       culture: 'Udupi Madhva Brahmin households — Krishna Janmashtami',
-      title: 'Chakli (Kodubale) and Sihi Avalakki',
+      title: 'Chakli (Chakkuli) and Sihi Avalakki',
       intro:
         'Udupi’s offering for Krishna is chakli (spiral rice-lentil snack) and sweet beaten rice with jaggery and coconut.',
       story:

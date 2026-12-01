@@ -145,7 +145,7 @@ const recipe: PrasadRecipe = {
       intro:
         'Water boiled with cloves, cardamom and tulsi, with a very small speck of edible (pachai) camphor. It is clear, fragrant and cooling, with no milk and no sugar, and is given in a small silver spoon, three times.',
       story:
-        'In the Sri Vaishnava temples of the South — Srirangam, Tirupati-Tirumala, Melkote, Kanchipuram — theertham is the holy water that has been used to bathe the deity or has been placed before him and blessed. It is distributed by the archaka (priest) in a small silver or brass spoon called the “uddharini” or “theertha pathram”, always three times: first sipped, second sipped, third touched to the head. It is clear, aromatic and lightly spiced.\n\nThe flavouring is traditional: cloves and cardamom for fragrance, tulsi for sanctity, and a trace of edible camphor, pachai karpooram, which gives a cool, medicinal note. Edible camphor is a specific substance, a natural purified camphor sold for temple use; ordinary puja camphor is toxic and must never be put in food or drink. Because the drink is clear, there is no sugar to ferment, and it keeps better than milk-based preparations.\n\nIn the Smartha and Vaishnava homes of Tamil Nadu and Karnataka, the same preparation is made on festival days and Ekadashi, with water that is set before the deity during pooja. Households vary in whether they add saffron, but all agree that it should be light, clear and slightly cool, never milky or sweet.',
+        'In the Sri Vaishnava temples of the South — Srirangam, Tirupati-Tirumala, Melkote, Kanchipuram — theertham is the holy water that has been used to bathe the deity or has been placed before him and blessed. It is distributed by the archaka (priest) in a small silver or brass spoon called the “uddharani” or “theertha pathram”, always three times: first sipped, second sipped, third touched to the head. It is clear, aromatic and lightly spiced.\n\nThe flavouring is traditional: cloves and cardamom for fragrance, tulsi for sanctity, and a trace of edible camphor, pachai karpooram, which gives a cool, medicinal note. Edible camphor is a specific substance, a natural purified camphor sold for temple use; ordinary puja camphor is toxic and must never be put in food or drink. Because the drink is clear, there is no sugar to ferment, and it keeps better than milk-based preparations.\n\nIn the Smartha and Vaishnava homes of Tamil Nadu and Karnataka, the same preparation is made on festival days and Ekadashi, with water that is set before the deity during pooja. Households vary in whether they add saffron, but all agree that it should be light, clear and slightly cool, never milky or sweet.',
       serves: '15–20 spoonfuls',
       prep: '5 min',
       cook: '10 min',
@@ -153,7 +153,7 @@ const recipe: PrasadRecipe = {
         'A small steel or brass saucepan — for boiling the water and spices; use a vessel reserved for pooja where possible.',
         'A silver, brass or steel pooja vessel (kalasam or small tumbler) — to hold the tirtham before the deity; silver is traditional because it keeps water pure.',
         'A clean cotton cloth or fine steel strainer — to strain out the cloves, cardamom shells and leaf pieces.',
-        'A small spoon (uddharini) — for pouring; a clean teaspoon works at home.',
+        'A small spoon (uddharani) — for pouring; a clean teaspoon works at home.',
       ],
       ingredients: [
         {

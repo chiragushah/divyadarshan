@@ -150,7 +150,7 @@ const recipe: PrasadRecipe = {
         },
       ],
       variations: [
-        'Some Braj households add a tablespoon of lotus-seed (makhana) powder or roasted lotus seeds, and a few strands of saffron crushed into the sugar, for a more festive version.',
+        'Some Braj households add a tablespoon of fox nut (makhana) powder or roasted lotus seeds, and a few strands of saffron crushed into the sugar, for a more festive version.',
         'For a fasting (vrat) panjiri, skip the gond if your family avoids it and use only makhana, almonds, coconut and raisins; use rock sugar (mishri) powder instead of refined sugar.',
         'Where coriander powder is hard to find fresh, some cooks substitute half the quantity with roasted singhara (water chestnut) flour for a firmer texture, though it is no longer purely dhaniya panjiri.',
         'For a vegan version, replace ghee with an equal weight of refined coconut oil, though the aroma is different and it is not suitable as a temple offering in most traditions.',

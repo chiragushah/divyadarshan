@@ -15,9 +15,9 @@ const recipe: PrasadRecipe = {
       culture: 'Telugu Vaishnava; Sri Rama Navami Kalyanam',
       title: 'Panakam (Bhadrachalam style)',
       intro:
-        'This is the panakam distributed at Bhadrachalam’s Sita Rama Kalyanam. Dry ginger (sunti) and crushed black pepper give it a gentle heat; it is served cool in small cups, with vadapappu (soaked moong) on the side.',
+        'This is the panakam distributed at Bhadrachalam’s Sita Rama Kalyanam. Dry ginger (sonti) and crushed black pepper give it a gentle heat; it is served cool in small cups, with vadapappu (soaked moong) on the side.',
       story:
-        'Every Sri Rama Navami, the Sita Rama Kalyanam is performed at the Bhadrachalam temple on the Godavari in Telangana, and panakam, along with vadapappu and chalimidi (a jaggery-rice flour sweet), is distributed to the huge crowds who attend. In Telugu homes the festival is called Sri Rama Navami and the panakam is made in the morning for the puja, then served to all who visit the house through the day.\n\nThe drink is simple: jaggery dissolved in cold water, scented with dry ginger (sunti), cardamom and a little black pepper. The cooling effect comes from the water and the warming spices keep the body from chilling in the afternoon heat. It is normally made in a large clay pot or brass vessel, which keeps it naturally cool, and ladled into small steel cups.\n\nWhat distinguishes Telangana and Andhra panakam from the Karnataka and Maharashtra versions is the spice trio of sunti, pepper and cardamom without lemon or fresh ginger. It is also usually served together with vadapappu, a plain soaked-moong salad, so the festival fare has both a sweet-warm drink and a cool protein.',
+        'Every Sri Rama Navami, the Sita Rama Kalyanam is performed at the Bhadrachalam temple on the Godavari in Telangana, and panakam, along with vadapappu and chalimidi (a jaggery-rice flour sweet), is distributed to the huge crowds who attend. In Telugu homes the festival is called Sri Rama Navami and the panakam is made in the morning for the puja, then served to all who visit the house through the day.\n\nThe drink is simple: jaggery dissolved in cold water, scented with dry ginger (sonti), cardamom and a little black pepper. The cooling effect comes from the water and the warming spices keep the body from chilling in the afternoon heat. It is normally made in a large clay pot or brass vessel, which keeps it naturally cool, and ladled into small steel cups.\n\nWhat distinguishes Telangana and Andhra panakam from the Karnataka and Maharashtra versions is the spice trio of sonti, pepper and cardamom without lemon or fresh ginger. It is also usually served together with vadapappu, a plain soaked-moong salad, so the festival fare has both a sweet-warm drink and a cool protein.',
       serves: '6–8 glasses',
       prep: '10 min',
       cook: '5 min',
@@ -32,7 +32,7 @@ const recipe: PrasadRecipe = {
           items: [
             '1 cup (200 g) powdered jaggery — use clean, pale-to-golden jaggery; very dark jaggery can taste burnt and tint the drink brown',
             '4 cups (950 ml) cold filtered water — chill it in a clay pot for an hour first if you can',
-            '1 tsp dry ginger powder (sunti podi) — freshly ground is much more aromatic than the shop-bought tin',
+            '1 tsp dry ginger powder (sonti podi) — freshly ground is much more aromatic than the shop-bought tin',
             '1/2 tsp cardamom powder — grind the seeds only; the husk makes the drink bitter',
             '1/4 tsp freshly cracked black pepper — crack it coarsely just before using for the best bite',
             '1 tsp lemon juice (optional) — a few drops lift the flavour, but are not part of the strictly traditional drink',
@@ -86,7 +86,7 @@ const recipe: PrasadRecipe = {
           title: 'Adjust with lemon and rest',
           text:
             'Add a few drops of lemon juice if using, stir once, and cover the pot with a clean cloth. Let the panakam rest for 15 minutes so the flavours blend and any fine dregs settle to the bottom.',
-          why: 'Resting lets the sunti and pepper release their flavour into the cold liquid, which they do slowly.',
+          why: 'Resting lets the sonti and pepper release their flavour into the cold liquid, which they do slowly.',
           cue: 'After 15 minutes the drink tastes rounder, with the sweetness and spice in balance.',
         },
         {
@@ -360,7 +360,7 @@ const recipe: PrasadRecipe = {
         },
       ],
       offering:
-        'Offered to Gauri on Chaitra Gauri along with soaked chana (usal) and served to every visitor; offered to Rama and Hanuman on Ram Navami.',
+        'Offered to Gauri on Chaitra Gauri along with soaked chana dal with raw mango (ambe dal) and served to every visitor; offered to Rama and Hanuman on Ram Navami.',
       ritual: [
         'Fill a small silver or steel cup with panha and place it on a plate in front of the Goddess Gauri’s swing or idol on Chaitra Gauri.',
         'Offer it along with the soaked chana, a piece of fruit and a spoon of the haldi-kumkum, with the words “Naivedyam samarpayami”.',

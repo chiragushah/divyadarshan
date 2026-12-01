@@ -58,8 +58,7 @@ export default function PrasadRecipePage({ params, searchParams }: Props) {
   const DIET_ORDER: DietTag[] = ['vegan', 'jain', 'vrat', 'no-onion-garlic']
   const mixed = DIET_ORDER.filter(t => dietRows.some(r => r.tags.includes(t)) && dietRows.some(r => !r.tags.includes(t)))
   const veganOthers = dietRows.filter(r => r.id !== variant.id && r.tags.includes('vegan'))
-  const ingredientText = JSON.stringify(variant.ingredients)
-  const glossary = glossaryFor(ingredientText)
+  const glossary = glossaryFor(variant.ingredients as any)
   const info = dishInfo(recipe.id)
   const vinfo = variantInfo(recipe.id, variant.id)
   const steps = variant.method.map(st => (typeof st === 'string' ? { title: '', text: st } : st))

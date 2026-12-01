@@ -30,7 +30,7 @@ const recipe: PrasadRecipe = {
       ingredients: [
         {
           items: [
-            '2 tbsp neem flowers (veepa puvvu) — fresh or dried, lightly roasted in ghee for 30 seconds; they supply the bitter note, so do not skip them',
+            '2 tbsp neem flowers (vepa puvvu) — fresh or dried, lightly roasted in ghee for 30 seconds; they supply the bitter note, so do not skip them',
             '1/4 cup (60 g) powdered jaggery — golden jaggery gives the sweet note and balances the sour',
             'Lemon-sized ball of tamarind (about 30 g) — soaked in warm water for 15 minutes and squeezed to a thin pulp for the sour taste',
             '1 small raw mango (about 100 g) — firm and sour, peeled and finely diced; it provides the astringent, surprising bite',
@@ -164,7 +164,7 @@ const recipe: PrasadRecipe = {
       prep: '15 min',
       cook: '2 min',
       equipment: [
-        'A mortar and pestle (okhli-musal) — to bruise the neem and jaggery together for a smooth blend.',
+        'A mortar and pestle (oralu-onake) — to bruise the neem and jaggery together for a smooth blend.',
         'A small steel or brass bowl — for mixing and offering; avoid aluminium because of the tamarind.',
         'A small frying pan — for roasting the neem flowers and coconut in ghee.',
         'Small leaf cups or spoons — for individual portions.',
@@ -294,7 +294,7 @@ const recipe: PrasadRecipe = {
       prep: '15 min',
       cook: 'None',
       equipment: [
-        'A small mortar and pestle or sil-batta — to crush the ajwain, neem and jaggery into a fine blend.',
+        'A small mortar and pestle or grinding stone — to crush the ajwain, neem and jaggery into a fine blend.',
         'A small steel bowl — for mixing and offering to the gudhi.',
         'A fine sieve — to strain tamarind pulp.',
         'Small leaf cups or spoons — for individual servings.',
@@ -419,7 +419,7 @@ const recipe: PrasadRecipe = {
       intro:
         'A cooked chutney of raw mango, jaggery, neem flowers, green chilli and salt, tempered with mustard and finished with a handful of roasted neem flowers. Served at the Puthandu feast.',
       story:
-        'Tamil New Year, Puthandu, falls on 14 April, the day the sun enters Mesha. The household welcomes it with a fresh kolam, a tray of auspicious items called kani (fruits, gold, flowers, a mirror), and a feast headed by mango pachadi. The pachadi holds the six tastes in a cooked form — sweet from jaggery, sour from raw mango, salt, bitter from neem flowers, pungent from green chilli and astringent from the mango skin.\n\nUnlike the Telugu raw pachadi, the Tamil version is cooked: the raw mango is simmered with jaggery until soft, then flavoured with chilli, and finally finished with a tempering of mustard and curry leaves. The texture is a thick, glossy, sweet-sour chutney that is served alongside the sadya.\n\nIt is part of a feast that includes vadai, payasam and sambar sadham. In temples, mangai pachadi is distributed with sweet pongal as prasad, and it is a dish that evokes the beginning of the mango season across the state.',
+        'Tamil New Year, Puthandu, falls on 14 April, the day the sun enters Mesha. The household welcomes it with a fresh kolam, a tray of auspicious items called kani (fruits, gold, flowers, a mirror), and a feast headed by mango pachadi. The pachadi holds the six tastes in a cooked form — sweet from jaggery, sour from raw mango, salt, bitter from neem flowers, pungent from green chilli and astringent from the mango skin.\n\nUnlike the Telugu raw pachadi, the Tamil version is cooked: the raw mango is simmered with jaggery until soft, then flavoured with chilli, and finally finished with a tempering of mustard and curry leaves. The texture is a thick, glossy, sweet-sour chutney that is served alongside the virundhu (festive meal).\n\nIt is part of a feast that includes vadai, payasam and sambar sadham. In temples, mangai pachadi is distributed with sweet pongal as prasad, and it is a dish that evokes the beginning of the mango season across the state.',
       serves: '6–8 people',
       prep: '15 min',
       cook: '15 min',
@@ -438,7 +438,7 @@ const recipe: PrasadRecipe = {
             '1/4 tsp turmeric powder — gives colour and an earthy taste',
             '1 green chilli, slit or 1/2 tsp red chilli powder — for the pungent taste',
             '1/2 tsp salt — adjusted to taste',
-            '1 tbsp neem flowers (vepam poo) — roasted in ghee for 30 seconds for a gentle bitterness',
+            '1 tbsp neem flowers (veppam poo) — roasted in ghee for 30 seconds for a gentle bitterness',
             '1 tsp ghee or sesame oil — for tempering',
             '1/2 tsp mustard seeds — for the tadka',
             '1 sprig curry leaves — fresh, about 8 leaves',
@@ -504,7 +504,7 @@ const recipe: PrasadRecipe = {
         },
       ],
       offering:
-        'Offered at the Puthandu puja along with the kani tray and the festival feast, then eaten as part of the sadya.',
+        'Offered at the Puthandu puja along with the kani tray and the festival feast, then eaten as part of the festive meal.',
       ritual: [
         'On the eve of Puthandu, arrange the kani tray with fruits, gold, flowers, a mirror and betel leaves, and view it first at dawn.',
         'Draw a fresh kolam at the entrance and hang mango leaves at the door.',

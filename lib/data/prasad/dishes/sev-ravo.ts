@@ -101,7 +101,7 @@ const recipe: PrasadRecipe = {
       ],
       offering: 'Eaten at the Navroz breakfast and offered to guests.',
       ritual: [
-        'On the morning of Navroz, bathe, dress in new or clean clothes, and prepare the Haft-sin or festive table with flowers, a mirror, a lamp, fruit, coloured eggs and a bowl of sev.',
+        'On the morning of Navroz, bathe, dress in new or clean clothes, and prepare the festive table with flowers, a mirror, a lamp, fruit, coloured eggs and a bowl of sev.',
         'Before eating, the eldest member stands before the table and says a short prayer for health and peace for the year, in the family’s usual language.',
         'Serve the first spoonful of sev to the eldest, who tastes it and blesses the family. Then distribute to everyone in order of age.',
         'Pack a small portion of sev for neighbours and friends who cannot visit, and send it with a greeting.',

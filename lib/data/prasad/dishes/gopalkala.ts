@@ -3,7 +3,7 @@ import type { PrasadRecipe } from '../types'
 const recipe: PrasadRecipe = {
   id: 'gopalkala',
   name: 'Gopalkala',
-  alsoCalled: 'Dahi Kala · Kala · गोपालकाला',
+  alsoCalled: 'Dahi Kala · Kala · गोपाळकाला',
   category: 'Offering mix',
   summary: 'Poha, curd and herbs mixed in a pot — Krishna’s cowherd lunch after Dahi Handi.',
   meaning:
@@ -114,7 +114,7 @@ const recipe: PrasadRecipe = {
       ritual: [
         'Prepare the Gopalkala fresh, after bathing, in a clean kitchen, and without tasting. Many families make it just before the offering time.',
         'Place the bowl on a clean plate or banana leaf in front of the picture or idol of Bal Gopal. If the idol is a cradle, place the offering near the cradle.',
-        'Show a lit lamp and incense, ring a small bell and sing the aarti your family usually sings on Janmashtami (for example “Yashomati Maiya Se Bole Nandlala”).',
+        'Show a lit lamp and incense, ring a small bell and sing the aarti your family usually sings on Janmashtami (for example “Govinda Ala Re Ala”).',
         'Offer the Gopalkala with a tulsi leaf and a few drops of water sprinkled around it. Keep it before the deity for a few minutes of silent prayer while family members say “Govinda, Govinda”.',
         'At temples and mandals, after the Dahi Handi is broken, the Gopalkala is distributed in the palm or in paper plates; at home, give the first portion to the youngest child, then to elders and neighbours.',
       ],

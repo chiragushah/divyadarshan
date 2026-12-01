@@ -3,7 +3,7 @@ import type { PrasadRecipe } from '../types'
 const recipe: PrasadRecipe = {
   id: 'sunthavda',
   name: 'Sunthavda',
-  alsoCalled: 'Sunth Vade · Dry-ginger ladoo · सुंठवडा',
+  alsoCalled: 'Sunthwada · Dry-ginger ladoo · सुंठवडा',
   category: 'Sweet',
   summary: 'Warming dry-ginger and coconut prasad of Ram Navami and Datta Jayanti in Maharashtra.',
   meaning:
@@ -17,7 +17,7 @@ const recipe: PrasadRecipe = {
       intro:
         'A fragrant crumble of dry-ginger powder, dry coconut, poppy seeds, jaggery and ghee, eaten in a spoonful or shaped into small balls. It is dry, rich, spicy-sweet and a little goes a long way.',
       story:
-        'Sunthavda is the prasad that Maharashtrians associate with two noon festivals: Ram Navami, when the birth of Rama is celebrated with a kirtan and a cradle ceremony at midday, and Dattatreya Jayanti, in the month of Margashirsha, when devotees gather at Datta temples. Immediately after the noon aarti, as the cradle is rocked and the devotees sing, a small spoonful of sunthavda is placed in each outstretched palm.\n\nThe choice of ginger is both ritual and practical. Dry ginger (sunth) is considered a warming and digestive spice in Ayurveda, and the festival days fall in seasons when the body benefits from it: the heat of Chaitra in spring and the cold of Margashirsha in winter. The prasad is also very easy to make in large quantities. The ingredients are shelf-stable pantry items, there is no cooking in syrup, and the whole preparation takes barely twenty minutes, which suits a temple kitchen that must make enough for hundreds of devotees.\n\nEvery family has its own proportion of ginger, coconut and nuts. Some use sugar, some jaggery; some include edible gum (gond) for its strength-giving reputation, and some add khus-khus (poppy seeds) for richness. In others, the crumble is pressed into small marbles. The recipe below is a balanced home version, in which the ginger is noticeable but not harsh.',
+        'Sunthavda is the prasad that Maharashtrians associate with two noon festivals: Ram Navami, when the birth of Rama is celebrated with a kirtan and a cradle ceremony at midday, and Dattatreya Jayanti, in the month of Margashirsha, when devotees gather at Datta temples. Immediately after the noon aarti, as the cradle is rocked and the devotees sing, a small spoonful of sunthavda is placed in each outstretched palm.\n\nThe choice of ginger is both ritual and practical. Dry ginger (sunth) is considered a warming and digestive spice in Ayurveda, and the festival days fall in seasons when the body benefits from it: the heat of Chaitra in spring and the cold of Margashirsha in winter. The prasad is also very easy to make in large quantities. The ingredients are shelf-stable pantry items, there is no cooking in syrup, and the whole preparation takes barely twenty minutes, which suits a temple kitchen that must make enough for hundreds of devotees.\n\nEvery family has its own proportion of ginger, coconut and nuts. Some use sugar, some jaggery; some include edible gum (gond) for its strength-giving reputation, and some add khaskhas (poppy seeds) for richness. In others, the crumble is pressed into small marbles. The recipe below is a balanced home version, in which the ginger is noticeable but not harsh.',
       serves: '12–15 small servings',
       prep: '10 min',
       cook: '10 min',
@@ -35,7 +35,7 @@ const recipe: PrasadRecipe = {
             '1 cup dry coconut (kopra), grated and lightly toasted — the grated dry coconut gives body and sweetness; toast until pale gold only',
             '1/2 cup jaggery (or sugar), grated — grated fine so that it melts and binds into the warm mixture',
             '2 tbsp ghee — pure ghee carries the flavour of the ginger and moistens the crumble',
-            '2 tbsp poppy seeds, roasted — white khus-khus, dry-roasted until fragrant; they add a nutty richness',
+            '2 tbsp poppy seeds, roasted — white khaskhas, dry-roasted until fragrant; they add a nutty richness',
             '2 tbsp chopped almonds and cashews — coarsely chopped for a pleasant crunch',
             '1/2 tsp cardamom powder — freshly ground; softens the heat of the ginger',
             '1 tbsp edible gum (gond), fried (optional) — fry a small amount in ghee until it puffs and turns white; it adds a crisp, light bite',
