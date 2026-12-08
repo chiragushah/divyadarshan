@@ -7,7 +7,7 @@ import { useT, useLang } from '@/lib/i18n/client'
 import { fmtDate } from '@/lib/i18n'
 
 interface Data {
-  total: number; level: Level; next: Level | null; progress: number; toNext: number
+  total: number; balance?: number; level: Level; next: Level | null; progress: number; toNext: number
   streak: number; doneToday: boolean
   perDay: { day: string; points: number }[]
   byAction: { action: string; label: string; points: number; count: number }[]
@@ -15,6 +15,7 @@ interface Data {
 }
 
 const WHERE: Record<string, string> = {
+  shop_purchase: '/shop',
   panchang_daily: '/panchang', festival_read: '/festivals', recipe_cooked: '/festivals/prasad',
   temple_visit: '/explore', temple_verify: '/explore', temple_review: '/explore',
   journal_entry: '/yatra/journal', sankalp: '/manifest', whatsapp_join: '/panchang',
@@ -38,7 +39,7 @@ export default function KarmaClient({ ways, levels, dailyCap }: { ways: { key: s
 
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 18, marginBottom: 18 }}>
         <div className="card card-p" style={{ background: 'linear-gradient(160deg,#5C1010,#8B1A1A 60%,#B4520F)', color: '#FFF6E5', border: 'none' }}>
-          <div style={{ fontSize: 13, opacity: .85 }}>{t('Your karma')}</div>
+          <div style={{ fontSize: 13, opacity: .85 }}>{t('Karma earned')}</div>
           <div className="font-serif" style={{ fontSize: 56, fontWeight: 700, lineHeight: 1.05 }}>{d ? d.total.toLocaleString('en-IN') : '—'}</div>
           <div style={{ fontSize: 18, fontWeight: 700, color: '#F2C46B', marginTop: 4 }}>{d ? t(d.level.name) : ' '}</div>
           <div style={{ fontSize: 13, opacity: .9, marginTop: 2 }}>{d ? t(d.level.note) : ''}</div>
@@ -50,6 +51,14 @@ export default function KarmaClient({ ways, levels, dailyCap }: { ways: { key: s
               <div style={{ fontSize: 12.5, marginTop: 6, opacity: .9 }}>{d.next ? t('{n} points to {level}', { n: d.toNext, level: t(d.next.name) }) : t('You have reached the highest level.')}</div>
             </div>
           )}
+        </div>
+
+        <div className="card card-p" style={{ border: '1.5px solid #F2C46B', background: '#FFFBF0' }}>
+          <div style={{ fontSize: 13, color: 'var(--muted)' }}>{t('Points you can spend')}</div>
+          <div className="font-serif" style={{ fontSize: 40, fontWeight: 700, lineHeight: 1.1, color: '#8A5A00' }}>{d ? (d.balance ?? d.total).toLocaleString('en-IN') : '—'}</div>
+          <div style={{ fontSize: 14, marginTop: 2 }}>{t('Worth {v} in the Pooja Store', { v: '₹' + Math.floor(((d?.balance ?? d?.total ?? 0) * 10) / 100).toLocaleString('en-IN') })}</div>
+          <p style={{ fontSize: 12.5, color: 'var(--muted)', marginTop: 8, lineHeight: 1.55 }}>{t('100 points = ₹10. Use them for up to 20% of an order of puja items, and earn 1 point for every ₹10 you spend.')}</p>
+          <Link href="/shop" className="btn btn-primary" style={{ marginTop: 10, display: 'inline-block' }}>{t('Shop puja items')}</Link>
         </div>
 
         <div className="card card-p">
@@ -80,10 +89,10 @@ export default function KarmaClient({ ways, levels, dailyCap }: { ways: { key: s
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 18 }}>
         <div className="card card-p">
           <h2 className="font-serif" style={{ fontSize: 22, fontWeight: 600, marginBottom: 10 }}>{t('Ways to earn')}</h2>
-          {ways.filter(w => !w.key.startsWith('streak')).map(w => (
+          {ways.filter(w => !w.key.startsWith('streak') && w.how).map(w => (
             <div key={w.key} style={{ display: 'flex', justifyContent: 'space-between', gap: 12, padding: '9px 0', borderTop: '1px solid #00000010', fontSize: 14 }}>
               <Link href={WHERE[w.key] ?? '/'} style={{ color: 'var(--ink)', textDecoration: 'none' }}>{t(w.how)}</Link>
-              <strong style={{ color: '#8B1A1A', whiteSpace: 'nowrap' }}>+{w.points}</strong>
+              <strong style={{ color: '#8B1A1A', whiteSpace: 'nowrap' }}>{w.key === 'shop_purchase' ? t('+1 per ₹10') : '+' + w.points}</strong>
             </div>
           ))}
           <p style={{ fontSize: 12.5, color: 'var(--muted)', marginTop: 10 }}>{t('Each thing counts once (a temple once, a festival guide once, the panchang once a day). Up to {n} points a day.', { n: dailyCap })}</p>
@@ -95,7 +104,7 @@ export default function KarmaClient({ ways, levels, dailyCap }: { ways: { key: s
           {d?.recent.map((r, i) => (
             <div key={i} style={{ display: 'flex', justifyContent: 'space-between', gap: 12, padding: '8px 0', borderTop: '1px solid #00000010', fontSize: 14 }}>
               <span>{t(r.label)} <span style={{ color: 'var(--muted2)', fontSize: 12 }}>· {fmtDate(new Date(r.at), lang, { day: 'numeric', month: 'short' })}</span></span>
-              <strong style={{ color: '#166534' }}>+{r.points}</strong>
+              <strong style={{ color: r.points < 0 ? '#9B1C1C' : '#166534' }}>{r.points < 0 ? '−' + Math.abs(r.points) : '+' + r.points}</strong>
             </div>
           ))}
         </div>

@@ -35,6 +35,11 @@ const NAV: Group[] = [
     { href: "/plan/budget",    label: "Budget calculator",  desc: "Estimate costs and savings time" },
     { href: "/packages",       label: "Yatra packages",     desc: "Curated trips and custom requests" },
   ]},
+  { label: "Store", also: ["/shop", "/vendor"], items: [
+    { href: "/shop",        label: "Pooja Store",              desc: "Puja items from trusted sellers; pay with karma points" },
+    { href: "/shop/orders", label: "My orders",                desc: "Track what you have bought" },
+    { href: "/vendor",      label: "Sell on DivyaDarshanam",   desc: "Open your shop for puja items" },
+  ]},
   { label: "Manifest", href: "/manifest", also: ["/manifest"] },
   { label: "Kuldevi",  href: "/kuldevi",  also: ["/kuldevi"] },
   { label: "My Yatra", items: [

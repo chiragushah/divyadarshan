@@ -1,7 +1,7 @@
 // Server-side awarding. Safe to call from any API route: it never throws and never double-counts.
 import connectDB from '@/lib/mongodb/connect'
 import { KarmaEvent } from '@/models/Karma'
-import { KARMA_ACTIONS, DAILY_CAP, istDay, type KarmaAction } from '@/lib/karma'
+import { KARMA_ACTIONS, DAILY_CAP, istDay, NOT_EARNING, type KarmaAction } from '@/lib/karma'
 
 export interface AwardResult { awarded: number; label?: string; bonus?: { points: number; label: string } }
 
@@ -25,7 +25,7 @@ export async function awardKarma(email: string | null | undefined, action: Karma
     email = email.toLowerCase()
     await connectDB()
     const day = istDay()
-    const today = await KarmaEvent.aggregate([{ $match: { user_email: email, day } }, { $group: { _id: null, p: { $sum: '$points' } } }])
+    const today = await KarmaEvent.aggregate([{ $match: { user_email: email, day, points: { $gt: 0 }, action: { $nin: [...NOT_EARNING, 'shop_purchase'] } } }, { $group: { _id: null, p: { $sum: '$points' } } }])
     const used = today[0]?.p ?? 0
     const points = Math.min(def.points, Math.max(0, DAILY_CAP - used))
     if (points <= 0) return { awarded: 0 }

@@ -6,6 +6,7 @@ export type KarmaAction =
   | 'festival_read' | 'recipe_cooked'
   | 'temple_visit' | 'temple_verify' | 'temple_review'
   | 'journal_entry' | 'sankalp' | 'whatsapp_join'
+  | 'shop_purchase' | 'shop_redeem' | 'shop_refund'
 
 interface ActionDef { points: number; label: string; how: string; client?: boolean }
 
@@ -21,7 +22,14 @@ export const KARMA_ACTIONS: Record<KarmaAction, ActionDef> = {
   journal_entry:  { points: 10, label: 'Wrote in the yatra journal',     how: 'Add an entry to your yatra journal' },
   sankalp:        { points: 20, label: 'Took a sankalp',                 how: 'Write a sankalp on the Manifest page' },
   whatsapp_join:  { points: 10, label: 'Joined WhatsApp muhurat messages', how: 'Turn on muhurat messages on WhatsApp' },
+  // Pooja Store. Points for a purchase vary with the order (1 per ₹10); redeem/refund move points, they are not earnings.
+  shop_purchase:  { points: 0,  label: 'Bought from the Pooja Store',    how: 'Earn 1 point for every ₹10 you spend in the Pooja Store' },
+  shop_redeem:    { points: 0,  label: 'Used points in the Pooja Store',  how: '' },
+  shop_refund:    { points: 0,  label: 'Points returned from an order',   how: '' },
 }
+
+/** Actions that are not earnings: they do not count toward levels or the daily cap. */
+export const NOT_EARNING: KarmaAction[] = ['shop_redeem', 'shop_refund']
 
 export const DAILY_CAP = 150   // most points one person can earn in a day
 
