@@ -1533,11 +1533,10 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
     "allergens": [
       "Milk",
       "Gluten (wheat)",
-      "Tree nuts (almonds)",
-      "Egg"
+      "Tree nuts (almonds)"
     ],
-    "fasting": "Semolina is wheat, so ravo is not suitable for Ekadashi or Navratri. The optional egg also rules it out for any vrat.",
-    "jain": "It fits a Jain household once the optional egg is omitted, which the recipe already allows.",
+    "fasting": "Semolina is wheat, so ravo is not suitable for Ekadashi or Navratri.",
+    "jain": "It fits a Jain household. It has no onion, garlic or root vegetables.",
     "diabetic": "About 27 g of sugar per serving, so the recipe's suggested reduction to 1/3 cup sugar helps. Serve a small portion, not on an empty stomach."
   },
   "gopalkala/maharashtra": {

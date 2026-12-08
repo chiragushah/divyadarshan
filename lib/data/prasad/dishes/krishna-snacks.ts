@@ -154,7 +154,7 @@ const recipe: PrasadRecipe = {
         'Vella seedai: leave out the cumin and salt. Knead the dough with jaggery syrup (1/3 cup jaggery boiled with 1/4 cup water, cooled) in place of water. Add cardamom. This is the sweet seedai made along with the salted one.',
         'Murukku: the other main Gokulashtami snack. Mix 1 cup rice flour with 2 tbsp urad flour, 1 tsp butter, 1 tsp sesame, 1/2 tsp cumin and salt. Knead a soft dough with warm water. Press it through a star-shaped murukku mould straight into hot oil, in spirals. Fry on medium heat until the sizzling sound stops.',
         'Thattai: mix seedai dough with soaked chana dal and chilli powder. Flatten it into small discs and fry them. It is a crisper, flatter cousin of seedai.',
-        'For a vegan version with no egg, use coconut oil in place of butter in the seedai. By tradition the offering to Krishna uses butter. So make this choice according to your family custom.',
+        'For a vegan version, use coconut oil in place of butter in the seedai. By tradition the offering to Krishna uses butter. So make this choice according to your family custom.',
         'Gluten-free and good for a vrat (fast): the recipe has no gluten by nature. Many families fast until midnight and break the fast with the seedai and aval. Neither has any onion or garlic.',
       ],
       tips: [

@@ -72,7 +72,7 @@ export const DIET: Record<string, DietTag[]> = {
   'narali-bhat/maharashtra-konkan': ['jain', 'no-onion-garlic'],
   'narkel-naru-sandesh/bengal': ['jain', 'vrat', 'no-onion-garlic'],
   'sev-ravo/parsi-sev': ['jain', 'no-onion-garlic'],
-  'sev-ravo/parsi-ravo': ['no-onion-garlic'],
+  'sev-ravo/parsi-ravo': ['jain', 'no-onion-garlic'],
   'karthigai-pori/tamil-nadu': ['jain', 'no-onion-garlic'],
   'kheel-batasha/north-india-lakshmi': ['jain', 'vegan', 'no-onion-garlic'],
   'kheel-batasha/bengal-muri-moa': ['jain', 'no-onion-garlic'],

@@ -1,5 +1,6 @@
 'use client'
 import { useEffect, useState } from 'react'
+import { SHOW_INSTALL_PROMPT } from '@/lib/featureFlags'
 
 export default function PWAInstaller() {
   const [prompt, setPrompt] = useState(null)
@@ -29,7 +30,8 @@ export default function PWAInstaller() {
     setShow(false)
   }
 
-  if (!show || installed) return null
+  // The install bar is switched off for now (lib/featureFlags.ts). The service worker above still registers.
+  if (!SHOW_INSTALL_PROMPT || !show || installed) return null
 
   return (
     <div style={{ position:'fixed', bottom:80, left:16, right:16, zIndex:9990, background:'white', borderRadius:16, padding:'16px 20px', boxShadow:'0 8px 32px rgba(0,0,0,0.15)', border:'1.5px solid #E8E0D4', display:'flex', alignItems:'center', gap:14 }}>

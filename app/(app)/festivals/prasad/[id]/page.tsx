@@ -7,6 +7,7 @@ import { PRASAD_RECIPES, getRecipe, getVariant, festivalsFor, recipeHref } from 
 import { prasadImage } from '@/lib/data/prasad/images'
 import { dietFor, DIET_LABEL, type DietTag } from '@/lib/data/prasad/diet'
 import { glossaryFor } from '@/lib/data/prasad/glossary'
+import { variantLabel } from '@/lib/data/prasad/labels'
 import { shlokasFor } from '@/lib/data/prasad/shlokas'
 import { dishInfo, variantInfo } from '@/lib/data/prasad/enrichment'
 import { baseServings } from '@/lib/prasad/scale'
@@ -54,7 +55,7 @@ export default function PrasadRecipePage({ params, searchParams }: Props) {
   const shlokas = shlokasFor(groups, fromFestival?.deityGroup)
   const tags = dietFor(recipe.id, variant.id)
   // Diet across every regional version of this dish, so nobody assumes one version's tag applies to all.
-  const dietRows = recipe.variants.map(v => ({ id: v.id, region: v.region.split(' (')[0], title: v.title, tags: dietFor(recipe.id, v.id) }))
+  const dietRows = recipe.variants.map(v => ({ id: v.id, region: variantLabel(recipe.id, recipe.variants, v), title: v.title, tags: dietFor(recipe.id, v.id) }))
   const DIET_ORDER: DietTag[] = ['vegan', 'jain', 'vrat', 'no-onion-garlic']
   const mixed = DIET_ORDER.filter(t => dietRows.some(r => r.tags.includes(t)) && dietRows.some(r => !r.tags.includes(t)))
   const veganOthers = dietRows.filter(r => r.id !== variant.id && r.tags.includes('vegan'))
@@ -153,7 +154,7 @@ export default function PrasadRecipePage({ params, searchParams }: Props) {
                     color: active ? 'white' : 'var(--ink2)',
                   }}
                 >
-                  {v.region}
+                  {variantLabel(recipe.id, recipe.variants, v)}
                 </Link>
               )
             })}
@@ -468,7 +469,7 @@ export default function PrasadRecipePage({ params, searchParams }: Props) {
                   }}
                 >
                   <div>
-                    <div style={{ fontSize: 14, fontWeight: 700, color: accent }}>{v.region}</div>
+                    <div style={{ fontSize: 14, fontWeight: 700, color: accent }}>{variantLabel(recipe.id, recipe.variants, v)}</div>
                     <div style={{ fontSize: 12.5, color: 'var(--muted)', marginTop: 2 }}>{v.title}</div>
                   </div>
                   <div style={{ fontSize: 13.5, color: 'var(--ink2)', lineHeight: 1.6 }}>{v.differs || v.intro.split('. ')[0] + '.'}</div>

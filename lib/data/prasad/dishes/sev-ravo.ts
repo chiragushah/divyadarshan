@@ -17,7 +17,7 @@ const recipe: PrasadRecipe = {
       intro:
         'Fine roasted vermicelli is cooked in ghee and milk, with sugar, cardamom and nuts. It is served warm. The strands stay separate and smell nice. They do not turn mushy. By tradition, sev is served with a bowl of fresh sweetened curd.',
       story:
-        'Sev is the first sweet a Parsi child learns to eat at Navroz. It uses the thin, ready-roasted vermicelli sold as “sev” in Parsi shops in Mumbai, Navsari and Surat. The dish is made fresh on the morning of Pateti or Navroz, not ahead of time. It is part of a breakfast table set with silver and flowers. Beside it are a dish of dahi (curd) and sweet fruit, and boiled eggs in some homes.\n\nParsi sev is different from the Hindu festival sevaiyan or the Muslim sheer khurma in one important way. It has less milk and sugar. Its flavour comes mainly from cardamom and nutmeg, with a little rose water. Only a few nuts are used. The aim is a clean, light, milky sweetness, not a heavy sweet dish.\n\nFamilies say the dish brings sweetness to the new year. By tradition, the first serving goes to the eldest member of the household, who blesses the cook. A little is kept aside for friends who come to greet the family.',
+        'Sev is the first sweet a Parsi child learns to eat at Navroz. It uses the thin, ready-roasted vermicelli sold as “sev” in Parsi shops in Mumbai, Navsari and Surat. The dish is made fresh on the morning of Pateti or Navroz, not ahead of time. It is part of a breakfast table set with silver and flowers. Beside it are a dish of dahi (curd) and sweet fruit.\n\nParsi sev is different from the Hindu festival sevaiyan or the Muslim sheer khurma in one important way. It has less milk and sugar. Its flavour comes mainly from cardamom and nutmeg, with a little rose water. Only a few nuts are used. The aim is a clean, light, milky sweetness, not a heavy sweet dish.\n\nFamilies say the dish brings sweetness to the new year. By tradition, the first serving goes to the eldest member of the household, who blesses the cook. A little is kept aside for friends who come to greet the family.',
       serves: '4–5 servings',
       prep: '10 min',
       cook: '20 min',
@@ -101,14 +101,14 @@ const recipe: PrasadRecipe = {
       ],
       offering: 'It is eaten at the Navroz breakfast and offered to guests.',
       ritual: [
-        'On the morning of Navroz, take a bath and dress in new or clean clothes. Set the festive table with flowers, a mirror, a lamp, fruit, coloured eggs and a bowl of sev.',
+        'On the morning of Navroz, take a bath and dress in new or clean clothes. Set the festive table with flowers, a mirror, a lamp, fruit and a bowl of sev.',
         'Before eating, the eldest member stands before the table and says a short prayer. The prayer asks for health and peace for the year. It is said in the family’s usual language.',
         'Serve the first spoonful of sev to the eldest, who tastes it and blesses the family. Then serve everyone in order of age.',
         'Pack a small share of sev for neighbours and friends who cannot visit. Send it with a greeting.',
         'Visitors who come during the day are offered sev and sweet curd before anything else. This is a sign of welcome.',
       ],
       serving:
-        'Serve warm in small bowls with fresh sweetened curd on the side. Navroz tables often also have boiled eggs, fruit and tea. Sev is the main sweet at the centre. Decorate with a few slivers of nuts and, if you like, a little rose petal.',
+        'Serve warm in small bowls with fresh sweetened curd on the side. Navroz tables often also have fruit and tea. Sev is the main sweet at the centre. Decorate with a few slivers of nuts and, if you like, a little rose petal.',
       storage:
         'Sev is best eaten fresh. Keep leftovers in the fridge for up to 1 day. The vermicelli will have soaked up the liquid and become thick. So heat it again with a splash of warm milk in a pan on low heat, and stir gently.',
       troubleshooting: [
@@ -149,16 +149,15 @@ const recipe: PrasadRecipe = {
       culture: 'Parsi-Zoroastrian households — Navroz, birthdays',
       title: 'Ravo (semolina pudding)',
       intro:
-        'This is a smooth, pale-yellow pudding of fine semolina, milk, ghee and sugar. Cardamom, nutmeg and rose water give the flavour. Parsi kitchens often beat in an egg to make it richer. A vegetarian version without egg is just as traditional.',
+        'This is a smooth, pale-yellow pudding of fine semolina, milk, ghee and sugar. Cardamom, nutmeg and rose water give the flavour.',
       story:
-        'Ravo is the Parsi pudding for celebrations. The word comes from the Gujarati “rava”, which means semolina. The dish is made at Navroz, and also at birthdays, thread ceremonies (navjote) and weddings. It is made for any occasion that calls for a sweet blessing. A bowl of ravo is often the first thing a Parsi family feeds a new baby or a guest of honour.\n\nRavo is different from the better-known Indian halwa or sheera. It is softer, looser and creamier. It is closer to a milk pudding than a stiff halwa. Milk is the main liquid, and there is no water. The semolina is roasted only lightly, so the pudding keeps a pale yellow colour.\n\nThe egg is optional, and the dish is very good without it. So the recipe below gives the vegetarian way first. Families who add the egg do so for a rich, custard-like pudding. They beat it in after taking the pan off the heat. This way it thickens the pudding and does not cook into bits like scrambled egg.',
+        'Ravo is the Parsi pudding for celebrations. The word comes from the Gujarati “rava”, which means semolina. The dish is made at Navroz, and also at birthdays, thread ceremonies (navjote) and weddings. It is made for any occasion that calls for a sweet blessing. A bowl of ravo is often the first thing a Parsi family feeds a new baby or a guest of honour.\n\nRavo is different from the better-known Indian halwa or sheera. It is softer, looser and creamier. It is closer to a milk pudding than a stiff halwa. Milk is the main liquid, and there is no water. The semolina is roasted only lightly, so the pudding keeps a pale yellow colour.',
       serves: '4–5 servings',
       prep: '10 min',
       cook: '20 min',
       equipment: [
         'Heavy-bottomed saucepan — a thick base stops the milk from burning and gives gentle, even heat',
         'Wooden spoon or flat whisk — to stir all the time and break any lumps of semolina',
-        'Small bowl and fork — to beat the egg if you use it. You do not need them for the vegetarian version',
         'Small frying pan — to fry the nuts and raisins so that they stay crisp',
       ],
       ingredients: [
@@ -172,7 +171,6 @@ const recipe: PrasadRecipe = {
             'A pinch of nutmeg — grated fresh if possible. It gives the special Parsi smell',
             '2 tbsp raisins and 2 tbsp chopped almonds — fry them in a little ghee to make them crisp',
             '1 tsp rose water — added at the end so that its smell stays',
-            '1 egg (optional), beaten — leave it out for a vegetarian ravo. See the variation notes for a vegetarian way to make it richer',
           ],
         },
       ],
@@ -180,7 +178,6 @@ const recipe: PrasadRecipe = {
         'Sift the semolina through a sieve to remove any lumps or husk. Measure it carefully. Too much makes the ravo stiff.',
         'Warm the milk with the sugar, cardamom and nutmeg in a separate pan. It should be hot but not boiling when you add it.',
         'Chop the almonds. Soak the raisins in warm water for 5 minutes so that they swell.',
-        'If you are using the egg, break it into a small bowl. Beat it with a fork until it is fully mixed.',
       ],
       method: [
         {
@@ -210,13 +207,6 @@ const recipe: PrasadRecipe = {
             'Cook on low heat for 5–6 minutes and stir all the time. The pudding should become as thick as a thick custard. It should fall slowly from the spoon. Do not let it become stiff. Ravo is meant to be soft and loose.',
           why: 'Semolina keeps soaking up liquid after the pan is off the heat. So the pudding must still look a little runny when you stop.',
           cue: 'Slow bubbles show on the top. The pudding coats the spoon. A line drawn on it with a finger stays for a second.',
-        },
-        {
-          title: 'Add the egg (optional) off the heat',
-          text:
-            'If you are using the egg, take the pan off the heat and let it cool for a minute. Add a few spoonfuls of the hot pudding to the beaten egg. This warms the egg slowly. Then pour the egg mixture back into the pan. Stir quickly, without stopping, for 1 minute.',
-          why: 'Raw egg added to boiling pudding cooks into bits like scrambled egg. Warming the egg slowly first lets it mix in smoothly.',
-          cue: 'The pudding turns a little shinier and thicker. You cannot see any strands of egg.',
         },
         {
           title: 'Add raisins and fragrance',
@@ -255,19 +245,15 @@ const recipe: PrasadRecipe = {
           fix: 'It cooked too long, or you used too much semolina. Loosen it with hot milk, a tablespoon at a time, and stir.',
         },
         {
-          problem: 'The egg has cooked into strands.',
-          fix: 'The pan was too hot when the egg went in. Next time cool the pudding for a minute and warm the egg slowly first. Press this batch through a sieve.',
-        },
-        {
           problem: 'It tastes raw or floury.',
           fix: 'The semolina was not roasted enough. Cook the pudding for another 2 minutes on low heat and keep stirring.',
         },
       ],
       variations: [
-        'A vegetarian way to make it richer: in place of the egg, stir in 2 tablespoons of khoya or 1 tablespoon of cream at the end.',
+        'To make it richer, stir in 2 tablespoons of khoya or 1 tablespoon of cream at the end.',
         'Some families add a spoonful of grated coconut or a few saffron strands for colour.',
         'For a vegan ravo, use almond or coconut milk and coconut oil. Use a little less sugar.',
-        'Jain families who avoid egg and some spices can make the egg-free version with only cardamom.',
+        'Jain families who avoid some spices can flavour it with only cardamom.',
         'Some homes in Navsari use a pinch of cinnamon, but not everyone does this.',
       ],
       tips: [
