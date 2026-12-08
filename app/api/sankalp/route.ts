@@ -3,6 +3,8 @@ import { getServerSession } from 'next-auth'
 import { authOptions } from '@/lib/auth/options'
 import connectDB from '@/lib/mongodb/connect'
 import { Sankalp } from '@/models/Sankalp'
+import { awardKarma } from '@/lib/karmaServer'
+import { istDay } from '@/lib/karma'
 
 export const dynamic = 'force-dynamic'
 
@@ -20,7 +22,8 @@ export async function POST(req: NextRequest) {
       user_email: session?.user?.email || '',
       user_name: session?.user?.name || 'Anonymous Pilgrim',
     })
-    return NextResponse.json({ success: true, id: sankalp._id })
+    const karma = await awardKarma(session?.user?.email, 'sankalp', istDay())   // once a day
+    return NextResponse.json({ success: true, id: sankalp._id, karma })
   } catch(e) {
     return NextResponse.json({ error: 'Something went wrong' }, { status: 500 })
   }

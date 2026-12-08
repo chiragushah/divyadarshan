@@ -1,0 +1,52 @@
+import { NextRequest, NextResponse } from 'next/server'
+import { getServerSession } from 'next-auth'
+import { authOptions } from '@/lib/auth/options'
+import connectDB from '@/lib/mongodb/connect'
+import { KarmaEvent } from '@/models/Karma'
+import { KARMA_ACTIONS, levelFor, istDay, type KarmaAction } from '@/lib/karma'
+import { awardKarma, panchangStreak } from '@/lib/karmaServer'
+
+export const dynamic = 'force-dynamic'
+const me = async () => (await getServerSession(authOptions))?.user?.email?.toLowerCase() || null
+
+// Your own karma: total, level, streak, this week by day, breakdown and recent activity.
+export async function GET() {
+  const email = await me()
+  if (!email) return NextResponse.json({ error: 'Please sign in' }, { status: 401 })
+  try {
+    await connectDB()
+    const [agg, byAction, recent, streak] = await Promise.all([
+      KarmaEvent.aggregate([{ $match: { user_email: email } }, { $group: { _id: null, total: { $sum: '$points' } } }]),
+      KarmaEvent.aggregate([{ $match: { user_email: email } }, { $group: { _id: '$action', points: { $sum: '$points' }, count: { $sum: 1 } } }, { $sort: { points: -1 } }]),
+      KarmaEvent.find({ user_email: email }).sort({ createdAt: -1 }).limit(25).lean(),
+      panchangStreak(email),
+    ])
+    const total = agg[0]?.total ?? 0
+    const days: string[] = []
+    for (let i = 13; i >= 0; i--) days.push(istDay(new Date(Date.now() - i * 864e5)))
+    const perDayAgg = await KarmaEvent.aggregate([{ $match: { user_email: email, day: { $in: days } } }, { $group: { _id: '$day', points: { $sum: '$points' } } }])
+    const perDay = days.map(d => ({ day: d, points: perDayAgg.find((x: any) => x._id === d)?.points ?? 0 }))
+    const doneToday = await KarmaEvent.exists({ user_email: email, action: 'panchang_daily', day: istDay() })
+    return NextResponse.json({
+      total, ...levelFor(total), streak, doneToday: !!doneToday, perDay,
+      byAction: byAction.map((a: any) => ({ action: a._id, label: KARMA_ACTIONS[a._id as KarmaAction]?.label ?? a._id, points: a.points, count: a.count })),
+      recent: recent.map((r: any) => ({ label: r.label, points: r.points, at: r.createdAt })),
+    })
+  } catch {
+    return NextResponse.json({ error: 'Could not load your karma right now' }, { status: 503 })
+  }
+}
+
+// Award an action that happens in the browser (only these few can be claimed this way).
+export async function POST(req: NextRequest) {
+  const email = await me()
+  if (!email) return NextResponse.json({ awarded: 0 })
+  const b = await req.json().catch(() => ({}))
+  const action = b.action as KarmaAction
+  if (!KARMA_ACTIONS[action]?.client) return NextResponse.json({ error: 'Not allowed' }, { status: 400 })
+  let ref = String(b.ref || '').replace(/[^a-z0-9/_-]/gi, '').slice(0, 80)
+  if (action === 'panchang_daily') ref = istDay()
+  if (!ref) return NextResponse.json({ error: 'Missing ref' }, { status: 400 })
+  const r = await awardKarma(email, action, ref)
+  return NextResponse.json(r)
+}

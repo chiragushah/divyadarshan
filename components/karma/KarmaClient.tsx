@@ -1,0 +1,112 @@
+'use client'
+import { useEffect, useState } from 'react'
+import Link from 'next/link'
+import { Flame, CheckCircle2, Circle } from 'lucide-react'
+import type { Level } from '@/lib/karma'
+
+interface Data {
+  total: number; level: Level; next: Level | null; progress: number; toNext: number
+  streak: number; doneToday: boolean
+  perDay: { day: string; points: number }[]
+  byAction: { action: string; label: string; points: number; count: number }[]
+  recent: { label: string; points: number; at: string }[]
+}
+
+const WHERE: Record<string, string> = {
+  panchang_daily: '/panchang', festival_read: '/festivals', recipe_cooked: '/festivals/prasad',
+  temple_visit: '/explore', temple_verify: '/explore', temple_review: '/explore',
+  journal_entry: '/yatra/journal', sankalp: '/manifest', whatsapp_join: '/panchang',
+}
+
+export default function KarmaClient({ ways, levels, dailyCap }: { ways: { key: string; how: string; points: number }[]; levels: Level[]; dailyCap: number }) {
+  const [d, setD] = useState<Data | null>(null)
+  const [err, setErr] = useState('')
+  useEffect(() => {
+    fetch('/api/karma').then(async r => { const j = await r.json(); if (!r.ok) throw new Error(j.error); setD(j) }).catch(e => setErr(e.message || 'Could not load your karma right now'))
+  }, [])
+
+  const max = Math.max(10, ...(d?.perDay.map(p => p.points) ?? [0]))
+  const day = (s: string) => new Date(s + 'T12:00:00Z').toLocaleDateString('en-IN', { weekday: 'narrow', timeZone: 'UTC' })
+
+  return (
+    <>
+      {err && <div className="card card-p" style={{ marginBottom: 18, color: 'var(--muted)' }}>{err}. Please try again in a few minutes.</div>}
+
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: 18, marginBottom: 18 }}>
+        <div className="card card-p" style={{ background: 'linear-gradient(160deg,#5C1010,#8B1A1A 60%,#B4520F)', color: '#FFF6E5', border: 'none' }}>
+          <div style={{ fontSize: 13, opacity: .85 }}>Your karma</div>
+          <div className="font-serif" style={{ fontSize: 56, fontWeight: 700, lineHeight: 1.05 }}>{d ? d.total.toLocaleString('en-IN') : '—'}</div>
+          <div style={{ fontSize: 18, fontWeight: 700, color: '#F2C46B', marginTop: 4 }}>{d?.level.name ?? ' '}</div>
+          <div style={{ fontSize: 13, opacity: .9, marginTop: 2 }}>{d?.level.note}</div>
+          {d && (
+            <div style={{ marginTop: 16 }}>
+              <div style={{ height: 8, borderRadius: 8, background: 'rgba(255,246,229,.25)', overflow: 'hidden' }} role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(d.progress * 100)}>
+                <div style={{ height: '100%', width: `${d.progress * 100}%`, background: '#F2C46B' }} />
+              </div>
+              <div style={{ fontSize: 12.5, marginTop: 6, opacity: .9 }}>{d.next ? `${d.toNext} points to ${d.next.name}` : 'You have reached the highest level.'}</div>
+            </div>
+          )}
+        </div>
+
+        <div className="card card-p">
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+            <Flame size={30} color={d?.streak ? '#C2410C' : '#C9B9A6'} />
+            <div>
+              <div className="font-serif" style={{ fontSize: 30, fontWeight: 700, lineHeight: 1 }}>{d?.streak ?? 0} {d?.streak === 1 ? 'day' : 'days'}</div>
+              <div style={{ fontSize: 13, color: 'var(--muted)' }}>Panchang streak</div>
+            </div>
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginTop: 14, fontSize: 14 }}>
+            {d?.doneToday ? <CheckCircle2 size={18} color="#166534" /> : <Circle size={18} color="#C9B9A6" />}
+            {d?.doneToday ? 'You checked today’s panchang.' : <span>Not yet today. <Link href="/panchang" style={{ color: 'var(--crimson)', fontWeight: 700 }}>Open today’s panchang</Link></span>}
+          </div>
+          <p style={{ fontSize: 12.5, color: 'var(--muted)', marginTop: 10, lineHeight: 1.5 }}>Bonus 25 points every 7 days in a row, and 100 points at 30 days.</p>
+
+          <div style={{ display: 'flex', alignItems: 'flex-end', gap: 5, height: 70, marginTop: 14 }} aria-label="Points earned in the last 14 days">
+            {(d?.perDay ?? Array.from({ length: 14 }, (_, i) => ({ day: String(i), points: 0 }))).map(p => (
+              <div key={p.day} title={`${p.day}: ${p.points} points`} style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 3 }}>
+                <div style={{ width: '100%', height: Math.max(3, (p.points / max) * 52), borderRadius: 3, background: p.points ? '#8B1A1A' : '#EDE4D8' }} />
+                <span style={{ fontSize: 10, color: 'var(--muted2)' }}>{d ? day(p.day) : ''}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 18 }}>
+        <div className="card card-p">
+          <h2 className="font-serif" style={{ fontSize: 22, fontWeight: 600, marginBottom: 10 }}>Ways to earn</h2>
+          {ways.filter(w => !w.key.startsWith('streak')).map(w => (
+            <div key={w.key} style={{ display: 'flex', justifyContent: 'space-between', gap: 12, padding: '9px 0', borderTop: '1px solid #00000010', fontSize: 14 }}>
+              <Link href={WHERE[w.key] ?? '/'} style={{ color: 'var(--ink)', textDecoration: 'none' }}>{w.how}</Link>
+              <strong style={{ color: '#8B1A1A', whiteSpace: 'nowrap' }}>+{w.points}</strong>
+            </div>
+          ))}
+          <p style={{ fontSize: 12.5, color: 'var(--muted)', marginTop: 10 }}>Each thing counts once (a temple once, a festival guide once, the panchang once a day). Up to {dailyCap} points a day.</p>
+        </div>
+
+        <div className="card card-p">
+          <h2 className="font-serif" style={{ fontSize: 22, fontWeight: 600, marginBottom: 10 }}>Recent activity</h2>
+          {d && d.recent.length === 0 && <p style={{ fontSize: 14, color: 'var(--muted)' }}>Nothing yet. A good first step: <Link href="/panchang" style={{ color: 'var(--crimson)', fontWeight: 700 }}>check today’s panchang</Link>.</p>}
+          {d?.recent.map((r, i) => (
+            <div key={i} style={{ display: 'flex', justifyContent: 'space-between', gap: 12, padding: '8px 0', borderTop: '1px solid #00000010', fontSize: 14 }}>
+              <span>{r.label} <span style={{ color: 'var(--muted2)', fontSize: 12 }}>· {new Date(r.at).toLocaleDateString('en-IN', { day: 'numeric', month: 'short' })}</span></span>
+              <strong style={{ color: '#166534' }}>+{r.points}</strong>
+            </div>
+          ))}
+        </div>
+
+        <div className="card card-p">
+          <h2 className="font-serif" style={{ fontSize: 22, fontWeight: 600, marginBottom: 10 }}>Levels</h2>
+          {levels.map(l => (
+            <div key={l.name} style={{ display: 'flex', justifyContent: 'space-between', gap: 12, padding: '8px 0', borderTop: '1px solid #00000010', fontSize: 14, fontWeight: d?.level.name === l.name ? 700 : 400 }}>
+              <span>{l.name} <span style={{ color: 'var(--muted2)', fontWeight: 400, fontSize: 12.5 }}>· {l.note}</span></span>
+              <span style={{ whiteSpace: 'nowrap' }}>{l.min.toLocaleString('en-IN')}+</span>
+            </div>
+          ))}
+          <p style={{ fontSize: 12.5, color: 'var(--muted)', marginTop: 10, lineHeight: 1.5 }}>Karma points are a way to keep track of your own habits. They are not a measure of anyone’s devotion.</p>
+        </div>
+      </div>
+    </>
+  )
+}

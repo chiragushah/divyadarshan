@@ -3,6 +3,8 @@ import { getServerSession } from 'next-auth'
 import { authOptions } from '@/lib/auth/options'
 import connectDB from '@/lib/mongodb/connect'
 import { JournalEntry, User } from '@/models'
+import { awardKarma } from '@/lib/karmaServer'
+import { istDay } from '@/lib/karma'
 
 export async function GET(req: NextRequest) {
   const session = await getServerSession(authOptions)
@@ -28,7 +30,9 @@ export async function POST(req: NextRequest) {
   // Increment temples_visited counter on user profile
   await User.findByIdAndUpdate(session.user.id, { $inc: { temples_visited: 1 } })
 
-  return NextResponse.json({ data: { ...entry.toObject(), id: entry._id.toString() } })
+  // One journal award per day, however many entries are added.
+  const karma = await awardKarma(session.user.email, 'journal_entry', istDay())
+  return NextResponse.json({ data: { ...entry.toObject(), id: entry._id.toString() }, karma })
 }
 
 export async function DELETE(req: NextRequest) {

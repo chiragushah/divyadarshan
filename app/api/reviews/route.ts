@@ -4,6 +4,7 @@ import { getServerSession } from 'next-auth'
 import { authOptions } from '@/lib/auth/options'
 import connectDB from '@/lib/mongodb/connect'
 import { Review, Temple } from '@/models'
+import { awardKarma } from '@/lib/karmaServer'
 
 export async function GET(req: NextRequest) {
   await connectDB()
@@ -51,7 +52,8 @@ export async function POST(req: NextRequest) {
     { upsert: true, new: true, setDefaultsOnInsert: true }
   ).populate('user_id', 'name image')
 
-  return NextResponse.json({ data: { ...review.toObject(), id: review._id.toString() } })
+  const karma = await awardKarma(session.user.email, 'temple_review', String(temple_id))
+  return NextResponse.json({ data: { ...review.toObject(), id: review._id.toString() }, karma })
 }
 
 export async function PATCH(req: NextRequest) {

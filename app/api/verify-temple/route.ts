@@ -3,6 +3,7 @@ import { getServerSession } from 'next-auth'
 import { authOptions } from '@/lib/auth/options'
 import connectDB from '@/lib/mongodb/connect'
 import mongoose from 'mongoose'
+import { awardKarma } from '@/lib/karmaServer'
 
 export const dynamic = 'force-dynamic'
 
@@ -49,7 +50,8 @@ export async function POST(req: NextRequest) {
     }
   }
 
-  return NextResponse.json({ success: true })
+  const karma = await awardKarma(session?.user?.email, 'temple_verify', body.temple_slug)
+  return NextResponse.json({ success: true, karma })
 }
 
 export async function GET() {

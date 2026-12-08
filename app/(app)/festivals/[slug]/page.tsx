@@ -14,6 +14,7 @@ import ReminderBox from '@/components/prasad/ReminderBox'
 import BasketLink from '@/components/prasad/BasketLink'
 import connectDB from '@/lib/mongodb/connect'
 import { Temple } from '@/models'
+import KarmaPing from '@/components/karma/KarmaPing'
 
 export const dynamic = 'force-dynamic'
 
@@ -158,6 +159,7 @@ export default async function FestivalDetailPage({ params }: Props) {
           </div>
         )}
 
+        <KarmaPing action="festival_read" refKey={f.slug} delayMs={15000} />
         {occ && <FestivalPanchang y={occ.date.getFullYear()} m={occ.date.getMonth() + 1} d={occ.date.getDate()} accent={f.accent} approx={occ.approx} />}
 
         {/* Significance */}

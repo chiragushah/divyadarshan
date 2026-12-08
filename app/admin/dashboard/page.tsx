@@ -1,6 +1,7 @@
 'use client'
 import { useEffect, useState, useCallback } from 'react'
 import { useRouter } from 'next/navigation'
+import GrowthDashboard from '@/components/admin/GrowthDashboard'
 import {
   Loader2, Users, Search, Cpu, Eye, LogOut,
   TrendingUp, Clock, Star, MapPin, AlertTriangle,
@@ -21,6 +22,7 @@ const ago  = (d: string) => {
 const dateStr = (d: string) => new Date(d).toLocaleDateString('en-IN', { day:'numeric', month:'short', year:'numeric' })
 
 const TABS = [
+  { id:'growth',       icon: BarChart2,    label:'Growth'          },
   { id:'overview',     icon: TrendingUp,   label:'Overview'        },
   { id:'users',        icon: Users,        label:'Users'           },
   { id:'temples',      icon: MapPin,       label:'Temples'         },
@@ -113,7 +115,7 @@ interface GYPlan { _id?:string; title:string; temple_name:string; destination:st
 
 export default function AdminDashboard() {
   const router = useRouter()
-  const [tab, setTab]       = useState('overview')
+  const [tab, setTab]       = useState('growth')
   const [days, setDays]     = useState(30)
   const [data, setData]     = useState<any>(null)
   const [junkMap, setJunkMap] = useState<Record<string, { level: string; flags: string[]; active: boolean; id: string }>>({})
@@ -155,6 +157,7 @@ export default function AdminDashboard() {
 
   const load = useCallback(async (t=tab, d=days) => {
     if (t === 'group_yatra') { loadGyPlans(); return }
+    if (t === 'growth') { setLoading(false); return }
     setLoading(true)
     const res = await fetch(`/api/admin/stats?type=${t}&days=${d}`)
     if (res.status === 401) { router.push('/admin'); return }
@@ -322,7 +325,7 @@ export default function AdminDashboard() {
             </div>
           </div>
 
-          {loading && !data && tab!=='group_yatra' ? (
+          {tab==='growth' ? <GrowthDashboard /> : loading && !data && tab!=='group_yatra' ? (
             <div style={{ display:'flex', alignItems:'center', justifyContent:'center', height:300, gap:12, color:C.muted2 }}>
               <Loader2 size={20} style={{ animation:'spin 1s linear infinite' }}/> Loading…
             </div>

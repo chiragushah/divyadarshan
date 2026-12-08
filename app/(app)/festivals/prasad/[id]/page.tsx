@@ -8,6 +8,7 @@ import { prasadImage } from '@/lib/data/prasad/images'
 import { dietFor, DIET_LABEL, type DietTag } from '@/lib/data/prasad/diet'
 import { glossaryFor } from '@/lib/data/prasad/glossary'
 import { variantLabel } from '@/lib/data/prasad/labels'
+import MadeThisButton from '@/components/karma/MadeThisButton'
 import { shlokasFor } from '@/lib/data/prasad/shlokas'
 import { dishInfo, variantInfo } from '@/lib/data/prasad/enrichment'
 import { baseServings } from '@/lib/prasad/scale'
@@ -232,6 +233,11 @@ export default function PrasadRecipePage({ params, searchParams }: Props) {
             offering={variant.offering}
             ritual={variant.ritual || []}
           />
+
+          <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap', margin: '18px 0 4px' }}>
+            <MadeThisButton dish={recipe.id} variant={variant.id} accent={accent} />
+            <span style={{ fontSize: 13, color: 'var(--muted)' }}>Made it for a puja or festival? Mark it to earn karma points.</span>
+          </div>
 
           {glossary.length > 0 && (
             <div style={{ margin: '22px 0 4px' }}>

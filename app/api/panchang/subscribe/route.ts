@@ -5,6 +5,7 @@ import connectDB from '@/lib/mongodb/connect'
 import { MuhuratSubscription } from '@/models/MuhuratSubscription'
 import { normalisePhone } from '@/lib/whatsapp'
 import { resolveCity } from '@/components/panchang/panchangUi'
+import { awardKarma } from '@/lib/karmaServer'
 
 export const dynamic = 'force-dynamic'
 const DOWN = () => NextResponse.json({ error: "We couldn't save this right now. Please try again in a few minutes." }, { status: 503 })
@@ -38,7 +39,8 @@ export async function POST(req: NextRequest) {
       { $set: { user_email: e, phone, city, digest: b.digest !== false, alerts: b.alerts === true, active: true, consent_at: new Date(), last_error: '' } },
       { upsert: true, new: true },
     ).lean()
-    return NextResponse.json({ subscription: sub })
+      const karma = await awardKarma(e, 'whatsapp_join', 'once')
+    return NextResponse.json({ subscription: sub, karma })
   } catch { return DOWN() }
 }
 

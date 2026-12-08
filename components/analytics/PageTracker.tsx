@@ -27,17 +27,18 @@ export default function PageTracker() {
   }, [pathname])
 
   useEffect(() => {
-    // Log when user leaves (tab close, navigate away)
-    const handleUnload = () => {
-      const duration_sec = Math.round((Date.now() - startTime.current) / 1000)
-      navigator.sendBeacon('/api/analytics/pageview',
-        JSON.stringify({ page: pathname, duration_sec, referrer: document.referrer })
-      )
+    // Log when the tab is hidden (tab close, switch away); restart the clock on return
+    const onVis = () => {
+      if (document.visibilityState === 'hidden') {
+        const duration_sec = Math.round((Date.now() - startTime.current) / 1000)
+        if (duration_sec >= 2) navigator.sendBeacon('/api/analytics/pageview',
+          JSON.stringify({ page: pathname, duration_sec, referrer: document.referrer }))
+      } else {
+        startTime.current = Date.now()
+      }
     }
-    window.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'hidden') handleUnload()
-    })
-    return () => window.removeEventListener('visibilitychange', handleUnload)
+    document.addEventListener('visibilitychange', onVis)
+    return () => document.removeEventListener('visibilitychange', onVis)
   }, [pathname])
 
   return null

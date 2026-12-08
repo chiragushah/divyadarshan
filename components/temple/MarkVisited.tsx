@@ -2,6 +2,7 @@
 import { useState, useEffect } from 'react'
 import { CheckCircle, HandHeart, Landmark, Loader2, Star } from 'lucide-react'
 import { useSession } from 'next-auth/react'
+import { showKarma } from '@/lib/karmaClient'
 
 const VERIFY_QUESTIONS = [
   { key: 'timing_accurate',    label: 'Were the opening hours accurate?' },
@@ -29,22 +30,24 @@ export default function MarkVisited({ templeSlug, templeName }: { templeSlug: st
   const toggle = async () => {
     if (!session?.user || loading) return
     setLoading(true)
-    await fetch('/api/visits', {
+    const res = await fetch('/api/visits', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ temple_slug: templeSlug, temple_name: templeName, visit_date: new Date().toISOString().split('T')[0] }),
     })
+    showKarma((await res.json().catch(() => null))?.karma)
     setVisited(v => !v)
     setLoading(false)
     if (!visited) setShowVerify(true) // Show verification after first mark
   }
 
   const submitVerification = async () => {
-    await fetch('/api/verify-temple', {
+    const res = await fetch('/api/verify-temple', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ temple_slug: templeSlug, temple_name: templeName, answers, rating }),
     })
+    showKarma((await res.json().catch(() => null))?.karma)
     setVerifyDone(true)
     setTimeout(() => setShowVerify(false), 2000)
   }
@@ -68,7 +71,7 @@ export default function MarkVisited({ templeSlug, templeName }: { templeSlug: st
               <div style={{ textAlign:'center', padding:'20px 0' }}>
                 <div style={{ display:'flex', justifyContent:'center', marginBottom:12 }}><HandHeart size={40} color="#8B1A1A" /></div>
                 <h3 style={{ fontFamily:"'Playfair Display',serif", fontSize:20, color:'#8B1A1A', marginBottom:8 }}>Thank You!</h3>
-                <p style={{ color:'#6B5B4E', fontSize:13 }}>Your verification helps all pilgrims get accurate information. You earned 5 karma points!</p>
+                <p style={{ color:'#6B5B4E', fontSize:13 }}>Your verification helps all pilgrims get accurate information.</p>
               </div>
             ) : (
               <>

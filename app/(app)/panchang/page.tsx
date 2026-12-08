@@ -8,6 +8,7 @@ import { computePanchang, parseDateKey, todayIST, hinduToday, fmtTime, fmtEnd, t
 import { buildPlan, bestSlots, dayCautions, abhijitClear } from '@/lib/panchang/plan'
 import { CHOG_GUIDE, TITHI_NATURE, TITHI_NATURE_GUIDE, TITHI_DEITY, VARA_FOCUS, yogaQuality, nakshatraGuide, SPECIAL_DAY_NOTE } from '@/lib/panchang/guidance'
 import WhatsAppSubscribe from '@/components/panchang/WhatsAppSubscribe'
+import KarmaPing from '@/components/karma/KarmaPing'
 import SharePanel from '@/components/panchang/SharePanel'
 import { buildDigest, buildHourly } from '@/lib/panchang/message'
 import { resolveCity, addDays, key, first, QUALITY_COLOR } from '@/components/panchang/panchangUi'
@@ -126,6 +127,7 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
           </div>
         )}
 
+        <KarmaPing action="panchang_daily" />
         <SharePanel
           digest={buildDigest(p, `https://divyadarshanam.org/panchang?date=${p.dateKey}&city=${encodeURIComponent(loc.name)}`)}
           hourly={buildHourly(p, `https://divyadarshanam.org/panchang?date=${p.dateKey}&city=${encodeURIComponent(loc.name)}`)}

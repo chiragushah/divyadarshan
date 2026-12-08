@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { getToken } from 'next-auth/jwt'
 import connectDB from '@/lib/mongodb/connect'
 import { VerifiedVisit } from '@/models'
+import { awardKarma } from '@/lib/karmaServer'
 export const dynamic = 'force-dynamic'
 export async function POST(req: NextRequest) {
   try {
@@ -14,7 +15,8 @@ export async function POST(req: NextRequest) {
       { ...body, user_id: token.sub, user_email: token.email },
       { upsert: true, new: true }
     )
-    return NextResponse.json({ success: true, visit })
+    const karma = await awardKarma(token.email, 'temple_visit', body.temple_slug)
+    return NextResponse.json({ success: true, visit, karma })
   } catch(err: any) {
     return NextResponse.json({ error: err.message }, { status: 500 })
   }

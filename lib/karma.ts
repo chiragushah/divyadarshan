@@ -1,0 +1,45 @@
+// Karma Points: a gentle way to track your own practice on DivyaDarshanam.
+// It is not a measure of anyone's devotion, and points are private to each person.
+
+export type KarmaAction =
+  | 'panchang_daily' | 'streak_7' | 'streak_30'
+  | 'festival_read' | 'recipe_cooked'
+  | 'temple_visit' | 'temple_verify' | 'temple_review'
+  | 'journal_entry' | 'sankalp' | 'whatsapp_join'
+
+interface ActionDef { points: number; label: string; how: string; client?: boolean }
+
+export const KARMA_ACTIONS: Record<KarmaAction, ActionDef> = {
+  panchang_daily: { points: 5,  label: 'Checked today’s panchang',        how: 'Open the Panchang page, once a day',             client: true },
+  streak_7:       { points: 25, label: '7-day panchang streak',          how: 'Check the panchang 7 days in a row' },
+  streak_30:      { points: 100,label: '30-day panchang streak',         how: 'Check the panchang 30 days in a row' },
+  festival_read:  { points: 3,  label: 'Read a festival guide',          how: 'Read a festival guide (once per festival)',      client: true },
+  recipe_cooked:  { points: 10, label: 'Made a prasad recipe',           how: 'Tap “I made this” on a prasad recipe',            client: true },
+  temple_visit:   { points: 25, label: 'Marked a temple visit',          how: 'Mark a temple as visited (once per temple)' },
+  temple_verify:  { points: 5,  label: 'Checked a temple’s details',     how: 'Confirm a temple’s timings and facilities after a visit' },
+  temple_review:  { points: 15, label: 'Wrote a temple review',          how: 'Write a review of a temple you visited' },
+  journal_entry:  { points: 10, label: 'Wrote in the yatra journal',     how: 'Add an entry to your yatra journal' },
+  sankalp:        { points: 20, label: 'Took a sankalp',                 how: 'Write a sankalp on the Manifest page' },
+  whatsapp_join:  { points: 10, label: 'Joined WhatsApp muhurat messages', how: 'Turn on muhurat messages on WhatsApp' },
+}
+
+export const DAILY_CAP = 150   // most points one person can earn in a day
+
+export interface Level { name: string; min: number; note: string }
+export const LEVELS: Level[] = [
+  { name: 'Yatri',      min: 0,    note: 'Every journey starts with a first step.' },
+  { name: 'Shraddhalu', min: 100,  note: 'Your practice is becoming a habit.' },
+  { name: 'Sadhak',     min: 300,  note: 'Steady practice, day after day.' },
+  { name: 'Bhakta',     min: 750,  note: 'Deeply engaged with temples and traditions.' },
+  { name: 'Seva Ratna', min: 1500, note: 'You help other pilgrims as much as yourself.' },
+]
+
+export function levelFor(points: number) {
+  let i = 0
+  for (let k = 0; k < LEVELS.length; k++) if (points >= LEVELS[k].min) i = k
+  const next = LEVELS[i + 1] ?? null
+  const progress = next ? (points - LEVELS[i].min) / (next.min - LEVELS[i].min) : 1
+  return { level: LEVELS[i], next, progress: Math.max(0, Math.min(1, progress)), toNext: next ? next.min - points : 0 }
+}
+
+export const istDay = (d = new Date()) => new Date(d.getTime() + 330 * 60e3).toISOString().slice(0, 10)

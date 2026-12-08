@@ -36,6 +36,7 @@ const NAV: Group[] = [
   { label: "Manifest", href: "/manifest", also: ["/manifest"] },
   { label: "Kuldevi",  href: "/kuldevi",  also: ["/kuldevi"] },
   { label: "My Yatra", items: [
+    { href: "/karma",         label: "Karma points",    desc: "Your streak, level and good habits" },
     { href: "/yatra/journal", label: "Journal",         desc: "Record the temples you visit" },
     { href: "/yatra/goals",   label: "Savings goals",   desc: "Save towards your next yatra" },
     { href: "/yatra/group",   label: "Group yatras",    desc: "Join a trip with other pilgrims" },
