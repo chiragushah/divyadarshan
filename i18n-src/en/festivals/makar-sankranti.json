@@ -1,0 +1,199 @@
+{
+ "slug": "makar-sankranti",
+ "image": "/festivals/makar-sankranti.jpg",
+ "foodByRegion": [
+  {
+   "region": "Maharashtra",
+   "note": "Til-gul ladoo and til-gul polis (gulachi poli), puran poli."
+  },
+  {
+   "region": "Tamil Nadu (Pongal)",
+   "note": "Sakkarai (sweet) and ven (savoury) pongal, sugarcane and vadai."
+  },
+  {
+   "region": "Punjab (Lohri/Maghi)",
+   "note": "Makki di roti with sarson da saag, til-gur, rewari and gajak."
+  },
+  {
+   "region": "Gujarat (Uttarayan)",
+   "note": "Undhiyu, chikki and jalebi enjoyed on the rooftops."
+  },
+  {
+   "region": "Assam & Bengal",
+   "note": "Pitha, til laru and doi-chira (curd with flattened rice) for Bihu / Poush Sankranti."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Maharashtra",
+   "note": "Til-gul ladoo (sesame-jaggery) offered to the deity and exchanged with “til-gul ghya, god-god bola”."
+  },
+  {
+   "region": "Tamil Nadu (Pongal)",
+   "note": "Sakkarai pongal — sweet jaggery rice cooked to overflow — offered to Surya."
+  },
+  {
+   "region": "North India",
+   "note": "Til-laddu and khichdi offered; sesame sweets given in charity."
+  },
+  {
+   "region": "Gujarat",
+   "note": "Chikki and til offered; undhiyu shared during Uttarayan."
+  },
+  {
+   "region": "Bengal & Assam",
+   "note": "Pithe / pitha (rice cakes with jaggery and coconut) and til-based sweets."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Maharashtra",
+   "note": "Women traditionally wear BLACK sarees on this one day — black absorbs the winter sun’s warmth and is considered auspicious only on Sankranti — with halwa (sugar-bead) jewellery."
+  },
+  {
+   "region": "Gujarat (Uttarayan)",
+   "note": "Comfortable, bright casual wear for rooftop kite-flying all day; colourful cotton."
+  },
+  {
+   "region": "Tamil Nadu (Pongal)",
+   "note": "New Kanjeevaram silk sarees for women and veshti with angavastram for men."
+  },
+  {
+   "region": "Punjab (Lohri)",
+   "note": "Phulkari dupattas and bright salwar suits (women), kurta-pyjama with a shawl (men) around the bonfire."
+  },
+  {
+   "region": "Assam (Magh Bihu) & Bengal",
+   "note": "Assam: the cream-and-red mekhela chador and gamcha; Bengal: traditional cotton for Poush Sankranti."
+  }
+ ],
+ "dates2026": "14 January 2026",
+ "dates2027": "14 January 2027",
+ "dateNote": "One of the few solar-fixed Hindu festivals — it marks the Sun’s entry into Capricorn (Makara), which falls on 14 January (occasionally 15) almost every year, unlike the lunar festivals that shift.",
+ "mythology": "Makar Sankranti marks the Sun entering Capricorn (Makara) and beginning Uttarayan — his auspicious six-month northward journey, considered a turn from darkness toward light. In one legend, the Sun God visits his estranged son Shani (Saturn, lord of Capricorn) on this day, a story of reconciliation. In the Mahabharata, the great Bhishma, who could choose the hour of his death, waited on his bed of arrows for Uttarayan to begin before leaving his body, for those who die in this period are said to attain liberation. It is also linked to the descent of the Ganga and to Kapil Muni at Ganga Sagar.",
+ "history": "As a solar festival tied to the equinoctial reckoning, Sankranti is among the most ancient observances, celebrated across the subcontinent under many regional names as a harvest thanksgiving and a holy-bathing day.",
+ "ritualSteps": [
+  {
+   "when": "Dawn",
+   "step": "Take a holy dip in the Ganga, Godavari or a sacred tank — hugely meritorious on this day."
+  },
+  {
+   "when": "Sunrise",
+   "step": "Offer arghya (water) to the rising Sun and worship Surya with the Gayatri."
+  },
+  {
+   "when": "Daan",
+   "step": "Give charity of sesame (til), jaggery, khichdi, blankets and winter food to the needy."
+  },
+  {
+   "when": "Exchange",
+   "step": "Share til-gul (sesame-jaggery sweets) with “til-gul ghya, god-god bola” — take this sweet and speak sweetly."
+  },
+  {
+   "when": "Honour the harvest",
+   "step": "Cook the first new rice; worship and decorate cattle in gratitude."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Gujarat (Uttarayan)",
+   "note": "The sky fills with kites in a mass, joyous two-day kite-flying festival with the cry of “kai po che!”"
+  },
+  {
+   "region": "Tamil Nadu (Pongal)",
+   "note": "A four-day harvest festival — the sweet Pongal rice boiled to overflow, and cattle worship on Mattu Pongal."
+  },
+  {
+   "region": "Punjab (Lohri, the eve)",
+   "note": "Bonfires, sweets, and Bhangra/Gidda to welcome longer days."
+  },
+  {
+   "region": "Assam (Magh Bihu)",
+   "note": "Community feasts, Meji bonfires and traditional games."
+  },
+  {
+   "region": "Prayagraj & Ganga Sagar",
+   "note": "Lakhs take the sacred dip; Ganga Sagar Mela is among the largest gatherings in India."
+  }
+ ],
+ "attire": [
+  "Traditional festive wear in bright, warm colours",
+  "Maharashtra: women traditionally wear black sarees on this one day — black absorbs the winter sun’s warmth and is considered auspicious only now",
+  "Gujarat: comfortable wear for rooftop kite-flying",
+  "Yellow and orange tones honour the Sun"
+ ],
+ "name": "Makar Sankranti",
+ "alsoKnown": "Uttarayan; Pongal; Lohri; Magh Bihu; Poush Sankranti",
+ "emoji": "🪁",
+ "accent": "#F9A825",
+ "deity": "Surya (the Sun God)",
+ "deityGroup": "Surya",
+ "deityNote": "Marks the sun’s transit into Capricorn (Makara) and the start of its northward journey (Uttarayan) — a turn toward light and auspiciousness.",
+ "season": "Winter",
+ "months": [
+  1
+ ],
+ "whenText": "Around 14 January (one of the few solar-fixed Hindu festivals)",
+ "calendarBasis": "Solar — the sun’s entry into Makara rashi (Capricorn)",
+ "duration": "1–4 days (regionally)",
+ "regionText": "Celebrated all over India under many names and forms",
+ "significance": "Makar Sankranti marks the sun’s transition into Capricorn and the beginning of Uttarayan, its auspicious six-month northward journey. It is one of the few Indian festivals tied to the solar calendar, falling on roughly the same date each year. Symbolically it is the end of the dark, inauspicious period and the turn toward longer, warmer days — a time to let go of the past (the bitterness of sesame) and embrace sweetness and new beginnings. It is also a great harvest thanksgiving across the land.",
+ "howToCelebrate": [
+  "Take a holy dip at dawn in the Ganga, Godavari or a sacred tank — hugely auspicious on this day.",
+  "Worship Surya; offer arghya (water) to the rising sun and perform charity (daan) of sesame, jaggery and blankets.",
+  "Exchange til-gul (sesame-jaggery) with the words “til-gul ghya, god-god bola” — take this sweet and speak sweetly.",
+  "Honour the harvest and cattle; cook the first new rice."
+ ],
+ "howCelebrated": [
+  "Gujarat (Uttarayan): the sky fills with kites in a mass, joyous kite-flying festival.",
+  "Tamil Nadu (Pongal): a four-day harvest festival with the boiling-over of sweet Pongal rice and cattle worship (Mattu Pongal).",
+  "Punjab (Lohri, the eve): bonfires, sweets and dancing to welcome longer days.",
+  "Assam (Magh Bihu): community feasts, bonfires (Meji) and traditional games.",
+  "Prayagraj & Ganga Sagar: lakhs take the sacred dip; Ganga Sagar Mela is among the largest gatherings in India."
+ ],
+ "food": [
+  "Til-gul ladoo & til chikki (sesame-jaggery)",
+  "Pongal (sweet & ven, Tamil Nadu)",
+  "Puran poli (Maharashtra)",
+  "Khichdi (North); pitha (Assam & Bengal)"
+ ],
+ "prasad": [
+  "Til and jaggery",
+  "Newly harvested rice (Pongal)",
+  "Sugarcane and winter produce"
+ ],
+ "dance": [
+  {
+   "name": "Bhangra & Gidda (Punjab, Lohri)",
+   "note": "Exuberant harvest dances around the bonfire."
+  },
+  {
+   "name": "Bihu dance (Assam)",
+   "note": "Magh/Bhogali Bihu folk dance of the harvest."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Prayagraj Sangam (holy dip)",
+   "q": "Prayagraj Triveni Sangam",
+   "place": "Prayagraj, Uttar Pradesh"
+  },
+  {
+   "name": "Konark Sun Temple",
+   "slug": "konark-sun-temple",
+   "place": "Odisha — the great Surya temple"
+  },
+  {
+   "name": "Ganga Sagar",
+   "q": "Ganga Sagar Kapil Muni",
+   "place": "Sagar Island, West Bengal"
+  },
+  {
+   "name": "Tirumala Venkateswara",
+   "slug": "tirumala-venkateswara-temple",
+   "place": "Tirupati — Vaikunta period crowds"
+  }
+ ],
+ "greeting": "Happy Makar Sankranti! Til-gul ghya, god-god bola.",
+ "tip": "This is a rare fixed-date festival (~Jan 14). For the holy-dip experience, Prayagraj and Ganga Sagar are legendary — and in a Kumbh year, incomparable."
+}

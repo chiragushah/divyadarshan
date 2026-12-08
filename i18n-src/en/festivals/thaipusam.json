@@ -1,0 +1,155 @@
+{
+ "slug": "thaipusam",
+ "foodByRegion": [
+  {
+   "region": "Tamil Nadu (Palani)",
+   "note": "Thousands of devotees fast for about 41 days before gathering at the Dhandayuthapani temple for Thaipoosam."
+  },
+  {
+   "region": "Malaysia",
+   "note": "Devotees prepare for 48 days with a vegetarian diet and no alcohol or smoking; men typically do not shave or cut their hair in this period."
+  },
+  {
+   "region": "Singapore",
+   "note": "Volunteers provide food and drinks to kavadi bearers; one bearer says he eats something light before beginning his prayers. Panchamirutham (banana, jackfruit, dates, honey and sugar) is among the offerings."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Malaysia (Batu Caves, Penang)",
+   "note": "On the day devotees wear yellow and walk barefoot to the Murugan temple; some shave their heads as a sign of surrender."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Palani, Tamil Nadu",
+   "note": "Palani Panchamirtham, an abhishekam prasadam, is made from banana, jaggery or khandsari sugar, ghee, honey and cardamom, with dates, raisins and sugar candy; it received a GI tag in 2019 and is reported as the first temple prasadam to do so."
+  },
+  {
+   "region": "Singapore",
+   "note": "After the abishekam at the Sri Thendayuthapani Temple, devotees receive sacred ash from the temple."
+  }
+ ],
+ "image": "/festivals/thaipusam.jpg",
+ "dates2026": "1 February 2026",
+ "dates2027": "21 February 2027 (confirm locally)",
+ "dateNote": "Thaipusam falls when the Pusam (Pushya) nakshatra prevails on the full moon of the Tamil month of Thai. Dates shift across Jan–Feb each year.",
+ "mythology": "Thaipusam honours Lord Murugan (Kartikeya), the warrior son of Shiva and Parvati. When the demon Soorapadman and his forces terrorised the devas, Parvati gave Murugan the vel — a divine spear — with which he destroyed the demon on this day, splitting him into a peacock (which became his mount) and a rooster (his banner). It is above all a festival of penance and thanksgiving: devotees who have had prayers answered fulfil their vows through acts of devotion and endurance, carrying the kavadi — a burden borne for the Lord.",
+ "history": "Thaipusam is central to the six Padai Veedu (the six war-camp abodes of Murugan in Tamil Nadu) and has become a defining festival of the Tamil diaspora — the Batu Caves procession in Malaysia and the Singapore kavadi walk are among the largest in the world.",
+ "ritualSteps": [
+  {
+   "when": "Weeks before",
+   "step": "Undertake a vow — often 48 days of fasting, celibacy, satvik living and wearing saffron or yellow."
+  },
+  {
+   "when": "Preparation",
+   "step": "Shave the head; prepare the kavadi (a decorated arched burden) and the paal kudam (milk-pots) for abhishekam."
+  },
+  {
+   "when": "The walk",
+   "step": "Carry the kavadi barefoot to the hill shrine, often to drumming and trance; some pierce the skin, cheeks or tongue with vel-skewers as acts of penance."
+  },
+  {
+   "when": "At the shrine",
+   "step": "Climb to the sannidhanam and offer the milk (neyyabhishekam/paal abhishekam) and the vel at Murugan’s feet, fulfilling the vow."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Palani (Tamil Nadu)",
+   "note": "Hundreds of thousands climb the hill with kavadis and milk-pots; the Panchamirtham prasad is legendary."
+  },
+  {
+   "region": "Tiruchendur & the Padai Veedu",
+   "note": "The six abodes of Murugan hold grand Thaipusam festivities."
+  },
+  {
+   "region": "Malaysia (Batu Caves)",
+   "note": "One of the largest Thaipusam processions on earth — kavadi-bearers climb the 272 steps."
+  },
+  {
+   "region": "Singapore",
+   "note": "A famous 4 km kavadi procession through the city."
+  }
+ ],
+ "attire": [
+  "Devotees wear saffron, yellow or orange during the vow period",
+  "Vibhuti (sacred ash) and rudraksha; many go bare-chested (men) for the kavadi",
+  "Women: yellow or orange sarees",
+  "Simple, pure clothing reflecting the penance"
+ ],
+ "name": "Thaipusam",
+ "alsoKnown": "Thai Poosam",
+ "emoji": "🦚",
+ "accent": "#00796B",
+ "deity": "Lord Murugan (Kartikeya / Subramanya)",
+ "deityGroup": "Murugan",
+ "deityNote": "Celebrates the day Parvati gave Murugan the divine vel (spear) to vanquish the demon Soorapadman — a festival of penance and vows.",
+ "season": "Winter",
+ "months": [
+  1,
+  2
+ ],
+ "whenText": "January–February (Pusam asterism in the Tamil month of Thai)",
+ "calendarBasis": "Full-moon/Pusam nakshatra in Thai",
+ "duration": "1 main day (days of build-up)",
+ "regionText": "Tamil Nadu (Palani, Tiruchendur) and Tamil diaspora (Malaysia, Singapore)",
+ "significance": "Thaipusam honours Lord Murugan, the warrior son of Shiva and Parvati, on the day his mother gave him the vel — the divine spear with which he destroyed the demon Soorapadman and his forces. It is above all a festival of penance, vows and thanksgiving: devotees who have had prayers answered fulfil their vows through acts of devotion and endurance, carrying the kavadi as an offering of burden borne for the Lord. It is one of the most physically intense and visually striking devotional festivals in the world.",
+ "howToCelebrate": [
+  "Undertake a vow (often weeks of fasting, celibacy and satvik living) before the day.",
+  "Carry the kavadi — a decorated arched burden — often with milk-pots (paal kudam) for abhishekam.",
+  "Shave the head and climb to the hill shrine barefoot; some pierce the skin, cheeks or tongue with vel-shaped skewers as acts of penance.",
+  "Offer the milk and the vel at Murugan’s feet, fulfilling the vow."
+ ],
+ "howCelebrated": [
+  "Palani: hundreds of thousands climb the hill with kavadis and milk-pots; the Panchamirtham prasad is legendary.",
+  "Tiruchendur, Thiruparankundram and the six Padai Veedu (abodes of Murugan) hold great Thaipusam festivities.",
+  "Malaysia (Batu Caves) and Singapore host some of the largest Thaipusam processions outside India.",
+  "Processions move to drumming, with devotees in trance bearing elaborate kavadis."
+ ],
+ "food": [
+  "Panchamirtham (Palani’s famous fruit-honey-jaggery prasad)",
+  "Milk and sacred ash (vibhuti)",
+  "Satvik vow-fasting food",
+  "Pongal and vadai at temples"
+ ],
+ "prasad": [
+  "Palani Panchamirtham",
+  "Milk abhishekam prasad",
+  "Vibhuti and vel-blessed offerings"
+ ],
+ "dance": [
+  {
+   "name": "Kavadi Attam",
+   "note": "The rhythmic “kavadi dance” of devotees bearing the kavadi to drumbeats — the heart of Thaipusam."
+  },
+  {
+   "name": "Mayilattam (peacock dance)",
+   "note": "Murugan’s vahana, the peacock, is honoured in temple folk dance."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Palani Murugan Temple",
+   "slug": "palani-murugan-temple",
+   "place": "Palani, Tamil Nadu"
+  },
+  {
+   "name": "Tiruchendur Murugan Temple",
+   "q": "Tiruchendur Murugan",
+   "place": "Tamil Nadu"
+  },
+  {
+   "name": "Kukke Subramanya",
+   "slug": "kukke-subramanya-temple",
+   "place": "Karnataka"
+  },
+  {
+   "name": "Thiruparankundram Murugan",
+   "q": "Thiruparankundram Murugan",
+   "place": "Madurai, Tamil Nadu"
+  }
+ ],
+ "greeting": "Vel Vel Muruga! Haro Hara!",
+ "tip": "Palani during Thaipusam is one of the most powerful devotional sights in India. If you can’t manage the crowds, any of the six Padai Veedu Murugan temples celebrates grandly."
+}

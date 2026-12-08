@@ -1,0 +1,125 @@
+{
+ "slug": "pateti",
+ "foodByRegion": [
+  {
+   "region": "Navroz breakfast",
+   "note": "Sweet sev (vermicelli cooked in sugar syrup, topped with almonds, raisins and cardamom-nutmeg powder), eaten with sweet dahi."
+  },
+  {
+   "region": "Navroz lunch",
+   "note": "Patra ni machhi (pomfret in green chutney, steamed in banana leaf), sali boti, saffron pulao, and yellow dal with steamed rice."
+  },
+  {
+   "region": "Dessert",
+   "note": "Lagan nu custard, a baked custard of milk, cream, eggs, sugar and nuts, served on auspicious occasions; falooda is also served."
+  },
+  {
+   "region": "Pateti eve",
+   "note": "Homes are decorated with rangolis and torans, and families gather for meals and gifts."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Agiary (fire temple)",
+   "note": "Devotees in traditional dress offer fruit, sandalwood, milk and flowers to the fire."
+  },
+  {
+   "region": "Navroz table (home)",
+   "note": "A table is set with a sacred book, candles, a mirror, an image of Zarathustra, fruits, flowers, coins, sugar and a goldfish bowl."
+  },
+  {
+   "region": "Shared sweets",
+   "note": "Sev with sweet dahi is shared with family and visitors as a festive sweet, not temple prasad."
+  }
+ ],
+ "image": "/festivals/pateti.jpg",
+ "name": "Pateti & Navroz",
+ "alsoKnown": "Parsi New Year; Jamshedi Navroz; Nowruz",
+ "emoji": "🕯️",
+ "accent": "#00838F",
+ "deity": "Ahura Mazda (the Wise Lord of Zoroastrianism)",
+ "deityGroup": "Parsi",
+ "deityNote": "Pateti is the Zoroastrian day of introspection and repentance that precedes Navroz, the Parsi New Year. Included here by request — the one non-Hindu festival in this guide.",
+ "season": "Monsoon",
+ "months": [
+  8
+ ],
+ "whenText": "Mid-August (Shahenshahi calendar, as followed by most Indian Parsis); Jamshedi Navroz falls on 21 March",
+ "calendarBasis": "Zoroastrian Shahenshahi calendar — Pateti on the last day of the old year, Navroz on the first (Roj Hormazd, Mah Fravardin)",
+ "duration": "1–2 days",
+ "dates2026": "Pateti ~15 August 2026; Navroz ~16 August 2026 (Shahenshahi)",
+ "dates2027": "Pateti ~16 August 2027; Navroz ~17 August 2027 (Shahenshahi)",
+ "dateNote": "Most Indian Parsis follow the Shahenshahi calendar, placing Navroz in mid-August. Jamshedi Navroz (the Fasli/Iranian reckoning) is on the spring equinox, 21 March. Confirm with the community calendar.",
+ "regionText": "Parsi (Zoroastrian) communities — Mumbai, Gujarat (Udvada, Navsari), Pune",
+ "significance": "Navroz is the Zoroastrian New Year, and Pateti the day of self-reflection that precedes it — a time to repent past wrongs (“pateti” means repentance), resolve to live by good thoughts, good words and good deeds, and begin the year renewed. For the Parsi community of India, it is the most joyous festival of the year, celebrated with prayer at the fire temple, charity, feasting and family.",
+ "mythology": "Navroz is linked in legend to the mythical King Jamshid (Jamshed) of ancient Persia, who is said to have established the festival, which is why the spring new year is called Jamshedi Navroz. In Zoroastrian faith the day celebrates renewal, the triumph of light and truth (asha) over darkness, and devotion to Ahura Mazda.",
+ "history": "The Parsis — Zoroastrians who migrated from Persia to the western coast of India over a thousand years ago to preserve their faith — have kept Navroz and Pateti through the centuries. Udvada in Gujarat, home to the sacred Iranshah Atash Behram, is the community’s holiest centre.",
+ "ritualSteps": [
+  {
+   "when": "Pateti (day of repentance)",
+   "step": "Reflect on the past year, repent wrongs, and resolve to follow good thoughts, good words and good deeds."
+  },
+  {
+   "when": "Preparation",
+   "step": "Clean and decorate the home; draw rangoli (chalk toran) at the doorway; wear new clothes."
+  },
+  {
+   "when": "Navroz morning",
+   "step": "Visit the fire temple (Agiary/Atash Behram) for prayers (jashan) and thanksgiving before the sacred fire."
+  },
+  {
+   "when": "Celebration",
+   "step": "Exchange greetings, give to charity, and share a grand festive meal with family and friends."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Mumbai",
+   "note": "The largest Parsi community — fire-temple visits, family gatherings and festive Parsi feasts."
+  },
+  {
+   "region": "Udvada & Navsari (Gujarat)",
+   "note": "Udvada, home of the Iranshah Atash Behram, is the holiest Parsi pilgrimage centre."
+  },
+  {
+   "region": "Pune & other cities",
+   "note": "Prayers at the local agiary and community celebrations."
+  }
+ ],
+ "food": [
+  "Sali boti and patra ni machhi",
+  "Ravo and sev (sweet vermicelli)",
+  "Dhansak",
+  "Falooda and Parsi sweets"
+ ],
+ "prasad": [
+  "Sandalwood offered to the sacred fire",
+  "Sev and ravo shared as festive sweets"
+ ],
+ "dance": [
+  {
+   "name": "Community celebrations",
+   "note": "A festival of prayer, feasting and family gatherings rather than ritual dance."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Iranshah Atash Behram, Udvada",
+   "q": "Udvada Atash Behram",
+   "place": "Gujarat — the holiest Parsi fire temple"
+  },
+  {
+   "name": "Fire temples (Agiary)",
+   "q": "Parsi fire temple",
+   "place": "Mumbai, Navsari, Pune — Parsi places of worship"
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Parsi community",
+   "note": "Traditional Parsi finery — women in the exquisite embroidered gara saree, men in the dagli (white coat) with a pheta or topi."
+  }
+ ],
+ "greeting": "Navroz Mubarak! / Saal Mubarak!",
+ "tip": "Included by request as the one non-Hindu festival in this guide. Note that most Indian Parsis celebrate Navroz in August (Shahenshahi calendar), while Jamshedi Navroz is on 21 March."
+}

@@ -1,0 +1,158 @@
+{
+ "slug": "chitra-purnima",
+ "history": "Chitragupta, the divine scribe who records human deeds for Yama, is worshipped in parts of India, and Tamil Nadu marks him on the full moon of Chithirai. The best-known shrine is the Chitragupta temple at Kanchipuram, whose masonry is dated by inscriptions to the 9th century CE and attributed to the medieval Cholas; two metal images of Chitragupta and his consort Karnikambal were found during repairs in 1911, and the temple was consecrated in 1918 and 1994. In Madurai the same season is the Chithirai festival, and the 17th-century king Thirumalai Nayak is said to have merged the separate Shaiva and Vaishnava observances into one celebration. In much of North India, Chitragupta Puja is instead held after Diwali.",
+ "ritualSteps": [
+  {
+   "when": "The night before",
+   "step": "Clean the house and draw a kolam at the entrance and puja room; many families include Chitragupta's footprints with a small umbrella, hand fan and flag. Some leave the south side of the kolam open as his entrance and wipe it away after the puja."
+  },
+  {
+   "when": "The night before",
+   "step": "Wash a muram (winnowing tray), divide it into nine sections with kolam and fill each with one of the nine grains (navadhaniyam); add a raw mango and a coconut. Write Chitragupta's names on a sheet of paper and keep a pen beside it."
+  },
+  {
+   "when": "Early morning",
+   "step": "Take a head bath and begin the fast. Many keep a salt-free fast (uppilla viratham) and prepare the offerings without salt; some avoid cow's milk and ghee, using buffalo or coconut milk."
+  },
+  {
+   "when": "Morning, before the puja",
+   "step": "Cook the naivedyam: typically unsalted white pongal or chakkarai pongal, sweet pidi kozhukattai, panagam (jaggery water), neer mor (spiced buttermilk) and raw mango pachadi."
+  },
+  {
+   "when": "At an auspicious time, avoiding Rahu Kalam and Yama Kandam",
+   "step": "Light the lamp and set out the muram, paper and pen, betel leaves and nuts, banana and coconut, with the naivedyam in front."
+  },
+  {
+   "when": "During the puja",
+   "step": "Offer the food to Chitragupta, chanting \"Om Hreem Chitraguptaya Namah\", and pray for forgiveness of wrongs."
+  },
+  {
+   "when": "Close of puja",
+   "step": "Show the lamp, incense and camphor aarti."
+  },
+  {
+   "when": "After the puja",
+   "step": "Donate rice, vegetables, dal and a dakshina in the muram, and share the prasad. Some devotees also bathe in a river or temple tank and visit a temple."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Kanchipuram (Tamil Nadu)",
+   "note": "Chitragupta temple: Chitra Pournami is the major festival there. Women devotees traditionally fast or eat salt-free food through the day, and village accountants have worshipped here for their profession. The Kayastha community regards Chitragupta as its patron."
+  },
+  {
+   "region": "Thirukkodikaval (Tamil Nadu)",
+   "note": "The Shiva temple (Thirukoteeswarar) has separate shrines for Chitragupta and Yama, and the day is widely observed there."
+  },
+  {
+   "region": "Madurai",
+   "note": "Devotees worship Shiva at the Meenakshi temple, recalling the legend of Indra at Madurai. The city's Chithirai festival brings the Meenakshi Thirukalyanam and Lord Kallazhagar's entry into the Vaigai river."
+  },
+  {
+   "region": "Mangaladevi temple (Vannathiparai, near the Tamil Nadu-Kerala border)",
+   "note": "The hill temple of Kannagi, heroine of the Silappathikaram, is open to pilgrims only during the Chitra Pournami festival. It lies in Theni district, Tamil Nadu, and is also reached from Kerala's Idukki side, where she is called Mangaladevi."
+  },
+  {
+   "region": "North India",
+   "note": "Chitragupta is worshipped mainly after Diwali (Chitragupta Puja)."
+  }
+ ],
+ "foodByRegion": [
+  {
+   "region": "Tamil Nadu homes",
+   "note": "Salt-free white pongal or chakkarai pongal, sweet pidi kozhukattai (steamed rice-flour balls with jaggery and coconut) and raw mango pachadi."
+  },
+  {
+   "region": "Cooling drinks",
+   "note": "Panagam (jaggery water) and neer mor (spiced buttermilk) are prepared at home for the puja."
+  },
+  {
+   "region": "Madurai",
+   "note": "During the Chithirai festival neer mor and panakam are given out free in the summer heat, and annadhanam (free meals) is served on the streets around temples."
+  },
+  {
+   "region": "Fasting households",
+   "note": "Salt is avoided (uppilla viratham); some families also avoid cow's milk and milk products that day, using buffalo or coconut milk."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Tamil Nadu homes",
+   "note": "Unsalted white pongal or chakkarai pongal, pidi kozhukattai, panagam and neer mor, with betel leaves, banana and coconut, offered to Chitragupta and then shared."
+  },
+  {
+   "region": "Madurai",
+   "note": "Neer mor and panakam are distributed free as a cooling offering during the festival."
+  },
+  {
+   "region": "Muram offering",
+   "note": "Rice, vegetables, dal and dakshina are placed in the muram and donated after the puja."
+  }
+ ],
+ "image": "/festivals/chitra-purnima.jpg",
+ "name": "Chitra Purnima",
+ "alsoKnown": "Chitra Pournami, Chithirai Pournami",
+ "emoji": "📜",
+ "accent": "#C92A2A",
+ "deity": "Chitragupta (the celestial keeper of karmic records)",
+ "deityGroup": "Other deities",
+ "deityNote": "Chitragupta records every being’s deeds for Yama; the full moon beside the Chitra nakshatra is his special day.",
+ "season": "Summer",
+ "months": [
+  4,
+  5
+ ],
+ "whenText": "April–May — the full moon of the Tamil month Chithirai",
+ "calendarBasis": "Full moon of the Tamil solar month Chithirai (usually Vaishakha Purnima in the lunar calendar), when the moon is near the Chitra nakshatra",
+ "duration": "1 day",
+ "regionText": "Tamil Nadu (Chitragupta worship; Madurai’s Chithirai festival) and parts of North India",
+ "significance": "Chitra Purnima honours Chitragupta, the divine accountant who keeps the record of every soul’s good and bad deeds. Devotees worship him to seek forgiveness for past wrongs and a clean ledger of karma. In Madurai the same season brings the Chithirai festival — the celestial wedding of Meenakshi and Sundareswarar and the journey of Lord Kallazhagar.",
+ "howToCelebrate": [
+  "Worship Chitragupta with a lamp, betel, fruit and a symbolic offering of a written account; pray for forgiveness of knowing and unknowing sins.",
+  "Keep a fast and give charity — the day is considered ideal for settling karmic debts through good deeds.",
+  "Take a holy bath and offer to Shiva/Vishnu; in Tamil Nadu, visit the Chitragupta temple at Kanchipuram."
+ ],
+ "howCelebrated": [
+  "Tamil Nadu: special puja to Chitragupta; the famous Chitragupta temple at Kanchipuram sees large crowds.",
+  "Madurai (Chithirai Thiruvizha): the grand Meenakshi Thirukalyanam and the Kallazhagar river-entry draw enormous crowds around this full moon.",
+  "North India: observed as Chaitra Purnima with Satyanarayan puja and holy bathing."
+ ],
+ "food": [
+  "Chitra Purnima kuzhambu and spiced rice (Tamil tradition)",
+  "Payasam",
+  "Festive full-moon vegetarian meal"
+ ],
+ "prasad": [
+  "Rice, payasam and fruit offered to Chitragupta",
+  "Betel and coconut",
+  "Panchamrit"
+ ],
+ "dance": [
+  {
+   "name": "Temple utsavam",
+   "note": "In Madurai, the Chithirai festival’s processions and the Thirukalyanam are the great spectacle."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Sri Chitragupta Swamy Temple",
+   "q": "Chitragupta temple Kanchipuram",
+   "place": "Kanchipuram, Tamil Nadu — a rare Chitragupta shrine"
+  },
+  {
+   "name": "Meenakshi Amman Temple (Chithirai festival)",
+   "slug": "meenakshi-amman-temple",
+   "place": "Madurai, Tamil Nadu"
+  }
+ ],
+ "dates2026": "~1 May 2026 (confirm locally)",
+ "dates2027": "~20 May 2027 (confirm locally)",
+ "dateNote": "The full moon of the Tamil month Chithirai, so it falls in late April or May. In some years it coincides with Vaishakha Purnima; confirm the exact date for your region.",
+ "mythology": "When Yama, the lord of death, found he could not single-handedly keep account of every being’s deeds, Brahma produced a being from his thought (chitta) — Chitragupta — to maintain the perfect ledger of each soul’s karma. On Chitra Purnima devotees honour him so that their record may be read with mercy; a well-known story tells of a king whose single act of charity on this day outweighed a lifetime of faults in Chitragupta’s book.",
+ "attire": [
+  "Traditional South Indian dress for temple visits — silk sarees and veshti",
+  "Simple clean clothes for the home puja"
+ ],
+ "greeting": "Chitra Pournami Nalvazhthukkal!",
+ "tip": "If you’re near Madurai around this full moon, the Chithirai festival — Meenakshi’s celestial wedding — is one of South India’s greatest temple spectacles."
+}

@@ -1,0 +1,131 @@
+{
+ "slug": "shankara-jayanti",
+ "history": "Adi Shankara is traditionally said to have been born at Kaladi (Kalady) on the Periyar river in Kerala to a Nambudiri Brahmin family. His dates are uncertain: older works give 788-820 CE, while modern scholarship generally favours roughly 700-750 CE. At least eleven biographies exist, but all were written centuries after his death and mix legend with tradition, so his life cannot be reconstructed with certainty. Tradition credits him with commentaries on the Brahma Sutra, the principal Upanishads and the Bhagavad Gita, and with founding monasteries at Sringeri, Puri, Dwaraka and Badrinath. Shankara Jayanti falls on Vaishakha Shukla Panchami; Sringeri holds a multi-day Mahotsava each year, and at Kalady the Kanchi Math and the Ramakrishna Advaita Ashrama have held programmes.",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "A special puja is offered at the shrine or image of Adi Shankara; at Kalady, a Kanchi Math programme included abhishekam, archana and a Ganapathi Homam at the start."
+  },
+  {
+   "when": "Morning",
+   "step": "Some centres perform Rudra Abhishekam or other homas, as at the Kanchi Math programme in Kalady."
+  },
+  {
+   "when": "Morning and evening",
+   "step": "Vedic recitation (parayana) is held; at Sringeri this includes the Vedas and the Sri Vidyaranya Veda Bhashya on all days."
+  },
+  {
+   "when": "Through the day",
+   "step": "Devotees recite Shankara's stotras, and talks recall his life; at Kalady, the Kanakadhara Stotram and the story of his birth have featured."
+  },
+  {
+   "when": "Evening",
+   "step": "Pravachanams (discourses) are given at Sringeri each evening in the presence of the Jagadguru, and evening cultural programmes with stotra recitation are held at Kalady."
+  },
+  {
+   "when": "Evening, in some programmes",
+   "step": "Deeparadhana (lamp offering) before the image of Shankara, and at the Ramakrishna Advaita Ashrama a closing pushparchana (flower offering) and distribution of prasadam."
+  },
+  {
+   "when": "After the festival days",
+   "step": "At Sringeri a rathotsava (chariot procession) of Adi Shankaracharya is held on Shashti, the day after the five-day Jayanti."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Sringeri (Karnataka)",
+   "note": "In 2025 the Sringeri Sharada Peetham held a five-day Shankara Jayanti Mahotsava with daily special pujas at the Shankara shrine, Veda parayana, evening discourses, a Veda Pareeksha for students of different Veda shakhas, and a chariot procession on Shashti."
+  },
+  {
+   "region": "Kalady (Kerala), Kanchi Math",
+   "note": "In 2013 the Kanchi Kamakoti Peetham held a six-day Mahotsav at the Adi Shankara Keerthi Sthamba Mandapam, an eight-storey memorial where Shankara's padukas are worshipped daily. It opened with Ganapathi Homam and included Rig Veda Samhita Homam, Rudra Abhishekam and evening stotra recitations."
+  },
+  {
+   "region": "Kalady (Kerala), Ramakrishna Advaita Ashrama",
+   "note": "In 2025 the ashrama marked the day with puja, a homa and bhajans, a talk on Shankara's life, and closed with pushparchana and distribution of prasadam."
+  }
+ ],
+ "foodByRegion": [
+  {
+   "region": "Kalady (Kerala)",
+   "note": "In 2025 a local body's Jayanti procession was given sweets and drinking water at the Ramakrishna Advaita Ashrama."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Kalady (Kerala)",
+   "note": "Prasadam is distributed after the pushparchana at the Ramakrishna Advaita Ashrama."
+  }
+ ],
+ "image": "/festivals/shankara-jayanti.jpg",
+ "name": "Adi Shankara Jayanti",
+ "alsoKnown": "Shankaracharya Jayanti, Shankara Jayanthi",
+ "emoji": "🕉️",
+ "accent": "#E8590C",
+ "deity": "Adi Shankaracharya (revered as an incarnation of Lord Shiva)",
+ "deityGroup": "Shiva",
+ "deityNote": "The 8th-century master who revived Advaita Vedanta and established the four cardinal mathas.",
+ "season": "Summer",
+ "months": [
+  4,
+  5
+ ],
+ "whenText": "April–May — the fifth day of the bright half of Vaishakha",
+ "calendarBasis": "Shukla Panchami of Vaishakha",
+ "duration": "1 day",
+ "regionText": "Kaladi (Kerala — his birthplace) and the four Amnaya mathas: Sringeri, Dwaraka, Puri and Jyotirmath; Kanchi",
+ "significance": "Shankara Jayanti celebrates the birth of Adi Shankaracharya, who in a life of just 32 years revived Sanatana Dharma, re-established the philosophy of Advaita (non-duality), debated and unified the schools of his age, composed luminous commentaries and hymns, and founded the four mathas that still anchor Hindu monastic tradition.",
+ "howToCelebrate": [
+  "Worship Shankara’s image/padukas; recite his works — Bhaja Govindam, Nirvana Shatkam, Soundarya Lahari and the Vivekachudamani.",
+  "Attend discourses on Advaita Vedanta at mathas and ashrams; honour sannyasis and teachers.",
+  "Observe the day with study, meditation and charity."
+ ],
+ "howCelebrated": [
+  "Kaladi (Kerala): grand celebrations at his birthplace on the Periyar, with processions and recitations.",
+  "Sringeri, Dwaraka, Puri, Jyotirmath & Kanchi: the mathas hold special puja, pada-puja of the acharyas and Vedanta discourses.",
+  "Smarta & Advaita communities: Gita/Shankara-stotra recitation and talks on his philosophy."
+ ],
+ "food": [
+  "Sattvic festive meal",
+  "Kerala-style feast at Kaladi",
+  "Prasad of the mathas"
+ ],
+ "prasad": [
+  "Tirtha and vibhuti",
+  "Fruit and payasam",
+  "Tulsi and bilva offered to Shiva"
+ ],
+ "dance": [
+  {
+   "name": "Stotra recitation",
+   "note": "Group recitation of Shankara’s hymns and Vedanta discourse rather than dance."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Adi Shankara Janma Bhoomi Kshetram",
+   "q": "Kaladi Adi Shankara temple",
+   "place": "Kaladi, Kerala — his birthplace"
+  },
+  {
+   "name": "Sringeri Sharada Peetham",
+   "q": "Sringeri Sharada temple",
+   "place": "Sringeri, Karnataka"
+  },
+  {
+   "name": "Kanchi Kamakoti Peetham",
+   "q": "Kanchi Kamakoti matha",
+   "place": "Kanchipuram, Tamil Nadu"
+  }
+ ],
+ "dates2026": "~21 April 2026 (confirm locally)",
+ "dates2027": "~10 May 2027 (confirm locally)",
+ "dateNote": "Observed on Vaishakha Shukla Panchami, which falls in April or May; some traditions reckon the date slightly differently, so confirm with the matha you follow.",
+ "mythology": "Born to the devout couple Sivaguru and Aryamba at Kaladi after they prayed to Lord Shiva — who, it is said, offered them either a long-lived ordinary son or a short-lived brilliant one, and they chose the latter — Shankara is revered as an amsha of Shiva himself. As a boy he begged leave to become a sannyasi; the famous tale tells how a crocodile seized his leg in the river until his mother consented to his renunciation. He went on to walk the length of Bharat, debating, teaching and founding the four mathas.",
+ "attire": [
+  "Simple white or traditional dress for the observance",
+  "Sannyasis and devotees in ochre at the mathas"
+ ],
+ "greeting": "Adi Shankara Jayanti Shubhashayagalu!",
+ "tip": "Kaladi, on the banks of the Periyar in Kerala, is a moving place to mark the day — the shrine stands where he was born."
+}

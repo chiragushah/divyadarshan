@@ -1,0 +1,188 @@
+{
+ "slug": "ganesh-chaturthi",
+ "image": "/festivals/ganesh-chaturthi.jpg",
+ "foodByRegion": [
+  {
+   "region": "Maharashtra",
+   "note": "Ukadiche modak (steamed) and fried modak, puran poli and karanji."
+  },
+  {
+   "region": "Goa (Chavath)",
+   "note": "Nevri and patoleo (turmeric-leaf steamed rice sweet)."
+  },
+  {
+   "region": "Karnataka & Tamil Nadu",
+   "note": "Kozhukattai (modak) and chana usli/sundal."
+  },
+  {
+   "region": "Telangana",
+   "note": "Modak and laddu, with pulihora."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Maharashtra",
+   "note": "Ukadiche modak — steamed rice-flour dumplings with coconut-jaggery — 21 offered to Ganesha, plus puran poli."
+  },
+  {
+   "region": "Goa (Chavath)",
+   "note": "Nevri/karanji and modak, offered with the matoli canopy produce."
+  },
+  {
+   "region": "Karnataka & Tamil Nadu",
+   "note": "Kozhukattai (modak) and chana sundal."
+  },
+  {
+   "region": "Telangana (Hyderabad)",
+   "note": "Modak and the famous Khairatabad laddu."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Maharashtra",
+   "note": "The signature look — women in nauvari or paithani sarees, men in kurta with a saffron/red pheta (turban) or dhoti-kurta, for the dhol-tasha processions and visarjan."
+  },
+  {
+   "region": "Goa (Chavath)",
+   "note": "Traditional Konkani wear — women in kunbi/kashti sarees — for the home-centred celebration."
+  },
+  {
+   "region": "Telangana & Andhra (Hyderabad)",
+   "note": "Silk sarees (Pochampally, Gadwal) and kurta-pyjama for the Khairatabad Ganesh and immersion."
+  },
+  {
+   "region": "Karnataka",
+   "note": "Mysore silk sarees and traditional wear; often as part of the Gauri-Ganesha festival."
+  }
+ ],
+ "dates2026": "14 September 2026 (idol installation); visarjan on Anant Chaturdashi, 25 Sep",
+ "dates2027": "4 September 2027 (installation); visarjan on Anant Chaturdashi, 14 Sep",
+ "dateNote": "Ganesh Chaturthi is the fourth day (Chaturthi) of the bright fortnight of Bhadrapada; the ten-day festival ends with visarjan on Anant Chaturdashi. Households keep the idol for 1½, 5, 7 or 10 days. Dates shift across Aug–Sep.",
+ "mythology": "Goddess Parvati created a boy from the turmeric-sandal paste of her body and set him to guard her door while she bathed. When Shiva returned and the boy — not knowing him — barred his way, an enraged Shiva severed his head. Seeing Parvati’s grief, Shiva vowed to restore him, fixing upon the boy the head of the first creature found facing north — an elephant. Thus Ganesha was reborn, and Shiva blessed him to be worshipped first before any other deity, as Vighnaharta, the remover of obstacles and the lord of beginnings.",
+ "history": "Though Ganesha worship is ancient, the grand public Ganeshotsav was transformed into a mass community festival by Lokmanya Bal Gangadhar Tilak in 1893 in Pune, to unite people and foster nationalism during the freedom struggle. From there the sarvajanik (public) pandal tradition spread across Maharashtra and beyond.",
+ "ritualSteps": [
+  {
+   "when": "Chaturthi",
+   "step": "Install a clay Ganesha idol and perform Pranapratishtha — invoking the deity into the murti with Vedic chant."
+  },
+  {
+   "when": "Daily",
+   "step": "Offer 21 durva (grass) blades, red hibiscus and modak; perform the aarti “Sukhakarta Dukhaharta” morning and evening."
+  },
+  {
+   "when": "Chaturthi night",
+   "step": "Avoid looking at the moon (the Mithya-dosh legend); if seen, recite the prescribed Syamantaka mantra."
+  },
+  {
+   "when": "Through the days",
+   "step": "Host the deity as an honoured guest — bhajans, offerings and community darshan for 1½ to 10 days."
+  },
+  {
+   "when": "Anant Chaturdashi",
+   "step": "Carry the idol in a joyous procession and immerse it (visarjan) with “Ganpati Bappa Morya, pudhchya varshi lavkar ya”."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Pune",
+   "note": "The spiritual home of Ganeshotsav — the Dagdusheth Halwai Ganpati and the five Manache Ganpati processions."
+  },
+  {
+   "region": "Mumbai",
+   "note": "Enormous public pandals — Lalbaugcha Raja draws millions — and mass visarjan at Girgaum Chowpatty."
+  },
+  {
+   "region": "Goa (Chavath)",
+   "note": "A quieter, home-centred festival with matoli canopies of local produce and fierce idol artistry."
+  },
+  {
+   "region": "Hyderabad",
+   "note": "The towering Khairatabad Ganesh and immersion in Hussain Sagar."
+  },
+  {
+   "region": "Ashtavinayak circuit (Maharashtra)",
+   "note": "Pilgrimage to the eight self-manifested Ganesha shrines peaks in this period."
+  }
+ ],
+ "attire": [
+  "Traditional Maharashtrian wear is customary",
+  "Women: nauvari (nine-yard) or paithani sarees",
+  "Men: kurta with a pheta (turban) or dhoti-kurta",
+  "Saffron, red and gold festive tones"
+ ],
+ "name": "Ganesh Chaturthi",
+ "alsoKnown": "Vinayaka Chaturthi; Ganeshotsav",
+ "emoji": "🐘",
+ "accent": "#F57F17",
+ "deity": "Lord Ganesha",
+ "deityGroup": "Ganesha",
+ "deityNote": "Birthday of the elephant-headed remover of obstacles and lord of beginnings.",
+ "season": "Monsoon",
+ "months": [
+  8,
+  9
+ ],
+ "whenText": "August–September (fourth day of the bright fortnight of Bhadrapada)",
+ "calendarBasis": "Chaturthi of Shukla paksha, Bhadrapada; immersion on Anant Chaturdashi (day 10)",
+ "duration": "1½ to 10 days",
+ "regionText": "Maharashtra (above all Pune & Mumbai), Goa, Karnataka, Telangana",
+ "significance": "Ganesh Chaturthi celebrates the birth of Lord Ganesha, the elephant-headed son of Shiva and Parvati, revered as Vighnaharta — the remover of obstacles — and the deity invoked at the start of every undertaking, journey and worship. The festival welcomes Ganesha as an honoured guest into the home and community for up to ten days before a joyful farewell, symbolising the cycle of arrival, divine presence, and the release of the ego back into the formless. Lokmanya Tilak transformed it into a grand public festival to unite people during the freedom movement.",
+ "howToCelebrate": [
+  "Install a clay Ganesha idol (pranapratishtha) with Vedic invocation on Chaturthi.",
+  "Offer 21 durva (grass) blades, modak, red flowers and perform the daily aarti (“Sukhakarta Dukhaharta”).",
+  "Avoid looking at the moon on Chaturthi night (the Mithya-dosh legend).",
+  "On the final day carry the idol in procession and immerse it (visarjan) in water with “Ganpati Bappa Morya, pudhchya varshi lavkar ya”."
+ ],
+ "howCelebrated": [
+  "Pune: home of the Dagdusheth Halwai Ganpati and the five Manache Ganpati; the processions are the cultural heart of the festival.",
+  "Mumbai: enormous public pandals (Lalbaugcha Raja draws millions) and mass visarjan at Girgaum Chowpatty.",
+  "Goa (Chavath): a quieter, home-centred festival with matoli canopies of local produce and fierce artistry.",
+  "Hyderabad: the towering Khairatabad Ganesh and immersion in Hussain Sagar.",
+  "Across the Ashtavinayak circuit of Maharashtra, pilgrimage peaks in this period."
+ ],
+ "food": [
+  "Modak — steamed ukadiche modak & fried — Ganesha’s favourite",
+  "Puran poli",
+  "Motichoor & besan ladoo",
+  "Karanji and regional sweets"
+ ],
+ "prasad": [
+  "Modak (21 offered)",
+  "Durva grass and red hibiscus",
+  "Panchamrit and coconut"
+ ],
+ "dance": [
+  {
+   "name": "Dhol-Tasha pathaks (Maharashtra)",
+   "note": "Thunderous drum troupes lead the installation and visarjan processions."
+  },
+  {
+   "name": "Lezim & folk dance",
+   "note": "Traditional rhythmic lezim troupes accompany the processions."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Siddhivinayak Temple",
+   "slug": "siddhivinayak-temple",
+   "place": "Mumbai, Maharashtra"
+  },
+  {
+   "name": "Dagdusheth Halwai Ganpati",
+   "q": "Dagdusheth Ganpati Pune",
+   "place": "Pune, Maharashtra"
+  },
+  {
+   "name": "Ashtavinayak — Morgaon (Moreshwar)",
+   "slug": "ashtavinayak-morgaon-temple",
+   "place": "Maharashtra — first of the eight"
+  },
+  {
+   "name": "Ashtavinayak — Siddhatek",
+   "slug": "ashtavinayak-siddhatek-temple",
+   "place": "Maharashtra"
+  }
+ ],
+ "greeting": "Ganpati Bappa Morya!",
+ "tip": "Pune is the spiritual home of Ganeshotsav — the Manache Ganpati processions and Dagdusheth are magical. For scale, Mumbai’s Lalbaugcha Raja is overwhelming (plan for very long queues)."
+}

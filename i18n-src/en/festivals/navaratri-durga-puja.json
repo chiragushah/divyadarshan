@@ -1,0 +1,209 @@
+{
+ "slug": "navaratri-durga-puja",
+ "image": "/festivals/navaratri-durga-puja.jpg",
+ "foodByRegion": [
+  {
+   "region": "North India",
+   "note": "Vrat (fasting) food — kuttu/singhara puri, sabudana khichdi, samak rice, aloo and fruit."
+  },
+  {
+   "region": "Gujarat",
+   "note": "Fafda-jalebi, dhokla and farsan through the Garba nights."
+  },
+  {
+   "region": "South India (Golu)",
+   "note": "Nine varieties of sundal (spiced legumes) and kosambari, one each day."
+  },
+  {
+   "region": "West Bengal (Durga Puja)",
+   "note": "Khichuri bhog, luchi-alur dom, begun bhaja and pujo-special sweets."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Sabudana vada and khichdi, upvas thalipeeth and rajgira preparations."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "West Bengal",
+   "note": "Anna/khichuri bhog with labra and payesh, cooked at the pandal and distributed to all."
+  },
+  {
+   "region": "South India (Golu)",
+   "note": "Sundal — nine varieties of spiced legumes, a different one each day — offered and shared."
+  },
+  {
+   "region": "North India",
+   "note": "The day’s bhog per the Navadurga form; halwa-puri-chana for the nine girls at Kanya Pujan."
+  },
+  {
+   "region": "Gujarat",
+   "note": "Prasad of the garbo and the day’s offering, shared after Garba."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Naivedya of the day — coconut and the Goddess’s favourite sweets."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Gujarat",
+   "note": "Chaniya choli for women (mirror-work, bandhani) and kediyu with kafni/dhoti for men, worn for Garba — often matching the nine daily colours of the Goddess."
+  },
+  {
+   "region": "West Bengal",
+   "note": "New sarees each day of Puja; the red-bordered white garad/tant saree is iconic, especially for Sindoor Khela on Dashami, worn with white-and-red bangles."
+  },
+  {
+   "region": "Tamil Nadu & Karnataka (Golu)",
+   "note": "Silk sarees (Kanjeevaram, Mysore silk) for the women’s Golu visits and gift exchange."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Nauvari (nine-yard) sarees and traditional jewellery."
+  },
+  {
+   "region": "North India",
+   "note": "Salwar suits, lehengas and sarees, many following the nine daily colours; simple satvik-fast attire for the Kanya Pujan."
+  }
+ ],
+ "dates2026": "11–20 October 2026 (Ghatasthapana 11 Oct; Durga Puja Shashthi–Dashami ~16–20 Oct; Vijayadashami 20 Oct)",
+ "dates2027": "30 September – 9 October 2027 (Vijayadashami 9 Oct)",
+ "dateNote": "Sharad Navaratri runs the first nine lunar days of Ashwin, ending on Vijayadashami (the tenth). Bengal’s Durga Puja peaks over the last four days (Shashthi to Dashami). Dates shift across Sep–Oct each year.",
+ "mythology": "The great myth is the slaying of Mahishasura. The buffalo-demon had won a boon that no man or god could kill him, and he overran the heavens. The combined divine energies (shakti) of all the gods then took form as the Goddess Durga, radiant and ten-armed, each hand bearing a god’s weapon, riding a lion. For nine nights she battled the shape-shifting demon, destroying him on the tenth day — Vijayadashami, the “victory tenth.” Each of the nine nights honours one of the nine forms (Navadurga), and the days are grouped to worship Durga (power), Lakshmi (wealth) and Saraswati (wisdom) in turn. In Bengal, these same days mark Durga’s annual visit to her parental home with her children, before she returns to Shiva on Dashami.",
+ "history": "Shakti worship is ancient, but the grand autumn Durga Puja took its public, community form in Bengal in the 18th century under zamindar patronage, growing into the “barowari” (public) pujas that now define Kolkata. Mysuru’s royal Dasara dates to the Vijayanagara empire and was formalised by the Wadiyars; UNESCO inscribed Kolkata’s Durga Puja on its Intangible Cultural Heritage list in 2021.",
+ "ritualSteps": [
+  {
+   "when": "Day 1 (Pratipada)",
+   "step": "Ghatasthapana — install a consecrated kalash and sow barley seeds; invoke the Goddess for the nine nights."
+  },
+  {
+   "when": "Each day",
+   "step": "Worship the day’s Navadurga form with her colour, flower and bhog; observe the Navratri fast (satvik food, no grain/onion/garlic)."
+  },
+  {
+   "when": "Days 7–8",
+   "step": "Saraswati worship and, for many, the display of books and instruments; Bengal’s Durga Puja begins with Shashthi and Bodhon."
+  },
+  {
+   "when": "Ashtami / Navami",
+   "step": "Kanya Pujan (Kanjak) — worship nine young girls as the Goddess, wash their feet, feed them and offer gifts; Sandhi Puja in Bengal."
+  },
+  {
+   "when": "Dashami",
+   "step": "Vijayadashami — the barley shoots are offered; in Bengal, Sindoor Khela and the emotional Bisarjan (idol immersion)."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Gujarat",
+   "note": "Nine nights of Garba and Dandiya-Raas around the sacred garbo lamp — the largest participatory folk-dance celebration on earth."
+  },
+  {
+   "region": "West Bengal",
+   "note": "Durga Puja — artistic pandals, clay idols of Durga slaying Mahishasura, dhak drums, dhunuchi naach, and Bisarjan on Dashami."
+  },
+  {
+   "region": "Tamil Nadu, Karnataka, Andhra",
+   "note": "Golu / Bommai Kolu — tiered displays of dolls and deities; women exchange visits, gifts and sundal."
+  },
+  {
+   "region": "Mysuru (Karnataka)",
+   "note": "The royal Dasara — the illuminated palace and the Jamboo Savari elephant procession of Goddess Chamundeshwari."
+  },
+  {
+   "region": "North India",
+   "note": "Ramlila theatre runs nightly through the nine days, climaxing in Dussehra."
+  }
+ ],
+ "attire": [
+  "Nine days, nine colours — many follow the daily colour of the Goddess (e.g. red, royal blue, yellow, green…)",
+  "Gujarat: chaniya choli (women) and kediyu (men) for Garba",
+  "Bengal: new sarees, the red-and-white for Sindoor Khela on Dashami",
+  "Traditional, modest wear for temple and pandal visits"
+ ],
+ "name": "Navaratri & Durga Puja",
+ "alsoKnown": "Sharad Navratri; Durga Puja; Golu; Dasara",
+ "emoji": "🌺",
+ "accent": "#D81B60",
+ "deity": "Goddess Durga and her nine forms (Navadurga)",
+ "deityGroup": "Devi / Shakti",
+ "deityNote": "Nine nights to the Mother Goddess — Durga, Lakshmi and Saraswati worshipped across three sets of three nights; celebrates Durga’s slaying of the buffalo-demon Mahishasura.",
+ "season": "Autumn",
+ "months": [
+  9,
+  10
+ ],
+ "whenText": "September–October (first nine days of Ashwin)",
+ "calendarBasis": "Shukla Pratipada to Navami of Ashwin; the tenth day is Vijayadashami",
+ "duration": "9 nights + Vijayadashami",
+ "regionText": "Gujarat (Garba), West Bengal (Durga Puja), Tamil Nadu (Golu), Mysuru (Dasara)",
+ "significance": "Navaratri — “nine nights” — is the great festival of the Divine Feminine, Shakti. It commemorates the Goddess Durga’s ten-day battle with the shape-shifting buffalo-demon Mahishasura, whom no god could defeat, ending in her victory on the tenth day. Each of the nine nights is dedicated to one of the Navadurga forms; the nine days are also grouped to honour Durga (power), Lakshmi (wealth) and Saraswati (wisdom). It is a time of fasting, inner purification and the reassertion of righteousness (dharma) over ego and evil.",
+ "howToCelebrate": [
+  "Install a kalash (ghatasthapana) and sow barley seeds on day one; worship the Goddess daily through the nine nights.",
+  "Observe the Navratri fast — satvik food, no grain/onion/garlic — as a bodily discipline supporting the worship.",
+  "Worship a specific Navadurga form each day with her colour, flower and bhog.",
+  "On Ashtami/Navami perform Kanya Pujan — worshipping nine young girls as embodiments of the Goddess, feeding them and offering gifts."
+ ],
+ "howCelebrated": [
+  "Gujarat: nights of Garba and Dandiya-Raas around the sacred lamp (garbo) — the largest folk-dance celebration on earth.",
+  "West Bengal: Durga Puja — grand artistic pandals, clay idols of Durga slaying Mahishasura, dhak drums, and the emotional Bisarjan (immersion) on Dashami.",
+  "Tamil Nadu, Karnataka & Andhra: Golu / Bommai Kolu — tiered displays of dolls and deities, with women visiting and exchanging gifts.",
+  "Mysuru: the royal Dasara — the illuminated palace and the Jamboo Savari elephant procession of Goddess Chamundeshwari.",
+  "North India: Ramlila theatre runs nightly, climaxing in Dussehra."
+ ],
+ "food": [
+  "Vrat foods — kuttu/singhara puris, sabudana khichdi, samak rice",
+  "Sundal (South — spiced legumes offered during Golu)",
+  "Bhog khichuri, labra & payesh (Bengal)",
+  "Fasting fruits, makhana and dry fruits"
+ ],
+ "prasad": [
+  "Nine-day bhog per the Goddess’s form of the day",
+  "Kumkum, bangles and red chunri to the Devi",
+  "Bengal: anna-bhog (khichuri bhog) distributed from the pandal"
+ ],
+ "dance": [
+  {
+   "name": "Garba & Dandiya-Raas (Gujarat)",
+   "note": "Circular devotional folk dance around the garbo lamp; dandiya uses paired sticks."
+  },
+  {
+   "name": "Dhunuchi Naach (Bengal)",
+   "note": "Ecstatic dance with a smoking incense-censer before the Goddess during Durga Puja."
+  },
+  {
+   "name": "Bathukamma (Telangana)",
+   "note": "Women dance in circles around a flower-stack honouring the Goddess."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Vaishno Devi Shrine",
+   "q": "Vaishno Devi",
+   "place": "Katra, J&K — peak pilgrimage"
+  },
+  {
+   "name": "Kamakhya Devi Temple",
+   "slug": "kamakhya-devi-temple",
+   "place": "Guwahati, Assam — great Shakti Peetha"
+  },
+  {
+   "name": "Chamundeshwari Temple (Mysuru Dasara)",
+   "slug": "mysore-chamundeshwari-temple",
+   "place": "Mysuru, Karnataka"
+  },
+  {
+   "name": "Dakshineswar & Kalighat (Durga Puja)",
+   "slug": "dakshineswar-kali-temple",
+   "place": "Kolkata, West Bengal"
+  },
+  {
+   "name": "Kanaka Durga Temple",
+   "slug": "kanaka-durga-temple",
+   "place": "Vijayawada, Andhra Pradesh"
+  }
+ ],
+ "greeting": "Jai Mata Di! / Shubho Sharodiya!",
+ "tip": "For sheer spectacle, pick your flavour: Kolkata for Durga Puja pandals, Ahmedabad/Vadodara for all-night Garba, or Mysuru for the royal Dasara procession."
+}

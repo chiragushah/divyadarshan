@@ -1,0 +1,55 @@
+{
+ "slug": "shanta-durga-temple",
+ "temple_slug": "shanta-durga-temple",
+ "name": "Shri Shantadurga (Santeri), Kavlem",
+ "kind": "Kuldevi",
+ "place": "Kavlem (Kavale)",
+ "district": "South Goa",
+ "state": "Goa",
+ "communities": [
+  "Goud Saraswat Brahmin"
+ ],
+ "summary": "Shantadurga, also called Santeri, is the goddess of the temple at Kavlem in Ponda taluka, Goa. Her worship moved here from Quelossim (Keloshi) in Salcete after the Portuguese pressure of the 1560s. Many Goud Saraswat Brahmin families trace their family deity to her.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Shantadurga (Santeri), mediator between Vishnu and Shiva in local legend"
+  },
+  {
+   "label": "Location",
+   "value": "Kavlem village foothill, Ponda taluka, Goa"
+  },
+  {
+   "label": "Tradition",
+   "value": "Wikipedia: kuldevi of many Goud Saraswat Brahmin families"
+  },
+  {
+   "label": "History",
+   "value": "Moved from Keloshi c.1566; present temple built 1713-1738 per Wikipedia"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Magh Shuddha Panchami (Jatrotsav), Navaratri, Mahapanchami palanquin (Wikipedia)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Shanta Durga Temple",
+   "url": "https://en.wikipedia.org/wiki/Shanta_Durga_Temple"
+  },
+  {
+   "title": "Shree Shantadurga temple: About",
+   "url": "https://shreeshantadurga.com/temple/"
+  },
+  {
+   "title": "Goa Government: Shanta Durga Temple",
+   "url": "https://www.goa.gov.in/places/shanta-durga-temple/"
+  },
+  {
+   "title": "Wikipedia: Kuldevi (Konkan list)",
+   "url": "https://en.wikipedia.org/wiki/Kuldevi"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Move from Keloshi c.1566 and the 18th-century construction come from the temple site and Wikipedia; the GSB kuldevi claim is Wikipedia only. Wikipedia's Kuldevi page lists Shantadurga among Konkan kuladevatas by region. No source lists gotras or surnames. Families should confirm with elders whether their kuldevi is Shantadurga at Kavlem or another Shantadurga/Santeri temple."
+}

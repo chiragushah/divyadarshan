@@ -1,0 +1,187 @@
+{
+ "slug": "holi",
+ "image": "/festivals/holi.jpg",
+ "foodByRegion": [
+  {
+   "region": "North India",
+   "note": "Gujiya, thandai (often with bhang), dahi vada and namkeen."
+  },
+  {
+   "region": "Rajasthan & UP",
+   "note": "Ghevar, malpua, mathri and kachori."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Puran poli and basundi."
+  },
+  {
+   "region": "Bengal (Dol)",
+   "note": "Malpua, payesh and sweets with the saffron celebration."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Braj (Vrindavan)",
+   "note": "Gujiya and gulal offered to the deity first; flower petals at the Phoolon ki Holi of Banke Bihari."
+  },
+  {
+   "region": "North India",
+   "note": "Thandai and gujiya offered; makhan-mishri to Krishna."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Puran poli offered as naivedya at Holika Dahan."
+  },
+  {
+   "region": "Bengal (Dol)",
+   "note": "Sweets and abir (coloured powder) offered to Radha-Krishna."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Braj (UP) — Vrindavan, Mathura, Barsana",
+   "note": "Old white kurta-pyjama or dhoti that shows the gulal vividly; for temple visits (Banke Bihari), modest white cotton."
+  },
+  {
+   "region": "North India (general)",
+   "note": "Old light-coloured or white cotton clothes you can discard after; oil the skin and hair first so colour washes off."
+  },
+  {
+   "region": "West Bengal (Dol / Basanta Utsav)",
+   "note": "Yellow and basanti (saffron-yellow) sarees and kurtas — the palash-flower colour — famously at Santiniketan."
+  },
+  {
+   "region": "Maharashtra & Gujarat",
+   "note": "Old clothes for the rang and matki-phod; traditional wear for Rang Panchami."
+  },
+  {
+   "region": "Punjab (Hola Mohalla)",
+   "note": "The Nihang Sikhs wear their distinctive deep-blue bana robes and tall turbans for the Gatka and valour displays at Anandpur Sahib."
+  }
+ ],
+ "dates2026": "4 March 2026 (Rangwali Holi); Holika Dahan on the eve, 3 March",
+ "dates2027": "22 March 2027 (Rangwali Holi); Holika Dahan 21 March",
+ "dateNote": "Holika Dahan falls on the full-moon (Purnima) of Phalguna and the colour-play is the next morning; the Gregorian date shifts across March each year. In Braj, festivities begin almost a week earlier.",
+ "mythology": "The eve of Holi re-enacts the story of Prahlad: the demon-king Hiranyakashipu, enraged that his son Prahlad worshipped Vishnu, ordered his sister Holika — who had a boon making her immune to fire — to sit in a blaze with the boy on her lap. But devotion prevailed: Holika burned to ash while Prahlad, protected by the Lord, was untouched. The bonfire of Holika Dahan burns the triumph of faith over tyranny. The colours of the next day flow from Krishna, who, self-conscious about his dark complexion beside the fair Radha, was told by his mother Yashoda to simply colour Radha’s face however he wished — and so all of Braj plays with colour to celebrate a divine love that dissolves every distinction of caste, age and status.",
+ "history": "Holi is among the oldest of Indian festivals, mentioned in the 4th-century poetry of Kalidasa and in earlier Puranic texts as a spring festival (Vasantotsava / Phalgunotsava). Mughal-era paintings depict emperors playing Holi, and the Braj traditions of Lathmar and Phoolon ki Holi have been documented for centuries.",
+ "ritualSteps": [
+  {
+   "when": "Eve (Purnima)",
+   "step": "Gather for Holika Dahan — a community bonfire circumambulated with offerings of the new harvest, grain, coconut and sweets; pray for the burning away of negativity."
+  },
+  {
+   "when": "Next morning",
+   "step": "Begin after remembering Vishnu/Krishna; elders apply the first tilak of dry gulal as a blessing."
+  },
+  {
+   "when": "Midday",
+   "step": "Play freely with natural colours and water — the one day the social order is deliberately set aside; strangers and elders alike are smeared with colour."
+  },
+  {
+   "when": "Afternoon",
+   "step": "Bathe, wear clean clothes, and visit elders and friends with sweets to mend relationships and start afresh."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Braj (Vrindavan–Mathura–Barsana)",
+   "note": "A week of celebration: Lathmar Holi (women playfully “beat” men with sticks at Barsana), Phoolon ki Holi (flower-petal Holi at Banke Bihari) and Laddu Holi."
+  },
+  {
+   "region": "North India",
+   "note": "Streets fill with gulal, water balloons, dhol and bhang thandai; the most exuberant public play."
+  },
+  {
+   "region": "Maharashtra & Gujarat",
+   "note": "Rang Panchami and matki-phod — human pyramids break a hung pot, echoing Krishna’s butter-stealing."
+  },
+  {
+   "region": "West Bengal",
+   "note": "Dol Jatra / Basanta Utsav — a gentler festival of song and saffron, famous at Santiniketan."
+  },
+  {
+   "region": "Punjab (Anandpur Sahib)",
+   "note": "Hola Mohalla — martial-arts (Gatka) and valour displays by the Nihang Sikhs."
+  }
+ ],
+ "attire": [
+  "Old white or light cotton clothes — white shows the colours best and is easy to discard after",
+  "Clothes you don’t mind staining permanently",
+  "For temple visits (Braj): modest traditional wear",
+  "Oil your hair and skin beforehand so colour washes off more easily"
+ ],
+ "name": "Holi",
+ "alsoKnown": "Festival of Colours; Dhuleti / Rangwali Holi",
+ "emoji": "🎨",
+ "accent": "#C2185B",
+ "deity": "Lord Krishna & Radha; Lord Vishnu (Narasimha–Prahlad)",
+ "deityGroup": "Vishnu & Avatars",
+ "deityNote": "The colours celebrate Krishna’s playful love for Radha in Braj; the eve honours Vishnu saving the devotee Prahlad from Holika.",
+ "season": "Spring",
+ "months": [
+  3
+ ],
+ "whenText": "March (full-moon day of Phalguna)",
+ "calendarBasis": "Phalguna Purnima — Holika Dahan on the eve, Rangwali Holi the next morning",
+ "duration": "2 days (a week-long affair in Braj)",
+ "regionText": "All of North & West India; Vrindavan, Mathura and Barsana are the epicentre",
+ "significance": "Holi marks the arrival of spring and the triumph of devotion over arrogance. Its eve re-enacts the legend of Prahlad: the demoness Holika, immune to fire, burned to ash while the Vishnu-devoted child Prahlad was untouched — the bonfire of Holika Dahan is lit to remember this. The riot of colour the next day flows from Krishna, who, teased about his dark complexion beside fair Radha, playfully smeared colour on her — and so the whole of Braj plays with colour to celebrate divine love that dissolves all distinction.",
+ "howToCelebrate": [
+  "On the eve, gather for Holika Dahan — a community bonfire, circumambulated with offerings of grain, coconut and new harvest.",
+  "Begin the next morning after remembering Vishnu / Krishna; elders apply the first tilak of colour as blessing.",
+  "Play with natural colours (gulal) and water, setting aside status and grievances — the one day the social order is deliberately turned upside down.",
+  "Visit elders and exchange sweets to mend and renew relationships."
+ ],
+ "howCelebrated": [
+  "Braj (Vrindavan–Mathura–Barsana): a week of Lathmar Holi (women playfully “beat” men with sticks), Phoolon ki Holi (flower petals at Banke Bihari), and Laddu Holi.",
+  "Across North India: streets full of gulal, water balloons, dhol, bhang thandai and dancing.",
+  "Maharashtra & Gujarat: Rang Panchami and matki-phod (human-pyramid pot-breaking) echo the Krishna legend.",
+  "Bengal: Dol Jatra / Basanta Utsav — a gentler, song-and-saffron celebration, famously at Santiniketan.",
+  "Punjab: Hola Mohalla at Anandpur Sahib — martial-arts and valour displays by the Nihang Sikhs."
+ ],
+ "food": [
+  "Gujiya (sweet dumplings with khoya & dry fruit)",
+  "Thandai (often spiced; bhang in some regions)",
+  "Malpua & rabri",
+  "Dahi vada, puran poli and savoury namkeen"
+ ],
+ "prasad": [
+  "Gujiya and gulal offered to the deity first",
+  "Panchamrit and makhan-mishri to Krishna",
+  "Petals from Banke Bihari’s Phoolon ki Holi"
+ ],
+ "dance": [
+  {
+   "name": "Raslila & Charkula (Braj)",
+   "note": "Krishna–Radha folk theatre; the Charkula dancer balances a many-lamped pyramid on the head."
+  },
+  {
+   "name": "Dhamal & folk dhol circles",
+   "note": "Spontaneous community dancing in the colour-play."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Banke Bihari Temple (Phoolon ki Holi)",
+   "slug": "banke-bihari-temple",
+   "place": "Vrindavan, Uttar Pradesh"
+  },
+  {
+   "name": "Krishna Janmabhoomi",
+   "slug": "krishna-janmabhoomi-temple",
+   "place": "Mathura"
+  },
+  {
+   "name": "Radha Rani Temple, Barsana (Lathmar Holi)",
+   "q": "Barsana Radha Rani",
+   "place": "Barsana, Uttar Pradesh"
+  },
+  {
+   "name": "Dwarkadhish Temple",
+   "q": "Dwarkadhish Dwarka",
+   "place": "Dwarka, Gujarat"
+  }
+ ],
+ "greeting": "Holi Hai! — Happy Holi!",
+ "tip": "Braj Holi starts almost a week before the rest of India. Barsana’s Lathmar Holi and Banke Bihari’s flower Holi are bucket-list experiences — book stays months ahead."
+}

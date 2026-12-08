@@ -1,0 +1,45 @@
+{
+ "slug": "ambaji-temple",
+ "temple_slug": "ambaji-temple",
+ "name": "Ambaji Mata (Arasuri Amba), Ambaji Temple",
+ "kind": "Kuldevi",
+ "place": "Ambaji",
+ "district": "Banaskantha",
+ "state": "Gujarat",
+ "communities": [],
+ "summary": "Ambaji is the temple of Arasuri Amba in the Arasur hills at the south-western end of the Aravali range, in Banaskantha district. The goddess is worshipped through the Visa Yantra rather than an idol, and tradition counts the site as a Shakti Pitha. Family links to Ambaji as a kuldevi are not documented in the sources checked.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Arasuri Amba / Ambaji; worshipped as a yantra (Visa/Viso Yantra), not an idol"
+  },
+  {
+   "label": "Location",
+   "value": "Ambaji town, Banaskantha district, Gujarat; Arasur hills, Aravalli range"
+  },
+  {
+   "label": "Tradition",
+   "value": "Revered as one of the 51 Shakti Pithas; traditionally believed to enshrine Sati's heart"
+  },
+  {
+   "label": "History",
+   "value": "Gujarat Tourism says originally built by Nagar Brahmins; Gabbar hill nearby is called the original abode"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Navratri, Bhadarvi Poornima fair (September), Diwali"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Ambaji Mata Temple",
+   "url": "https://en.wikipedia.org/wiki/Ambaji_Mata_Temple"
+  },
+  {
+   "title": "Gujarat Tourism: Ambaji Temple, Banaskantha",
+   "url": "https://gujarattourism.com/north-zone/banaskantha/ambaji-temple.html"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Location, deity form, Shakti Pitha tradition and festivals are consistent across Wikipedia and Gujarat Tourism. No source read says which communities hold Ambaji as kuldevi, so any family claim must come from the family's own elders or records."
+}

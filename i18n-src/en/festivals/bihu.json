@@ -1,0 +1,125 @@
+{
+ "slug": "bihu",
+ "foodByRegion": [
+  {
+   "region": "Magh (Bhogali) Bihu, Uruka eve",
+   "note": "Women prepare chira (flattened rice), pitha, laru and curd; families gather fish and, if possible, meat for the feast, and in tribal communities women make rice beer."
+  },
+  {
+   "region": "Magh Bihu, Sankranti day",
+   "note": "The meal is vegetarian: tekeli pitha, sunga pitha and sunga saul (sticky rice rolled in milk and gur); the evening meal is rice, black gram curry and fried yam."
+  },
+  {
+   "region": "Day after Magh Bihu",
+   "note": "Maghi panta: soaked leftover rice eaten with dal."
+  },
+  {
+   "region": "Assam (hospitality)",
+   "note": "Pitha, laru (coconut and sesame ladoos), nimki and mah korai are central to the festival; guests are offered a gamosa and then tea with pitha and laru."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Meji / bhelaghar (Magh Bihu dawn)",
+   "note": "Offerings are made to Agni before the structures are set alight; elders bless the gathering, and partly burnt sticks are placed in fields and near fruit trees, believed to boost fertility."
+  },
+  {
+   "region": "Vaishnavite tradition",
+   "note": "After the burning, people gather for devotional hymn singing (nam-prasanga)."
+  }
+ ],
+ "image": "/festivals/bihu.jpg",
+ "name": "Bihu",
+ "alsoKnown": "Bohag/Rongali Bihu; Magh/Bhogali Bihu; Kati/Kongali Bihu",
+ "emoji": "🪕",
+ "accent": "#C62828",
+ "deity": "Agrarian — the earth, cattle and new year (Goru Bihu to cattle)",
+ "deityGroup": "Other deities",
+ "deityNote": "Assam’s set of three seasonal festivals; the grandest, Bohag (Rongali) Bihu, is the Assamese New Year and spring festival of music and dance.",
+ "season": "Spring",
+ "months": [
+  4
+ ],
+ "whenText": "Bohag Bihu around 14–15 April; Magh Bihu mid-January; Kati Bihu mid-October",
+ "calendarBasis": "Solar — Bohag Bihu on Mesha Sankranti (Assamese new year)",
+ "duration": "Bohag Bihu: up to 7 days",
+ "dates2026": "Bohag Bihu 14–15 April 2026 (Magh Bihu ~15 Jan; Kati Bihu ~17 Oct)",
+ "dates2027": "Bohag Bihu 14–15 April 2027",
+ "dateNote": "Assam has three Bihus: Bohag/Rongali (April — new year & spring, the biggest), Magh/Bhogali (January — harvest feasting) and Kati/Kongali (October — austere, lamp-lighting). The April and January ones are solar-fixed.",
+ "regionText": "Assam and the Assamese diaspora",
+ "significance": "Bihu is the soul of Assamese culture — a set of three festivals marking the agricultural year. Bohag (Rongali) Bihu, the Assamese New Year in mid-April, is the grandest: a joyous week of spring, fertility, music and dance welcoming the sowing season. Magh (Bhogali) Bihu in January is a festival of harvest feasting and bonfires, and Kati (Kongali) Bihu in October is an austere, prayerful festival of lamps for a good crop.",
+ "mythology": "Bihu has pre-Vedic, agrarian and fertility roots, woven over time into the Hindu calendar. Goru Bihu, the cattle-worship day, honours the animals that sustain farming; the festival celebrates the earth’s fertility and the renewal of the agricultural cycle rather than a single deity-myth.",
+ "history": "Bihu predates and blends with Hindu tradition, central to Assamese identity for centuries; the Bihu dance and husori songs are its living cultural heart.",
+ "ritualSteps": [
+  {
+   "when": "Goru Bihu (day 1 of Bohag)",
+   "step": "Bathe and worship the cattle with turmeric, feeding them special food in thanks."
+  },
+  {
+   "when": "Manuh Bihu (day 2)",
+   "step": "Bathe, wear new clothes, and seek the blessings of elders by offering them a gamosa (woven towel)."
+  },
+  {
+   "when": "Husori",
+   "step": "Groups move house to house singing husori and performing the Bihu dance, blessing each home."
+  },
+  {
+   "when": "Magh Bihu",
+   "step": "Build Meji bonfires and bhelaghar huts; feast on the harvest; play traditional games."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Upper & Lower Assam",
+   "note": "Bohag Bihu with community Bihu dance, husori troupes and open-air cultural functions."
+  },
+  {
+   "region": "Assam (statewide)",
+   "note": "Magh Bihu bonfires and feasts in January; Kati Bihu lamps by the tulsi and paddy fields in October."
+  },
+  {
+   "region": "Assamese diaspora",
+   "note": "Rongali Bihu celebrated with cultural functions wherever Assamese communities live."
+  }
+ ],
+ "food": [
+  "Pitha (rice cakes) and laru (coconut-sesame laddoos)",
+  "Doi-chira (curd and flattened rice)",
+  "Til pitha and ghila pitha",
+  "Fish and meat dishes for the feast"
+ ],
+ "prasad": [
+  "Offerings to cattle on Goru Bihu",
+  "Pitha and laru shared among all"
+ ],
+ "dance": [
+  {
+   "name": "Bihu dance",
+   "note": "Assam’s iconic, energetic folk dance of spring, performed by young men and women to the dhol, pepa and gogona."
+  },
+  {
+   "name": "Husori",
+   "note": "Processional group singing that blesses each household during Bohag Bihu."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Kamakhya Devi Temple",
+   "slug": "kamakhya-devi-temple",
+   "place": "Guwahati, Assam — the great Shakti Peetha"
+  },
+  {
+   "name": "Assam’s temples & naamghars",
+   "q": "temple Assam",
+   "place": "Local worship during the Bihu season"
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Assam",
+   "note": "The traditional mekhela chador — women in the cream-and-red handwoven two-piece, often Muga silk; men in dhoti-kurta with a gamosa around the neck for the Bihu dance."
+  }
+ ],
+ "greeting": "Rongali Bihur xubhechha! (Happy Bihu)",
+ "tip": "Bohag Bihu in April is the grandest — time it for the open-air Bihu dance performances. The gamosa, offered to elders and guests, is the festival’s emblem of respect."
+}

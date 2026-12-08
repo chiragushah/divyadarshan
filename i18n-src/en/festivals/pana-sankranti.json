@@ -1,0 +1,129 @@
+{
+ "slug": "pana-sankranti",
+ "foodByRegion": [
+  {
+   "region": "Odisha",
+   "note": "Pana, a cooling drink of bela (wood apple) pulp with banana, chhena or curd, jaggery or sugar, black pepper and coconut, is widely made and offered; a fruit pana variant uses mango, apple and banana. Recipes vary by household."
+  },
+  {
+   "region": "Odia festive dishes",
+   "note": "A Pana Sankranti food feature lists dalma (dal with vegetables, cooked without onion or garlic), aloo-potala rasa (potato and pointed gourd curry) and chhena poda."
+  },
+  {
+   "region": "Cuttack",
+   "note": "Dahi bara with aloo dum is a popular local pairing."
+  },
+  {
+   "region": "Danda Nata participants",
+   "note": "Performers follow a vegetarian diet during the training that ends on this day."
+  },
+  {
+   "region": "Community giving",
+   "note": "Cold, sweetened drinks such as pana are offered to the thirsty, relatives and friends."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Odisha homes",
+   "note": "Pana is first offered to the household deities, then served to the head of the family, and then shared by everyone."
+  },
+  {
+   "region": "Basundhara Theki (Tulsi worship)",
+   "note": "A water pot with a small hole, or one holding water or pana, is hung from a bamboo tripod over the tulsi chaura so it drips onto the plant, through the month."
+  }
+ ],
+ "image": "/festivals/pana-sankranti.jpg",
+ "name": "Pana Sankranti",
+ "alsoKnown": "Maha Vishuba Sankranti; Odia New Year; Vishuva Sankranti",
+ "emoji": "🥭",
+ "accent": "#EF6C00",
+ "deity": "Surya, Lord Jagannath & Hanuman",
+ "deityGroup": "Surya",
+ "deityNote": "Odisha’s new year on the solar Mesha Sankranti; the day is also observed as Hanuman Jayanti in Odisha, and pana (a sweet drink) is offered against the summer heat.",
+ "season": "Spring",
+ "months": [
+  4
+ ],
+ "whenText": "Around 14 April (the Sun’s entry into Aries / Mesha)",
+ "calendarBasis": "Solar — Mesha Sankranti; a largely fixed-date festival",
+ "duration": "1 day",
+ "dates2026": "14 April 2026",
+ "dates2027": "14 April 2027",
+ "dateNote": "Pana Sankranti is solar (Mesha Sankranti), so it falls on 13–14 April almost every year. It is the Odia new year.",
+ "regionText": "Odisha (and the wider eastern new-year belt)",
+ "significance": "Pana Sankranti — Maha Vishuba Sankranti — is the Odia new year, falling on the solar turning point of Mesha Sankranti. Its name comes from pana, a sweet, cooling drink of jaggery, water, fruit and spices offered to deities and shared to beat the oncoming summer heat. It is a day of new beginnings, charity (especially offering water to the thirsty), and worship of Surya, Jagannath and Hanuman.",
+ "mythology": "As a solar new year, the day marks the Sun’s entry into Aries and the start of the agricultural and ritual year. In Odisha it is also celebrated as Hanuman Jayanti, and the offering of pana and the hanging of the jhili-jhili (a slow-dripping water pot, Basudha) over the sacred Tulsi express the spirit of giving water and relief in the heat.",
+ "history": "Pana Sankranti is one of the several regional new years tied to Mesha Sankranti across India (with Vishu, Puthandu, Baisakhi and Pohela Boishakh), rooted in the ancient solar reckoning of the Hindu calendar.",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "Bathe and worship Surya, Jagannath and Hanuman; begin the new year auspiciously."
+  },
+  {
+   "when": "Pana offering",
+   "step": "Prepare and offer pana (jaggery-water with banana, coconut, pepper) to the deities and share it with all."
+  },
+  {
+   "when": "Basudha / jhili-jhili",
+   "step": "Hang a small pot that slowly drips water over the sacred Tulsi plant through the hot days — a symbol of giving water."
+  },
+  {
+   "when": "Charity",
+   "step": "Offer water, pana and fans to the needy and to travellers against the heat."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Odisha (statewide)",
+   "note": "Pana shared everywhere; Jagannath, Shiva and Hanuman temples hold special worship."
+  },
+  {
+   "region": "Western Odisha",
+   "note": "Chadak Parba / fire-walking and jhamu yatra austerities at Shakti shrines."
+  },
+  {
+   "region": "Eastern new-year belt",
+   "note": "Shares the Mesha Sankranti new year with neighbouring regions."
+  }
+ ],
+ "food": [
+  "Pana (jaggery-water with banana, coconut, pepper)",
+  "Dahi-pakhala (fermented rice) for the heat",
+  "Bela pana (wood-apple drink)"
+ ],
+ "prasad": [
+  "Pana offered to Surya, Jagannath and Hanuman",
+  "Fruit and cooling offerings"
+ ],
+ "dance": [
+  {
+   "name": "Chadak / Patua folk performances",
+   "note": "Ritual folk performances at Shakti shrines in parts of Odisha."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Jagannath Temple",
+   "slug": "jagannath-temple-puri",
+   "place": "Puri, Odisha"
+  },
+  {
+   "name": "Hanuman temples",
+   "q": "Hanuman temple",
+   "place": "Observed as Hanuman Jayanti in Odisha"
+  },
+  {
+   "name": "Konark Sun Temple",
+   "slug": "konark-sun-temple",
+   "place": "Odisha — Surya worship"
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Odisha",
+   "note": "New traditional wear for the new year — women in Sambalpuri or Berhampuri silk sarees, men in dhoti or kurta."
+  }
+ ],
+ "greeting": "Subha Nua Barsa! (Happy Odia New Year)",
+ "tip": "Pana Sankranti is a rare fixed-date festival (~14 April). Try the traditional bela pana (wood-apple drink) and look for the dripping Basudha pot over the Tulsi in Odia homes."
+}

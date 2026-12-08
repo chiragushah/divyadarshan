@@ -1,0 +1,49 @@
+{
+ "slug": "karni-mata-temple",
+ "temple_slug": "karni-mata-temple",
+ "name": "Karni Mata, Karni Mata Temple (Deshnoke)",
+ "kind": "Kuldevi",
+ "place": "Deshnoke",
+ "district": "Bikaner",
+ "state": "Rajasthan",
+ "communities": [
+  "Rajputs",
+  "Charans",
+  "Rathores (incl. royal houses of Bikaner and Jodhpur)"
+ ],
+ "summary": "Karni Mata is a Charan woman saint-goddess of the 14th-16th century, regarded as an incarnation of Shakti, whose most important temple stands at Deshnoke. Wikipedia describes Charans as her principal followers who serve as her priests, and says many Rajput clans worship her as family goddess, with the Rathores regarding her as patron deity and the royal families of Jodhpur and Bikaner as official devotees.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Karni Mata, venerated as an incarnation of Shakti"
+  },
+  {
+   "label": "Location",
+   "value": "Deshnoke town, Bikaner district, Rajasthan; about 30 km south of Bikaner"
+  },
+  {
+   "label": "Tradition",
+   "value": "Tutelary deity of Rajputs and Charans (Wikipedia); Charans serve as priests"
+  },
+  {
+   "label": "History",
+   "value": "Wikipedia says the temple was originally constituted around 1530 and the present building was completed in Rajput style by Maharaja Ganga Singh of Bikaner"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Karni Mata Fair twice a year during Navratras (Chaitra and Ashvin)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Karni Mata",
+   "url": "https://en.wikipedia.org/wiki/Karni_Mata"
+  },
+  {
+   "title": "Wikipedia: Karni Mata Temple",
+   "url": "https://en.wikipedia.org/wiki/Karni_Mata_Temple"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Temple details come from Wikipedia's temple article; community statements come from the Karni Mata article. Both are Wikipedia, so independence is limited. Families should confirm with their own elders whether Karni Mata is their kuldevi; the sources do not list clans or gotras."
+}

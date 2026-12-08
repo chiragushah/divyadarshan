@@ -1,0 +1,109 @@
+{
+ "slug": "lohri",
+ "foodByRegion": [
+  {
+   "region": "Punjab",
+   "note": "Gajak, gur rewri (jaggery-sesame sweet), popcorn and peanuts are shared. Sarson da saag with makki di roti is the traditional meal, and til rice (rice with jaggery and sesame) is also made."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Punjab",
+   "note": "Sesame seeds, jaggery, sugar candy, rewri, peanuts and popcorn are tossed into the bonfire and the rest is shared. Milk and water are poured around the fire to thank the Sun God."
+  }
+ ],
+ "image": "/festivals/lohri.jpg",
+ "name": "Lohri",
+ "alsoKnown": "Lohdi; the Punjabi bonfire festival",
+ "emoji": "🔥",
+ "accent": "#E65100",
+ "deity": "Agni (the fire god) & Surya",
+ "deityGroup": "Surya",
+ "deityNote": "A Punjabi winter harvest festival on the eve of Makar Sankranti — a bonfire thanksgiving to fire and the sun, marking the end of the coldest days.",
+ "season": "Winter",
+ "months": [
+  1
+ ],
+ "whenText": "Around 13 January (the eve of Makar Sankranti)",
+ "calendarBasis": "Solar — the last day of the month of Paush, eve of Maghi (Makar Sankranti)",
+ "duration": "1 day",
+ "dates2026": "13 January 2026",
+ "dates2027": "13 January 2027",
+ "dateNote": "Lohri is solar-fixed, falling on 13 January (occasionally 14) almost every year, the night before Makar Sankranti.",
+ "regionText": "Punjab, Haryana, Himachal Pradesh and Delhi",
+ "significance": "Lohri is the Punjabi winter harvest festival, celebrating the end of the coldest days, the ripening of the rabi crop (especially sugarcane), and the turn toward longer, warmer days as the sun begins its northward journey. Families gather around a great bonfire at dusk, offering it the harvest and praying for prosperity. It is especially celebrated for a family’s first Lohri after a wedding or the birth of a child.",
+ "mythology": "Lohri songs famously honour Dulla Bhatti, a Robin Hood-like hero of Punjab in the time of the Mughal emperor Akbar, who rescued girls being sold into slavery, raised them as his own daughters and arranged their marriages. The beloved Lohri song “Sunder mundriye ho!” retells his story. The bonfire itself is an offering to Agni, carrying prayers to the divine.",
+ "history": "Lohri is an ancient agrarian festival of the Punjab region, tied to the winter solstice period and the sugarcane and wheat harvest, celebrated across communities.",
+ "ritualSteps": [
+  {
+   "when": "Daytime",
+   "step": "Children go door to door singing Lohri songs and collecting treats, sweets and money (Lohri loot)."
+  },
+  {
+   "when": "Dusk",
+   "step": "Light a large community bonfire; gather around it with family and neighbours."
+  },
+  {
+   "when": "The offering",
+   "step": "Throw til (sesame), gur (jaggery), rewari, popcorn and peanuts into the fire, circumambulating it with prayers for prosperity."
+  },
+  {
+   "when": "Celebration",
+   "step": "Sing and dance Bhangra and Gidda around the fire deep into the night."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Punjab",
+   "note": "The grandest celebration — bonfires in every street, Bhangra and Gidda, and special joy for a first Lohri after a wedding or birth."
+  },
+  {
+   "region": "Haryana & Delhi",
+   "note": "Community bonfires, Lohri loot by children and festive gatherings."
+  },
+  {
+   "region": "Himachal Pradesh",
+   "note": "Celebrated as a winter harvest festival with bonfires."
+  }
+ ],
+ "food": [
+  "Til and gur (sesame-jaggery)",
+  "Rewari, gajak and popcorn offered to the fire",
+  "Makki di roti and sarson da saag",
+  "Peanuts and sugarcane"
+ ],
+ "prasad": [
+  "Til, gur, rewari and popcorn offered to the bonfire",
+  "Sweets shared among all"
+ ],
+ "dance": [
+  {
+   "name": "Bhangra (men)",
+   "note": "Punjab’s exuberant harvest dance around the Lohri fire."
+  },
+  {
+   "name": "Gidda (women)",
+   "note": "The lively women’s folk dance of Punjab."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Gurdwaras & community grounds",
+   "q": "gurdwara",
+   "place": "Lohri is a community bonfire festival, not temple-centred"
+  },
+  {
+   "name": "Golden Temple",
+   "slug": "golden-temple-amritsar",
+   "place": "Amritsar — for a Lohri-season visit"
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Punjab",
+   "note": "Bright Punjabi festive wear — women in phulkari dupattas and colourful salwar-kameez, men in kurta-pyjama with a shawl and sometimes a turban, for the Bhangra and Gidda."
+  }
+ ],
+ "greeting": "Happy Lohri!",
+ "tip": "Lohri is a rare fixed-date festival (13 January). A first Lohri after a wedding or a newborn is an especially grand family celebration in Punjab."
+}

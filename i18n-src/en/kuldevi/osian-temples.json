@@ -1,0 +1,51 @@
+{
+ "slug": "osian-temples",
+ "temple_slug": "osian-temples",
+ "name": "Sachiya Mata Temple, Osian",
+ "kind": "Kuldevi",
+ "place": "Osian",
+ "district": "Jodhpur",
+ "state": "Rajasthan",
+ "communities": [
+  "Oswal"
+ ],
+ "summary": "Sachiya Mata is the goddess of a hill temple at Osian, the town the Oswal merchant community traces its origin to. Wikipedia says Jain legend links her to Chamunda, whom Acharya Ratnaprabhasuri is said to have persuaded to become vegetarian, after which she became the protecting deity of the Oswal clan; Wikipedia's Oswal article says Oswals regard the temple as a mother temple.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Sachiya Mata (Sacchiyay Mata, Osiya Mataji), linked to Chamunda"
+  },
+  {
+   "label": "Location",
+   "value": "Hill north-east of the Mahavira Jain temple, Osian, about 60 km from Jodhpur"
+  },
+  {
+   "label": "Tradition",
+   "value": "Wikipedia: protecting deity of the Oswal clan; Oswals call it a mother temple. eSamskriti: clan goddess of Oswals and Parmar Rajputs"
+  },
+  {
+   "label": "History",
+   "value": "Wikipedia: Jain legend dated ~457 BCE, architecture 8th-10th c. Pratihara period. eSamskriti: temple made in 1177 CE by the Parmars"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Not stated in the sources read; eSamskriti mentions newlywed visits and first head-shaving ceremonies"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Sachiya Mata Temple (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Sachiya_Mata_Temple"
+  },
+  {
+   "title": "Oswal (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Oswal"
+  },
+  {
+   "title": "Sachiya Mata Temple Osian (eSamskriti, Sanjeev Nayyar)",
+   "url": "https://esamskriti.com/a/Rajasthan/Sachiya-Mata-Temple-Osian.aspx"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Oswal association with the temple is supported by two sources (Wikipedia for 'mother temple' and protecting deity, eSamskriti for 'clan goddess'). The Parmar Rajput claim is from eSamskriti only and uncited there. Individual Oswal clans, gotras or surnames were not listed by any source read; families should confirm with elders whether Sachiya Mata is their own kuldevi."
+}

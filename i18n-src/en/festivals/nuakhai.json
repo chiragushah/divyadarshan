@@ -1,0 +1,125 @@
+{
+ "slug": "nuakhai",
+ "foodByRegion": [
+  {
+   "region": "Western Odisha homes",
+   "note": "A shared meal is built around the new rice (nua anna), with dal, vegetables and saga bhaja (stir-fried greens), along with khiri (rice pudding), pitha and manda."
+  },
+  {
+   "region": "Western Odisha homes (sweets)",
+   "note": "Arisa pitha and other pithas are prepared, along with khiri. Dish lists vary by household."
+  },
+  {
+   "region": "Rural and tribal communities",
+   "note": "The new rice is eaten from leaves, and the kind of leaf varies by community: mahul, banana, kure, sal or rengal leaves are mentioned."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Samaleswari Temple, Sambalpur",
+   "note": "The new rice (nabanna) is offered to Goddess Samaleswari at a pre-fixed auspicious moment (lagna), with drums, cymbals and conch shells sounding; people eat the new grain only after it has been offered."
+  },
+  {
+   "region": "Family offering in western Odisha",
+   "note": "Families offer the new rice, with khiri and manda, to family deities and to Lakshmi, then eat together; the eldest member distributes the nua and younger members greet their elders."
+  },
+  {
+   "region": "Tribal and forest communities",
+   "note": "The festival is observed under local names such as Nawakhani (Oraon) and Jom Nawa (Munda, Santal and others), with the new crop offered to the deity."
+  }
+ ],
+ "image": "/festivals/nuakhai.jpg",
+ "name": "Nuakhai",
+ "alsoKnown": "Nuakhai Juhar; Navakhai",
+ "emoji": "🌾",
+ "accent": "#F9A825",
+ "deity": "Goddess Samaleswari (and the new harvest, Nabanna)",
+ "deityGroup": "Devi / Shakti",
+ "deityNote": "Western Odisha’s great agrarian festival of welcoming the new rice (nua = new, khai = eat), first offered to the presiding goddess Samaleswari.",
+ "season": "Monsoon",
+ "months": [
+  8,
+  9
+ ],
+ "whenText": "August–September (Panchami of the bright fortnight of Bhadrapada, day after Ganesh Chaturthi)",
+ "calendarBasis": "Shukla Panchami, Bhadrapada",
+ "duration": "1 day",
+ "dates2026": "15 September 2026",
+ "dates2027": "5 September 2027",
+ "dateNote": "Nuakhai is the day after Ganesh Chaturthi (Bhadrapada Shukla Panchami); the auspicious moment (lagna) to eat the nua anna is fixed each year. Dates shift across August–September.",
+ "regionText": "Western Odisha (Sambalpur, Bolangir, Kalahandi) and parts of Chhattisgarh & Jharkhand",
+ "significance": "Nuakhai is the most important social and agrarian festival of western Odisha — a thanksgiving for the new harvest. The first grain of the season (nua anna) is offered to the presiding deity, Goddess Samaleswari of Sambalpur, before the family partakes of it. It is a festival of gratitude to the land, of family reunion, and of the bond between the farmer, the earth and the divine.",
+ "mythology": "Nuakhai traces to the Vedic ritual of offering the first harvest (one of the seven stages the tradition prescribes). It is tied to the worship of Samaleswari, the mother goddess of the Sambalpur region, who is offered the first new rice as an act of gratitude and reverence for the harvest she grants.",
+ "history": "Though rooted in ancient agrarian practice, Nuakhai was formalised to a common date in the 20th century so that the whole of western Odisha could celebrate together; it is now the region’s defining cultural festival.",
+ "ritualSteps": [
+  {
+   "when": "Preparation",
+   "step": "Clean and decorate the home; the new rice is harvested and brought in."
+  },
+  {
+   "when": "At the auspicious lagna",
+   "step": "Offer the nua anna (new rice, often as kheer) first to Goddess Samaleswari and the family deity."
+  },
+  {
+   "when": "Nuakhai Bheti",
+   "step": "Eat the offered new rice together; the young seek blessings of elders (Nuakhai Juhar)."
+  },
+  {
+   "when": "Celebration",
+   "step": "Folk songs and the Sambalpuri dance fill the evening."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Sambalpur",
+   "note": "The ritual centre — the new rice is first offered at the Samaleswari Temple."
+  },
+  {
+   "region": "Bolangir, Kalahandi, Sundargarh",
+   "note": "Family reunions, Nuakhai Juhar greetings and community feasts across western Odisha."
+  },
+  {
+   "region": "Chhattisgarh & Jharkhand borders",
+   "note": "Observed by communities sharing the region’s agrarian culture."
+  }
+ ],
+ "food": [
+  "Kheer made from the new rice (the central offering)",
+  "Pitha and traditional Odia sweets",
+  "Arisa pitha and seasonal dishes"
+ ],
+ "prasad": [
+  "Nua anna (new rice) offered to Samaleswari",
+  "Kheer and pitha"
+ ],
+ "dance": [
+  {
+   "name": "Sambalpuri folk dance",
+   "note": "Western Odisha’s vibrant folk dance and music mark the Nuakhai evening."
+  },
+  {
+   "name": "Rasarkeli & Dalkhai",
+   "note": "Traditional Sambalpuri dance forms performed at the festival."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Samaleswari Temple",
+   "q": "Samaleswari temple Sambalpur",
+   "place": "Sambalpur, Odisha — the heart of Nuakhai"
+  },
+  {
+   "name": "Jagannath Temple",
+   "slug": "jagannath-temple-puri",
+   "place": "Puri — Odisha’s supreme temple"
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Western Odisha",
+   "note": "Sambalpuri handloom — women in Sambalpuri ikat sarees, men in dhoti or kurta with a Sambalpuri gamcha."
+  }
+ ],
+ "greeting": "Nuakhai Juhar!",
+ "tip": "Sambalpur is the place to experience Nuakhai — the first new rice offered at the Samaleswari Temple, followed by Sambalpuri dance and the warm Nuakhai Juhar greetings."
+}

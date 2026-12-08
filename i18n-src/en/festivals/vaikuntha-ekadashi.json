@@ -1,0 +1,169 @@
+{
+ "slug": "vaikuntha-ekadashi",
+ "foodByRegion": [
+  {
+   "region": "Phalahar fast (general)",
+   "note": "Permitted foods include fruit such as banana, apple and pomegranate, milk, buttermilk, coconut water, sabudana and dry fruits; rice and grains are avoided. The fast is broken after sunrise on Dwadashi."
+  },
+  {
+   "region": "Srirangam (Tamil Nadu)",
+   "note": "Nirjala fasting (no food or water) with a night-long vigil is encouraged only for devotees who are physically capable. Temple foods in Margazhi include akkaravadisal, selvar appam (made only in Margazhi) and a very thick sambara dosai flavoured with pepper and dried ginger."
+  },
+  {
+   "region": "Tirupati and Andhra temples",
+   "note": "Phalahar is the usual fast, and prasadam such as tamarind-free pulihora is taken after Vaikuntha Dwara darshan."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Tirumala",
+   "note": "The Tirupati laddu, made of gram flour, sugar, ghee, cashews, raisins and cardamom."
+  },
+  {
+   "region": "Srirangam",
+   "note": "Akkaravadisal, a sweet rice pudding of rice, milk, jaggery, ghee and cardamom."
+  },
+  {
+   "region": "Bhadrachalam",
+   "note": "Pulihora (tamarind rice) and sweet pongal."
+  },
+  {
+   "region": "Guruvayur (Kerala)",
+   "note": "Payasam, including palada payasam, aval with jaggery, and fruits."
+  },
+  {
+   "region": "Mannargudi and Kanchipuram",
+   "note": "Panchamirtham and sundal at Rajagopalaswamy temple, Mannargudi; sundal and payasam at Varadaraja Perumal temple, Kanchipuram."
+  }
+ ],
+ "image": "/festivals/vaikuntha-ekadashi.jpg",
+ "attireByRegion": [
+  {
+   "region": "Tirumala (Andhra)",
+   "note": "Strict temple dress code — men in dhoti/pancha with upper cloth, women in saree or salwar-kameez with dupatta; traditional only."
+  },
+  {
+   "region": "Srirangam (Tamil Nadu)",
+   "note": "Men in veshti (dhoti), often bare-chested with angavastram for the sanctum; women in silk sarees for the Paramapada Vasal darshan."
+  },
+  {
+   "region": "Kerala (Padmanabhaswamy)",
+   "note": "Men must wear a mundu (no shirt) and women a saree/set-mundu, per the temple’s dress code."
+  }
+ ],
+ "dates2026": "20 December 2026",
+ "dates2027": "9 December 2027 (confirm locally)",
+ "dateNote": "Vaikuntha Ekadashi falls on the Shukla Ekadashi of the Dhanur month (Margashirsha), typically mid-December to mid-January. In the North the same day is Mokshada Ekadashi (Gita Jayanti). Dates shift yearly — confirm for your temple.",
+ "mythology": "On this Ekadashi, the gates of Vaikuntha — the celestial abode of Lord Vishnu — are believed to open. In one Puranic account, Vishnu created a goddess named Ekadashi from his being to slay the demon Muran, who had terrorised the gods; pleased, Vishnu granted that whoever observes the Ekadashi fast with devotion is freed of sin. Passing through the “Vaikuntha Dwaram” (the gate of heaven) in the temple on this day is believed to grant moksha. In the North, the same day is Mokshada Ekadashi, on which the Bhagavad Gita was revealed to Arjuna (Gita Jayanti).",
+ "history": "The grand opening of the Paramapada Vasal (gate of heaven) at Srirangam and the Vaikuntha Dwaram at Tirumala are temple traditions observed over many centuries, drawing some of the largest annual crowds in South India.",
+ "ritualSteps": [
+  {
+   "when": "Dashami (eve)",
+   "step": "Begin preparations; take a light satvik meal and resolve the vrat."
+  },
+  {
+   "when": "Ekadashi (all day)",
+   "step": "Observe a strict fast (often nirjala — no grains or rice), and keep a night-long vigil of Vishnu-bhajan."
+  },
+  {
+   "when": "Pre-dawn / dawn",
+   "step": "Pass through the Vaikuntha Dwaram / Paramapada Vasal in the temple — the “gate of heaven”."
+  },
+  {
+   "when": "Worship",
+   "step": "Recite the Vishnu Sahasranama and the Bhagavad Gita; take darshan of the utsava deity in procession."
+  },
+  {
+   "when": "Dwadashi (next day)",
+   "step": "Break the fast at the prescribed Parana time with simple satvik food."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Tirumala",
+   "note": "The Vaikuntha Dwaram around the sanctum is opened; immense queues of devotees pass through for liberation."
+  },
+  {
+   "region": "Srirangam (Tamil Nadu)",
+   "note": "The ten-day Vaikunta Ekadashi festival and the grand opening of the Paramapada Vasal — among the South’s greatest events."
+  },
+  {
+   "region": "All Vishnu temples",
+   "note": "Special darshan, abhishek and processions of the utsava deity; Divya Prabandham recitation."
+  }
+ ],
+ "attire": [
+  "Traditional, modest wear for the long temple vigil and queues",
+  "Women: silk or cotton sarees",
+  "Men: dhoti (veshti) with angavastram, as many South Indian temples require",
+  "Simple clothing suited to fasting"
+ ],
+ "name": "Vaikuntha Ekadashi",
+ "alsoKnown": "Mukkoti Ekadashi; Mokshada Ekadashi",
+ "emoji": "🚪",
+ "accent": "#0277BD",
+ "deity": "Lord Vishnu",
+ "deityGroup": "Vishnu & Avatars",
+ "deityNote": "The day the gate of Vaikuntha (Vishnu’s abode) is said to open; passing through the Vaikuntha Dwaram grants liberation.",
+ "season": "Winter",
+ "months": [
+  12,
+  1
+ ],
+ "whenText": "December–January (the Ekadashi of the bright fortnight of Margashirsha/Dhanur month)",
+ "calendarBasis": "Shukla Ekadashi in Dhanurmasa",
+ "duration": "1 day",
+ "regionText": "Tirumala, Srirangam and all major Vishnu temples of the South",
+ "significance": "Vaikuntha Ekadashi is the most sacred of the year’s 24 Ekadashis, when the gates of Vaikuntha — the celestial abode of Lord Vishnu — are believed to open. Devotees who fast and pass through the Vaikuntha Dwaram (the northern “gate of heaven”) in the temple on this day are said to attain liberation (moksha). It is also the day in the Mahabharata on which the Bhagavad Gita was revealed (Gita Jayanti). Fasting, vigil and total absorption in Vishnu’s name define the observance.",
+ "howToCelebrate": [
+  "Observe a strict Ekadashi fast (often nirjala) and keep a night-long vigil of Vishnu-bhajan.",
+  "Pass through the Vaikuntha Dwaram / Paramapada Vasal in the temple at dawn.",
+  "Recite the Vishnu Sahasranama and the Bhagavad Gita.",
+  "Break the fast the next morning (Dwadashi) at the prescribed time."
+ ],
+ "howCelebrated": [
+  "Tirumala: the Vaikuntha Dwaram around the sanctum is opened; immense queues of devotees pass through.",
+  "Srirangam: the ten-day Vaikunta Ekadashi festival with the grand opening of the Paramapada Vasal (gate of heaven) is among the South’s greatest events.",
+  "Vishnu temples everywhere hold special darshan, abhishek and processions of the utsava deity."
+ ],
+ "food": [
+  "Ekadashi vrat food — no rice/grains; fruits, sabudana, singhara",
+  "Sweet pongal and sundal at temples",
+  "Milk and fruit",
+  "Fast broken on Dwadashi with simple satvik food"
+ ],
+ "prasad": [
+  "Tulsi and Vishnu charanamrit",
+  "Temple pongal / puliyodarai",
+  "Laddu (Tirumala)"
+ ],
+ "dance": [
+  {
+   "name": "Divya Prabandham recitation",
+   "note": "The Tamil Vaishnava hymns are chanted in procession, especially at Srirangam."
+  },
+  {
+   "name": "Bharatanatyam offerings",
+   "note": "Classical dance in honour of Vishnu during the festival."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Sri Venkateswara Temple",
+   "slug": "tirumala-venkateswara-temple",
+   "place": "Tirumala — Vaikuntha Dwaram"
+  },
+  {
+   "name": "Ranganathaswamy Temple",
+   "q": "Srirangam Ranganathaswamy",
+   "place": "Srirangam — Paramapada Vasal"
+  },
+  {
+   "name": "Padmanabhaswamy Temple",
+   "q": "Padmanabhaswamy Thiruvananthapuram",
+   "place": "Thiruvananthapuram, Kerala"
+  }
+ ],
+ "greeting": "Jai Srinivasa! / Om Namo Narayanaya!",
+ "tip": "Srirangam’s gate-of-heaven opening draws enormous crowds. If you want to pass through the Vaikuntha Dwaram at Tirumala, go very early and expect long waits."
+}

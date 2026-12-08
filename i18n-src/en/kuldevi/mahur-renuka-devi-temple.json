@@ -1,0 +1,53 @@
+{
+ "slug": "mahur-renuka-devi-temple",
+ "temple_slug": "mahur-renuka-devi-temple",
+ "name": "Renuka Devi (Renuka Mata), Mahur",
+ "kind": "Kuldevi",
+ "place": "Mahur (Mahurgad)",
+ "district": "Nanded",
+ "state": "Maharashtra",
+ "communities": [],
+ "summary": "Renuka Mata, wife of Sage Jamadagni and mother of Parashurama, is worshipped at Mahur in Nanded district, where Wikipedia records the belief that her head fell. Hindutone says many Maharashtra families worship her as a kuladevata and calls Mahur her pre-eminent shrine in the state.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Renuka Mata (Renuka Devi)"
+  },
+  {
+   "label": "Location",
+   "value": "Mahur (Mahurgad), Nanded district, Maharashtra; on the first of three hills"
+  },
+  {
+   "label": "Tradition",
+   "value": "Wikipedia says it is considered one of the 'three and half' Shakta pithas of Maharashtra"
+  },
+  {
+   "label": "History",
+   "value": "Belief: Renuka's head fell here; Parashurama performed last rites under Dattatreya's guidance"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Fair at Vijayadashami (Wikipedia, marked citation needed); Mahapuja on Navaratri and Datta Pournima (Wikipedia, not tied explicitly to this temple)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Mahur, Maharashtra",
+   "url": "https://en.wikipedia.org/wiki/Mahur,_Maharashtra"
+  },
+  {
+   "title": "Wikipedia: Kuldevi (regional kuladevata lists)",
+   "url": "https://en.wikipedia.org/wiki/Kuldevi"
+  },
+  {
+   "title": "Hindutone: Goddess Renuka Yellamma",
+   "url": "https://hindutone.com/hindu-gods/renuka-yellamma-goddess/"
+  },
+  {
+   "title": "Maharashtra Tourism: Mahur",
+   "url": "https://maharashtratourism.gov.in/?p=8276"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Location, legend and festival fair come from Wikipedia; the Maharashtra Tourism page (thin, mostly navigation) only confirms Mahur as a Renuka Devi pilgrimage site; the family-deity role is from a general article and a regional list. No source tying specific communities, gotras or surnames to Mahur was found. Families should confirm with their elders whether their kuldevi is Renuka of Mahur or another Renuka/Yellamma shrine."
+}

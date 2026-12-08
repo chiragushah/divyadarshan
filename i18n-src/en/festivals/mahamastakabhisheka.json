@@ -1,0 +1,108 @@
+{
+ "slug": "mahamastakabhisheka",
+ "foodByRegion": [
+  {
+   "region": "Shravanabelagola, Karnataka",
+   "note": "By some estimates about 8,000 litres of milk are used each day of the festival, for both rituals and consumption (LSE photo essay). Volunteers handle food supply for visitors."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Shravanabelagola",
+   "note": "Digambara monks, who have renounced clothing, attend carrying fans of peacock feathers; lay devotees' dress was not described in the sources found."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Shravanabelagola, Karnataka",
+   "note": "At the start, devotees carrying 1,008 specially prepared vessels (kalashas) sprinkle consecrated water on those present."
+  },
+  {
+   "region": "Anointing substances",
+   "note": "The statue is anointed with water, sandalwood paste, vermilion, turmeric, milk, saffron paste, sugarcane juice and curd, with a different material used on different days; flowers are showered from a helicopter on the last day."
+  }
+ ],
+ "image": "/festivals/mahamastakabhisheka.jpg",
+ "name": "Mahamastakabhisheka",
+ "alsoKnown": "Bahubali Mahamastakabhisheka; the Grand Anointing",
+ "emoji": "🗿",
+ "accent": "#00897B",
+ "deity": "Bhagwan Bahubali (Gommateshwara)",
+ "deityGroup": "Jain",
+ "deityNote": "The once-in-12-years grand head-anointing of the 57-foot monolithic Bahubali statue at Shravanabelagola — one of Jainism’s greatest events.",
+ "season": "Winter",
+ "months": [
+  1,
+  2
+ ],
+ "whenText": "Held once every ~12 years (next expected around 2030)",
+ "calendarBasis": "Scheduled by Jain astrological reckoning, not an annual festival",
+ "duration": "Several weeks of ceremonies",
+ "dates2026": "Not held in 2026 — the last was in 2018; the next is expected around 2030",
+ "dates2027": "Not held in 2027 (a once-in-12-years event)",
+ "dateNote": "The Mahamastakabhisheka is held roughly once every twelve years; monthly and annual abhishekas occur in between. Confirm the next grand event’s dates nearer the time.",
+ "regionText": "Shravanabelagola, Karnataka",
+ "significance": "The Mahamastakabhisheka is the grand ceremonial anointing of the colossal 57-foot monolithic statue of Bhagwan Bahubali (Gommateshwara) at Shravanabelagola — carved around 981 CE and one of the largest free-standing statues in the world. Once every twelve years, the statue is bathed from a specially-built scaffold with milk, water, sugarcane juice, saffron, sandal, turmeric and a shower of flowers and gold, before hundreds of thousands of devotees. It celebrates Bahubali’s supreme renunciation and attainment of liberation.",
+ "mythology": "Bahubali, son of the first Tirthankara Rishabhanatha, won a duel for his father’s kingdom against his brother Bharata — but at the moment of victory, overcome by the futility of conquest, he renounced everything and stood in meditation (kayotsarga) so long that vines (madhavi lata) climbed his body. Shedding his pride, he attained kevala jnana (omniscience) and liberation. The statue depicts him standing in that serene, vine-wrapped penance.",
+ "history": "The statue was commissioned by Chavundaraya, minister of the Ganga dynasty, around 981 CE. The Mahamastakabhisheka has been performed for over a thousand years; recent grand anointings were held in 2006 and 2018.",
+ "ritualSteps": [
+  {
+   "when": "Preparation",
+   "step": "A tall scaffold is erected around the statue for the anointing."
+  },
+  {
+   "when": "The abhisheka",
+   "step": "The head and body are bathed in succession with water, milk, sugarcane juice, saffron, sandal paste, turmeric and vermilion."
+  },
+  {
+   "when": "The shower",
+   "step": "A cascade of flowers, and in grand years gold and silver coins and gems, is showered over the statue."
+  },
+  {
+   "when": "Darshan",
+   "step": "Hundreds of thousands of pilgrims witness the anointing and offer prayers."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Shravanabelagola (Karnataka)",
+   "note": "The one and only site — the Vindhyagiri hill statue of Gommateshwara."
+  },
+  {
+   "region": "Jain communities worldwide",
+   "note": "Pilgrims travel from across India and abroad for the once-in-12-years event."
+  }
+ ],
+ "food": [
+  "Strictly satvik Jain food (no root vegetables)",
+  "Simple pure fare; many fast"
+ ],
+ "prasad": [
+  "The sanctified abhisheka substances",
+  "Offerings at Bahubali’s feet"
+ ],
+ "dance": [
+  {
+   "name": "Jain stavan & devotional music",
+   "note": "Hymns to Bahubali and the Tirthankaras accompany the ceremonies."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Gommateshwara (Bahubali) Statue",
+   "q": "Shravanabelagola",
+   "place": "Shravanabelagola, Karnataka"
+  },
+  {
+   "name": "Jain Basadis, Shravanabelagola",
+   "q": "Shravanabelagola temple",
+   "place": "The temple complex on Chandragiri hill"
+  }
+ ],
+ "attire": [
+  "Simple white clothing, traditional for Jains",
+  "Modest, pure attire for the sacred ceremony"
+ ],
+ "greeting": "Jai Jinendra!",
+ "tip": "The grand Mahamastakabhisheka is a once-in-12-years event — but Shravanabelagola and the serene Gommateshwara statue are worth a pilgrimage any time, with smaller abhishekas held regularly."
+}

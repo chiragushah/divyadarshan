@@ -74,7 +74,7 @@
 html { scroll-behavior: smooth; font-size: 16px; }
 
 body {
-  font-family: var(--font-sans);
+  font-family: var(--font-sans), var(--font-deva);
   background: var(--bg);
   color: var(--ink);
   line-height: 1.65;
@@ -85,7 +85,7 @@ body {
 
 /* ── TYPOGRAPHY ──────────────────────────────────────────────────────────── */
 h1 {
-  font-family: var(--font-serif);
+  font-family: var(--font-serif), var(--font-deva-serif);
   font-weight: 600;
   font-size: 2.25rem;
   line-height: 1.2;
@@ -93,7 +93,7 @@ h1 {
   letter-spacing: -0.02em;
 }
 h2 {
-  font-family: var(--font-serif);
+  font-family: var(--font-serif), var(--font-deva-serif);
   font-weight: 600;
   font-size: 1.75rem;
   line-height: 1.25;
@@ -101,14 +101,14 @@ h2 {
   letter-spacing: -0.01em;
 }
 h3 {
-  font-family: var(--font-serif);
+  font-family: var(--font-serif), var(--font-deva-serif);
   font-weight: 500;
   font-size: 1.35rem;
   line-height: 1.3;
   color: var(--ink);
 }
 h4 {
-  font-family: var(--font-sans);
+  font-family: var(--font-sans), var(--font-deva);
   font-weight: 600;
   font-size: 1rem;
   color: var(--ink2);
@@ -142,7 +142,7 @@ a { color: inherit; text-decoration: none; }
     @apply inline-flex items-center justify-center gap-2 font-medium
            rounded-lg transition-all duration-150 cursor-pointer
            border-0 outline-none whitespace-nowrap;
-    font-family: var(--font-sans);
+    font-family: var(--font-sans), var(--font-deva);
     font-size: 14px;
     letter-spacing: 0.01em;
   }
@@ -226,7 +226,7 @@ a { color: inherit; text-decoration: none; }
   /* Inputs ───────────────────────────────────────────────────────────────── */
   .input {
     @apply w-full rounded-lg border outline-none transition-all;
-    font-family: var(--font-sans);
+    font-family: var(--font-sans), var(--font-deva);
     font-size: 15px;
     padding: 10px 14px;
     background: var(--white);
@@ -242,7 +242,7 @@ a { color: inherit; text-decoration: none; }
 
   .label {
     display: block;
-    font-family: var(--font-sans);
+    font-family: var(--font-sans), var(--font-deva);
     font-size: 12px;
     font-weight: 600;
     text-transform: uppercase;
@@ -254,7 +254,7 @@ a { color: inherit; text-decoration: none; }
   /* Badges ───────────────────────────────────────────────────────────────── */
   .badge {
     @apply inline-flex items-center gap-1 rounded-full;
-    font-family: var(--font-sans);
+    font-family: var(--font-sans), var(--font-deva);
     font-size: 11px;
     font-weight: 600;
     padding: 3px 10px;
@@ -287,7 +287,7 @@ a { color: inherit; text-decoration: none; }
 
   /* Section title ────────────────────────────────────────────────────────── */
   .section-title {
-    font-family: var(--font-sans);
+    font-family: var(--font-sans), var(--font-deva);
     font-size: 11px;
     font-weight: 700;
     text-transform: uppercase;
@@ -331,14 +331,14 @@ a { color: inherit; text-decoration: none; }
 
 /* ── AI PROSE ────────────────────────────────────────────────────────────── */
 .ai-prose {
-  font-family: var(--font-sans);
+  font-family: var(--font-sans), var(--font-deva);
   font-size: 15px;
   line-height: 1.75;
   color: var(--ink2);
 }
 .ai-prose strong { color: var(--crimson); font-weight: 600; }
 .ai-prose h3, .ai-prose h4 {
-  font-family: var(--font-serif);
+  font-family: var(--font-serif), var(--font-deva-serif);
   font-weight: 600;
   margin-top: 1.5rem;
   margin-bottom: 0.5rem;
@@ -400,7 +400,7 @@ a { color: inherit; text-decoration: none; }
   margin-bottom: 8px;
 }
 .stat-card .stat-value {
-  font-family: var(--font-serif);
+  font-family: var(--font-serif), var(--font-deva-serif);
   font-size: 2rem;
   font-weight: 600;
   color: var(--ink);
@@ -444,7 +444,7 @@ a { color: inherit; text-decoration: none; }
   cursor: pointer;
   transition: all 0.15s;
   white-space: nowrap;
-  font-family: var(--font-sans);
+  font-family: var(--font-sans), var(--font-deva);
   margin-bottom: -1.5px;
 }
 .tab-btn:hover { color: var(--ink); }
@@ -526,3 +526,7 @@ a { color: inherit; text-decoration: none; }
 
 /* Visible keyboard focus on buttons (the base .btn outline was transparent). */
 .btn:focus-visible { outline: 2px solid #8B1A1A; outline-offset: 2px; }
+
+/* Hindi: Devanagari needs a little more line height, and no letter-spacing (it breaks the joined letters). */
+html[lang="hi"] body { line-height: 1.7; }
+html[lang="hi"] *:not(code) { letter-spacing: 0 !important; }

@@ -1,0 +1,121 @@
+{
+ "slug": "pola",
+ "foodByRegion": [
+  {
+   "region": "Maharashtra",
+   "note": "Puran poli (jaggery-and-lentil stuffed flatbread) with ghee, jowar or bajra bhakri with vegetable curry, and sheera (semolina dessert), as listed by Incredible India."
+  },
+  {
+   "region": "Chhattisgarh",
+   "note": "Gudha-chila, chausela, anarsa, bada, thethri (savoury) and khurmi (sweet). Clay toy utensils are filled with thethri and khurmi for children."
+  },
+  {
+   "region": "Nagpur (Tanha Pola)",
+   "note": "On the day after Pola, a symbolic gate (toran) is hung with sweets, fruit and chocolates, which are shared with children and young people after it is broken."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Maharashtra",
+   "note": "Bulls are decorated with turmeric, vermilion and garlands and given a tilak; puran poli is the dish prepared for families."
+  },
+  {
+   "region": "Chhattisgarh",
+   "note": "Bullocks are offered kheer and puri. Clay Nandi bulls are worshipped in the evening and offered bhog."
+  },
+  {
+   "region": "Chhattisgarh (Gond community)",
+   "note": "Rice panicles are offered to Bada Dev, and in some areas a senior married man of the household worships in the fields at night."
+  }
+ ],
+ "image": "/festivals/pola.jpg",
+ "name": "Pola",
+ "alsoKnown": "Bail Pola; Pithori Amavasya; Moj",
+ "emoji": "🐂",
+ "accent": "#6D4C41",
+ "deity": "The bullock (and Lord Shiva, through his bull Nandi)",
+ "deityGroup": "Shiva",
+ "deityNote": "A harvest-season festival honouring the bulls and oxen that till the fields; tied to Shiva’s vahana, Nandi.",
+ "season": "Monsoon",
+ "months": [
+  8,
+  9
+ ],
+ "whenText": "August–September (the new-moon of Shravana, Pithori Amavasya)",
+ "calendarBasis": "Amavasya of Shravana (Pithori Amavasya)",
+ "duration": "1–2 days",
+ "dates2026": "~11 September 2026 (confirm locally)",
+ "dates2027": "~31 August 2027 (confirm locally)",
+ "dateNote": "Pola falls on the Shravana (Pithori) Amavasya. Dates shift across August–September.",
+ "regionText": "Maharashtra, Chhattisgarh, Madhya Pradesh and Telangana",
+ "significance": "Pola is a thanksgiving festival honouring the bullocks and oxen — the farmer’s partners who plough the fields and draw the carts. On this day the animals are rested from all work, bathed, decorated and worshipped in gratitude for their labour, which sustains agriculture. It is a heartfelt rural festival of the bond between the farmer and his cattle.",
+ "mythology": "Tradition links the honouring of the bull to Nandi, the sacred bull and vahana of Lord Shiva, and to the agrarian reverence for cattle as Lakshmi-like bringers of prosperity. In some tellings, the festival marks Krishna killing the demon Polasura, after whom the day is named.",
+ "history": "Pola is an age-old agrarian festival of central and western India, central to the farming calendar of Maharashtra, Chhattisgarh and the surrounding regions.",
+ "ritualSteps": [
+  {
+   "when": "Rest & bathe",
+   "step": "Release the bullocks from all work; bathe them in the river and oil their horns."
+  },
+  {
+   "when": "Decorate",
+   "step": "Paint the horns, drape colourful cloths, bells, flowers and ornaments on the animals."
+  },
+  {
+   "when": "Worship",
+   "step": "Perform aarti and offer the bullocks a special meal (puran poli and sweets); worship them as bringers of prosperity."
+  },
+  {
+   "when": "Procession",
+   "step": "Lead the decorated bullocks in a village procession with music; children play with clay/wooden bull figures (Tanha Pola)."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Maharashtra (Vidarbha)",
+   "note": "Bullocks bathed, decorated and paraded; children celebrate Tanha Pola with toy bulls."
+  },
+  {
+   "region": "Chhattisgarh",
+   "note": "Pola with clay bull figures (nandia bail) and traditional games."
+  },
+  {
+   "region": "Telangana",
+   "note": "Observed as a cattle-honouring harvest festival."
+  }
+ ],
+ "food": [
+  "Puran poli (offered to the bullocks and family)",
+  "Karanji and traditional sweets",
+  "Festive rural fare"
+ ],
+ "prasad": [
+  "Puran poli and sweets offered to the decorated bullocks",
+  "Grains and jaggery"
+ ],
+ "dance": [
+  {
+   "name": "Village folk processions",
+   "note": "Drumming and folk dance accompany the bullock procession."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Shiva / Nandi temples",
+   "q": "Shiva temple",
+   "place": "Honouring Nandi, the sacred bull"
+  },
+  {
+   "name": "Village deities",
+   "q": "temple near me",
+   "place": "Rural Maharashtra & Chhattisgarh"
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Maharashtra",
+   "note": "Rural traditional wear — nauvari sarees and kurta; the bullocks, not the people, are the ones adorned."
+  }
+ ],
+ "greeting": "Happy Pola!",
+ "tip": "Pola is a rural festival best seen in a farming village of Vidarbha or Chhattisgarh — the bathed, painted and garlanded bullocks in procession are its charm."
+}

@@ -1,0 +1,123 @@
+{
+ "slug": "vishu",
+ "foodByRegion": [
+  {
+   "region": "Central Kerala",
+   "note": "Savoury Vishu kanji, a porridge of rice, white beans and coconut milk topped with grated coconut, is often served with jackfruit or avial."
+  },
+  {
+   "region": "Thrissur and central Kerala",
+   "note": "Vishu katta, a firm rice cake of unpolished raw rice cooked in coconut milk with cumin and dry ginger, is served with cardamom-flavoured jaggery syrup."
+  },
+  {
+   "region": "Northern Kerala",
+   "note": "Ada, steamed rice-flour parcels in banana leaf filled with jaggery, coconut and cardamom, is often served at breakfast."
+  },
+  {
+   "region": "Vishu sadya",
+   "note": "Served on a plantain leaf: thoran, aviyal, olan, parippu curry, sambar, kalan, rasam, buttermilk and two or three payasams."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Kerala households",
+   "note": "Vishu katta or Vishu kanji is described as prasad, served at breakfast after the Vishukkani is viewed and prayers are offered."
+  }
+ ],
+ "image": "/festivals/vishu.jpg",
+ "name": "Vishu",
+ "alsoKnown": "Vishu Kani; the Kerala (Malayali) New Year",
+ "emoji": "🌼",
+ "accent": "#2E7D32",
+ "deity": "Lord Krishna / Vishnu (as Vishnu-Maya)",
+ "deityGroup": "Vishnu & Avatars",
+ "deityNote": "The astronomical new year of Kerala; the first auspicious sight on waking (Vishukkani), centred on Krishna, is believed to set the fortune of the whole year.",
+ "season": "Spring",
+ "months": [
+  4
+ ],
+ "whenText": "Around 14–15 April (the Sun’s entry into Aries / Medam 1)",
+ "calendarBasis": "Solar — Medam 1 in the Malayalam calendar (Mesha Sankranti)",
+ "duration": "1 day",
+ "dates2026": "15 April 2026",
+ "dates2027": "15 April 2027",
+ "dateNote": "Vishu is solar, falling around 14–15 April each year (Medam 1). It marks the astronomical new year, distinct from the Malayalam calendar new year (Chingam).",
+ "regionText": "Kerala and the Tulu Nadu region of Karnataka (as Bisu)",
+ "significance": "Vishu is Kerala’s new year of light and new beginnings, built around the Vishukkani — the “first sight.” What one sees first on waking on Vishu morning is believed to shape the fortune of the entire year, so families carefully arrange an auspicious tableau the night before. It is a festival of prosperity, family and the golden konna flowers of the Kerala spring.",
+ "mythology": "The Vishukkani is arranged around an image of Lord Krishna, surrounded by the golden kanikonna (golden shower) flowers, rice, fresh fruit and vegetables, gold, a mirror and a lamp — so that the first thing seen is the Lord amid abundance. One tradition links Vishu to the defeat of the demon Narakasura by Krishna, and another to the sun resuming its proper course after the defeat of Ravana — the day light and order returned.",
+ "history": "Vishu is an ancient solar-new-year observance of Kerala, one of several Mesha Sankranti new years across India, with deep roots in the agrarian and temple calendar.",
+ "ritualSteps": [
+  {
+   "when": "Night before",
+   "step": "The eldest woman arranges the Vishukkani — Krishna’s image, konna flowers, rice, fruit, gold, a mirror and a lit nilavilakku lamp — in the puja room."
+  },
+  {
+   "when": "Dawn",
+   "step": "Family members are led, eyes closed, to view the Vishukkani as their first sight of the new year."
+  },
+  {
+   "when": "Vishu Kaineettam",
+   "step": "Elders give money (kaineettam) to children and juniors as a blessing for prosperity."
+  },
+  {
+   "when": "Celebration",
+   "step": "Enjoy the Vishu sadya feast; burst Vishu padakkam (firecrackers); visit the temple."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Kerala (statewide)",
+   "note": "Vishukkani in every home; grand darshan and Vishukkani at major temples."
+  },
+  {
+   "region": "Guruvayur & Sabarimala",
+   "note": "Famous for their Vishukkani darshan at dawn."
+  },
+  {
+   "region": "Tulu Nadu (Karnataka)",
+   "note": "Celebrated as Bisu, the regional new year."
+  }
+ ],
+ "food": [
+  "Vishu sadya — a grand banana-leaf feast",
+  "Vishu kanji (rice porridge with coconut milk)",
+  "Thoran, olan and avial",
+  "Vishu katta and payasam"
+ ],
+ "prasad": [
+  "Offerings to Krishna in the Vishukkani",
+  "Konna (golden shower) flowers",
+  "Rice and fruit"
+ ],
+ "dance": [
+  {
+   "name": "Temple arts & Kathakali",
+   "note": "Kerala’s classical and ritual arts are staged in the Vishu season."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Guruvayur Sri Krishna Temple",
+   "slug": "guruvayur-krishna-temple",
+   "place": "Thrissur, Kerala — famed Vishukkani"
+  },
+  {
+   "name": "Sabarimala Ayyappa Temple",
+   "slug": "sabarimala-ayyappa-temple",
+   "place": "Kerala — Vishu darshan"
+  },
+  {
+   "name": "Padmanabhaswamy Temple",
+   "q": "Padmanabhaswamy Thiruvananthapuram",
+   "place": "Thiruvananthapuram, Kerala"
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Kerala",
+   "note": "The cream-and-gold kasavu — women in kasavu saree or set-mundu, men in kasavu mundu with a shirt or angavastram."
+  }
+ ],
+ "greeting": "Vishu Ashamsakal! (Happy Vishu)",
+ "tip": "Arrange your Vishukkani the night before so it is the very first thing you see at dawn — and don’t miss the Vishukkani darshan at Guruvayur if you’re in Kerala."
+}

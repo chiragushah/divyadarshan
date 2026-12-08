@@ -1,0 +1,155 @@
+{
+ "slug": "pradosh-vrat",
+ "history": "The Pradosha vrata is described in the Skanda Purana, in which Sage Shandilya prescribes it to a Brahmin woman, her son and an orphaned prince, who is said to regain his kingdom. A separate account says the gods approached Shiva at twilight on the thirteenth lunar day and found him with Parvati, so that hour is regarded as auspicious. The worship window is traditionally about three hours around sunset. Manuals describe several kinds, from the daily evening Nitya pradosha to Maha Pradosha, which some texts place on a Saturday in the dark fortnight. Today the observance centres on Shiva temples, many of which hold public pradosham worship twice a month.",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "Take a vow (sankalpa) and begin the fast. Two methods are described: a fast from sunrise to the evening puja, or a 24-hour fast with a night vigil. Those who cannot fast fully keep a partial fast of fruit, water and juices."
+  },
+  {
+   "when": "About an hour before sunset",
+   "step": "Bathe and put on clean clothes before the twilight worship."
+  },
+  {
+   "when": "Pradosha kaal, around sunset",
+   "step": "Worship at a Shiva temple or at home. At home, Shiva is invoked in a kalasha (water pot) set on a lotus mandala and covered with darbha grass, or a Shivalinga or picture of Shiva is used."
+  },
+  {
+   "when": "Pradosha kaal",
+   "step": "Honour Shiva together with Parvati, Ganesha, Kartikeya and Nandi. At temples the Shiva and Nandi images receive abhishekam (ritual bathing)."
+  },
+  {
+   "when": "Pradosha kaal",
+   "step": "Bathe the linga with water and offer bilva (bael) leaves, incense and a lamp. Lighting even a single lamp during pradosha is described as meritorious."
+  },
+  {
+   "when": "Pradosha kaal",
+   "step": "Chant the Maha Mrityunjaya mantra 108 times, or \"Om Namah Shivaya\" if that is not possible."
+  },
+  {
+   "when": "During the puja",
+   "step": "Listen to or read the Pradosha vrata katha, or chapters of the Shiva Purana."
+  },
+  {
+   "when": "Close of the puja",
+   "step": "Perform aarti, take the kalasha or abhishekam water as tirtha and apply sacred ash (vibhuti) to the forehead. Those on the sunrise-to-sunset fast break it after the evening puja."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Tamil Nadu temples",
+   "note": "Pradosham at Shiva temples includes abhishekam and lamp worship (deepa aradhana) of the lingam and Nandi, and devotees circle Nandi chanting. Temples named for the observance include Annamalaiyar (Tiruvannamalai), Kapaleeshwarar (Chennai), Meenakshi Sundareswarar (Madurai), Ekambareswarar (Kanchipuram) and the Nataraja temple at Chidambaram."
+  },
+  {
+   "region": "South India",
+   "note": "A festival image of Shiva and Parvati seated on Nandi is taken in procession in some temples."
+  },
+  {
+   "region": "Saturday (Shani or Maha Pradosha)",
+   "note": "Pradosha falling on a Saturday is treated as especially auspicious, and some texts call it Maha Pradosha."
+  }
+ ],
+ "foodByRegion": [
+  {
+   "region": "Full fast",
+   "note": "No food through the day; the sunrise-to-sunset fast is broken after the evening puja, while the 24-hour fast with a night vigil runs on until the next morning."
+  },
+  {
+   "region": "Partial fast (all regions)",
+   "note": "Fruit, plain water and fruit juices; sabudana khichdi and sabudana vada are also accepted."
+  },
+  {
+   "region": "Who should not fast fully",
+   "note": "Children, older people, pregnant women and those with health conditions or on serious medication are advised not to keep a complete fast."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "All regions",
+   "note": "Devotees bathe about an hour before sunset; no region-specific costume is associated with the vrata. Many apply vibhuti (sacred ash) on the forehead after the puja."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Temples and homes",
+   "note": "The kalasha or abhishekam water is shared as tirtha, along with vibhuti applied to the forehead."
+  },
+  {
+   "region": "Offerings to Shiva",
+   "note": "Bilva leaves, water, a lamp, incense and food offerings (naivedya) are offered; some texts prescribe a closing gift (dana) of a pot, a cloth and an image of Shiva."
+  }
+ ],
+ "image": "/festivals/pradosh-vrat.jpg",
+ "name": "Pradosha Vrata",
+ "alsoKnown": "Pradosham, Pradosh",
+ "emoji": "🔱",
+ "accent": "#364FC7",
+ "deity": "Lord Shiva (with Goddess Parvati)",
+ "deityGroup": "Shiva",
+ "season": "Winter",
+ "months": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "whenText": "Twice every lunar month — the thirteenth tithi (Trayodashi), worshipped at twilight (pradosh kaal)",
+ "calendarBasis": "Trayodashi of both the bright and dark fortnights; the puja is done in the pradosha window around sunset",
+ "duration": "The evening twilight (pradosh kaal)",
+ "regionText": "All of India — every Shiva temple; Saturdays (Shani Pradosh) and Mondays (Soma Pradosh) are especially prized",
+ "significance": "Pradosha is the sacred twilight of the thirteenth tithi, held to be the moment Lord Shiva is most pleased and dances in bliss between his horns of the bull Nandi. Worship in this short window is said to wash away sin and grant health, wealth and liberation; it is one of the most beloved of all Shaiva vratas.",
+ "howToCelebrate": [
+  "Fast through the day; bathe and worship Shiva in the pradosh kaal — roughly 1.5 hours around sunset.",
+  "Offer abhishekam with water, milk, honey and bilva (bael) leaves; light a lamp and recite the Pradosha Stotra and Shiva Panchakshari.",
+  "Circumambulate the Nandi and Shiva linga; break the fast after the twilight puja."
+ ],
+ "howCelebrated": [
+  "Tamil Nadu: Pradosham is observed with great fervour — the Nandi abhishekam and the somaskanda procession draw crowds at every Shiva temple.",
+  "North India: Shani Pradosh (Saturday) and Som Pradosh (Monday) are kept for specific blessings.",
+  "Everywhere: a quiet, twice-monthly evening of bilva, lamp and Shiva chanting."
+ ],
+ "food": [
+  "Fasting fare through the day",
+  "Fruit and milk",
+  "A simple sattvic meal after the twilight puja"
+ ],
+ "prasad": [
+  "Bilva (bael) leaves and vibhuti",
+  "Milk and panchamrit abhishekam tirtha",
+  "Fruit offered to Shiva"
+ ],
+ "dance": [
+  {
+   "name": "Somaskanda procession",
+   "note": "In Tamil temples the deity is taken in procession between Nandi’s horns during pradosham."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Any Shiva temple",
+   "q": "Shiva temple near me",
+   "place": "Pradosham is kept at every Shiva shrine"
+  },
+  {
+   "name": "The Pancha Bhoota Sthalams",
+   "q": "Pancha Bhoota Stalam Shiva temple",
+   "place": "Tamil Nadu — especially grand pradosham"
+  }
+ ],
+ "dateNote": "Not an annual festival but a recurring vrata that falls twice each lunar month on Trayodashi; look up the Trayodashi dates for your month, and keep the puja in the pradosh (sunset) window.",
+ "mythology": "At the churning of the cosmic ocean, the deadly halahala poison arose and threatened all creation. Lord Shiva drank it to save the worlds, holding it in his throat — which turned blue (Nilakantha). The gods worshipped him in the twilight of Trayodashi as he recovered, and a pleased Shiva danced between the horns of Nandi; that twilight became forever the pradosha, the most auspicious hour to worship him.",
+ "attire": [
+  "Simple clean clothes for the evening puja",
+  "Rudraksha and vibhuti among devotees"
+ ],
+ "greeting": "Om Namah Shivaya!",
+ "tip": "The window is short — reach the temple about an hour before sunset so you’re there for the Nandi abhishekam at pradosh kaal."
+}

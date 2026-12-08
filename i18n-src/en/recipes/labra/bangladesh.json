@@ -1,0 +1,149 @@
+{
+ "id": "bangladesh",
+ "region": "Bangladesh (East Bengal tradition)",
+ "culture": "Bangladeshi Hindu households and puja mandaps - Durga Puja bhog",
+ "title": "Bhoger Labra (Bangladesh style)",
+ "intro": "A ghee-cooked labra of gourds, papaya, pumpkin and roots, spiced with ginger and cumin-coriander paste, then finished with a separate panch phoron and red chilli tempering (phoron). It uses more gourds and papaya than the usual Kolkata pandal labra, and some cooks add coconut.",
+ "story": "Bangladeshi newspapers describe labra as a mixed vegetable dish made for puja, cooked without onion or garlic because it is a puja dish. UNB says it is offered to the goddesses as prasad; The Daily Star lists it on a puja menu with khichuri and says it is also eaten through the year, mostly at breakfast with rooti, paratha or luchi.\n\nThe two printed recipes draw on a wide range of vegetables: pumpkin, aubergine, green papaya, pointed gourd, ridge gourd, radish, cauliflower and carrot in one, and potato, sweet potato, taro, pumpkin, radish, carrot, raw banana, ridge gourd, cauliflower, cabbage, spinach and broad beans in the other. Fat is ghee in one and about 1/4 cup mustard oil with a spoon of ghee near the end in the other. Both use a cumin-based spice paste, panch phoron, bay leaf and dry red chilli, and neither uses onion or garlic.\n\nThe version below follows the first, ghee-led recipe, with coconut and mustard-oil frying from the second noted in the variations. The printed recipes give few quantities, so the amounts here are reasoned out for a family-size pot and untested.",
+ "serves": "8 servings",
+ "prep": "35 min",
+ "cook": "40 min",
+ "equipment": [
+  "Wide heavy kadai or pot with a lid - the vegetables must cook in their own steam",
+  "Small tadka pan - for the final panch phoron tempering",
+  "Sharp knife and board - cut every vegetable into similar 3 cm pieces",
+  "Mortar or grinder - for the ginger, cumin, coriander and optional coconut paste"
+ ],
+ "ingredients": [
+  {
+   "group": "Vegetables (about 1.5 kg after peeling)",
+   "items": [
+    "250 g pumpkin, peeled, in 3 cm cubes - sweet, breaks down to thicken the gravy",
+    "200 g brinjal (1 medium), in 3 cm cubes - soak in salt water so it keeps its colour",
+    "150 g green papaya, peeled, in 3 cm cubes - mild and absorbent",
+    "150 g pointed gourd (potol, 4 small), peeled in strips and halved - holds its shape",
+    "150 g ridge gourd (1), peeled and cut in 3 cm pieces - releases water, so cook it last",
+    "100 g radish, in thick half-moons",
+    "100 g carrot (1 medium), in thick rounds",
+    "150 g sweet potato, in 3 cm cubes",
+    "200 g cauliflower (about 10 florets) - medium florets, not tiny",
+    "100 g broad beans, strings removed, in 3 cm pieces"
+   ]
+  },
+  {
+   "group": "Paste and spices",
+   "items": [
+    "1 tbsp ginger paste - the only pungent aromatic, in place of onion and garlic",
+    "1 tsp ground cumin (or cumin paste)",
+    "1 tsp ground coriander (or coriander paste)",
+    "1/2 tsp turmeric",
+    "1/2 tsp red chilli powder - optional, for mild heat",
+    "1/3 cup (30 g) grated fresh coconut - optional; grind with 2 tbsp water to a smooth paste",
+    "2 bay leaves (tejpata)",
+    "2 whole dry red chillies",
+    "1 1/2 tsp salt",
+    "1 tsp sugar"
+   ]
+  },
+  {
+   "group": "Fat and phoron",
+   "items": [
+    "3 tbsp ghee, divided - 2 tbsp for cooking, 1 tbsp for the phoron",
+    "1 tsp panch phoron - equal parts fenugreek, nigella, cumin, fennel and black mustard seeds",
+    "1 dry red chilli for the phoron",
+    "1 tsp ghee, raw, to finish"
+   ]
+  }
+ ],
+ "mise": [
+  "Cut all vegetables to a similar size and keep them in three bowls: hard (pumpkin, sweet potato, carrot, radish, papaya), medium (pointed gourd, cauliflower, beans), soft (brinjal, ridge gourd).",
+  "Soak the brinjal in lightly salted water for 10 minutes, then drain and pat dry.",
+  "Mix the ginger paste, cumin, coriander, turmeric and chilli powder with 2 tbsp water into a paste; grind the coconut separately if using.",
+  "Keep the panch phoron and the extra red chilli in a small bowl next to the stove.",
+  "Kitchen rule for bhog: no onion or garlic and no tasting from the cooking spoon."
+ ],
+ "method": [
+  {
+   "title": "Temper the pot",
+   "text": "Heat 2 tbsp ghee in the kadai on medium. Add the bay leaves and 2 dry red chillies and let them sizzle for 20 seconds until fragrant.",
+   "why": "Warming whole aromatics in ghee flavours the fat that every vegetable will absorb.",
+   "cue": "The bay leaves darken slightly and the chillies change colour."
+  },
+  {
+   "title": "Start the hard vegetables",
+   "text": "Add pumpkin, sweet potato, carrot, radish and papaya. Stir for 4-5 minutes on medium heat so the edges pick up a little ghee but do not brown.",
+   "why": "Dense vegetables need the longest; coating them in ghee first keeps their shape later.",
+   "cue": "The cubes look glossy and the raw smell has gone."
+  },
+  {
+   "title": "Add the paste",
+   "text": "Stir in the spice paste and cook for 2 minutes, stirring so it does not catch. Sprinkle a few drops of water if it sticks. Add the salt and sugar.",
+   "why": "Cooking the ginger and ground spices removes their raw edge.",
+   "cue": "The paste smells fragrant, not raw, and clings to the vegetables."
+  },
+  {
+   "title": "Add the medium and soft vegetables",
+   "text": "Add pointed gourd, cauliflower, broad beans, brinjal and ridge gourd. Add 1/2 cup warm water, mix gently, cover tightly and cook on low heat for 15-20 minutes, stirring gently once or twice.",
+   "why": "The soft vegetables release a lot of water; covering lets everything steam in its own juices.",
+   "cue": "The hard vegetables yield to a fork and the gravy has turned thick and golden."
+  },
+  {
+   "title": "Add the coconut and reduce",
+   "text": "If using coconut, stir in the paste now. Uncover and cook 5-8 minutes on medium heat, stirring carefully, until the gravy clings to the vegetables rather than pooling.",
+   "why": "Coconut sweetens and thickens; the open pot evaporates excess water.",
+   "cue": "A spoon pulled through the pan leaves a clear line for a moment."
+  },
+  {
+   "title": "Make the phoron",
+   "text": "In the small pan, heat 1 tbsp ghee on medium. Add the panch phoron and the remaining red chilli. When the seeds crackle and smell nutty, about 20-30 seconds, pour the phoron straight over the labra.",
+   "why": "The fresh tempering gives the aroma, which long cooking would otherwise lose.",
+   "cue": "The seeds crackle in the ghee and the chilli darkens just before it burns."
+  },
+  {
+   "title": "Finish",
+   "text": "Cover and let the pot rest 2 minutes, then fold gently once. Check salt and sugar, and top with 1 tsp raw ghee.",
+   "why": "Resting lets the phoron flavour spread; folding gently keeps the vegetables whole.",
+   "cue": "Steam smells of ghee and toasted seeds; the vegetables remain in distinct pieces."
+  }
+ ],
+ "offering": "Described in Bangladeshi newspapers as a puja dish offered to the goddesses as prasad; served on the bhog menu alongside khichuri.",
+ "ritual": [
+  "Cook labra the morning of the bhog in a kitchen kept free of onion and garlic.",
+  "Place a portion on a clean plate beside the khichuri and other bhog items.",
+  "Offer it before the Goddess with the other items, then serve as prasad.",
+  "Leftovers are eaten with rooti or luchi at the next meal."
+ ],
+ "serving": "Serve hot beside bhoger khichuri, or with luchi, paratha or rooti. A portion is about 3/4 cup.",
+ "storage": "Keeps 2 days in the refrigerator in a covered container. Reheat gently with a splash of water; the vegetables soften further.",
+ "troubleshooting": [
+  {
+   "problem": "The labra is watery.",
+   "fix": "Too much water was added or the pot was not reduced uncovered. Cook uncovered for 5-8 minutes on medium heat, or mash a few pumpkin pieces into the gravy."
+  },
+  {
+   "problem": "The vegetables are mushy.",
+   "fix": "All were added together and overcooked. Add soft vegetables later and keep the heat low next time."
+  },
+  {
+   "problem": "The phoron tastes bitter.",
+   "fix": "Panch phoron burned. Cook it only 20-30 seconds on medium heat; remove the pan from the flame as soon as the seeds crackle."
+  },
+  {
+   "problem": "The labra tastes flat.",
+   "fix": "The salt or sugar is low or the spice paste was not cooked out. Add 1/4 tsp salt and 1/2 tsp sugar and simmer 2 minutes."
+  }
+ ],
+ "variations": [
+  "Fry the first stage in mustard oil (about 1/4 cup), as the second printed Bangladeshi recipe does, and finish with ghee.",
+  "Add taro (kochu) and a handful of spinach for a greener, thicker labra.",
+  "Skip coconut for a lighter version; add it for a richer gravy.",
+  "Ghee-cooked, it is vegetarian but not vegan; root vegetables mean it is not Jain."
+ ],
+ "tips": [
+  "Cut vegetables large and of similar size.",
+  "Add vegetables in stages, hardest first.",
+  "Never skip the separate phoron - that is where the fragrance comes from.",
+  "Use only a little water; the vegetables supply the rest."
+ ],
+ "differs": "Bangladeshi version: ghee, more gourds and papaya, cumin-coriander paste, optional coconut and a separate panch phoron tempering, against the potato-and-cauliflower pandal labra of West Bengal."
+}

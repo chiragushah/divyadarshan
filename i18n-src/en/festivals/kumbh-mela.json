@@ -1,0 +1,156 @@
+{
+ "slug": "kumbh-mela",
+ "foodByRegion": [
+  {
+   "region": "Prayagraj (kalpvas)",
+   "note": "Kalpvasis stay a month at the Mela, rise before sunrise to bathe daily in the Ganga, and eat simple sattvik meals, observing Nitya Vrat (daily fasting) or Kamya Vrat (fasting for a wish)."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Pilgrims and visitors (Prayagraj guidance)",
+   "note": "Light cotton clothing that covers shoulders and legs is advised: sarees or cotton salwar kameez for women, cotton kurta with pyjama, lungi or dhoti for men, plus a shawl or scarf for cold mornings; pilgrims may need to go barefoot at temples and bathing ghats."
+  },
+  {
+   "region": "Kalpvasis at Prayagraj",
+   "note": "Those who take Veeni Daan have the hair shaved except the top-knot and offered to the Ganga."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Prayagraj (Triveni Sangam)",
+   "note": "Kalpvasis perform dev pujan, worship of the deities believed to visit the Sangam during the Kumbh, and give daan of gold, clothing or cows."
+  },
+  {
+   "region": "Haridwar (Har Ki Pauri)",
+   "note": "Ceremonial baths and the Ganga aarti take place at Har Ki Pauri ghat."
+  },
+  {
+   "region": "Nashik (Ramkund)",
+   "note": "The holy dip is taken at Ramkund on the Godavari, a site linked to legends of Lord Rama."
+  }
+ ],
+ "image": "/festivals/kumbh-mela.jpg",
+ "dates2026": "No Kumbh in 2026; the next is the Nashik–Trimbakeshwar Simhastha Kumbh in 2027",
+ "dates2027": "Nashik–Trimbakeshwar Simhastha Kumbh (2027); exact Shahi Snan dates set by planetary alignment",
+ "dateNote": "The Kumbh is not annual — it rotates among four sites roughly every three years, timed by the positions of Jupiter, the Sun and the Moon. Prayagraj’s Maha Kumbh (held 2025) recurs every 12 years. Always check the host site and the Shahi Snan dates for the year.",
+ "mythology": "The Kumbh arises from the Samudra Manthan — the churning of the cosmic ocean by the gods and demons for the amrit, the nectar of immortality. When the pot (kumbh) of nectar emerged, a scramble broke out, and during the twelve divine days of struggle (equal to twelve human years) drops of amrit fell at four earthly places — Prayagraj, Haridwar, Ujjain and Nashik. Each hosts the Kumbh in turn when the planets return to the sacred alignment that marked that spilling; a holy dip then is believed to carry the nectar’s liberating power.",
+ "history": "The gathering of ascetic orders (akharas) is traditionally credited to Adi Shankara, who is said to have organised them to protect and spread dharma. The Kumbh is the largest peaceful gathering of humans on earth — Prayagraj’s 2025 Maha Kumbh drew crowds in the hundreds of millions — and is inscribed on UNESCO’s Intangible Cultural Heritage list.",
+ "ritualSteps": [
+  {
+   "when": "Shahi Snan",
+   "step": "Take the royal bath on the principal astrologically-fixed days at the river confluence, after the akharas process to the water."
+  },
+  {
+   "when": "Darshan",
+   "step": "Receive the darshan and blessings of the akharas, naga sadhus and sant tradition gathered there."
+  },
+  {
+   "when": "Kalpvas",
+   "step": "Many undertake kalpvas — a month-long austere stay on the riverbank with a single daily meal, scripture and prayer."
+  },
+  {
+   "when": "Daan & aarti",
+   "step": "Perform charity, attend discourses, and float lamps on the sacred river at dawn and dusk."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Prayagraj (Sangam)",
+   "note": "The grandest — the Maha Kumbh at the Triveni Sangam (Ganga–Yamuna–Saraswati), every 12 years."
+  },
+  {
+   "region": "Haridwar",
+   "note": "Kumbh on the Ganga at Har Ki Pauri."
+  },
+  {
+   "region": "Ujjain (Simhastha)",
+   "note": "Kumbh on the Shipra, centred on Mahakaleshwar."
+  },
+  {
+   "region": "Nashik (Simhastha)",
+   "note": "Kumbh on the Godavari at Trimbakeshwar — the next Kumbh, in 2027."
+  }
+ ],
+ "attire": [
+  "Simple, modest clothing for the holy dip and the tent-city",
+  "Warm layers for a winter Kumbh (Prayagraj/Haridwar)",
+  "Kalpvasis wear plain, often white, austere clothing"
+ ],
+ "name": "Kumbh Mela",
+ "alsoKnown": "Maha Kumbh; Ardh Kumbh; Simhastha (Ujjain/Nashik)",
+ "emoji": "🏞️",
+ "accent": "#00838F",
+ "deity": "The sacred rivers (Ganga, Yamuna, Godavari, Shipra) & the nectar of immortality",
+ "deityGroup": "Multi-faith",
+ "deityNote": "Rooted in the Samudra Manthan: drops of the amrit (nectar of immortality) fell at four places, which host the Kumbh in turn. All sampradayas — Shaiva, Vaishnava and others — gather.",
+ "season": "Winter",
+ "months": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "whenText": "Rotates every ~3 years among four sites; set by Jupiter, Sun & Moon positions",
+ "calendarBasis": "Astrological — Jupiter’s transit and specific Sun/Moon positions; Maha Kumbh at Prayagraj every 12 years",
+ "duration": "Weeks to months (several major bathing days)",
+ "regionText": "Prayagraj (Sangam), Haridwar (Ganga), Ujjain (Shipra), Nashik (Godavari)",
+ "significance": "The Kumbh Mela is the largest peaceful gathering of humans on earth — a pilgrimage in which tens of millions bathe at a sacred river confluence to wash away sin and advance toward liberation. Its origin lies in the churning of the cosmic ocean (Samudra Manthan): as gods and demons fought over the pot (kumbh) of amrit, the nectar of immortality, drops fell at four earthly places — Prayagraj, Haridwar, Ujjain and Nashik — which host the Kumbh in rotation when the planets return to the sacred alignment. A holy dip on the great bathing days is believed to carry immense merit, and the Mela is a living museum of India’s ascetic orders, akharas and spiritual traditions.",
+ "howToCelebrate": [
+  "Take the Shahi Snan (royal bath) on the principal astrologically-fixed days at the river confluence.",
+  "Receive darshan and blessings of the akharas, naga sadhus and sant tradition gathered there.",
+  "Perform charity (daan), attend discourses, and keep vows of austerity during the Mela.",
+  "Offer prayers and float lamps on the sacred river at dawn and dusk."
+ ],
+ "howCelebrated": [
+  "Prayagraj: the grandest — the Maha Kumbh at the Triveni Sangam (Ganga–Yamuna–Saraswati) draws crowds in the tens of millions.",
+  "The processions of the akharas to the river — naga sadhus leading the Shahi Snan — are an unforgettable spectacle.",
+  "A vast tent-city rises on the riverbanks with pandals, kirtan, kalpvas (month-long austere stay) and langars.",
+  "Haridwar, Ujjain (Simhastha) and Nashik host their own Kumbh in their turn."
+ ],
+ "food": [
+  "Satvik kalpvas food (simple, often single-meal)",
+  "Khichdi, sattu and fruit",
+  "Langar / bhandara meals",
+  "Til and jaggery on bathing days"
+ ],
+ "prasad": [
+  "Sacred river water (Ganga-jal) and floating diya",
+  "Tulsi and charity food",
+  "Vibhuti from the akharas"
+ ],
+ "dance": [
+  {
+   "name": "Akhara processions (Peshwai/Shahi Snan)",
+   "note": "The grand ceremonial march of the sadhu orders to the river — spectacle on an epic scale."
+  },
+  {
+   "name": "Bhajan, kirtan & discourse",
+   "note": "Round-the-clock devotional music and teaching across the Mela."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Triveni Sangam",
+   "q": "Prayagraj Triveni Sangam",
+   "place": "Prayagraj — the Maha Kumbh"
+  },
+  {
+   "name": "Har Ki Pauri",
+   "slug": "haridwar-har-ki-pauri",
+   "place": "Haridwar — Ganga Kumbh"
+  },
+  {
+   "name": "Mahakaleshwar (Simhastha)",
+   "slug": "mahakaleshwar-temple",
+   "place": "Ujjain — Shipra Kumbh"
+  },
+  {
+   "name": "Trimbakeshwar",
+   "q": "Trimbakeshwar Nashik",
+   "place": "Nashik — Godavari Kumbh"
+  }
+ ],
+ "greeting": "Har Har Gange!",
+ "tip": "Kumbh dates are astrological, not annual — check which site is hosting and the Shahi Snan dates for that year. Prayagraj’s Maha Kumbh (every 12 years) is the most immense of all."
+}

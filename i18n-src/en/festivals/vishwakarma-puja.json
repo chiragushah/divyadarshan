@@ -1,0 +1,120 @@
+{
+ "slug": "vishwakarma-puja",
+ "foodByRegion": [
+  {
+   "region": "West Bengal",
+   "note": "Special feasts are arranged for the occasion, including at workplaces. The site's existing text names khichuri as the community bhog, which I could not confirm."
+  },
+  {
+   "region": "Jharkhand and Bihar (Ranchi, Jamshedpur, Dhanbad, Patna)",
+   "note": "Factories and industrial belts hold community feasts, cultural programmes and prize distributions."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Eastern India (Bengal, Jharkhand, Assam, Odisha)",
+   "note": "Fresh fruit is offered to the deity at the puja, and the idol is immersed in water at the end of the festival."
+  }
+ ],
+ "image": "/festivals/vishwakarma-puja.jpg",
+ "dates2026": "17 September 2026",
+ "dates2027": "17 September 2027",
+ "dateNote": "Vishwakarma Puja is largely solar — tied to Kanya (Bhadra) Sankranti, the Sun’s entry into Virgo — so it falls on or around 17 September most years, unlike the lunar festivals.",
+ "mythology": "Lord Vishwakarma is the divine architect and master craftsman of the gods — the maker of the celestial cities and palaces, the flying vimanas and chariots, Indra’s Vajra (thunderbolt), the Sudarshana Chakra, the city of Dwarka for Krishna, Lanka for the gods before Ravana, and even the wooden forms of the Jagannath deities at Puri. Born of Brahma’s creative power, he is the patron of all who build and create — engineers, architects, smiths, weavers, mechanics and artisans — the embodiment of craftsmanship and the skill by which the material world is shaped.",
+ "history": "Vishwakarma Puja became a major workplace festival with industrialisation, especially in eastern India, where factories, workshops and artisan communities honour the deity and the tools of their trade.",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "Clean and decorate the workplace, factory, workshop or tools."
+  },
+  {
+   "when": "Worship",
+   "step": "Install and worship Vishwakarma’s image alongside the machines and instruments of the trade."
+  },
+  {
+   "when": "The offering",
+   "step": "Offer flowers, sweets and a ritual aarti to the tools; refrain from using them during the puja."
+  },
+  {
+   "when": "Celebration",
+   "step": "Share prasad with co-workers; kite-flying marks the day in Bengal and the East."
+  }
+ ],
+ "regional": [
+  {
+   "region": "West Bengal, Odisha & Jharkhand",
+   "note": "Factories, workshops, garages and offices install Vishwakarma idols and hold puja; kite-flying fills the sky."
+  },
+  {
+   "region": "Industrial & artisan centres",
+   "note": "Tools, vehicles and machinery are garlanded and worshipped; work pauses for the day."
+  },
+  {
+   "region": "Across India",
+   "note": "Craftsmen, drivers, mechanics and engineers honour their trade and livelihood."
+  }
+ ],
+ "attire": [
+  "A workplace festival — ordinary or light festive wear",
+  "Many workers wear new or clean clothes for the puja"
+ ],
+ "name": "Vishwakarma Puja",
+ "alsoKnown": "Vishwakarma Jayanti; Bhadra Sankranti",
+ "emoji": "🛠️",
+ "accent": "#5E35B1",
+ "deity": "Lord Vishwakarma (the divine architect & engineer of the gods)",
+ "deityGroup": "Other deities",
+ "deityNote": "Worship of Vishwakarma, the celestial craftsman who built the cities, chariots and weapons of the gods — the patron deity of artisans, engineers and workers.",
+ "season": "Autumn",
+ "months": [
+  9
+ ],
+ "whenText": "Around 17 September (Kanya/Bhadra Sankranti)",
+ "calendarBasis": "Mostly solar — the Sun’s entry into Kanya (Virgo); a largely fixed-date festival",
+ "duration": "1 day",
+ "regionText": "West Bengal, Odisha, Jharkhand, Bihar, Assam — industrial & artisan centres",
+ "significance": "Vishwakarma Puja honours Lord Vishwakarma, the divine architect and master craftsman of the gods — the maker of the celestial palaces, the flying chariots, Indra’s thunderbolt, Krishna’s Dwarka and the gods’ weapons. He is the patron deity of all who build and create: engineers, architects, mechanics, artisans, weavers, smiths and factory workers. On this day, workers honour the tools, machines and instruments of their trade, worshipping them as the means by which creation and livelihood flow, and praying for skill, safety and prosperity in their work.",
+ "howToCelebrate": [
+  "Clean and decorate the workplace, factory, workshop or tools.",
+  "Worship Vishwakarma’s image alongside the machines and instruments of the trade.",
+  "Offer flowers, sweets and a ritual aarti to the tools; refrain from using them during the puja.",
+  "Share prasad with co-workers; kite-flying marks the day in some regions."
+ ],
+ "howCelebrated": [
+  "Factories, workshops, garages and offices across eastern India install Vishwakarma idols and hold puja.",
+  "Tools, vehicles and machinery are garlanded and worshipped; work pauses for the day.",
+  "Bengal and Jharkhand see kite-flying and community pandals.",
+  "Artisan and industrial communities celebrate their craft and livelihood."
+ ],
+ "food": [
+  "Khichuri and labra (Bengal community bhog)",
+  "Sweets — boondi, jalebi",
+  "Fruits and festive prasad",
+  "Shared workplace meals"
+ ],
+ "prasad": [
+  "Offerings placed on the tools and machines",
+  "Khichuri bhog",
+  "Sweets and fruit"
+ ],
+ "dance": [
+  {
+   "name": "Community pandal celebrations",
+   "note": "Workplace and community gatherings with music; kite-flying in parts of the East."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Vishwakarma temples",
+   "q": "Vishwakarma temple",
+   "place": "Artisan & industrial centres"
+  },
+  {
+   "name": "Workplaces & workshops",
+   "q": "temple near me",
+   "place": "Observed at the place of work"
+  }
+ ],
+ "greeting": "Happy Vishwakarma Puja!",
+ "tip": "This is a workplace festival — the most authentic place to see it is a factory, workshop or garage in Bengal, Odisha or Jharkhand, where the tools of every trade are worshipped."
+}

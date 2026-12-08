@@ -1,0 +1,190 @@
+{
+ "slug": "hanuman-jayanti",
+ "foodByRegion": [
+  {
+   "region": "Tamil Nadu, Andhra Pradesh and Karnataka",
+   "note": "Vada mala: a garland of 11, 51 or 108 urad dal vadas spiced with black pepper, described as the most iconic South Indian offering."
+  },
+  {
+   "region": "North India",
+   "note": "Sweet boondi and besan laddoos are favoured; imarti is offered on Tuesdays."
+  },
+  {
+   "region": "Punjab and Haryana",
+   "note": "Many Hanuman temples serve langar, community meals open to all."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Temples hold bhandaras, community meals, with continuous Chalisa and Ramayana recitation."
+  },
+  {
+   "region": "Andhra Pradesh",
+   "note": "A grand feast distributes prasad to all attendees."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Uttar Pradesh",
+   "note": "Prasad is distributed after Hanuman Chalisa recitation and mantra chanting."
+  },
+  {
+   "region": "Delhi and Rajasthan",
+   "note": "Sweets, especially laddoos, are the main offering."
+  },
+  {
+   "region": "Tamil Nadu and Kerala",
+   "note": "Devotees offer butter, vada malas and tulsi leaves at early temple visits."
+  },
+  {
+   "region": "Andhra Pradesh and Telangana",
+   "note": "Devotees apply sindoor to idols and offer betel leaves."
+  },
+  {
+   "region": "Bihar and Jharkhand",
+   "note": "Sweets and fruits are offered in gratitude."
+  }
+ ],
+ "image": "/festivals/hanuman-jayanti.jpg",
+ "attireByRegion": [
+  {
+   "region": "North India",
+   "note": "Red and orange — kurta with a red tilak; devotees carry the Hanuman Chalisa for the day-long recitation."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Traditional wear for the sunrise birth-story reading (Samarth Ramdas tradition)."
+  },
+  {
+   "region": "Andhra & Telangana",
+   "note": "Devotees on the 41-day Hanuman Deeksha wear saffron/orange with a mala; vibhuti and vermilion tilak."
+  },
+  {
+   "region": "Tamil Nadu",
+   "note": "Traditional dress for the Anjaneya abhishek with vermilion and the vada-mala offering."
+  }
+ ],
+ "dates2026": "2 April 2026 (North India, Chaitra Purnima)",
+ "dates2027": "20 April 2027 (North India)",
+ "dateNote": "Observed on Chaitra Purnima in most of North India. Tamil Nadu marks Hanumath Jayanti in Margazhi (Dec–Jan), and Andhra/Telangana on Vaishakha (May) at the end of a 41-day Deeksha — so the date varies widely by region.",
+ "mythology": "Hanuman was born to Anjana, an apsara, and Kesari, with the wind-god Vayu as his divine father (hence Pavanputra). As an infant he mistook the rising sun for a fruit and leapt to swallow it, and was struck down by Indra’s thunderbolt — which is why he is called Hanuman (“disfigured jaw”). Blessed with immortality and immense strength by the gods, he became the supreme devotee of Rama: he leapt across the ocean to Lanka to find Sita, burned the demon city with his flaming tail, and carried the entire Sanjivani mountain to save Lakshmana’s life. He embodies strength wholly surrendered to devotion.",
+ "history": "Hanuman’s worship surged with the Ramayana bhakti tradition and especially with Tulsidas, who composed the Hanuman Chalisa and founded the Sankat Mochan temple in Varanasi. He is worshipped on Tuesdays and Saturdays as the remover of fear and the pacifier of Saturn (Shani).",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "Bathe and begin early; many keep a fast and read the Sundarkand or the Ramayana."
+  },
+  {
+   "when": "Puja",
+   "step": "Offer sindoor (vermilion) mixed with chameli (jasmine) oil, a betel-leaf garland, and boondi/laddoo."
+  },
+  {
+   "when": "Recitation",
+   "step": "Recite the Hanuman Chalisa (often 108 times) and the Bajrang Baan; sing of Rama, since Hanuman dwells wherever Rama’s name is sung."
+  },
+  {
+   "when": "Evening",
+   "step": "Light a diya with til or chameli oil before the deity; share prasad at the bhandara."
+  }
+ ],
+ "regional": [
+  {
+   "region": "North India",
+   "note": "Dawn-to-dusk Chalisa recitation, shobha yatras and huge bhandaras at Hanuman temples."
+  },
+  {
+   "region": "Varanasi (Sankat Mochan)",
+   "note": "Founded by Tulsidas — continuous Chalisa paath and a landmark celebration."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "The Hanuman birth story (Samarth Ramdas tradition) is read at sunrise, the moment of his birth."
+  },
+  {
+   "region": "Andhra & Telangana",
+   "note": "A 41-day Hanuman Deeksha culminates on Hanumath Jayanti in Vaishakha (May)."
+  },
+  {
+   "region": "Tamil Nadu",
+   "note": "Observed in Margazhi (Dec–Jan) with Anjaneya abhishek with vermilion and a vada-mala (garland of vadas)."
+  }
+ ],
+ "attire": [
+  "Red and orange — Hanuman’s colours",
+  "Simple, clean traditional wear for the fast and recitation",
+  "Many devotees wear a red tilak and carry a Chalisa"
+ ],
+ "name": "Hanuman Jayanti",
+ "alsoKnown": "Hanuman Janmotsav",
+ "emoji": "🪔",
+ "accent": "#D84315",
+ "deity": "Lord Hanuman",
+ "deityGroup": "Hanuman",
+ "deityNote": "Birth of the vanara devotee of Rama — the embodiment of strength, devotion, celibacy and selfless service.",
+ "season": "Spring",
+ "months": [
+  4
+ ],
+ "whenText": "Usually April (full moon of Chaitra); Dec–Jan in Tamil Nadu",
+ "calendarBasis": "Chaitra Purnima in most of India; Margazhi Amavasya in Tamil Nadu; varies by region",
+ "duration": "1 day",
+ "regionText": "All of North India; major Hanuman kshetras nationwide",
+ "significance": "Hanuman Jayanti celebrates the birth of Lord Hanuman, the mighty vanara who is the supreme devotee (parama-bhakta) of Lord Rama. Born of the wind-god Vayu and Anjana, Hanuman embodies limitless strength, courage, humility, lifelong celibacy and selfless service — the ideal of devotion in action. Worshipping him is held to banish fear, evil influence and the troubles of Saturn (Shani), which is why his worship is especially strong on Tuesdays and Saturdays.",
+ "howToCelebrate": [
+  "Recite the Hanuman Chalisa (often 108 times), the Sundarkand and Bajrang Baan.",
+  "Offer sindoor (vermilion) and chameli-oil, a betel-leaf garland and boondi/laddu.",
+  "Observe a fast and read Rama-katha, since Hanuman lives wherever Rama’s name is sung.",
+  "Light a diya with til/chameli oil before the deity."
+ ],
+ "howCelebrated": [
+  "North India: dawn-to-dusk Chalisa recitation, shobha yatras, and huge bhandaras at Hanuman temples.",
+  "Sankat Mochan (Varanasi): founded by Tulsidas, a landmark celebration with continuous Chalisa paath.",
+  "Maharashtra: reading of the Hanuman birth story (from Samarth Ramdas tradition) at sunrise.",
+  "Tamil Nadu & Andhra: Hanumath Jayanti observed on a different date with Anjaneya abhishek with vermilion and vada-mala."
+ ],
+ "food": [
+  "Boondi laddoo and besan ladoo",
+  "Churma and halwa",
+  "Banana and jaggery offerings",
+  "Vada-mala (garland of medu vada, South)"
+ ],
+ "prasad": [
+  "Sindoor and chameli oil",
+  "Boondi / laddoo",
+  "Betel-leaf garland and bananas",
+  "Vada-mala in the South"
+ ],
+ "dance": [
+  {
+   "name": "Veera-themed folk performances",
+   "note": "Mace (gada) and valour displays honour Hanuman’s strength."
+  },
+  {
+   "name": "Bhajan & Chalisa kirtan",
+   "note": "Group chanting is the heart of the day rather than formal dance."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Sankat Mochan Hanuman Temple",
+   "slug": "sankat-mochan-hanuman-temple",
+   "place": "Varanasi — founded by Tulsidas"
+  },
+  {
+   "name": "Salasar Balaji",
+   "slug": "salasar-balaji-temple",
+   "place": "Salasar, Rajasthan"
+  },
+  {
+   "name": "Hanuman Garhi",
+   "slug": "hanuman-garhi-temple",
+   "place": "Ayodhya, Uttar Pradesh"
+  },
+  {
+   "name": "Chilkur Balaji (Hanuman nearby)",
+   "q": "Hanuman temple",
+   "place": "Find a Hanuman temple near you"
+  }
+ ],
+ "greeting": "Jai Bajrang Bali! Jai Hanuman!",
+ "tip": "Hanuman Jayanti falls on different dates in the North (Chaitra Purnima) and in Tamil Nadu (Margazhi). Check the regional date for the temple you plan to visit."
+}

@@ -1,0 +1,126 @@
+{
+ "slug": "puthandu",
+ "foodByRegion": [
+  {
+   "region": "Tamil Nadu (banana-leaf new-year meal)",
+   "note": "Manga pachadi, medu vada, sambar, rasam, curd and payasam; one Iyengar household's menu added vendakkai mor kuzhambu, paruppu usili and akkaravadisal. Cooked without onion or garlic."
+  },
+  {
+   "region": "Tamil Nadu (panchanga puja households)",
+   "note": "Neem flower pachadi is eaten first on an empty stomach, followed by neer mor, panakam, kosambari, vadai and payasam or poli, with green banana and jackfruit dishes."
+  },
+  {
+   "region": "Tamil diaspora (Malaysia)",
+   "note": "Families serve mango pachadi, sambar, rasam and payasam on banana leaves; the Sri Mahamariamman Temple in Kuala Lumpur is a busy festival hub."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Home panchanga puja",
+   "note": "Vinayaka is invoked first, then the new almanac is placed before the deity, anointed with sandalwood paste, kumkum and turmeric and decorated with flowers, with a simple puja and aarti."
+  },
+  {
+   "region": "Kanni (auspicious first sight)",
+   "note": "In some homes a tray of gold, a mirror, betel leaves, fruit, grains and the new calendar is arranged the night before and viewed on waking."
+  },
+  {
+   "region": "Temples (Tamil Nadu and Malaysia)",
+   "note": "Many families visit temples to pray, and priests read the panchangam and hold prayer ceremonies."
+  }
+ ],
+ "image": "/festivals/puthandu.jpg",
+ "name": "Puthandu",
+ "alsoKnown": "Tamil New Year; Varusha Pirappu; Chithirai Vishu",
+ "emoji": "🥭",
+ "accent": "#F57F17",
+ "deity": "Lord Shiva & Meenakshi; Surya",
+ "deityGroup": "Other deities",
+ "deityNote": "The Tamil New Year on the first day of Chithirai; a day of new beginnings, the kanni (auspicious first sight) and the reading of the year’s almanac.",
+ "season": "Spring",
+ "months": [
+  4
+ ],
+ "whenText": "Around 14 April (first day of the Tamil month of Chithirai)",
+ "calendarBasis": "Solar — Chithirai 1 (Mesha Sankranti)",
+ "duration": "1 day",
+ "dates2026": "14 April 2026",
+ "dates2027": "14 April 2027",
+ "dateNote": "Puthandu is solar-fixed, falling on 14 April (occasionally 13) each year, as the Sun enters Aries.",
+ "regionText": "Tamil Nadu, Puducherry and Tamil communities worldwide",
+ "significance": "Puthandu is the Tamil New Year — a day of fresh starts, when homes are cleaned and decorated, the year’s almanac is read, and families seek an auspicious beginning to the twelve months ahead. Like Vishu in Kerala, it centres on the kanni, the carefully-arranged auspicious first sight of the new year, and a festive family meal balancing all of life’s tastes.",
+ "mythology": "Tradition holds that Lord Brahma began the work of creation in the month of Chithirai, making it a fitting start to the year. Each Tamil year carries one of sixty cyclical names. The Chithirai festival at Madurai, celebrating the celestial wedding of Meenakshi and Sundareswarar, falls in this month.",
+ "history": "Puthandu has been observed for centuries as the Tamil solar new year, referenced in classical Tamil tradition and marked by the great temple festivals of the Chithirai season.",
+ "ritualSteps": [
+  {
+   "when": "Night before",
+   "step": "Arrange the kanni — an auspicious tray of fruit, gold, betel, a mirror and coins — to be seen first on waking."
+  },
+  {
+   "when": "Morning",
+   "step": "Bathe, draw a fresh kolam, hang maavilai (mango-leaf) toran, and view the kanni as the new year’s first sight."
+  },
+  {
+   "when": "Panchanga reading",
+   "step": "Hear the new year’s Panchangam (almanac) read at home or temple."
+  },
+  {
+   "when": "The feast",
+   "step": "Eat the Puthandu feast, beginning with mango pachadi — a dish of six tastes symbolising the year’s mix of experiences."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Madurai",
+   "note": "The grand Chithirai festival — the celestial wedding of Meenakshi and Sundareswarar — falls in this season."
+  },
+  {
+   "region": "Tamil Nadu (statewide)",
+   "note": "Kanni, kolam, Panchangam reading and the new-year feast in every home; temple darshan."
+  },
+  {
+   "region": "Puducherry & Sri Lanka",
+   "note": "Celebrated as the Tamil New Year with the same customs."
+  }
+ ],
+ "food": [
+  "Mango pachadi (the six-taste dish — sweet, sour, bitter, salty, spicy, tangy)",
+  "Payasam and vadai",
+  "A traditional Tamil sadya",
+  "Neem flower and jaggery preparations"
+ ],
+ "prasad": [
+  "Offerings at the new-year temple visit",
+  "Fruit and betel from the kanni"
+ ],
+ "dance": [
+  {
+   "name": "Temple festival arts",
+   "note": "Bharatanatyam and folk performances during the Chithirai season."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Meenakshi Amman Temple",
+   "slug": "meenakshi-amman-temple",
+   "place": "Madurai — the Chithirai festival"
+  },
+  {
+   "name": "Kapaleeshwarar Temple",
+   "q": "Kapaleeshwarar Chennai",
+   "place": "Chennai, Tamil Nadu"
+  },
+  {
+   "name": "Ranganathaswamy Temple",
+   "q": "Srirangam Ranganathaswamy",
+   "place": "Srirangam, Tamil Nadu"
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Tamil Nadu",
+   "note": "New traditional wear — women in silk (Kanjeevaram) sarees, men in veshti with angavastram or a shirt."
+  }
+ ],
+ "greeting": "Puthandu Vazthukkal! (Happy Tamil New Year)",
+ "tip": "Puthandu is solar-fixed (~14 April). Start the day with mango pachadi — its six tastes are a beautiful reminder that the year will hold all of life’s flavours."
+}

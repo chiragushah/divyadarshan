@@ -1,0 +1,57 @@
+{
+ "slug": "pavagadh-kalika-mata-temple",
+ "temple_slug": "pavagadh-kalika-mata-temple",
+ "name": "Kalika Mata (Mahakali) Temple, Pavagadh",
+ "kind": "Kuldevi",
+ "place": "Pavagadh Hill (near Halol)",
+ "district": "Panchmahal",
+ "state": "Gujarat",
+ "communities": [],
+ "summary": "The temple sits at the summit of Pavagadh Hill within the Champaner-Pavagadh Archaeological Park (UNESCO World Heritage Site) and is dedicated to Kalika / Mahakali, worshipped as a form of Durga or Chandi. Wikipedia says it is believed to be one of the 51 Shakti Peeths and was once a Jain site; a family tracing kuldevi to her is not documented in the sources read.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Kalika Mata / Mahakali (as Durga or Chandi)"
+  },
+  {
+   "label": "Location",
+   "value": "Summit of Pavagadh Hill, Panchmahal district, near Halol, Gujarat"
+  },
+  {
+   "label": "Tradition",
+   "value": "Believed to be a Shakti Peeth; earliest worshippers said to be Bhil and Koli people"
+  },
+  {
+   "label": "History",
+   "value": "Wikipedia dates the temple to the 10th-11th c.; Achalgacch Jain link from 1113 CE; shrine redeveloped in 2022"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Navratri; Chaitra Ashtami fair (Chitra sud 8)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Kalika Mata Temple, Pavagadh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kalika_Mata_Temple,_Pavagadh"
+  },
+  {
+   "title": "Pavagadh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pavagadh"
+  },
+  {
+   "title": "Kalika Mata Temple, Pavagarh: Restoring the lost Glory of Shakti Peeth (Organiser, 2023)",
+   "url": "https://organiser.org/2023/08/17/190392/bharat/kalika-mata-temple-restoring-the-lost-glory-2/"
+  },
+  {
+   "title": "Pavagadh Hill (CPREEC EcoHeritage)",
+   "url": "https://ecoheritage.cpreec.org/?p=6688"
+  },
+  {
+   "title": "Kuladevata (Wikipedia, via Wikiwand)",
+   "url": "https://www.wikiwand.com/en/articles/Kuladevata"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Location, deity, dating and festivals are cross-checked between Wikipedia, Organiser and CPREEC. Whether any family or community holds her as kuldevi is NOT supported by these sources, so communities are left empty; families must confirm with their own elders."
+}

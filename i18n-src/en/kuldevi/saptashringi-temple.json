@@ -1,0 +1,45 @@
+{
+ "slug": "saptashringi-temple",
+ "temple_slug": "saptashringi-temple",
+ "name": "Saptashrungi Nivasini Devi, Saptashrungi Gad",
+ "kind": "Kuldevi",
+ "place": "Vani (Nanduri), Kalwan taluka",
+ "district": "Nashik",
+ "state": "Maharashtra",
+ "communities": [],
+ "summary": "Saptashrungi is a form of Durga, shown with eighteen arms in the Mahalakshmi iconography, worshipped on a hill range of seven hills near Vani. Wikipedia says some Marathas and Hindu tribes worship her as their kuldaivat, and the shrine is counted as the half Shakta pitha among Maharashtra's three and a half.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Saptashrungi Nivasini, a form of Durga"
+  },
+  {
+   "label": "Location",
+   "value": "Vani/Nanduri, Kalwan taluka, Nashik district, about 60 km from Nashik"
+  },
+  {
+   "label": "Tradition",
+   "value": "Counted as the 'half' Shakta pitha of Maharashtra's three and a half; status as a full pitha is disputed"
+  },
+  {
+   "label": "History",
+   "value": "Stone steps reportedly built by Umabai Dabhade in 1710; temple trust formed 1975"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Chaitrotsav (Rama Navami to Chaitra Poornima); Navratri and Dussehra"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Saptashrungi",
+   "url": "https://en.wikipedia.org/wiki/Saptashrungi"
+  },
+  {
+   "title": "Utsav (Government of India): Shri Saptshrungi Niwasini Devi Temple",
+   "url": "https://utsav.gov.in/view-darshan/shri-saptshrungi-niwasini-devi-temple-1"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Location, deity, festivals and the kuldaivat claim come from Wikipedia; the government Utsav page confirms deity, location and the half-pitha tradition but says nothing on kuldevi or festivals. Community claims rest on one source. Families should confirm with their elders whether this is their kuldevi and which sub-lineage applies."
+}

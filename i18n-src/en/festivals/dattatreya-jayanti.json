@@ -1,0 +1,170 @@
+{
+ "slug": "dattatreya-jayanti",
+ "history": "Dattatreya appears in the Mahabharata and the Puranas (Bhagavata, Markandeya, Brahmanda) as a sage, son of Atri and Anasuya, and is named in the Jabala Upanishad. Wikipedia notes Nath roots in Dattatreya going back to about the 10th century, while Mallinson argues the Naths adopted him around the 18th. The Datta tradition of the Deccan centres on two historical figures held to be his avatars: Sripada Srivallabha (14th century) and Narasimha Saraswati (15th century). Narasimha Saraswati spent the 1441 chaturmas at Audumbar, about 12 years at Narsobawadi and about 23 years at Ganagapur. His life is told in the Marathi Gurucharitra, attributed to Sarasvati Gangadhara. Manik Prabhu (19th century), regarded as a Datta incarnation, founded the Manik Prabhu Sampradaya at Manik Nagar.",
+ "ritualSteps": [
+  {
+   "when": "Days before (optional)",
+   "step": "Many families keep the Datta Navratra, a nine-day observance ending on Jayanti, and some read the Gurucharitra in the days before."
+  },
+  {
+   "when": "Dawn",
+   "step": "Bathe early, in a river or with Ganga water, clean the worship space and keep a fast, avoiding meat and negative thoughts."
+  },
+  {
+   "when": "Morning",
+   "step": "Place the image or padukas (footprints) of Dattatreya on a clean seat. Bathe it with holy water and apply sandalwood paste, with turmeric or sindoor in some traditions."
+  },
+  {
+   "when": "Morning",
+   "step": "Offer flowers, garlands, incense, lamps and camphor, with sweets such as ladoo or pedha."
+  },
+  {
+   "when": "Through the day",
+   "step": "Read or hear the Gurucharitra, Dattatreya Vrata Katha, Datta Prabodh or Avadhuta Gita. Some chant his name a fixed number of times, reportedly 1,000."
+  },
+  {
+   "when": "Evening",
+   "step": "Gather at the Datta mandir or home altar for the aarti at the traditional birth time, with bhajans."
+  },
+  {
+   "when": "After the aarti",
+   "step": "Distribute prasad. At Ganagapur, pilgrims keeping the Dattavrat vow ask for food from at least five homes (madhukari)."
+  },
+  {
+   "when": "Day or night",
+   "step": "Share food with those in need."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Ganagapur (Kalaburagi, Karnataka)",
+   "note": "At the Matha the Nirguna Padukas of Narasimha Saraswati are seen through a silver window and anointed with kumkuma and ashtagandha rather than washed. A Maha Naivedya is offered in the afternoon, followed by alms collected by volunteers. The town is vegetarian."
+  },
+  {
+   "region": "Narsobawadi (Shirol, Kolhapur, Maharashtra)",
+   "note": "The temple on the Krishna-Panchganga confluence has two padukas, not an image. Daily worship includes Kakad Aarti, Rudrabhishek, an evening Palkhi and Shej Aarti. Datta Jayanti is among its festivals."
+  },
+  {
+   "region": "Audumbar (Sangli, Maharashtra)",
+   "note": "Devotees bathe in the Krishna, take darshan of the Dattapadukas, circle the temple under the audumbar (cluster-fig) trees, and read the Gurucharitra under the tree for merit."
+  },
+  {
+   "region": "Manik Nagar (Humnabad, Karnataka)",
+   "note": "The Manik Prabhu Samsthan holds a Datta Jayanti festival over several days, drawing pilgrims from Maharashtra, Karnataka and Telangana."
+  },
+  {
+   "region": "Mahur (Nanded, Maharashtra)",
+   "note": "India Tourism lists Mahur as a major Datta Jayanti centre. A Mahanubhava temple here has a single-headed image of Dattatreya."
+  },
+  {
+   "region": "Girnar (Junagadh, Gujarat)",
+   "note": "Wikipedia lists Girnar among major Datta Jayanti sites. Gujarat Tourism describes a shrine on Dattatreya peak, reached by a long climb of stone steps (about 10,000 to the summit)."
+  }
+ ],
+ "foodByRegion": [
+  {
+   "region": "Ganagapur (Karnataka)",
+   "note": "A Maha Naivedya is offered at the Matha in the afternoon, then alms-food is collected and shared. Meat and alcohol are not brought into the town."
+  },
+  {
+   "region": "Narsobawadi (Maharashtra)",
+   "note": "The town is known for basundi, kandi pedhe and kavathachi (wood-apple) barfi."
+  },
+  {
+   "region": "Home observance (Maharashtra and Karnataka)",
+   "note": "Many keep a fast and avoid non-vegetarian food. Ladoo and pedha are the usual sweets offered."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Ganagapur (Karnataka)",
+   "note": "Visitors are advised to dress modestly and keep silence inside the Matha; there is no prescribed costume."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Ganagapur (Karnataka)",
+   "note": "The afternoon Maha Naivedya is offered at the Matha, and volunteers then collect alms-food."
+  },
+  {
+   "region": "Home and temple worship",
+   "note": "Ladoo or pedha is offered after the Vrata Katha and aarti and distributed. Sharing food with those in need is encouraged."
+  }
+ ],
+ "image": "/festivals/dattatreya-jayanti.jpg",
+ "name": "Dattatreya Jayanti",
+ "alsoKnown": "Datta Jayanti",
+ "emoji": "🪔",
+ "accent": "#5C3D2E",
+ "deity": "Lord Dattatreya (the combined form of Brahma, Vishnu & Shiva)",
+ "deityGroup": "Other deities",
+ "deityNote": "Datta is the three-headed, six-armed Guru-deity — the Trimurti as one, flanked by four dogs (the Vedas) and a cow (the earth / Kamadhenu).",
+ "season": "Winter",
+ "months": [
+  11,
+  12
+ ],
+ "whenText": "November–December — the full moon of Margashirsha, at sunset",
+ "calendarBasis": "Purnima (full moon) of Margashirsha",
+ "duration": "1 day (preceded by a 7-day Gurucharitra parayana in many places)",
+ "regionText": "Maharashtra & Karnataka above all — Gangapur, Narasimhawadi (Narsobawadi), Audumbar, Mahur and Girnar",
+ "significance": "Dattatreya Jayanti celebrates the birth of Lord Datta — the ultimate Guru, who unites the creative, sustaining and dissolving powers of the Trimurti in one form. He is revered as the Adi-Guru of the Nath and Dattatreya sampradayas, the one who takes 24 gurus from nature itself, and the deity most associated with surrender to the Guru.",
+ "howToCelebrate": [
+  "Read the Gurucharitra over the seven days leading up to the Purnima (saptaha parayana).",
+  "On the Jayanti, perform Datta puja and paduka (sandal) worship at sunset — the hour of Datta’s birth; offer bhajan and aarti.",
+  "Observe a fast and visit a Datta kshetra; serve food, as Datta is the Lord of abhiksha (alms) who never refuses a devotee."
+ ],
+ "howCelebrated": [
+  "Gangapur (Karnataka) & Narsobawadi (Maharashtra): the great Datta kshetras hold huge sunset celebrations, palkhi and continuous Gurucharitra recitation.",
+  "Maharashtra: homes and Datta mandirs keep the seven-day parayana and the birth-moment aarti.",
+  "Girnar (Gujarat): pilgrims climb to the Dattatreya peak, one of his most sacred seats."
+ ],
+ "food": [
+  "Sattvic fasting food on the vrata",
+  "Sabudana khichdi and fruit",
+  "Prasad of the kshetra kitchens"
+ ],
+ "prasad": [
+  "Sunthwada / sugar-and-dry-ginger prasad in Maharashtra",
+  "Tirtha and paduka tirth",
+  "Khichdi/alms food, as Datta is Lord of alms"
+ ],
+ "dance": [
+  {
+   "name": "Bhajan & palkhi",
+   "note": "Datta bhajans and the palkhi (palanquin) procession of the paduka carry the devotion."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Shri Kshetra Gangapur",
+   "q": "Gangapur Datta temple",
+   "place": "Kalaburagi, Karnataka — the foremost Datta kshetra"
+  },
+  {
+   "name": "Narasimhawadi (Narsobawadi)",
+   "q": "Narsobawadi Datta temple",
+   "place": "Kolhapur district, Maharashtra"
+  },
+  {
+   "name": "Audumbar & Mahur",
+   "q": "Audumbar Datta temple",
+   "place": "Maharashtra"
+  },
+  {
+   "name": "Dattatreya Temple, Girnar",
+   "q": "Girnar Dattatreya temple",
+   "place": "Junagadh, Gujarat"
+  }
+ ],
+ "dates2026": "23 December 2026",
+ "dates2027": "~13 December 2027 (confirm locally)",
+ "dateNote": "Celebrated on Margashirsha Purnima, so the Gregorian date shifts each year through December. The puja is done at sunset, Datta’s traditional birth-hour.",
+ "mythology": "The sage Atri and his wife Anasuya were renowned for their tapas and Anasuya’s unmatched chastity (pativrata). To test her, the Trimurti — Brahma, Vishnu and Shiva — came as guests and demanded she serve them unclothed. By the power of her virtue she turned the three gods into infants and nursed them; when Brahma, Vishnu and Shiva revealed themselves, they blessed the couple and were born to them as one child with three heads — Dattatreya, \"the one given\" (datta) by the gods.",
+ "attire": [
+  "Simple clean clothes for the vrata and parayana",
+  "Saffron among the Datta sampradaya"
+ ],
+ "greeting": "Digambara Digambara Shripada Vallabha Digambara!",
+ "tip": "If you can, be at Gangapur or Narsobawadi for the sunset aarti on the Jayanti — the moment of Datta’s birth is the emotional peak."
+}

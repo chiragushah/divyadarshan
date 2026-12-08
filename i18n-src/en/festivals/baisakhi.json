@@ -1,0 +1,169 @@
+{
+ "slug": "baisakhi",
+ "attireByRegion": [
+  {
+   "region": "Punjab (gurdwara visit)",
+   "note": "Women wear white with an orange dupatta over the head; men follow a similar white and orange scheme with an orange turban."
+  },
+  {
+   "region": "Punjab (Nagar Kirtan processions and melas)",
+   "note": "Brighter dress: women in vibrant lehenga choli or salwar kameez, men in colourful silk kurtas with pyjamas or lungis, with heavy jewellery such as maang tika and paayal. Phulkari work on dupattas is among the handicrafts shown at Baisakhi melas."
+  },
+  {
+   "region": "Punjab (Bhangra and Gidda)",
+   "note": "Bhangra dancers traditionally wear a white kurta with a coloured lungi and a turban (pag), though many colours are seen; Gidda dancers wear salwar kameez or lehenga choli."
+  },
+  {
+   "region": "Khalsa Sikhs",
+   "note": "Initiated Sikhs wear the five Ks at all times: kes (uncut hair, covered by a turban), kangha, kara, kachera and kirpan. The Khalsa was founded on Baisakhi in 1699."
+  }
+ ],
+ "image": "/festivals/baisakhi.jpg",
+ "prasadByRegion": [
+  {
+   "region": "Punjab",
+   "note": "Kada prasad (sacred wheat-ghee-sugar halwa) and langar served at the gurdwara."
+  },
+  {
+   "region": "Kerala (Vishu)",
+   "note": "Offerings to Krishna in the Vishukkani — konna flowers, rice and fruit."
+  },
+  {
+   "region": "Tamil Nadu (Puthandu)",
+   "note": "Offerings at the new-year temple visit; fruit and betel from the kanni."
+  }
+ ],
+ "foodByRegion": [
+  {
+   "region": "Punjab",
+   "note": "Langar and kada prasad; makki di roti with sarson da saag, kheer and lassi."
+  },
+  {
+   "region": "Kerala (Vishu)",
+   "note": "Vishu sadya and Vishu kanji (rice porridge in coconut milk)."
+  },
+  {
+   "region": "Tamil Nadu (Puthandu)",
+   "note": "Mango pachadi (the six tastes) and a festive sadya."
+  },
+  {
+   "region": "Bengal & Assam",
+   "note": "Pohela Boishakh sweets and Bihu pitha/laru."
+  }
+ ],
+ "dates2026": "14 April 2026",
+ "dates2027": "14 April 2027",
+ "dateNote": "Baisakhi is solar — the Sun’s entry into Aries (Mesha Sankranti) — so it falls on 13 or 14 April almost every year, unlike the lunar festivals. The same solar day is the new year across several regions.",
+ "mythology": "Baisakhi is the spring harvest festival of Punjab, but its deepest meaning is Sikh: on Baisakhi in 1699, at Anandpur Sahib, Guru Gobind Singh founded the Khalsa. He asked who would give their head for their faith; five stepped forward (the Panj Pyare), were baptised with amrit, and became the first of the Khalsa, given the five articles of faith and a shared identity. The same solar turning point marks the new year as Vishu in Kerala, Puthandu in Tamil Nadu, Pohela Boishakh in Bengal and Bohag Bihu in Assam.",
+ "history": "The founding of the Khalsa in 1699 transformed Baisakhi into one of the most sacred days in the Sikh calendar. It is also historically associated with the 1919 Jallianwala Bagh gathering in Amritsar.",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "Visit the gurdwara for special prayers, kirtan and the reading of the Guru Granth Sahib."
+  },
+  {
+   "when": "Langar",
+   "step": "Share in langar — the free community meal that embodies equality and seva."
+  },
+  {
+   "when": "Nagar Kirtan",
+   "step": "Join the procession led by the Panj Pyare and the Palki, with Gatka (martial-arts) displays."
+  },
+  {
+   "when": "Harvest & new year",
+   "step": "Thank the earth for the harvest; in new-year regions, perform the customary first-sight rituals (Vishukkani in Kerala)."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Punjab",
+   "note": "Exuberant Bhangra and Gidda in the fields, fairs, and grand gurdwara celebrations — especially at Anandpur Sahib and the Golden Temple."
+  },
+  {
+   "region": "Kerala (Vishu)",
+   "note": "The Vishukkani (auspicious first sight) arranged the night before, and Vishu kaineettam (gifts)."
+  },
+  {
+   "region": "Tamil Nadu (Puthandu)",
+   "note": "The Tamil new year with the kanni viewing and a new-year feast."
+  },
+  {
+   "region": "Bengal & Assam",
+   "note": "Pohela Boishakh and Bohag Bihu — new clothes, feasts and folk dance."
+  }
+ ],
+ "attire": [
+  "Punjabi traditional wear",
+  "Women: salwar-kameez with phulkari dupatta, in bright colours",
+  "Men: kurta-pyjama with a turban",
+  "Head covering required in the gurdwara"
+ ],
+ "name": "Baisakhi",
+ "alsoKnown": "Vaisakhi; Mesha Sankranti; Vishu/Puthandu/Bihu (regional new years)",
+ "emoji": "🌾",
+ "accent": "#F57C00",
+ "deity": "Harvest thanksgiving; the Khalsa (Sikh); the Sun (Mesha Sankranti)",
+ "deityGroup": "Sikh",
+ "deityNote": "The spring harvest festival of Punjab; the day Guru Gobind Singh founded the Khalsa in 1699; also solar new year across several regions.",
+ "season": "Spring",
+ "months": [
+  4
+ ],
+ "whenText": "Around 13–14 April (sun’s entry into Aries / Mesha)",
+ "calendarBasis": "Solar — Mesha Sankranti; a fixed-date festival",
+ "duration": "1 day",
+ "regionText": "Punjab & Haryana above all; a new-year day across much of India",
+ "significance": "Baisakhi is the great spring harvest festival of Punjab — a joyous thanksgiving for the ripened rabi crop — and, for Sikhs, one of the most sacred days of the year: it was on Baisakhi in 1699 that Guru Gobind Singh founded the Khalsa, baptising the first Panj Pyare and giving the Sikh community its distinctive identity. The same solar turning point (Mesha Sankranti) marks the new year in many regions — Vishu in Kerala, Puthandu in Tamil Nadu, Pohela Boishakh in Bengal, Bohag Bihu in Assam — making it a nationwide day of renewal and harvest.",
+ "howToCelebrate": [
+  "Visit the gurdwara for special prayers, kirtan and the Guru Granth Sahib; share in langar.",
+  "Thank the earth for the harvest; farmers celebrate the reaped crop.",
+  "Take part in nagar kirtan processions and Gatka (martial-arts) displays.",
+  "In new-year regions, perform the customary first-sight rituals and begin the year auspiciously."
+ ],
+ "howCelebrated": [
+  "Punjab: exuberant Bhangra and Gidda in the fields, fairs (melas), and gurdwara celebrations — especially grand at Anandpur Sahib and the Golden Temple.",
+  "Kerala: Vishu with the Vishukkani (auspicious first sight) arranged the night before and Vishu kaineettam (gifts).",
+  "Tamil Nadu: Puthandu with the kanni (auspicious viewing) and new-year feast.",
+  "Bengal & Assam: Pohela Boishakh and Bohag Bihu with new clothes, feasts and folk dance."
+ ],
+ "food": [
+  "Langar at the gurdwara",
+  "Kada prasad (sacred wheat halwa)",
+  "Makki di roti & sarson da saag",
+  "Regional new-year feasts (Vishu sadya, Puthandu meals)"
+ ],
+ "prasad": [
+  "Kada prasad (Sikh)",
+  "Vishukkani offerings (Kerala)",
+  "First-harvest grains"
+ ],
+ "dance": [
+  {
+   "name": "Bhangra & Gidda (Punjab)",
+   "note": "The quintessential high-energy harvest dances of Punjab."
+  },
+  {
+   "name": "Gatka",
+   "note": "Sikh martial-arts display during nagar kirtan."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Golden Temple",
+   "slug": "golden-temple-amritsar",
+   "place": "Amritsar — grand Baisakhi"
+  },
+  {
+   "name": "Takht Sri Keshgarh Sahib",
+   "q": "Anandpur Sahib gurdwara",
+   "place": "Anandpur Sahib — birth of the Khalsa"
+  },
+  {
+   "name": "Padmanabhaswamy (Vishu)",
+   "q": "Padmanabhaswamy Thiruvananthapuram",
+   "place": "Kerala — Vishukkani darshan"
+  }
+ ],
+ "greeting": "Happy Baisakhi! / Vishu Ashamsakal!",
+ "tip": "This is a rare fixed-date festival (~Apr 13–14). The Golden Temple and Anandpur Sahib are extraordinary on Baisakhi; in Kerala, arrange your Vishukkani the night before."
+}

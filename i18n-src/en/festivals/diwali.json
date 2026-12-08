@@ -1,0 +1,209 @@
+{
+ "slug": "diwali",
+ "image": "/festivals/diwali.jpg",
+ "foodByRegion": [
+  {
+   "region": "North India",
+   "note": "Kaju katli, soan papdi, gujiya, besan and motichoor ladoo; boxes of dry-fruit mithai exchanged as gifts."
+  },
+  {
+   "region": "South India",
+   "note": "Adhirasam, Mysore pak, murukku and thattai; sweets after the pre-dawn oil bath."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Faral — chakli, chivda, shankarpali, karanji and besan ladoo."
+  },
+  {
+   "region": "Bengal",
+   "note": "Narkel naru (coconut balls), sandesh and nimki; khichuri bhog on Kali Puja night."
+  },
+  {
+   "region": "Gujarat",
+   "note": "Ghughra, mathiya, chorafali and sweets to open the new business year."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "North India",
+   "note": "Kheel (puffed rice) and batasha / sugar-candy, lotus and panchamrit offered to Goddess Lakshmi."
+  },
+  {
+   "region": "Bengal & Odisha (Kali Puja)",
+   "note": "Red hibiscus and khichuri bhog; in the Shakta tradition some offer fish or meat to Kali."
+  },
+  {
+   "region": "South India",
+   "note": "Panchamrit and sweets offered after the pre-dawn oil-bath worship (Naraka Chaturdashi)."
+  },
+  {
+   "region": "Gujarat & Marwari",
+   "note": "Shrifal (coconut), sheera and sweets offered with the Chopda (new ledger) puja."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Faral — chakli, chivda, ladoo and karanji — offered to the deity."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "North India",
+   "note": "New silk and brocade; women in red or gold sarees, lehengas or Anarkali suits, men in kurta-pyjama, sherwani or bandhgala. Gold jewellery is especially auspicious."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Women in paithani or nauvari (nine-yard) sarees; men in kurta with a pheta (turban) or dhoti-kurta."
+  },
+  {
+   "region": "South India (TN, AP, Karnataka)",
+   "note": "After the pre-dawn oil bath, new clothes — women in Kanjeevaram/Mysore silk sarees, men in silk veshti with angavastram."
+  },
+  {
+   "region": "Bengal & Odisha (Kali Puja)",
+   "note": "Festive sarees, often red-bordered white (laalpaar) tant or garad, worn through the night of Kali worship."
+  },
+  {
+   "region": "Gujarat & Rajasthan",
+   "note": "Bandhani and brocade — women in ghagra-choli or embroidered sarees, men in bandhgala/jodhpuri, for the new financial year."
+  }
+ ],
+ "dates2026": "8 November 2026 (Lakshmi Puja); Dhanteras 6 Nov, Govardhan 10 Nov, Bhai Dooj 11 Nov",
+ "dates2027": "29 October 2027 (Lakshmi Puja); the five days run 27–31 Oct",
+ "dateNote": "Lakshmi Puja is on the Amavasya (new moon) of Kartik, so the Gregorian date shifts each year between mid-October and mid-November. The puja is done in the Pradosh/sthir-lagna window after sunset — confirm the exact muhurat for your city.",
+ "mythology": "Several great stories converge on this one new-moon night. In the North, Diwali is the night Lord Rama, Sita and Lakshmana returned to Ayodhya after fourteen years of exile and the slaying of Ravana, and the citizens lit rows of lamps to guide and welcome them home. Across India it is the night Goddess Lakshmi, who arose from the churning of the cosmic ocean, chose Vishnu and now walks the earth entering clean, lamp-lit homes to bestow prosperity. In the South, it marks Krishna slaying the demon Narakasura at dawn (Naraka Chaturdashi), freeing 16,000 captives. For Bengal and the East it is the night of the fierce, protective Goddess Kali, and for Jains the night Lord Mahavira attained nirvana in 527 BCE.",
+ "history": "References to a lamp-lit autumn festival appear in Sanskrit texts and in the accounts of travellers such as the 11th-century scholar Al-Biruni. The five-day structure — Dhanteras, Naraka Chaturdashi, Lakshmi Puja, Govardhan/Annakut and Bhai Dooj — crystallised over centuries, weaving together harvest thanksgiving, the new financial year for trading communities, and the Rama and Lakshmi legends into one pan-Indian festival of light.",
+ "ritualSteps": [
+  {
+   "when": "Days before",
+   "step": "Deep-clean, whitewash and declutter the home — Lakshmi is said to enter only where there is cleanliness, light and order."
+  },
+  {
+   "when": "Dhanteras (2 days before)",
+   "step": "Buy gold, silver or new utensils; worship Lakshmi, Kubera and Dhanvantari; light the Yama Deepam lamp at the doorway after dusk."
+  },
+  {
+   "when": "Diwali morning",
+   "step": "Draw a fresh rangoli and Lakshmi’s footprints at the threshold; string marigold toran; set out rows of earthen diya."
+  },
+  {
+   "when": "Pradosh / evening muhurat",
+   "step": "Perform Lakshmi–Ganesha puja with lotus, kheel-batasha, coins and a new account book (Chopda Pujan for traders); light every lamp."
+  },
+  {
+   "when": "Through the night",
+   "step": "Keep the home illuminated and the main door open, symbolically inviting the Goddess to enter and stay."
+  },
+  {
+   "when": "Next day",
+   "step": "Govardhan Puja / Annakut — offer a “mountain of food” to Krishna; two days later, Bhai Dooj honours the brother–sister bond."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Ayodhya (UP)",
+   "note": "Deepotsav — lakhs of diyas on the Saryu banks and a grand Ram Mandir darshan; a Guinness-record lamp display."
+  },
+  {
+   "region": "Varanasi",
+   "note": "Dev Deepawali on Kartik Purnima (15 days later) lights all 84 ghats with over a million lamps — the most breathtaking night of all."
+  },
+  {
+   "region": "Bengal & Odisha",
+   "note": "Kali Puja through the night with red hibiscus, the fierce Mother Goddess worshipped in grand pandals."
+  },
+  {
+   "region": "South India",
+   "note": "Naraka Chaturdashi at dawn with a ceremonial oil-bath before sunrise; firecrackers at first light, less lamp-lighting."
+  },
+  {
+   "region": "Gujarat & Marwari",
+   "note": "Chopda Pujan (worship of new account books) and Bestu Varas — the new financial year begins the day after Diwali."
+  }
+ ],
+ "attire": [
+  "New traditional clothes — the festival is a reason to wear your finest",
+  "Women: silk sarees, lehengas; bright reds, golds and jewel tones for Lakshmi",
+  "Men: kurta-pyjama, sherwani or dhoti-kurta",
+  "Gold jewellery, considered especially auspicious on these days"
+ ],
+ "name": "Diwali",
+ "alsoKnown": "Deepavali, Deepawali — the Festival of Lights",
+ "emoji": "🪔",
+ "accent": "#C0570A",
+ "deity": "Goddess Lakshmi (with Lord Ganesha); Lord Rama",
+ "deityGroup": "Devi / Shakti",
+ "deityNote": "Lakshmi–Ganesha puja in most of India; marks Rama’s return to Ayodhya in the North; Kali Puja in Bengal; Bali Padyami in the South.",
+ "season": "Autumn",
+ "months": [
+  10,
+  11
+ ],
+ "whenText": "October–November (new-moon night of Kartik)",
+ "calendarBasis": "Amavasya (new moon) of Kartik; a five-day festival from Dhanteras to Bhai Dooj",
+ "duration": "5 days",
+ "regionText": "Celebrated across all of India; Ayodhya, Varanasi and Amritsar are spectacular",
+ "significance": "Diwali is the victory of light over darkness and knowledge over ignorance. In the North it marks Lord Rama’s return to Ayodhya after fourteen years of exile and the defeat of Ravana, the city lighting rows of lamps to welcome him. Across India it is the night Goddess Lakshmi, the deity of prosperity, walks the earth and enters clean, well-lit, welcoming homes. In Bengal the same night is the fierce worship of Goddess Kali, and for Jains it marks Lord Mahavira’s attainment of moksha.",
+ "howToCelebrate": [
+  "Clean and whitewash the home in the days before — Lakshmi enters only where there is cleanliness and order.",
+  "Draw a rangoli and light rows of earthen diya at the threshold, windows and tulsi plant at dusk.",
+  "Perform Lakshmi–Ganesha puja on the Amavasya evening, ideally during the Pradosh / sthir-lagna muhurat, with lotus, kheel-batasha and a new account book (Chopda Pujan for traders).",
+  "Keep the house illuminated through the night and the main door open, symbolically inviting the Goddess."
+ ],
+ "howCelebrated": [
+  "North India: diyas, fairy lights, firecrackers and gift-giving; Ayodhya’s Deepotsav lights lakhs of lamps on the Saryu banks.",
+  "Varanasi: Dev Deepawali on Kartik Purnima (15 days later) turns all 84 ghats into a river of a million lamps — one of India’s most breathtaking sights.",
+  "Bengal & Odisha: Kali Puja through the night with red hibiscus and deep devotion.",
+  "South India: Naraka Chaturdashi at dawn with an oil-bath ritual before sunrise; fewer lamps, more family ritual.",
+  "Gujarat & business communities: Chopda Pujan and the start of a new financial year on Bestu Varas."
+ ],
+ "food": [
+  "Kaju katli, soan papdi and assorted mithai",
+  "Chakli, chivda, shankarpali and farsan (Maharashtra’s faral)",
+  "Besan & motichoor ladoo",
+  "Dry-fruit and milk sweets exchanged as gifts"
+ ],
+ "prasad": [
+  "Kheel (puffed rice) and batasha / sugar-candy",
+  "Panchamrit",
+  "Coconut and lotus offered to Lakshmi"
+ ],
+ "dance": [
+  {
+   "name": "Folk garba & dandiya (Gujarat, tail end of the season)",
+   "note": "Community circles continue into the festival in western India."
+  },
+  {
+   "name": "Lamp & aarti processions",
+   "note": "Ghat aartis at Varanasi and Ayodhya are performance-scale spectacles."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Kashi Vishwanath & the Ghats (Dev Deepawali)",
+   "slug": "kashi-vishwanath-temple",
+   "place": "Varanasi — a million lamps on the Ganga"
+  },
+  {
+   "name": "Ram Lalla / Ram Mandir (Deepotsav)",
+   "slug": "ram-lalla-temple",
+   "place": "Ayodhya, Uttar Pradesh"
+  },
+  {
+   "name": "Sri Venkateswara Temple",
+   "slug": "tirumala-venkateswara-temple",
+   "place": "Tirupati — grand illumination"
+  },
+  {
+   "name": "Dakshineswar Kali Temple",
+   "slug": "dakshineswar-kali-temple",
+   "place": "Kolkata — Kali Puja night"
+  },
+  {
+   "name": "Golden Temple",
+   "slug": "golden-temple-amritsar",
+   "place": "Amritsar — Bandi Chhor Divas lights"
+  }
+ ],
+ "greeting": "Shubh Deepavali!",
+ "tip": "For the single most magical scene, time a Varanasi trip to Dev Deepawali on Kartik Purnima — fifteen days after Diwali — not Diwali night itself."
+}

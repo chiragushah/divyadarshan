@@ -1,0 +1,171 @@
+{
+ "slug": "ram-navami",
+ "image": "/festivals/ram-navami.jpg",
+ "prasadByRegion": [
+  {
+   "region": "North India",
+   "note": "Panjiri and fruit offered to the infant Rama; tulsi charanamrit."
+  },
+  {
+   "region": "South India",
+   "note": "Panakam (jaggery-ginger drink) and kosambari offered and distributed."
+  },
+  {
+   "region": "Telangana (Bhadrachalam)",
+   "note": "Panakam prasadam offered at the Sita Rama Kalyanam."
+  }
+ ],
+ "foodByRegion": [
+  {
+   "region": "North India",
+   "note": "Panjiri, kheer and vrat food; some keep a fast and break it with fruit."
+  },
+  {
+   "region": "South India",
+   "note": "Panakam (jaggery-ginger drink), kosambari and neer mor (spiced buttermilk)."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Sunthavda and prasad after the midday birth aarti."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "North India (Ayodhya)",
+   "note": "Yellow and saffron — kurta-pyjama for men, sarees or suits for women; devotees carry flags for the Saryu snan and Rath Yatra."
+  },
+  {
+   "region": "South India",
+   "note": "Women in silk sarees, men in veshti with angavastram, for the panakam seva and kalyanotsavam."
+  },
+  {
+   "region": "Telangana (Bhadrachalam)",
+   "note": "Wedding-style festive wear for the Sita Rama Kalyanam — silk sarees and traditional men’s dress."
+  }
+ ],
+ "dates2026": "26 March 2026",
+ "dates2027": "15 April 2027",
+ "dateNote": "Ram Navami is the Navami (ninth day) of the bright fortnight of Chaitra, the final day of Chaitra Navratri; the birth is marked at midday (Madhyahna). Dates shift across March–April each year.",
+ "mythology": "Ram Navami celebrates the birth of Lord Rama, the seventh avatar of Vishnu, born at noon in Ayodhya to King Dasharatha and Queen Kausalya after the king performed a putrakameshti sacrifice. The gods had prayed to Vishnu to descend and rid the earth of the tyranny of the ten-headed demon-king Ravana, who could not be killed by gods or demons — only by a man. Rama’s life, told in Valmiki’s Ramayana and Tulsidas’s Ramcharitmanas, is the great model of dharma: the ideal son, husband, brother and king, the maryada purushottama.",
+ "history": "Rama worship runs deep through the bhakti tradition, from Valmiki and Tulsidas to the Ramanandi sampradaya. Bhadrachalam’s Sita Rama Kalyanam tradition is centuries old, and Ayodhya has become the definitive centre of Ram Navami since the consecration of the Ram Mandir.",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "Bathe, clean the puja space, and worship Rama, Sita, Lakshmana and Hanuman; many keep a fast."
+  },
+  {
+   "when": "Through the day",
+   "step": "Read or recite the Ramayana / Ramcharitmanas and the Rama-raksha stotra; sing bhajans."
+  },
+  {
+   "when": "Madhyahna (noon)",
+   "step": "At the birth-moment, place a baby-Rama idol in a decorated cradle, perform abhishek and aarti."
+  },
+  {
+   "when": "Offering",
+   "step": "Offer panakam (jaggery-ginger drink), kosambari and the season’s first produce; distribute as prasad."
+  },
+  {
+   "when": "Evening",
+   "step": "Attend kalyanotsavam (the Rama–Sita wedding re-enactment) or a shobha yatra where held."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Ayodhya (UP)",
+   "note": "The grandest celebration — Saryu snan, Ram Mandir darshan and a city-wide Rath Yatra; the Surya Tilak on the deity at noon."
+  },
+  {
+   "region": "Bhadrachalam (Telangana)",
+   "note": "Sita Rama Kalyanam — the celestial wedding of Rama and Sita re-enacted with deep devotion."
+  },
+  {
+   "region": "South India",
+   "note": "Panakam, neer-mor (spiced buttermilk) and kosambari distributed; Rama-Sita kalyanotsavam performed."
+  },
+  {
+   "region": "North India",
+   "note": "Shobha yatras, bhandaras and continuous Ramcharitmanas recitation."
+  }
+ ],
+ "attire": [
+  "Traditional wear; yellow and saffron are favoured",
+  "Women: silk sarees or salwar suits",
+  "Men: kurta-pyjama or dhoti-kurta",
+  "Simple, modest clothing for temple visits and fasting"
+ ],
+ "name": "Ram Navami",
+ "alsoKnown": "Sri Rama Navami",
+ "emoji": "🏹",
+ "accent": "#00695C",
+ "deity": "Lord Rama (seventh avatar of Vishnu)",
+ "deityGroup": "Vishnu & Avatars",
+ "deityNote": "Celebrates the birth of Rama at noon in Ayodhya to King Dasharatha and Queen Kausalya.",
+ "season": "Spring",
+ "months": [
+  3,
+  4
+ ],
+ "whenText": "March–April (ninth day of the bright fortnight of Chaitra)",
+ "calendarBasis": "Navami of Shukla paksha, Chaitra — birth celebrated at midday; also the last day of Chaitra Navratri",
+ "duration": "1 day",
+ "regionText": "Ayodhya, Bhadrachalam, Sitamarhi, Rameswaram and across India",
+ "significance": "Ram Navami marks the birth of Lord Rama, the seventh avatar of Vishnu and the maryada purushottama — the perfect embodiment of virtue, duty and righteous kingship. Born at noon in Ayodhya, Rama’s life as told in the Ramayana is the great model of dharma: the ideal son, husband, brother and ruler. The festival celebrates the descent of the Divine to uphold righteousness and destroy the demon-king Ravana. It also closes the nine days of Chaitra Navratri.",
+ "howToCelebrate": [
+  "Fast and worship Rama, Sita, Lakshmana and Hanuman; the birth is marked at noon (Madhyahna).",
+  "Read or recite the Ramayana / Ramcharitmanas and the Rama-raksha stotra.",
+  "Place a baby-Rama idol in a cradle and perform abhishek and aarti at the birth-moment.",
+  "Offer panakam, kosambari and the season’s first produce."
+ ],
+ "howCelebrated": [
+  "Ayodhya: the grandest celebration — Saryu snan, Ram Mandir darshan and the Rath Yatra through the city.",
+  "Bhadrachalam (Telangana): Sita Rama Kalyanam — the celestial wedding of Rama and Sita re-enacted with great devotion.",
+  "South India: panakam (jaggery-ginger drink), neer-mor and kosambari distributed; Rama-Sita kalyanotsavam performed.",
+  "Across North India: shobha yatras, bhandaras and Ramcharitmanas recitation."
+ ],
+ "food": [
+  "Panakam (jaggery–cardamom–ginger drink)",
+  "Kosambari (soaked lentil salad)",
+  "Neer mor (spiced buttermilk)",
+  "Sabudana and vrat foods where fasting"
+ ],
+ "prasad": [
+  "Panakam and kosambari",
+  "Tulsi and fruit",
+  "Dry-fruit panjiri"
+ ],
+ "dance": [
+  {
+   "name": "Ramlila & kalyanotsavam",
+   "note": "Enactments of Rama’s story and the Sita-Rama wedding."
+  },
+  {
+   "name": "Classical kalyanam recitals",
+   "note": "Carnatic and Bharatanatyam offerings on Rama themes, esp. in the South."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Ram Lalla / Ram Mandir",
+   "slug": "ram-lalla-temple",
+   "place": "Ayodhya — Rama’s birthplace"
+  },
+  {
+   "name": "Hanuman Garhi",
+   "slug": "hanuman-garhi-temple",
+   "place": "Ayodhya, Uttar Pradesh"
+  },
+  {
+   "name": "Bhadrachalam Sita Ramachandraswamy",
+   "q": "Bhadrachalam Rama",
+   "place": "Telangana — Sita Rama Kalyanam"
+  },
+  {
+   "name": "Ramanathaswamy Temple",
+   "q": "Rameswaram Ramanathaswamy",
+   "place": "Rameswaram, Tamil Nadu"
+  }
+ ],
+ "greeting": "Jai Shri Ram!",
+ "tip": "Ayodhya is now the definitive Ram Navami destination after the Ram Mandir. For the moving Sita-Rama wedding ritual, Bhadrachalam is the classic choice."
+}

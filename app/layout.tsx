@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
-import { Cormorant_Garamond, Outfit } from 'next/font/google'
+import { Cormorant_Garamond, Outfit, Noto_Sans_Devanagari, Noto_Serif_Devanagari } from 'next/font/google'
+import { getLang } from '@/lib/i18n/server'
+import { LangProvider } from '@/lib/i18n/client'
 import { SessionProvider } from './providers'
 import { Toaster } from 'react-hot-toast'
 import './globals.css'
@@ -20,6 +22,10 @@ const outfit = Outfit({
   variable: '--font-sans',
   display: 'swap',
 })
+
+// Devanagari faces for Hindi; the Latin fonts have no Devanagari, so the browser falls back to these per letter.
+const devaSans = Noto_Sans_Devanagari({ subsets: ['devanagari'], weight: ['400', '500', '600', '700'], variable: '--font-deva', display: 'swap' })
+const devaSerif = Noto_Serif_Devanagari({ subsets: ['devanagari'], weight: ['500', '600', '700'], variable: '--font-deva-serif', display: 'swap' })
 
 export const metadata: Metadata = {
   title: {
@@ -52,10 +58,12 @@ export const metadata: Metadata = {
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const lang = getLang()
   return (
-    <html lang="en" className={`${cormorant.variable} ${outfit.variable}`}>
+    <html lang={lang} className={`${cormorant.variable} ${outfit.variable} ${devaSans.variable} ${devaSerif.variable}`}>
       <body className="bg-ivory-100 text-gray-900 antialiased">
         <SessionProvider>
+         <LangProvider lang={lang}>
           {children}
           <DynaimersCredit />
           <Toaster
@@ -69,12 +77,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               success: { iconTheme: { primary: '#3D0808', secondary: '#FAF7F2' } },
             }}
           />
+          <PWAInstaller />
+          <SplashScreen />
+         </LangProvider>
         </SessionProvider>
-            <PWAInstaller />
-            
-            <div style={{ position: 'fixed', bottom: 20, right: 20, zIndex: 9999 }}>
-            </div>
-              <SplashScreen />
       </body>
     </html>
   )

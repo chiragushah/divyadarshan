@@ -1,0 +1,98 @@
+{
+ "slug": "tulsi-pujan-diwas",
+ "foodByRegion": [
+  {
+   "region": "Vaishnava temples",
+   "note": "Tulsi leaves are included in the bhog offered to Vishnu."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Homes with a Tulsi plant",
+   "note": "Water is offered to the plant as part of its worship."
+  }
+ ],
+ "image": "/festivals/tulsi-pujan-diwas.jpg",
+ "name": "Tulsi Pujan Diwas",
+ "alsoKnown": "Tulsi Pujan Day",
+ "emoji": "🪴",
+ "accent": "#2E7D32",
+ "deity": "Goddess Tulsi (and Lord Vishnu)",
+ "deityGroup": "Vishnu & Avatars",
+ "deityNote": "A day dedicated to worshipping the sacred Tulsi (holy basil) plant, revered in every Hindu home as a living goddess of purity and devotion.",
+ "season": "Winter",
+ "months": [
+  12
+ ],
+ "whenText": "25 December each year",
+ "calendarBasis": "A fixed-date observance (25 December)",
+ "duration": "1 day",
+ "dates2026": "25 December 2026",
+ "dates2027": "25 December 2027",
+ "dateNote": "Tulsi Pujan Diwas is observed on the fixed date of 25 December each year.",
+ "regionText": "Across India, promoted by various Hindu cultural and spiritual organisations",
+ "significance": "Tulsi Pujan Diwas honours the sacred Tulsi (holy basil) plant — worshipped in almost every Hindu courtyard as a living goddess who purifies the home, wards off negativity and is dearest of all plants to Lord Vishnu. The day is a celebration of Tulsi’s spiritual, cultural and medicinal importance, and of rooting one’s festivities in India’s own devotional heritage.",
+ "mythology": "Tulsi was once Vrinda, a woman of such great chastity that her virtue made her husband invincible; when that virtue was broken, she was blessed by Vishnu to become the sacred Tulsi plant, eternally dear to him and present in his worship (no offering to Vishnu is complete without a Tulsi leaf). She embodies purity, devotion and protection.",
+ "history": "Tulsi worship is ancient, but Tulsi Pujan Diwas as a dedicated 25-December observance was popularised in recent decades by Hindu spiritual and cultural organisations as a celebration of indigenous tradition.",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "Clean and decorate the Tulsi vrindavan (the plant’s pedestal) with rangoli."
+  },
+  {
+   "when": "Worship",
+   "step": "Offer water, kumkum, flowers and a lit lamp to the Tulsi plant; circumambulate it."
+  },
+  {
+   "when": "Recitation",
+   "step": "Sing the Tulsi stotra and Tulsi aarti; resolve to care for a Tulsi plant through the year."
+  },
+  {
+   "when": "Prasad",
+   "step": "Offer and share prasad; distribute Tulsi leaves as a blessing."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Across India",
+   "note": "Observed in homes, temples and by spiritual organisations with Tulsi worship and lamp-lighting."
+  },
+  {
+   "region": "Vaishnava temples",
+   "note": "Special worship of the temple Tulsi and distribution of Tulsi prasad."
+  }
+ ],
+ "food": [
+  "Satvik prasad",
+  "Panchamrit with Tulsi leaves",
+  "Sweets offered to the deity"
+ ],
+ "prasad": [
+  "Tulsi leaves and charanamrit",
+  "Panchamrit",
+  "Sweets"
+ ],
+ "dance": [
+  {
+   "name": "Bhajan & aarti",
+   "note": "Devotional singing of the Tulsi stotra and aarti rather than dance."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Vishnu & Krishna temples",
+   "slug": "banke-bihari-temple",
+   "place": "Vrindavan — where Tulsi is central to worship"
+  },
+  {
+   "name": "Temples with a sacred Tulsi",
+   "q": "Vishnu temple",
+   "place": "Tulsi worship at home and temple"
+  }
+ ],
+ "attire": [
+  "Simple, clean traditional wear for the home worship"
+ ],
+ "greeting": "Happy Tulsi Pujan Diwas!",
+ "tip": "A gentle, home-centred observance — a lovely day to plant or tend a Tulsi, offer it water and a lamp, and learn the Tulsi stotra."
+}

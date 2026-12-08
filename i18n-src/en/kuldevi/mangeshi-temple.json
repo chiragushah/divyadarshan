@@ -1,0 +1,45 @@
+{
+ "slug": "mangeshi-temple",
+ "temple_slug": "mangeshi-temple",
+ "name": "Shri Mangesh (Manguesh), Mangeshi Temple",
+ "kind": "Kuldevta",
+ "place": "Mangeshi, Priol",
+ "district": "South Goa",
+ "state": "Goa",
+ "communities": [],
+ "summary": "Mangesh is Shiva worshipped as a linga at Mangeshi village, Priol, in Ponda taluka. According to temple records cited by Wikipedia, the linga was moved from Kushasthali (Cortalim) in 1560 during Portuguese rule. Goud Saraswat Brahmin families, notably per Wikipedia of the Vatsa and Kaundinya gotras, trace their kuladevata tradition to him.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Shiva as Manguesh, worshipped as a linga"
+  },
+  {
+   "label": "Location",
+   "value": "Mangeshi, Priol, Ponda taluka, Goa; about 21 km from Panaji"
+  },
+  {
+   "label": "Tradition",
+   "value": "Wikipedia says the traditional family patrons (Kulavis) belong to the Vatsa and Kaundinya gotras"
+  },
+  {
+   "label": "History",
+   "value": "Linga moved from Kushasthali to Priol in 1560 (temple records); Peshwas donated the village in 1739; golden kalasha 1973"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Maha Shivaratri, Magha Poornima Jatrotsav, Rama Navami, Navaratri; Monday palanquin procession"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mangueshi Temple - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mangueshi_Temple"
+  },
+  {
+   "title": "Manguesh Temple - Temple Purohit",
+   "url": "https://www.templepurohit.com/?p=9337"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Location, history and festivals are consistent across both sources. The gotra statement (Vatsa and Koundinya) is from Wikipedia only and is attributed; Temple Purohit only says 'many' Goud Saraswat Brahmins. Families should confirm with their elders whether Mangesh is their kuldevta and which gotra/Kulavi lineage applies, as other Saraswat families have different kuladevatas."
+}

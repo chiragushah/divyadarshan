@@ -1,0 +1,160 @@
+{
+ "slug": "rath-yatra",
+ "foodByRegion": [
+  {
+   "region": "Puri – Gundicha Temple (Adapa Mandap)",
+   "note": "During the deities' stay, Abadha (also called Anna Bhog) is served at the Adapa Mandap: ghee rice, sweet dal, vegetable and lentil dishes, mixed vegetables, a leafy stir-fry, a seasonal relish and kheer, cooked in the temple kitchens."
+  },
+  {
+   "region": "Puri – Bahuda (return) and Mausi Maa Temple",
+   "note": "Poda pitha, a cake of rice, black gram, jaggery and coconut cooked in ghee, is offered at the Mausi Maa Temple on the return journey. Mohan bhog (semolina ladoo), chatua and khakra are also named among return-journey offerings."
+  },
+  {
+   "region": "Puri – devotees and street stalls",
+   "note": "Khaja, dalma, pakhala bhata, chhena poda, bara ghuguni and gupchup are commonly sold to visitors during the festival days."
+  },
+  {
+   "region": "Baripada (Mayurbhanj)",
+   "note": "Sraddha ladoo of palm jaggery and chana dal is made in the Mausimaa Temple kitchen and handed out to devotees along the chariot route."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Puri – Anna Mahaprasad",
+   "note": "Rice, dal, vegetable dishes and khichdi cooked in the temple kitchens and shared as Mahaprasad; during the Gundicha stay it is served as Abadha."
+  },
+  {
+   "region": "Puri – Adhara Pana",
+   "note": "A sweet drink of milk, sugar, banana and spices is offered to the deities on the chariots in large earthen pots, which are then broken. It is reported to be not for human consumption."
+  },
+  {
+   "region": "Puri – Bahuda and Niladri Bije",
+   "note": "Khaja is distributed from the temple kitchens on the 13th day as a sign of joy. Rasagola is offered on Niladri Bije; a large pot of it is reported to be prepared by priests of the Baladev Jew temple, Kendrapara."
+  },
+  {
+   "region": "Gundicha stay",
+   "note": "Peetha (rice and gram cakes), kotha bhog, khechudi bhog and thali bhog are offered during the nine-day sojourn."
+  }
+ ],
+ "image": "/festivals/rath-yatra.jpg",
+ "dates2026": "16 July 2026 (outward journey); Bahuda (return) ~24 July",
+ "dates2027": "5 July 2027",
+ "dateNote": "Rath Yatra is on the Dwitiya (second day) of the bright fortnight of Ashadha; the return journey (Bahuda Yatra) is eight days later. Dates shift across June–July each year.",
+ "mythology": "The Rath Yatra is the annual journey in which Lord Jagannath, his brother Balabhadra and sister Subhadra leave the sanctum of the Jagannath Temple and travel on three colossal chariots to the Gundicha Temple — the home of their aunt (Mausi Maa) and, by tradition, Jagannath’s birthplace — where they stay a week before returning. One account holds that Subhadra wished to see the city, and the siblings rode out together to grant her wish. It is one of the very few occasions the deities step out of the sanctum, so that every person — including those who may never enter the temple — can receive darshan. Pulling the chariot ropes is believed to be deeply liberating.",
+ "history": "The Rath Yatra of Puri is one of the oldest continuously-held chariot festivals in the world, documented for over 800 years and witnessed by medieval travellers. The English word “juggernaut” derives from the unstoppable rolling of Jagannath’s massive rath.",
+ "ritualSteps": [
+  {
+   "when": "Weeks before",
+   "step": "Hereditary craftsmen build the three chariots anew each year from specified sacred wood (daru)."
+  },
+  {
+   "when": "Yatra morning",
+   "step": "The deities are brought out in the pahandi procession and installed on their chariots amid conch and cymbal."
+  },
+  {
+   "when": "Chhera Pahara",
+   "step": "The Gajapati King sweeps the chariot platforms with a golden broom — a ritual of utter humility before the Lord."
+  },
+  {
+   "when": "The pull",
+   "step": "The whole community pulls the raths by rope along the Bada Danda (Grand Road) to the Gundicha Temple."
+  },
+  {
+   "when": "Return (Bahuda)",
+   "step": "After a week, the deities return; on the way the Suna Besha (golden attire) darshan is offered."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Puri (Odisha)",
+   "note": "The original and greatest — millions throng the Bada Danda to pull the three towering raths amid a roar of “Jai Jagannath”."
+  },
+  {
+   "region": "Ahmedabad",
+   "note": "India’s second-largest Rath Yatra, a centuries-old tradition through the old city."
+  },
+  {
+   "region": "Kolkata (Mahesh) & Serampore",
+   "note": "The historic Mahesh Rath Yatra, among the oldest in the country."
+  },
+  {
+   "region": "Worldwide (ISKCON)",
+   "note": "Rath Yatras are held in cities across the globe by ISKCON and Odia communities."
+  }
+ ],
+ "attire": [
+  "Traditional wear; many wear white or saffron",
+  "Women: cotton or silk sarees suited to the monsoon heat and crowds",
+  "Men: dhoti-kurta or simple kurta",
+  "Light, comfortable clothing for the long procession"
+ ],
+ "name": "Jagannath Rath Yatra",
+ "alsoKnown": "Ratha Jatra; the Chariot Festival of Puri",
+ "emoji": "🛕",
+ "accent": "#C62828",
+ "deity": "Lord Jagannath (a form of Krishna/Vishnu), with Balabhadra & Subhadra",
+ "deityGroup": "Vishnu & Avatars",
+ "deityNote": "The annual journey of Lord Jagannath from his temple to the Gundicha Temple — the only time the deities leave the sanctum for all to see.",
+ "season": "Monsoon",
+ "months": [
+  6,
+  7
+ ],
+ "whenText": "June–July (second day of the bright fortnight of Ashadha)",
+ "calendarBasis": "Dwitiya of Shukla paksha, Ashadha",
+ "duration": "~9 days (outward journey to return, Bahuda Yatra)",
+ "regionText": "Puri, Odisha (the original and greatest); echoed worldwide by ISKCON",
+ "significance": "The Rath Yatra is the extraordinary annual chariot festival in which Lord Jagannath, his brother Balabhadra and sister Subhadra leave the Jagannath Temple and are pulled on three colossal wooden chariots to the Gundicha Temple, their aunt’s home, where they stay for a week before returning. It is one of the only occasions the deities step out of the sanctum, so that even those who may never enter the temple can have darshan — a profound statement of the Lord coming to the people. Pulling the chariot ropes is believed to be deeply liberating.",
+ "howToCelebrate": [
+  "Build the three chariots anew each year from sacred wood, by hereditary craftsmen.",
+  "Perform the Chhera Pahara — the Gajapati king sweeps the chariots with a golden broom, a ritual of humility before the Lord.",
+  "Pull the chariots by hand along the Grand Road (Bada Danda) with the whole community.",
+  "Offer the Lord his ritual foods and observe the nine-day sojourn and the Bahuda (return) journey."
+ ],
+ "howCelebrated": [
+  "Puri: millions throng the Bada Danda to pull the three towering raths; the air is a roar of conch, cymbal and “Jai Jagannath”.",
+  "The deities’ absence and return are marked by special rituals including the Suna Besha (golden attire) on the return.",
+  "ISKCON and Odia communities hold Rath Yatras in cities across India and the world.",
+  "Ahmedabad and Kolkata (Mahesh) host India’s other famous historic Rath Yatras."
+ ],
+ "food": [
+  "Chhappan Bhog / Mahaprasad of Puri (56 offerings cooked in earthen pots)",
+  "Khaja (layered sweet of Puri)",
+  "Dalma, khichdi and poda pitha",
+  "Abadha — the sanctified temple meal"
+ ],
+ "prasad": [
+  "Puri Mahaprasad (Anna Mahaprasad)",
+  "Khaja",
+  "Tulsi and the deities’ nirmalya"
+ ],
+ "dance": [
+  {
+   "name": "Odissi",
+   "note": "Odisha’s classical dance, born of temple ritual to Jagannath, is performed in his honour."
+  },
+  {
+   "name": "Gotipua & Sankirtan",
+   "note": "Acrobatic boy-dancers and kirtan accompany the procession."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Jagannath Temple",
+   "slug": "jagannath-temple-puri",
+   "place": "Puri, Odisha — the original Rath Yatra"
+  },
+  {
+   "name": "Gundicha Temple",
+   "q": "Gundicha Temple Puri",
+   "place": "Puri — the destination of the Yatra"
+  },
+  {
+   "name": "Konark Sun Temple",
+   "slug": "konark-sun-temple",
+   "place": "Odisha — pair with a Puri visit"
+  }
+ ],
+ "greeting": "Jai Jagannath!",
+ "tip": "Puri during Rath Yatra is one of the most intense crowd experiences in India — plan logistics and stays far ahead, and the Suna Besha on the return is a spectacular bonus darshan."
+}

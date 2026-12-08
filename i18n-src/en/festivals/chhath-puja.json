@@ -1,0 +1,158 @@
+{
+ "slug": "chhath-puja",
+ "foodByRegion": [
+  {
+   "region": "Day 1 - Nahay-Khay",
+   "note": "After a ritual bath, a simple purifying meal of kaddu bhaat (pumpkin curry with plain rice) is eaten before the fast begins."
+  },
+  {
+   "region": "Day 2 - Kharna",
+   "note": "After a day-long fast, kheer is part of the Kharna meal, after which the waterless fast begins."
+  },
+  {
+   "region": "Festival sweets",
+   "note": "Thekua (whole wheat flour, jaggery and ghee, sometimes with cardamom or coconut, deep-fried) and kasar (small balls of roasted rice flour and jaggery), shared with family and neighbours."
+  },
+  {
+   "region": "Seasonal produce",
+   "note": "Sugarcane, coconut, green bananas, pomelo (daabh nimbu), radish, and turmeric and ginger plants with leaves are used as offerings."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Bihar, Jharkhand and eastern Uttar Pradesh",
+   "note": "Sarees in red, yellow and orange are traditional, linked to marital devotion and Surya; mustard and deep pink are also common and black is avoided. Married women apply sindoor, more fully for the evening arghya."
+  },
+  {
+   "region": "Nepal Terai",
+   "note": "Silk sarees are worn, particularly on the main puja days."
+  },
+  {
+   "region": "Men",
+   "note": "A dhoti-kurta, often yellow or cream."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Bamboo soop",
+   "note": "Thekua, kasar and fruit are arranged in bamboo soop and dauria baskets with sugarcane stalks, green bananas, coconuts, pomelo, turmeric and ginger plants and radish, offered to Surya."
+  },
+  {
+   "region": "Home preparation",
+   "note": "Utensils are washed thoroughly, natural ingredients are used and packaged items are avoided; the preparation is itself treated as worship."
+  }
+ ],
+ "image": "/festivals/chhath-puja.jpg",
+ "dates2026": "15 November 2026 (Sandhya Arghya); the 4 days run 13–16 Nov",
+ "dates2027": "4 November 2027 (Sandhya Arghya)",
+ "dateNote": "Chhath is on the Shashthi of the bright fortnight of Kartik — six days after Diwali — with the evening Sandhya Arghya as the main day and the dawn Usha Arghya the next morning. Dates shift across Oct–Nov.",
+ "mythology": "Chhath worships Surya, the Sun — the visible source of all life — and Chhathi Maiya (identified with Usha, the dawn, and as a form of the divine feminine), who blesses households with children, health and wellbeing. In the Mahabharata, Karna — the son of Surya — is said to have worshipped the sun standing in water, a practice Chhath continues; Draupadi and the Pandavas are also said to have observed it to regain their kingdom. It is one of the only festivals that worships both the setting and the rising sun, honouring decline and renewal alike.",
+ "history": "Chhath is an ancient Vedic-rooted sun-worship tradition of the Mithila and Magadha regions (Bihar, eastern UP, Jharkhand and the Nepal Terai), famed for its extraordinary austerity and purity, performed largely by women vratins without priests.",
+ "ritualSteps": [
+  {
+   "when": "Nahay Khay (day 1)",
+   "step": "Bathe in a river and eat a single, pure satvik meal; the home is ritually cleaned."
+  },
+  {
+   "when": "Kharna (day 2)",
+   "step": "Fast all day, then break it at night with kheer and roti — after which the 36-hour nirjala (waterless) fast begins."
+  },
+  {
+   "when": "Sandhya Arghya (day 3)",
+   "step": "Stand in the river at sunset and offer arghya to the setting sun with a bamboo soop of fruits and thekua."
+  },
+  {
+   "when": "Usha Arghya (day 4)",
+   "step": "Return before dawn, stand in the water and offer arghya to the rising sun; then break the fast (paran)."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Bihar",
+   "note": "The heartland — the Ganga ghats at Patna fill with hundreds of thousands of vratins at dawn and dusk."
+  },
+  {
+   "region": "Eastern UP & Jharkhand",
+   "note": "River banks and ponds everywhere host the arghya; folk Chhath songs fill the air."
+  },
+  {
+   "region": "Delhi, Mumbai & diaspora",
+   "note": "Migrant communities recreate the festival at any available water body, with great devotion."
+  },
+  {
+   "region": "Nepal Terai",
+   "note": "Observed with the same rigour across the Mithila region of Nepal."
+  }
+ ],
+ "attire": [
+  "Vratins wear new, traditional clothes — often unstitched for purity",
+  "Women: cotton sarees, frequently yellow or red, worn without stitched blouses by some observers",
+  "Men: dhoti (unstitched) for the rituals",
+  "Clean, simple clothing reflecting the festival’s emphasis on purity"
+ ],
+ "name": "Chhath Puja",
+ "alsoKnown": "Chhathi Maiya Puja; Surya Shashthi; Dala Chhath",
+ "emoji": "🌅",
+ "accent": "#EF6C00",
+ "deity": "Surya (the Sun God) & Chhathi Maiya (Usha)",
+ "deityGroup": "Surya",
+ "deityNote": "A rare festival worshipping the setting and rising sun directly, and Chhathi Maiya, giver of children and wellbeing.",
+ "season": "Autumn",
+ "months": [
+  10,
+  11
+ ],
+ "whenText": "October–November (sixth day after Diwali, Kartik Shukla Shashthi)",
+ "calendarBasis": "Shashthi of Shukla paksha, Kartik",
+ "duration": "4 days",
+ "regionText": "Bihar, Jharkhand, eastern UP, and the Nepal Terai",
+ "significance": "Chhath is an ancient festival of thanksgiving to Surya, the Sun — the source of all life and energy — and to Chhathi Maiya, his consort/sister energy who blesses households with children, health and prosperity. It is one of the only festivals that worships the setting sun as well as the rising sun, honouring both decline and renewal. Famous for its austerity, Chhath is observed with extraordinary discipline — fasting without even water, standing in rivers, and purity of mind and body — and is regarded as among the most demanding and sincere of vratas, performed mostly by women (vratins).",
+ "howToCelebrate": [
+  "Nahay Khay (day 1): bathe in a river and eat one pure satvik meal.",
+  "Kharna (day 2): a day-long fast broken at night with kheer and roti, after which the 36-hour nirjala (waterless) fast begins.",
+  "Sandhya Arghya (day 3): stand in the river at sunset to offer arghya to the setting sun with a bamboo soop of fruits and thekua.",
+  "Usha Arghya (day 4): offer arghya to the rising sun at dawn and break the fast (paran)."
+ ],
+ "howCelebrated": [
+  "River banks and ghats (the Ganga at Patna, ponds everywhere) fill with vratins in the water offering arghya at dawn and dusk.",
+  "Homes prepare thekua and the ritual prasad with strict purity; no onion, garlic or impurity enters the kitchen.",
+  "Folk Chhath songs fill the air; the whole community supports the fasting women.",
+  "A festival of deep collective discipline rather than spectacle."
+ ],
+ "food": [
+  "Thekua (wheat-jaggery-ghee sweet) — the signature prasad",
+  "Kheer and roti (Kharna)",
+  "Seasonal fruits — sugarcane, banana, coconut, water-chestnut",
+  "Rice-laddu (kasar)"
+ ],
+ "prasad": [
+  "Thekua and kasar",
+  "Fruits offered on the bamboo soop",
+  "Sugarcane and coconut"
+ ],
+ "dance": [
+  {
+   "name": "Chhath geet (folk songs)",
+   "note": "Haunting traditional Chhath songs, not dance, carry the festival’s devotion."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Ganga ghats, Patna",
+   "q": "Patna Ganga ghat",
+   "place": "Bihar — the great Chhath riverbanks"
+  },
+  {
+   "name": "Dev Surya Mandir, Aurangabad",
+   "q": "Dev Surya Mandir Bihar",
+   "place": "Bihar — famed Sun temple"
+  },
+  {
+   "name": "Konark Sun Temple",
+   "slug": "konark-sun-temple",
+   "place": "Odisha — India’s iconic Surya temple"
+  }
+ ],
+ "greeting": "Happy Chhath Puja! Jai Chhathi Maiya!",
+ "tip": "The dawn Usha Arghya on a river ghat — thousands standing waist-deep facing the rising sun — is profoundly moving. Patna’s ghats are the classic setting."
+}

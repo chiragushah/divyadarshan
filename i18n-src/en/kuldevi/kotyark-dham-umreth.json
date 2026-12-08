@@ -1,0 +1,30 @@
+{
+ "slug": "kotyark-dham-umreth",
+ "name": "Kotyark Dham, Umreth",
+ "kind": "Community kuldaivat",
+ "place": "Umreth",
+ "district": "Anand",
+ "state": "Gujarat",
+ "communities": [
+  "Khadayata"
+ ],
+ "summary": "A temple on the Umreth–Dakor road in Umreth taluka, Anand district, Gujarat, described as the kuldaivat (family deity) of the Khadayata community.",
+ "facts": [
+  {
+   "label": "Location",
+   "value": "On the Umreth–Dakor road, Umreth taluka, Anand district, Gujarat."
+  },
+  {
+   "label": "Community",
+   "value": "Described as the common kuldaivat of the Khadayata community."
+  }
+ ],
+ "sources": [
+  {
+   "title": "PilgrimData — Kotyark Dham Temple, Umreth",
+   "url": "https://pilgrimdata.in/temple/kotyark-dham-temple-umreth-tal-umreth-dist-anand/"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Only the location and the Khadayata link could be confirmed. Details such as timings, the shrines on the grounds and the gotra lists are not shown until the temple trust or a community elder confirms them. Another Kotyark temple is reported near Mahudi in Gandhinagar district; ask your family elders which seat your family follows."
+}

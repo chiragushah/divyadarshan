@@ -1,0 +1,56 @@
+{
+ "slug": "yogeshwari-devi-temple-ambajogai",
+ "temple_slug": "yogeshwari-devi-temple-ambajogai",
+ "name": "Yogeshwari Devi (Jogai), Ambajogai",
+ "kind": "Kuldevi",
+ "place": "Ambajogai",
+ "district": "Beed",
+ "state": "Maharashtra",
+ "communities": [
+  "Chitpavan Brahmin",
+  "96-kuli Maratha"
+ ],
+ "summary": "Yogeshwari, also called Jogai, is a form of Durga whose temple gives Ambajogai its name. Wikipedia says many Chitpavan Brahmin and 96-kuli Maratha families regard her as kuladevi, and Puratattva ties the Chitpavan connection to a Parashurama legend.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Yogeshwari (Jogai), a form of Durga; name derives from Yoga-Ishwari"
+  },
+  {
+   "label": "Location",
+   "value": "Ambajogai, Beed district, Maharashtra"
+  },
+  {
+   "label": "Tradition",
+   "value": "Local belief says Amba appeared here to defeat the demon Dantasura"
+  },
+  {
+   "label": "History",
+   "value": "Wikipedia says the town's temples point to prosperity dating to the 10th century CE"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Ambajogai",
+   "url": "https://en.wikipedia.org/wiki/Ambajogai"
+  },
+  {
+   "title": "Wikipedia: Yogeshvari",
+   "url": "https://en.wikipedia.org/wiki/Yogeshvari"
+  },
+  {
+   "title": "Puratattva: Ambajogai, Kuladevi of Chitpavan Brahmins",
+   "url": "https://www.puratattva.in/ambajogai-kuladevi-of-chitpavan-brahmins/"
+  },
+  {
+   "title": "Yatradham blog: Ambajogai Yogeshwari Temple",
+   "url": "https://blog.yatradham.org/ambajogai-yogeshwari-temple-timings/"
+  },
+  {
+   "title": "Wikipedia: Limaye",
+   "url": "https://en.wikipedia.org/wiki/Limaye"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Location and the kuldevi-of-many-families claim are supported by several pages; Chitpavan is supported by Wikipedia (Yogeshvari), Puratattva and Yatradham, and 96-kuli Maratha by Wikipedia only. Other communities named only by a single blog are not entered. Families should confirm with their elders."
+}

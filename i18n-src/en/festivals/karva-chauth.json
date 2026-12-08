@@ -1,0 +1,157 @@
+{
+ "slug": "karva-chauth",
+ "foodByRegion": [
+  {
+   "region": "Punjab and Haryana (sargi)",
+   "note": "Pre-dawn sargi, typically given by the mother-in-law, includes doodh pheni, meethi seviyan, suji halwa, mathri, pinni or panjiri, and sometimes methi-ajwain paratha or dry black chana. Contents vary by household."
+  },
+  {
+   "region": "Punjab (after moonrise)",
+   "note": "Sabut maa ki dal, kadhi pakora and dry-style pindi chole; in some Punjabi homes kachi lassi is used to end the fast."
+  },
+  {
+   "region": "Uttar Pradesh",
+   "note": "Dal ke fare and urad dal ki kachori."
+  },
+  {
+   "region": "Rajasthan",
+   "note": "Gatte ki sabzi, ker sangri, missi roti and churma."
+  },
+  {
+   "region": "Across North India",
+   "note": "Dahi bade and besani dahi pakori, with desserts such as chawal kheer, makhana kheer and malpua."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "North India (puja thali)",
+   "note": "The thali holds lamps, grains, sweets and the karva; meethi poori, gulgule and mewa laddoo are common offerings, and the thali is passed around during the katha."
+  },
+  {
+   "region": "Karva (clay pot)",
+   "note": "The karva, traditionally filled with water, is used in worship; the water is offered to the moon as arghya."
+  },
+  {
+   "region": "Baya gifts",
+   "note": "Gifts such as coconuts, fruit, clothing and homemade sweets are exchanged between a woman's parental and marital families."
+  }
+ ],
+ "image": "/festivals/karva-chauth.jpg",
+ "attireByRegion": [
+  {
+   "region": "Punjab & Haryana",
+   "note": "Bridal red or maroon — sarees, lehengas or Punjabi suits — with full solah shringar, the chooda (bangles) and kaleere; the sargi finery chosen by the mother-in-law."
+  },
+  {
+   "region": "Rajasthan",
+   "note": "Lehariya or bandhani odhni and ghagra; a beautifully decorated karva pot and heavy traditional jewellery."
+  },
+  {
+   "region": "UP & Delhi",
+   "note": "Red or maroon sarees and suits with mehndi and sindoor; brides often wear their wedding attire in the first year."
+  }
+ ],
+ "dates2026": "29 October 2026",
+ "dates2027": "18 October 2027",
+ "dateNote": "Karva Chauth is the Chaturthi of the dark fortnight of Kartik; the fast runs from sunrise to moonrise, so the evening moonrise time (which varies by city) decides when it breaks. Dates shift across Oct–Nov.",
+ "mythology": "The vrat is tied to several tales of a wife’s devotion saving her husband. Queen Veervati, tricked by her brothers into breaking her fast early (they showed a false “moon”), lost her husband — and only by resuming the fast with full devotion did she win his life back. The stories of Savitri, who followed Yama to reclaim Satyavan’s life, and of Parvati’s penance for Shiva, are also invoked. The festival celebrates marital love, fidelity and the power of the sankalpa (vow).",
+ "history": "Karva Chauth is a North Indian tradition — strongest in Punjab, Haryana, Rajasthan, UP and Delhi — historically also marking the time husbands departed with armies, when wives prayed for their safe return. Popular culture has made it one of the most visible festivals of the region.",
+ "ritualSteps": [
+  {
+   "when": "Pre-dawn",
+   "step": "Eat the sargi — a meal traditionally sent by the mother-in-law — with fenia, fruit and dry fruits, before sunrise."
+  },
+  {
+   "when": "Day",
+   "step": "Keep the nirjala fast (no food or water); dress in bridal finery with mehndi and the sixteen adornments (solah shringar)."
+  },
+  {
+   "when": "Afternoon",
+   "step": "Gather with other women for the collective Karva Chauth katha, passing the karva (pot) in a circle with the thali ceremony."
+  },
+  {
+   "when": "Moonrise",
+   "step": "View the moon through a sieve, then look at the husband’s face; he gives the first sip of water and a morsel to break the fast."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Punjab & Haryana",
+   "note": "The heartland — the sargi, the collective katha and the thali-rotation (“phera”) ceremony are central."
+  },
+  {
+   "region": "Rajasthan",
+   "note": "Elaborate solah shringar and mehndi; the karva pot is beautifully decorated."
+  },
+  {
+   "region": "UP & Delhi",
+   "note": "Widely observed; increasingly both partners fast for each other."
+  }
+ ],
+ "attire": [
+  "Bridal red or maroon is traditional — sarees, lehengas or salwar suits",
+  "Full solah shringar: bangles, bindi, sindoor, nose-ring, mehndi",
+  "Brides often wear their wedding attire in the first year",
+  "Gold and red the dominant colours"
+ ],
+ "name": "Karva Chauth",
+ "alsoKnown": "Karak Chaturthi",
+ "emoji": "🌙",
+ "accent": "#B71C1C",
+ "deity": "Lord Shiva, Parvati, Ganesha & the Moon",
+ "deityGroup": "Shiva",
+ "deityNote": "Married women fast for the long life and wellbeing of their husbands, worshipping Shiva–Parvati and offering arghya to the moon.",
+ "season": "Autumn",
+ "months": [
+  10,
+  11
+ ],
+ "whenText": "October–November (fourth day of the dark fortnight of Kartik)",
+ "calendarBasis": "Chaturthi of Krishna paksha, Kartik",
+ "duration": "1 day",
+ "regionText": "North & West India — Punjab, Haryana, Rajasthan, UP, Delhi",
+ "significance": "Karva Chauth is a vrat observed by married women for the long life, health and prosperity of their husbands (and increasingly by both partners for each other). From sunrise to moonrise the women keep a strict nirjala fast — without food or water — breaking it only after they sight the moon and offer it arghya. The festival weaves together the devotion of Parvati for Shiva and the famous legends of Savitri and of Queen Veervati, celebrating marital love, fidelity and the strength of the vrata.",
+ "howToCelebrate": [
+  "Eat sargi (a pre-dawn meal, traditionally from the mother-in-law) before sunrise.",
+  "Keep the nirjala fast through the day; dress in bridal finery with mehndi and the sixteen adornments (solah shringar).",
+  "Gather in the afternoon to worship Shiva–Parvati–Ganesha and hear the Karva Chauth katha, passing the karva (pot) in a circle.",
+  "At moonrise, view the moon through a sieve, then the husband’s face, and break the fast with water and food from his hand."
+ ],
+ "howCelebrated": [
+  "Women gather in colourful groups for the collective katha and thali-rotation ceremony.",
+  "Markets bloom with mehndi, bangles and karvas in the days before.",
+  "Families celebrate the moonrise together; the husband often gifts the wife.",
+  "Popular culture has made it one of North India’s most visible and romantic festivals."
+ ],
+ "food": [
+  "Sargi — fenia/pheni, dry fruits, fruit before dawn",
+  "Festive dinner after moonrise",
+  "Mathri and sweets in the puja thali",
+  "Regional post-fast specialities"
+ ],
+ "prasad": [
+  "Offerings to Shiva–Parvati–Ganesha",
+  "Water offered as arghya to the moon",
+  "Sweets and fruit from the karva"
+ ],
+ "dance": [
+  {
+   "name": "Community katha & song",
+   "note": "Women’s folk songs accompany the thali-passing ceremony rather than formal dance."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Shiva–Parvati temples",
+   "q": "Shiva temple",
+   "place": "Find a Shiva temple near you"
+  },
+  {
+   "name": "Birla Mandir / city temples",
+   "q": "temple near me",
+   "place": "North Indian cities"
+  }
+ ],
+ "greeting": "Happy Karva Chauth!",
+ "tip": "Moonrise timing varies by city — check your local moonrise before planning the evening puja and fast-breaking."
+}

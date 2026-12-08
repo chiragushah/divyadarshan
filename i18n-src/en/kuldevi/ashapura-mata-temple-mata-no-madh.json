@@ -1,0 +1,51 @@
+{
+ "slug": "ashapura-mata-temple-mata-no-madh",
+ "temple_slug": "ashapura-mata-temple-mata-no-madh",
+ "name": "Ashapura Mata, Mata no Madh",
+ "kind": "Kuldevi",
+ "place": "Mata no Madh",
+ "district": "Kutch (Lakhpat taluka)",
+ "state": "Gujarat",
+ "communities": [
+  "Jadeja Rajput"
+ ],
+ "summary": "Ashapura Mata, described by Wikipedia as a goddess regarded as fulfilling the wishes of her adherents, is the household deity of the former Jadeja rulers of Kutch and is also seen as the main guardian deity of the region. Her main shrine is at Mata no Madh in Lakhpat taluka. Wikipedia's Ashapura Mata article lists a wide set of Rajput, Brahmin and trading communities as regarding her as kuldevi.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Ashapura Mata, considered an expansion of Shakambhari Devi (Wikipedia)"
+  },
+  {
+   "label": "Location",
+   "value": "Mata no Madh village, Lakhpat taluka, Kutch; about 100-105 km from Bhuj (Inditales and Wikipedia)"
+  },
+  {
+   "label": "Tradition",
+   "value": "Kapadi ascetics preside over temple rituals (Inditales); subordinate Chauhan priests perform the deity's pooja (Wikipedia)"
+  },
+  {
+   "label": "History",
+   "value": "Wikipedia says built in the 14th century by Karad Vania ministers (Inditales gives a popular 15th-century origin story); rebuilt by 1823 after the 1819 earthquake; repaired after the 2001 earthquake"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Chaitra and Ashvin (Sharad) Navaratri; Ashvin regarded as the larger"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mata no Madh - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mata_no_Madh"
+  },
+  {
+   "title": "Ashapura Mata - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ashapura_Mata"
+  },
+  {
+   "title": "Mata Na Madh - Abode of Ashapura Mata in Kutch - Inditales",
+   "url": "https://inditales.com/?p=38712"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Temple location, rebuilding dates and Jadeja link are supported by Wikipedia and Inditales. The longer community list comes only from Wikipedia's Ashapura Mata article and is not entered here. Many families outside the Jadeja claim Ashapura Mata as kuldevi; a family should confirm with its elders that its own kuldevi is Ashapura Mata and whether its seat is Mata no Madh or another Ashapura temple, since the goddess has several shrines."
+}

@@ -1,0 +1,157 @@
+{
+ "slug": "govardhan-puja",
+ "image": "/festivals/govardhan-puja.jpg",
+ "prasadByRegion": [
+  {
+   "region": "Nathdwara (Rajasthan)",
+   "note": "The grand Annakut — hundreds of dishes offered to Shrinathji, then distributed to devotees."
+  },
+  {
+   "region": "Braj (Govardhan)",
+   "note": "Grains, milk and sweets offered to Giriraj (Govardhan hill); parikrama prasad."
+  },
+  {
+   "region": "ISKCON & Vaishnava temples",
+   "note": "The Annakut “mountain of food” offered to Krishna and shared."
+  }
+ ],
+ "foodByRegion": [
+  {
+   "region": "Braj & North India",
+   "note": "Annakut dishes — kadhi, mixed sabzis, rice and milk sweets."
+  },
+  {
+   "region": "Maharashtra & Gujarat",
+   "note": "New-year (Bali Pratipada) sweets — puran poli, shrikhand and bandhani-day treats."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Braj (Govardhan)",
+   "note": "Traditional Vaishnava wear for the 21-km parikrama of the hill; comfortable for the long walk."
+  },
+  {
+   "region": "Rajasthan (Nathdwara)",
+   "note": "Festive silk and bandhani for the spectacular Shrinathji Annakut darshan."
+  },
+  {
+   "region": "Maharashtra & Gujarat",
+   "note": "New-year (Bali Pratipada) festive wear — paithani/nauvari and bandhani."
+  }
+ ],
+ "dates2026": "10 November 2026 (day after Diwali)",
+ "dates2027": "30 October 2027",
+ "dateNote": "Govardhan Puja / Annakut is the Pratipada of the bright fortnight of Kartik — the day after Diwali. In Maharashtra and Gujarat it coincides with Bali Pratipada and the new year. Dates shift with Diwali.",
+ "mythology": "The people of Braj used to worship Indra, the rain-god, with an elaborate annual offering. The young Krishna argued that they should instead honour Govardhan hill and the cows and forests that truly sustained them — and persuaded them to redirect the offering. Furious at being ignored, Indra unleashed a seven-day deluge to drown Braj. Krishna lifted the entire Govardhan hill on the little finger of his left hand, holding it aloft like an umbrella for seven days and nights until Indra, humbled, relented. In gratitude, devotees build a hill of food — the Annakut, “mountain of food” — and offer it to Krishna.",
+ "history": "The Annakut tradition is especially grand in the Pushtimarg (Vallabha) sampradaya and at Nathdwara; the Govardhan parikrama in Braj is one of the most beloved pilgrimages of the Vaishnava year.",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "Build a small Govardhan hill from cow-dung or food and worship it alongside Krishna."
+  },
+  {
+   "when": "Annakut",
+   "step": "Prepare a grand array of dishes — dozens to hundreds — and offer the “mountain of food” to the Lord."
+  },
+  {
+   "when": "Parikrama",
+   "step": "Perform parikrama (circumambulation) of Govardhan hill or its symbol."
+  },
+  {
+   "when": "Honour cattle",
+   "step": "Decorate and worship cows and cattle in gratitude."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Govardhan (Braj)",
+   "note": "Lakhs perform the 21-km Govardhan parikrama around the sacred hill."
+  },
+  {
+   "region": "Nathdwara (Rajasthan)",
+   "note": "The Shrinathji Annakut — the most famous food-offering display in India, hundreds of dishes before the deity."
+  },
+  {
+   "region": "Vrindavan & Vaishnava temples",
+   "note": "Spectacular Annakut displays and kirtan."
+  },
+  {
+   "region": "Maharashtra & Gujarat",
+   "note": "Bali Pratipada and the new year; cows worshipped and Govardhan made from cow-dung."
+  }
+ ],
+ "attire": [
+  "Festive traditional wear (continuing from Diwali)",
+  "Women: silk sarees; Men: kurta-pyjama or dhoti-kurta",
+  "Bright, celebratory colours"
+ ],
+ "name": "Govardhan Puja & Annakut",
+ "alsoKnown": "Annakut; Padwa; Bali Pratipada",
+ "emoji": "⛰️",
+ "accent": "#EF6C00",
+ "deity": "Lord Krishna (as Giridhari, lifter of Govardhan hill)",
+ "deityGroup": "Vishnu & Avatars",
+ "deityNote": "Celebrates Krishna lifting Mount Govardhan to shelter Braj from Indra’s storm; Annakut is the “mountain of food” offered in gratitude.",
+ "season": "Autumn",
+ "months": [
+  10,
+  11
+ ],
+ "whenText": "October–November (first day of the bright fortnight of Kartik, the day after Diwali)",
+ "calendarBasis": "Pratipada of Shukla paksha, Kartik",
+ "duration": "1 day",
+ "regionText": "Braj (Govardhan, Mathura, Vrindavan), Nathdwara, and Krishna temples",
+ "significance": "Govardhan Puja commemorates the day the young Krishna lifted Mount Govardhan on his little finger to shelter the people and cattle of Braj from a week-long deluge sent by Indra — teaching them to honour nature and the land that sustains them rather than fear the proud gods. In gratitude, devotees build a hill of food — the Annakut, or “mountain of food,” sometimes hundreds of dishes — and offer it to Krishna. It falls the day after Diwali and, in Maharashtra and Gujarat, coincides with Bali Pratipada and the start of the new year.",
+ "howToCelebrate": [
+  "Build a small Govardhan hill from cow-dung or food and worship it with Krishna.",
+  "Prepare the Annakut — a grand array of dishes — and offer the “mountain of food” to the Lord.",
+  "Perform parikrama (circumambulation) of Govardhan hill or its symbol.",
+  "Honour and decorate cows and cattle in gratitude."
+ ],
+ "howCelebrated": [
+  "Govardhan (Braj): lakhs perform the 21-km Govardhan parikrama around the sacred hill.",
+  "Nathdwara (Shrinathji) and Vrindavan temples create spectacular Annakut displays of hundreds of dishes.",
+  "ISKCON and Vaishnava temples everywhere hold grand Annakut offerings.",
+  "Homes make Govardhan from cow-dung, worship cows, and begin the new year (Bali Pratipada) in the west."
+ ],
+ "food": [
+  "Annakut — a “mountain” of dozens to hundreds of dishes",
+  "Kadhi and mixed sabzis",
+  "Milk sweets and pedha",
+  "Govardhan-themed rice-and-veg preparations"
+ ],
+ "prasad": [
+  "Annakut offered to Krishna, then distributed",
+  "Makhan-mishri and tulsi",
+  "Panchamrit"
+ ],
+ "dance": [
+  {
+   "name": "Govardhan parikrama",
+   "note": "The devotional circumambulation of the sacred hill — devotion in motion."
+  },
+  {
+   "name": "Raslila & samaj gayan",
+   "note": "Braj devotional dance and song in Krishna’s honour."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Shrinathji Temple, Nathdwara",
+   "q": "Nathdwara Shrinathji",
+   "place": "Rajasthan — spectacular Annakut"
+  },
+  {
+   "name": "Govardhan Hill (Giriraj)",
+   "q": "Govardhan Giriraj parikrama",
+   "place": "Braj — the 21-km parikrama"
+  },
+  {
+   "name": "Banke Bihari Temple",
+   "slug": "banke-bihari-temple",
+   "place": "Vrindavan, Uttar Pradesh"
+  }
+ ],
+ "greeting": "Jai Shri Krishna! Happy Annakut!",
+ "tip": "Nathdwara’s Shrinathji Annakut is the most famous food-offering display in India. For the full Braj experience, do the Govardhan parikrama the day after Diwali."
+}

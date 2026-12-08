@@ -1,0 +1,173 @@
+{
+ "slug": "buddha-purnima",
+ "foodByRegion": [
+  {
+   "region": "India",
+   "note": "A vegetarian diet is common, and kheer (rice pudding) is traditionally eaten, recalling Sujata's offering to the Buddha."
+  },
+  {
+   "region": "Nepal (Newar community, Kathmandu Valley)",
+   "note": "Sweet rice pudding is eaten, as in India."
+  },
+  {
+   "region": "Sri Lanka",
+   "note": "Free food stalls called dansal line the roads and welcome everyone. Slaughterhouses and liquor shops close for the two-day Vesak holiday."
+  },
+  {
+   "region": "Thailand and Cambodia",
+   "note": "Laypeople offer food and alms to monks at the temple (Visakha Puja in Thailand, Visak Bochea in Cambodia). Some people avoid meat and alcohol during Vesak."
+  },
+  {
+   "region": "Ladakh (Saga Dawa, Hanle valley)",
+   "note": "Host villages serve the circumambulation procession buns, cold drinks and salt tea."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "India",
+   "note": "Buddhists typically wear white when visiting temples and monasteries to hear sermons."
+  },
+  {
+   "region": "Nepal",
+   "note": "Women often go to temples dressed in white."
+  },
+  {
+   "region": "Sri Lanka",
+   "note": "Buddhist families dress in white and go to temples to observe sil, a day of keeping the precepts."
+  },
+  {
+   "region": "Ladakh (Hanle)",
+   "note": "In a 2022 report of the Saga Dawa procession, women wore traditional dress including the sulma gown."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "India and Nepal",
+   "note": "Offerings to the Buddha include flowers and incense, and kheer is eaten at the festival. Buddhism has no prasad as such, so these are offerings rather than blessed food."
+  },
+  {
+   "region": "Thailand and Cambodia",
+   "note": "Flowers, candles, incense and food are offered at the temple, and monks receive alms."
+  },
+  {
+   "region": "China and Hong Kong",
+   "note": "A bathing ceremony pours scented, blessed water over a statue of the infant Buddha."
+  }
+ ],
+ "image": "/festivals/buddha-purnima.jpg",
+ "dates2026": "1 May 2026",
+ "dates2027": "20 May 2027 (confirm locally)",
+ "dateNote": "Buddha Purnima (Vesak) is the full moon of Vaishakha. Dates shift across April–May each year; some countries observe Vesak on a slightly different full moon.",
+ "mythology": "Buddha Purnima — Vesak — commemorates three central events of the Buddha’s life said to have occurred on the same Vaishakha full moon: his birth as Prince Siddhartha at Lumbini; his enlightenment under the Bodhi tree at Bodh Gaya, where after years of austerity he accepted a bowl of kheer from the village girl Sujata, meditated through the night and awoke as the Buddha; and his parinirvana (final passing) at Kushinagar. It celebrates the path of compassion, mindfulness and the Middle Way to liberation from suffering.",
+ "history": "Vesak is the most sacred day in Buddhism, recognised by the United Nations. It is observed across the Theravada and Mahayana worlds — from the Himalayas to East and Southeast Asia — each with its own customs.",
+ "ritualSteps": [
+  {
+   "when": "Dawn",
+   "step": "Visit the vihara/temple; offer flowers, incense and lamps before the image of the Buddha."
+  },
+  {
+   "when": "Practice",
+   "step": "Meditate, listen to Dhamma teachings and recite the sutras; observe the precepts."
+  },
+  {
+   "when": "Dana (giving)",
+   "step": "Perform acts of compassion — feed the needy, free captive animals, give to monks."
+  },
+  {
+   "when": "Bathing the Buddha",
+   "step": "In many traditions, gently pour water over a Buddha image, symbolising purification of the mind."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Bodh Gaya (Bihar)",
+   "note": "Pilgrims circumambulate the Mahabodhi Temple and the Bodhi tree with chanting and lamps."
+  },
+  {
+   "region": "Sarnath & Kushinagar (UP)",
+   "note": "Special observances at the sites of the first sermon and the parinirvana."
+  },
+  {
+   "region": "Himalayas (Ladakh, Sikkim, Dharamshala)",
+   "note": "Monasteries hold processions and the sacred Cham (masked) dance."
+  },
+  {
+   "region": "East & Southeast Asia",
+   "note": "Lantern festivals, bathing-the-Buddha rituals and candlelit processions."
+  }
+ ],
+ "attire": [
+  "White is traditionally worn by devotees on Vesak",
+  "Simple, modest clothing for the vihara",
+  "Monks in their robes lead the observances"
+ ],
+ "name": "Buddha Purnima",
+ "alsoKnown": "Vesak; Buddha Jayanti",
+ "emoji": "☸️",
+ "accent": "#FBC02D",
+ "deity": "Gautama Buddha",
+ "deityGroup": "Buddhist",
+ "deityNote": "Marks the birth, enlightenment and parinirvana of the Buddha — all believed to have occurred on the same full-moon day.",
+ "season": "Summer",
+ "months": [
+  4,
+  5
+ ],
+ "whenText": "April–May (full moon of Vaishakha)",
+ "calendarBasis": "Vaishakha Purnima",
+ "duration": "1 day",
+ "regionText": "Bodh Gaya, Sarnath, Kushinagar, Lumbini; the Himalayan and East Asian Buddhist world",
+ "significance": "Buddha Purnima — Vesak — is the most sacred day in Buddhism, commemorating three central events said to have occurred on the same Vaishakha full moon: the birth of Prince Siddhartha at Lumbini, his enlightenment (becoming the Buddha) under the Bodhi tree at Bodh Gaya, and his parinirvana (final passing) at Kushinagar. It celebrates the Buddha’s path of compassion, mindfulness and the Middle Way to liberation from suffering, and is observed by Buddhists across the world with devotion and acts of kindness.",
+ "howToCelebrate": [
+  "Visit the vihara/temple at dawn; offer flowers, incense and lamps before the Buddha.",
+  "Meditate, listen to Dhamma teachings, and recite the sutras.",
+  "Practise dana (giving) and acts of compassion — feeding the needy, freeing captive animals.",
+  "Observe the precepts and reflect on the Buddha’s teachings; many take vegetarian food."
+ ],
+ "howCelebrated": [
+  "Bodh Gaya: pilgrims circumambulate the Mahabodhi Temple and the Bodhi tree with chanting and lamps.",
+  "Sarnath and Kushinagar hold special observances at the sites of the first sermon and the parinirvana.",
+  "Monasteries across the Himalayas (Ladakh, Sikkim, Dharamshala) and East Asia hold processions and bathing-the-Buddha rituals.",
+  "Lamps, prayer flags and the white-robed devout mark a gentle, reflective festival."
+ ],
+ "food": [
+  "Kheer (recalling Sujata’s offering to the Buddha)",
+  "Simple vegetarian food",
+  "Milk-rice and fruit",
+  "Dana meals shared with the needy"
+ ],
+ "prasad": [
+  "Flowers, lamps and incense offered to the Buddha",
+  "Kheer / milk-rice",
+  "Fruit offerings"
+ ],
+ "dance": [
+  {
+   "name": "Cham (masked monastic dance)",
+   "note": "Himalayan monasteries perform the sacred Cham dance during Buddhist festivals."
+  },
+  {
+   "name": "Chanting & processions",
+   "note": "Sutra recitation and candlelit circumambulation define the day."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Mahabodhi Temple, Bodh Gaya",
+   "q": "Mahabodhi temple Bodh Gaya",
+   "place": "Bihar — place of enlightenment"
+  },
+  {
+   "name": "Dhamek Stupa, Sarnath",
+   "q": "Sarnath temple",
+   "place": "Varanasi — the first sermon"
+  },
+  {
+   "name": "Parinirvana Temple, Kushinagar",
+   "q": "Kushinagar temple",
+   "place": "Uttar Pradesh"
+  }
+ ],
+ "greeting": "Happy Buddha Purnima! / Vesak blessings.",
+ "tip": "Bodh Gaya on Buddha Purnima — circumambulating the Mahabodhi Temple by lamplight among pilgrims from across Asia — is deeply moving and uniquely international."
+}

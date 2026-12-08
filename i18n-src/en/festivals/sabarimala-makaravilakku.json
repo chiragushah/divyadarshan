@@ -1,0 +1,165 @@
+{
+ "slug": "sabarimala-makaravilakku",
+ "foodByRegion": [
+  {
+   "region": "During the 41-day vratham (all regions)",
+   "note": "Strictly vegetarian, freshly cooked food; meat, fish and addictive substances are avoided and rice is limited to once a day. Pulses, vegetables and fruit make up much of the diet."
+  },
+  {
+   "region": "Irumudi provisions",
+   "note": "The pilgrim's two-compartment bundle holds puja items such as ghee-filled coconuts, and food such as flattened rice (aval), puffed rice (malar), jaggery and bananas, according to one pilgrim guide."
+  },
+  {
+   "region": "On the forest route (traditional)",
+   "note": "Pilgrims once cooked their own meals on the way, carrying rice and utensils; puzhukku, a vegetable dish of tubers or jackfruit, is a traditional pilgrim dish of the season."
+  },
+  {
+   "region": "Annadanam at Sannidhanam",
+   "note": "Free meals are served under the Travancore Devaswom Board. In November 2025 the Board announced a change from pulao and sambar to a Kerala sadya, so the menu may have changed since."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "All pilgrims",
+   "note": "Simple, single-coloured clothes, usually black, blue or saffron, worn through the vratham, with a tulsi or rudraksha bead chain worn from the start of the penance. Pilgrims walk barefoot."
+  },
+  {
+   "region": "Kerala",
+   "note": "Malayali pilgrims usually wear saffron, according to one pilgrim guide."
+  },
+  {
+   "region": "Tamil Nadu",
+   "note": "Tamil devotees usually prefer blue, and some wear green, per the same guide."
+  },
+  {
+   "region": "Karnataka and Andhra Pradesh",
+   "note": "Black is generally preferred by pilgrims from these states, per the same guide."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Sabarimala Sannidhanam (take-home)",
+   "note": "Aravana payasam, a thick sweet payasam, and appam are the prasadam devotees take home; the Board's food-safety labs test both."
+  },
+  {
+   "region": "Sabarimala daily naivedyam",
+   "note": "Idichu pizhinja payasam (coconut milk and jaggery) at Usha Pooja, ellu payasam (sesame) at night, and panakam, appam and ada at Athazha Pooja."
+  },
+  {
+   "region": "Pre-dawn abhishekam",
+   "note": "Panchamritham of rock candy, jaggery, kadali banana, raisins, ghee, honey, cardamom and dried ginger is prepared for the 3 am abhishekam and sold to take home."
+  }
+ ],
+ "image": "/festivals/sabarimala-makaravilakku.jpg",
+ "dates2026": "14 January 2026 (Makaravilakku); season ~mid-Nov 2025 to mid-Jan 2026",
+ "dates2027": "15 January 2027 (Makaravilakku)",
+ "dateNote": "Makaravilakku falls on Makara Sankranti (~14–15 January), the climax of the Mandala-Makaravilakku pilgrimage season that opens in mid-November. The temple also opens for monthly (Malayalam-month) poojas.",
+ "mythology": "Lord Ayyappa (Dharma Sastha) was born of Shiva and Vishnu (in his enchanting Mohini form) — Hariharaputra, “son of Hari and Hara.” Raised as a prince of Pandalam, he vanquished the demoness Mahishi and, his earthly task done, merged into the deity at Sabarimala, instructing that pilgrims reach him only after a rigorous vow. On Makaravilakku, the sacred ornaments (Thiruvabharanam) are brought to adorn the deity, and devotees witness the Makara Jyothi — a celestial light on the distant horizon. The celibate, forest-dwelling Ayyappa is the presiding deity.",
+ "history": "Sabarimala is among the largest annual pilgrimages on earth, famed for the equality of its pilgrims — all addressed as “Ayyappa” regardless of caste or status — and for the demanding 41-day vratham that precedes the climb.",
+ "ritualSteps": [
+  {
+   "when": "41-day vratham",
+   "step": "Observe celibacy, satvik food, no footwear, and wear the black/blue mundu with a tulsi or rudraksha mala."
+  },
+  {
+   "when": "Irumudi",
+   "step": "Prepare and carry the irumudi kettu (the sacred two-pouch bundle, with ghee for abhishekam) on the head — only those who kept the vratham may."
+  },
+  {
+   "when": "The trek",
+   "step": "Walk the forest path to the sannidhanam chanting “Swamiye Saranam Ayyappa”; at Erumeli, perform the Petta Thullal dance."
+  },
+  {
+   "when": "The 18 steps",
+   "step": "Climb the Pathinettam Padi (18 holy steps) to the shrine; offer the neyyabhishekam (ghee) from the irumudi."
+  },
+  {
+   "when": "Makaravilakku",
+   "step": "On Makara Sankranti, the Thiruvabharanam ornaments adorn the deity and the Makara Jyothi is sighted."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Sabarimala (Kerala)",
+   "note": "The forest paths fill day and night with black-clad devotees; the barefoot climb is arduous and the Makaravilakku crowd immense."
+  },
+  {
+   "region": "Erumeli",
+   "note": "The traditional trek start, where pilgrims perform the ecstatic Petta Thullal."
+  },
+  {
+   "region": "Tamil Nadu & Andhra",
+   "note": "Huge numbers of Ayyappa devotees undertake the vratham and travel for the season."
+  }
+ ],
+ "attire": [
+  "Black or dark-blue mundu/dhoti throughout the 41-day vratham",
+  "A tulsi or rudraksha mala worn from the start of the vow",
+  "Barefoot for the pilgrimage",
+  "Simple, austere clothing reflecting renunciation"
+ ],
+ "name": "Makaravilakku (Sabarimala)",
+ "alsoKnown": "Makara Jyothi; the Sabarimala Ayyappa pilgrimage season",
+ "emoji": "🪔",
+ "accent": "#283593",
+ "deity": "Lord Ayyappa (Dharma Sastha)",
+ "deityGroup": "Vishnu & Avatars",
+ "deityNote": "Ayyappa, born of Shiva and Mohini (Vishnu), is the presiding deity of Sabarimala; Makaravilakku marks the climax of the pilgrimage.",
+ "season": "Winter",
+ "months": [
+  1
+ ],
+ "whenText": "Around 14–15 January (Makara Sankranti), closing a season that begins in mid-November",
+ "calendarBasis": "Makara Sankranti; the Mandala-Makaravilakku season spans ~41+ days",
+ "duration": "Season ~Nov–Jan; Makaravilakku is the final day",
+ "regionText": "Sabarimala, Kerala — one of the largest annual pilgrimages on earth",
+ "significance": "Makaravilakku is the climactic festival of the Sabarimala pilgrimage, dedicated to Lord Ayyappa, the celibate warrior-deity born of Shiva and Vishnu (as Mohini). After a demanding 41-day vratham of austerity — celibacy, abstinence, black/blue attire and barefoot discipline — millions of devotees climb the forested Sabarimala hills to Ayyappa’s shrine, carrying the irumudi (the sacred two-pouch bundle). On Makaravilakku, the deity is adorned with the sacred ornaments (Thiruvabharanam) and devotees witness the Makara Jyothi, a celestial light on the horizon. It is a festival of extraordinary penance, equality and single-minded devotion.",
+ "howToCelebrate": [
+  "Observe the 41-day vratham — celibacy, satvik food, no footwear, black/blue mundu and the tulsi/rudraksha mala.",
+  "Carry the irumudi kettu (the sacred offering-bundle) on the head; only those who have kept the vratham may.",
+  "Climb the 18 holy steps (Pathinettam Padi) to the sannidhanam after the forest trek.",
+  "Chant “Swamiye Saranam Ayyappa” and offer ghee-abhishekam (neyyabhishekam) from the ghee carried in the irumudi."
+ ],
+ "howCelebrated": [
+  "The forest paths fill day and night with black-clad devotees chanting the saranam; the climb is barefoot and arduous.",
+  "On Makaravilakku day, the Thiruvabharanam ornaments are brought in procession and the deity is decorated; the Makara Jyothi is sighted.",
+  "Petta Thullal (a devotional dance at Erumeli) marks part of the traditional route.",
+  "The pilgrimage is famous for its discipline and the equality of all pilgrims, who address one another as “Ayyappa”."
+ ],
+ "food": [
+  "Strict satvik vratham food during the 41 days",
+  "Aravana payasam & Appam (Sabarimala’s famous prasad)",
+  "Ghee (neyy) carried for abhishekam",
+  "Simple pilgrim fare on the trek"
+ ],
+ "prasad": [
+  "Aravana payasam and Appam",
+  "Neyyabhishekam ghee",
+  "Vibhuti and tulsi"
+ ],
+ "dance": [
+  {
+   "name": "Petta Thullal (Erumeli)",
+   "note": "Ecstatic devotional dance by pilgrims along the traditional Sabarimala route."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Sabarimala Ayyappa Temple",
+   "slug": "sabarimala-ayyappa-temple",
+   "place": "Pathanamthitta, Kerala"
+  },
+  {
+   "name": "Erumeli Petta (route start)",
+   "q": "Erumeli Ayyappa temple",
+   "place": "Kerala — traditional trek start"
+  },
+  {
+   "name": "Guruvayur Sri Krishna Temple",
+   "slug": "guruvayur-krishna-temple",
+   "place": "Kerala — combine on the way"
+  }
+ ],
+ "greeting": "Swamiye Saranam Ayyappa!",
+ "tip": "The Sabarimala trek requires the 41-day vratham and real physical preparation. The season runs mid-November to mid-January; Makaravilakku (~Jan 14) is the most crowded and powerful day."
+}

@@ -1,0 +1,167 @@
+{
+ "slug": "skanda-sashti",
+ "history": "The Sangam-era Tirumurugarruppadai, attributed to Nakkirar, praises Murugan and describes the six abodes (Arupadai Veedu), which include Tiruchendur. The story of his victory over the asura Surapadma and his brothers is told in the Sankara Samhita of the Skanda Purana, rendered into Tamil as the Kanda Puranam by Kachiyappa Sivachariyar of Kumarakottam, Kanchipuram; scholars date him variously, from the 8th to about the 10th century or later. A sculpture at Tiruchendur depicts the combat with Surapadma. The Kanda Sashti Kavacham, recited during the vratam, is a much later hymn, composed in the 19th century by Devaraya Swamigal at Chennimalai. The six-day fast and the seashore enactment at Tiruchendur grew out of this Puranic narrative.",
+ "ritualSteps": [
+  {
+   "when": "Day 1 (Pratipada, start of the vratam)",
+   "step": "Temples begin with yaga salai puja, and many hoist a sacred flag, followed by kappu kattuthal, the tying of a sacred thread on the deity and on devotees."
+  },
+  {
+   "when": "Days 1 to 5",
+   "step": "Daily abhishekam of the utsava deity, with alankaram (decoration)."
+  },
+  {
+   "when": "Through the six days",
+   "step": "Devotees recite the Kanda Sashti Kavacham. At Palani six works are recited daily, in order: Tirumurugarruppadai, Kandar Kalivenba, Kandar Anubhuti, Kandar Alankaram, Kanda Sashti Kavacham and Kanda Puranam. At home a lamp is lit."
+  },
+  {
+   "when": "Through the six days",
+   "step": "Fasting varies by family and temple, from fruit and milk only or one vegetarian meal a day to a full fast on Sashti, and at Palani some keep a waterless fast. Meat, fish, eggs and alcohol are avoided."
+  },
+  {
+   "when": "Day 6, small hours",
+   "step": "At Tiruchendur the sanctum opens around 1 am and the Vishwaroopa Deeparadhana follows, with the Udaya Marthanda abhishekam and yaga salai pujas in the morning."
+  },
+  {
+   "when": "Day 6, late afternoon",
+   "step": "The utsava image of Jayanthinathar (Chinnakumarar at Palani) is carried in procession, and the battle with Surapadma and his brothers is enacted and the demons overcome (Soorasamharam)."
+  },
+  {
+   "when": "Day 6, after the enactment",
+   "step": "At Tiruchendur a puja follows at the Santhosa Mandapam. Many devotees bathe in the sea and end their fast."
+  },
+  {
+   "when": "Day 7",
+   "step": "Thirukalyanam, the celestial wedding of Murugan with Valli and Deivanai, is held the next day, at Tiruchendur around midnight or early morning, and at Palani at the hill temple and the Periyanayaki temple."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Tiruchendur (Thoothukudi)",
+   "note": "Soorasamharam is staged on the seashore in the late afternoon of the sixth day, with the image of Jayanthinathar and images of the asuras brought from the temple to the beach; Thirukalyanam follows the next day."
+  },
+  {
+   "region": "Palani",
+   "note": "Six Tamil devotional works are recited each day, a Soorasamharam drama is performed, and on the sixth day large images of the asuras on chariots are destroyed as Chinnakumarar processes from the hill temple and returns. Murugan's wedding to Valli is held on day seven."
+  },
+  {
+   "region": "Singapore & Malaysia",
+   "note": "Temples such as Sri Thendayuthapani (Singapore) and the Batu Caves Sri Subramaniar Temple (Selangor) hold daily abhishekam and archanai, Kanda Sashti Kavacham and Thiruppugazh recitation, and a Soorasamharam enactment; Tirukalyanam is commonly the day after. Sri Kandaswamy Kovil in Brickfields, Kuala Lumpur, keeps the fast from Pirathamai tithi to Sashti, with the Thirukkalyanam abhishekam the day after."
+  }
+ ],
+ "foodByRegion": [
+  {
+   "region": "Tamil Nadu (vratam foods)",
+   "note": "Devotees fast at different levels, from fruit and milk only or one simple vegetarian meal a day to a full fast on Sashti. Meat, fish, eggs and alcohol are avoided."
+  },
+  {
+   "region": "Palani",
+   "note": "Panchamirtham, made of banana, cow ghee, cardamom, jaggery and honey, with dates and sugar candy added, is the temple's best-known offering. Many devotees fast on each Sashti of the festival, some for the whole day and some without water."
+  },
+  {
+   "region": "Tiruchendur",
+   "note": "Devotees end the fast after Soorasamharam, many after bathing in the sea."
+  },
+  {
+   "region": "Singapore & Malaysia",
+   "note": "Practices vary from one vegetarian meal a day to a full fast on Sashti; meat, fish, eggs and alcohol are avoided, and a lamp is lit at home."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Tamil Nadu (kavadi devotees)",
+   "note": "Yellow is commonly worn by kavadi devotees, associated with purity and auspiciousness, and turmeric paste (manjal) is applied to the body before the procession."
+  },
+  {
+   "region": "Kavadi devotees",
+   "note": "Those carrying kavadi (decorated structures carried on the shoulders) often walk long distances barefoot to fulfil vows."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Palani",
+   "note": "Panchamirtham, which carries a Geographical Indication tag, is the best-known prasadam."
+  }
+ ],
+ "image": "/festivals/skanda-sashti.jpg",
+ "name": "Skanda Sashti",
+ "alsoKnown": "Kanda Sashti, Soorasamharam, Kandha Shashti",
+ "emoji": "🔱",
+ "accent": "#D9480F",
+ "deity": "Lord Murugan (Kartikeya / Skanda)",
+ "deityGroup": "Murugan",
+ "deityNote": "The warrior son of Shiva and Parvati, commander of the devas, worshipped above all in Tamil Nadu.",
+ "season": "Autumn",
+ "months": [
+  10,
+  11
+ ],
+ "whenText": "October–November — a six-day vratam ending on the sixth day (Soorasamharam)",
+ "calendarBasis": "Shukla Shashthi of Kartik (Tamil month Aippasi); the fast runs from Shukla Pratipada for six days",
+ "duration": "6 days",
+ "regionText": "Tamil Nadu — Tiruchendur, Palani, Tiruttani, Swamimalai and the six Arupadai Veedu abodes; also Malaysia & Sri Lanka",
+ "significance": "Skanda Sashti commemorates Lord Murugan’s victory over the demon Surapadman and his army — the triumph of divine light and discrimination over ego, arrogance and evil. The six days of fasting recall the six days of the cosmic battle, ending with Soorasamharam, the dramatic slaying of the demon.",
+ "howToCelebrate": [
+  "Observe the six-day vratam with fasting (many take only fruit, milk or a single sattvic meal), temple visits and recitation of the Kanda Sashti Kavacham.",
+  "Worship Murugan with his vel (lance), peacock and rooster flag; offer abhishekam and archana at a Murugan temple.",
+  "On the sixth day, witness or enact Soorasamharam — the re-enactment of the demon’s destruction — followed by Tiru Kalyanam (the divine wedding of Murugan and Devasena)."
+ ],
+ "howCelebrated": [
+  "Tiruchendur: the grandest Soorasamharam on the seashore draws lakhs — an enormous open-air enactment of the battle.",
+  "Across Tamil Nadu: six days of kavacham recitation, kavadi offerings and processions of the vel.",
+  "Malaysia, Singapore & Sri Lanka: large Tamil-diaspora observances with kavadi and abhishekam."
+ ],
+ "food": [
+  "Sattvic fasting food — fruit, milk, sabudana",
+  "Panchamirtham (the famous Palani ghee-fruit sweet)",
+  "Simple rice and payasam to break the fast"
+ ],
+ "prasad": [
+  "Panchamirtham (Palani)",
+  "Vibhuti (sacred ash) and chandan",
+  "Tender rose-apple, honey and fruit offered to Murugan"
+ ],
+ "dance": [
+  {
+   "name": "Kavadi Attam",
+   "note": "The ecstatic burden-bearing dance of Murugan devotees, pots of milk swaying on the kavadi."
+  },
+  {
+   "name": "Soorasamharam enactment",
+   "note": "A dramatic performance of the slaying of Surapadman, performance-scale at Tiruchendur."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Arulmigu Subramaniya Swamy Temple",
+   "q": "Tiruchendur Murugan temple",
+   "place": "Tiruchendur, Tamil Nadu — the great Soorasamharam"
+  },
+  {
+   "name": "Palani Murugan Temple",
+   "q": "Palani Murugan temple",
+   "place": "Palani, Tamil Nadu — Dandayudhapani"
+  },
+  {
+   "name": "Tiruttani Murugan Temple",
+   "q": "Tiruttani Murugan temple",
+   "place": "Tiruttani, Tamil Nadu"
+  },
+  {
+   "name": "Swamimalai & the six Arupadai Veedu",
+   "q": "Arupadai Veedu Murugan",
+   "place": "Across Tamil Nadu"
+  }
+ ],
+ "dates2026": "Six-day vratam in November 2026; Soorasamharam ~15 November 2026 (confirm the Aippasi dates locally)",
+ "dates2027": "Soorasamharam in early November 2027 (confirm locally)",
+ "dateNote": "A Shashthi (sixth-tithi) vratam falls every lunar month, but the great six-day Kanda Sashti is the one in the Tamil month Aippasi (Kartik), ending in Soorasamharam. The Gregorian date shifts each year — confirm with your temple.",
+ "mythology": "The demon Surapadman, hardened by a boon, oppressed the devas and the three worlds. The gods appealed to Shiva, from whose third eye sprang six sparks that became six infants, raised by the Krittika stars and merged into the six-faced Shanmukha — Murugan. Given the vel by his mother Parvati, the young commander led the divine army and, over six days, destroyed Surapadman’s forces. When the demon took the form of a great mango tree, Murugan split it with his vel; its halves became his peacock mount and the rooster on his banner.",
+ "attire": [
+  "Devotees often wear saffron or yellow during the vratam",
+  "Kavadi bearers in saffron/yellow dhoti, vibhuti across the body",
+  "Women in traditional silk sarees for temple darshan"
+ ],
+ "greeting": "Haro Hara! / Vel Muruga!",
+ "tip": "For the single most powerful scene, time a visit to Tiruchendur on Soorasamharam day — the seashore enactment is unforgettable."
+}

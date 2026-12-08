@@ -1,0 +1,53 @@
+{
+ "slug": "chotila-chamunda-temple",
+ "temple_slug": "chotila-chamunda-temple",
+ "name": "Chamunda Mataji Temple, Chotila",
+ "kind": "Kuldevi",
+ "place": "Chotila",
+ "district": "Surendranagar",
+ "state": "Gujarat",
+ "communities": [],
+ "summary": "The temple stands on top of Chotila hill in Surendranagar district and is dedicated to Chamunda, a fierce form of the goddess. Gujarat Tourism says she is kuldevi of many communities in Gujarat; the sources read do not say which communities.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Chamunda Mataji (Chamunda Devi)"
+  },
+  {
+   "label": "Location",
+   "value": "Top of Chotila hill, about 1,173-1,250 ft (sources differ); Chotila taluka, Surendranagar district"
+  },
+  {
+   "label": "Tradition",
+   "value": "Gujarat Tourism: kuldevi of many communities in Gujarat (none named)"
+  },
+  {
+   "label": "History",
+   "value": "Local tradition (apnisanskriti.com): idol found by digging after a dream. Wikipedia: the town was known as Chotgadh in ancient times and was acquired by the Kathis in 1566 CE"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Navratri Mahotsav (Gujarat Tourism: 11-19 Oct 2026). Apnisanskriti.com notes devotee rush in Kartik month, on every Purnima, and on the 7th and 8th of Shravan"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Chotila (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chotila"
+  },
+  {
+   "title": "Shri Chamunda Mata Mandir Navratri Mahotsav, Chotila (Incredible India / Gujarat Tourism)",
+   "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/shri-chamunda-mata-mandir-navratri-mahotsav-chotila"
+  },
+  {
+   "title": "Chamunda Devi Temple, Chotila (Apni Sanskriti)",
+   "url": "https://www.apnisanskriti.com/chamunda-devi-temple-chotila-surendranagar-gujarat"
+  },
+  {
+   "title": "Surendranagar district site: Chotila",
+   "url": "https://surendranagar.nic.in/?p=26062"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Location and the town's history are from Wikipedia and the district site; festival dates and the 'kuldevi of many communities' statement are from Gujarat Tourism, repeated by Apni Sanskriti. The temple's own founding date and which communities hold her as kuldevi were not found in a source; families should confirm with their elders."
+}

@@ -1,0 +1,57 @@
+{
+ "slug": "mahalaxmi-temple-kolhapur",
+ "temple_slug": "mahalaxmi-temple-kolhapur",
+ "name": "Mahalakshmi (Ambabai) Temple, Kolhapur",
+ "kind": "Kuldevi",
+ "place": "Kolhapur (Karveer)",
+ "district": "Kolhapur",
+ "state": "Maharashtra",
+ "communities": [],
+ "summary": "The temple in Kolhapur is dedicated to Mahalakshmi, locally called Ambabai, and is described by Maharashtra Tourism and others as a Shakti Peetha on the Panchganga river. Wikipedia's Kuladevata article lists her among kuladevatas worshipped in Maharashtra, so some families trace their lineage deity to her, but no source read here says which ones.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Mahalakshmi / Ambabai"
+  },
+  {
+   "label": "Location",
+   "value": "Bhavani Mandap, Mahadwar Road, Kolhapur, Maharashtra"
+  },
+  {
+   "label": "Tradition",
+   "value": "Described as a Shakti Peetha; listed by Wikipedia among Maharashtra kuladevatas"
+  },
+  {
+   "label": "History",
+   "value": "Wikipedia says built by Chalukya king Karnadeva in 634 CE (Hemadpanti style, 7th c.); ambabai.com gives conflicting dates and says the idol was re-established on 26 Sept 1715"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Kirnotsav, Rathotsav, Navratri (Lalita Panchami palanquin to Temblai), Friday and full-moon palanquin processions, Dussehra (per Wikipedia and The Statesman)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mahalakshmi Temple, Kolhapur (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Mahalakshmi_Temple,_Kolhapur"
+  },
+  {
+   "title": "Kuladevata (Wikipedia, via Wikiwand)",
+   "url": "https://www.wikiwand.com/en/articles/Kuladevata"
+  },
+  {
+   "title": "Maharashtra Tourism: Mahalaxmi Temple",
+   "url": "https://maharashtratourism.gov.in/?p=8254"
+  },
+  {
+   "title": "History - Mahalaxmi Temple Kolhapur (ambabai.com, devotee site)",
+   "url": "https://ambabai.com/history.html"
+  },
+  {
+   "title": "Legends and beliefs associated with Mahalakshmi Temple, Kolhapur (The Statesman)",
+   "url": "https://www.thestatesman.com/lifestyle/legends-and-beliefs-associated-with-mahalakshmi-temple-kolhapur-1503111524.html/amp"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Temple location, deity, the Wikipedia 634 CE dating and the festival list are from Wikipedia, The Statesman and ambabai.com. Her general status as a kuladevata in Maharashtra comes only from Wikipedia's list. Which communities, gotras or surnames have her as kuldevi is NOT established by these sources; a family must confirm with its own elders and family priest (kulguru/upadhyay)."
+}

@@ -1,0 +1,111 @@
+{
+ "slug": "dhammachakra-pravartan-din",
+ "foodByRegion": [
+  {
+   "region": "Nagpur (Deekshabhoomi)",
+   "note": "Buddhist localities in Nagpur pool funds to provide free meals, and food stalls stretch for more than a kilometre around the grounds."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Nagpur (Deekshabhoomi)",
+   "note": "Followers commonly wear neat white and blue clothes when visiting the stupa."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Nagpur (Deekshabhoomi)",
+   "note": "The day opens with a Buddha Vandana (chanted homage) and the hoisting of the Panchasheel flag; the Buddhist observance does not use the idea of prasad."
+  },
+  {
+   "region": "Nagpur (Deekshabhoomi)",
+   "note": "Hundreds of stalls sell books by Dr Ambedkar and other authors on the grounds."
+  }
+ ],
+ "image": "/festivals/dhammachakra-pravartan-din.jpg",
+ "name": "Dhammachakra Pravartan Din",
+ "alsoKnown": "Ashoka Vijayadashami; Dhamma Chakra Day",
+ "emoji": "☸️",
+ "accent": "#1565C0",
+ "deity": "Gautama Buddha (the Dhamma)",
+ "deityGroup": "Buddhist",
+ "deityNote": "Marks Dr B. R. Ambedkar’s embrace of Buddhism with lakhs of followers at Nagpur in 1956 — the “turning of the wheel of Dhamma” — observed on Ashoka Vijayadashami.",
+ "season": "Autumn",
+ "months": [
+  10
+ ],
+ "whenText": "October (on Ashoka Vijayadashami / Dussehra)",
+ "calendarBasis": "Observed on Vijayadashami (Ashwin Shukla Dashami)",
+ "duration": "1 day",
+ "dates2026": "20 October 2026",
+ "dates2027": "9 October 2027",
+ "dateNote": "Observed on Ashoka Vijayadashami (the same day as Dussehra). The Gregorian anniversary of the 1956 conversion is 14 October, but the observance follows Vijayadashami. Dates shift across October.",
+ "regionText": "Nagpur (Deekshabhoomi) and Ambedkarite Buddhist communities across India",
+ "significance": "Dhammachakra Pravartan Din commemorates the historic day in 1956 when Dr B. R. Ambedkar, the architect of India’s Constitution, embraced Buddhism along with several lakh followers at Nagpur, reviving the Dhamma in the land of its birth and offering a path of equality and dignity. “Dhammachakra Pravartan” — the turning of the wheel of Dhamma — recalls the Buddha’s first sermon, and the day is one of the largest Buddhist gatherings in modern India.",
+ "mythology": "The name evokes the Buddha’s first turning of the wheel of Dhamma at Sarnath, when he taught the Four Noble Truths and the Eightfold Path. The day reclaims that moment, marking a mass return to the Buddha’s teaching of compassion, reason and the equality of all.",
+ "history": "On 14 October 1956 (Ashoka Vijayadashami), Dr Ambedkar took the Three Refuges and Five Precepts at what is now Deekshabhoomi in Nagpur, and administered them to his followers — a landmark in modern Indian social and religious history. Deekshabhoomi is today a major Buddhist monument and pilgrimage site.",
+ "ritualSteps": [
+  {
+   "when": "Gathering",
+   "step": "Pilgrims converge at Deekshabhoomi, Nagpur, to pay homage."
+  },
+  {
+   "when": "Vandana",
+   "step": "Take the Three Refuges and Five Precepts; chant Buddhist vandana and the Twenty-two Vows."
+  },
+  {
+   "when": "Homage",
+   "step": "Offer flowers and lamps before the Buddha and at Dr Ambedkar’s memorial."
+  },
+  {
+   "when": "Reflection",
+   "step": "Attend talks on the Dhamma and on equality, compassion and social justice."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Nagpur (Deekshabhoomi)",
+   "note": "The epicentre — lakhs of followers gather at the great stupa on this day."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Ambedkarite Buddhist communities observe it widely with vandana and processions."
+  },
+  {
+   "region": "Across India",
+   "note": "Followers of Navayana Buddhism mark the day wherever they live."
+  }
+ ],
+ "food": [
+  "Simple vegetarian food",
+  "Community meals (dana) shared with all"
+ ],
+ "prasad": [
+  "Flowers and lamps offered before the Buddha",
+  "Dana (giving) to the needy"
+ ],
+ "dance": [
+  {
+   "name": "Bhim geete & vandana",
+   "note": "Devotional songs honouring the Buddha and Dr Ambedkar, and collective chanting, rather than dance."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Deekshabhoomi",
+   "q": "Deekshabhoomi Nagpur",
+   "place": "Nagpur, Maharashtra — the great stupa"
+  },
+  {
+   "name": "Mahabodhi Temple, Bodh Gaya",
+   "q": "Mahabodhi temple Bodh Gaya",
+   "place": "Bihar — place of enlightenment"
+  }
+ ],
+ "attire": [
+  "White is widely worn, as on other Buddhist observances",
+  "Simple, dignified clothing for the gathering"
+ ],
+ "greeting": "Jai Bhim! Namo Buddhaya!",
+ "tip": "Deekshabhoomi in Nagpur on this day is one of the largest Buddhist gatherings in India — a profound experience of the modern revival of the Dhamma."
+}

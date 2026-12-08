@@ -1,0 +1,142 @@
+{
+ "slug": "tulsi-vivaha",
+ "foodByRegion": [
+  {
+   "region": "Family meal",
+   "note": "After the ceremony many families share a meal such as khichdi or puran poli."
+  },
+  {
+   "region": "Seasonal offerings",
+   "note": "Sugarcane, coconut, fruit and groundnuts are offered, and seasonal produce such as amla and ber is commonly offered rather than elaborate cooked sweets."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Tulsi (the bride)",
+   "note": "The plant is dressed as a bride in a sari or red odhani, with jewellery, a mangalsutra and a bindi."
+  },
+  {
+   "region": "Shaligram (the groom)",
+   "note": "The shaligram stone is dressed in a dhoti and placed beside the Tulsi, with a thread linking the pair."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Seasonal offerings",
+   "note": "Seasonal produce such as sugarcane, amla and ber is commonly offered and shared as prasad."
+  }
+ ],
+ "image": "/festivals/tulsi-vivaha.jpg",
+ "dates2026": "21 November 2026",
+ "dates2027": "10 November 2027",
+ "dateNote": "Tulsi Vivaha is performed between Prabodhini (Dev Uthani) Ekadashi and Kartik Purnima; the date shifts across late October–November each year.",
+ "mythology": "The holy basil, Tulsi, was once Vrinda, the utterly chaste wife of the demon Jalandhar, whose virtue made her husband invincible in battle. To let the gods defeat him, Vishnu took Jalandhar’s form and deceived Vrinda, breaking her chastity. When she realised it, she cursed Vishnu to become a black stone (the Shaligram), but in reverence for her purity, Vishnu blessed her to become the sacred Tulsi plant, dearer to him than any flower, and to be eternally wed to him. Tulsi Vivaha celebrates that marriage, performed on the day Vishnu awakens from his four-month cosmic sleep (Chaturmas).",
+ "history": "Tulsi is worshipped in almost every Hindu courtyard as a living goddess who purifies and protects. Her symbolic marriage to Vishnu formally opens the Hindu wedding season and is an act of great merit, especially for those without a daughter to give in kanyadaan.",
+ "ritualSteps": [
+  {
+   "when": "Preparation",
+   "step": "Clean and decorate the Tulsi vrindavan (the plant’s pedestal) with rangoli, sugarcane and marigold."
+  },
+  {
+   "when": "The mandap",
+   "step": "Build a small wedding mandap around the plant; place the Shaligram (or a Krishna idol) as the groom."
+  },
+  {
+   "when": "The vivah",
+   "step": "Conduct the full wedding ritual with the recitation of the mangalashtaka; tie the auspicious thread between Tulsi and Shaligram."
+  },
+  {
+   "when": "Offering",
+   "step": "Offer the plant a sari, bangles and vermilion; distribute wedding-style prasad and sweets."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Maharashtra",
+   "note": "Celebrated with special warmth — homes conduct a joyous mock-wedding of the Tulsi at dusk."
+  },
+  {
+   "region": "Pandharpur & Vitthal temples",
+   "note": "Grand temple Tulsi Vivaha ceremonies."
+  },
+  {
+   "region": "North & West India",
+   "note": "Household Tulsi Vivaha marks the start of the wedding season."
+  },
+  {
+   "region": "ISKCON & Vaishnava temples",
+   "note": "The ceremony performed with kirtan and feasting."
+  }
+ ],
+ "attire": [
+  "Festive wedding-style traditional wear",
+  "Women: silk sarees, as if attending a wedding",
+  "Men: kurta or dhoti-kurta",
+  "The Tulsi plant itself is dressed as a bride"
+ ],
+ "name": "Tulsi Vivaha",
+ "alsoKnown": "Tulsi Vivah; the marriage of Tulsi and Shaligram",
+ "emoji": "🪴",
+ "accent": "#2E7D32",
+ "deity": "Lord Vishnu (as Shaligram/Krishna) & the Tulsi plant (Vrinda/Lakshmi)",
+ "deityGroup": "Vishnu & Avatars",
+ "deityNote": "The ceremonial marriage of the sacred Tulsi plant to Vishnu (Shaligram), marking the end of Chaturmas and the start of the Hindu wedding season.",
+ "season": "Autumn",
+ "months": [
+  10,
+  11
+ ],
+ "whenText": "October–November (Ekadashi–Purnima of the bright fortnight of Kartik)",
+ "calendarBasis": "From Prabodhini (Dev Uthani) Ekadashi to Kartik Purnima",
+ "duration": "1 day (celebrated anytime in that window)",
+ "regionText": "Maharashtra, Gujarat, North India and Vaishnava homes everywhere",
+ "significance": "Tulsi Vivaha is the ceremonial wedding of the sacred Tulsi (holy basil) plant — revered as the goddess Vrinda, dear to Vishnu — to Lord Vishnu in his Shaligram form. It is performed on Prabodhini Ekadashi, the day Vishnu awakens from his four-month cosmic sleep (Chaturmas), and it formally opens the Hindu wedding season. Tulsi is worshipped in almost every Hindu household as the most sacred of plants, a living goddess who purifies and protects; her symbolic marriage to Vishnu is an act of great merit, especially for those without a daughter to give in marriage.",
+ "howToCelebrate": [
+  "Clean and decorate the Tulsi vrindavan (the plant’s pedestal) with rangoli, sugarcane and marigold.",
+  "Perform the vivah with full wedding ritual — a mandap, the Shaligram (or a Krishna idol) as groom, and the recitation of mangalashtaka.",
+  "Offer the plant a sari, bangles and vermilion; tie the auspicious thread.",
+  "Distribute wedding-style prasad and sweets."
+ ],
+ "howCelebrated": [
+  "Homes build a small mandap around the Tulsi plant and conduct a full, joyous mock-wedding at dusk.",
+  "Maharashtra celebrates it with special warmth; Pandharpur and Vitthal temples hold grand Tulsi Vivaha.",
+  "ISKCON and Vaishnava temples perform the ceremony with kirtan and feasting.",
+  "It marks the social signal that the auspicious season for real weddings has begun."
+ ],
+ "food": [
+  "Wedding sweets — laddoo, pedha, jalebi",
+  "Sugarcane and amla (offered to Tulsi)",
+  "Puran poli (Maharashtra)",
+  "Seasonal fruits"
+ ],
+ "prasad": [
+  "Tulsi leaves and charanamrit",
+  "Sugarcane and amla",
+  "Wedding prasad and sweets"
+ ],
+ "dance": [
+  {
+   "name": "Mangalashtaka & kirtan",
+   "note": "Wedding hymns and devotional singing accompany the ceremony."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Vitthal Rukmini Temple",
+   "q": "Pandharpur Vitthal",
+   "place": "Pandharpur, Maharashtra"
+  },
+  {
+   "name": "Banke Bihari Temple",
+   "slug": "banke-bihari-temple",
+   "place": "Vrindavan, Uttar Pradesh"
+  },
+  {
+   "name": "Dwarkadhish Temple",
+   "q": "Dwarkadhish Dwarka",
+   "place": "Dwarka, Gujarat"
+  }
+ ],
+ "greeting": "Shubh Tulsi Vivah!",
+ "tip": "Tulsi Vivaha opens the wedding season — a lovely, intimate home festival. Pandharpur holds one of the grandest temple Tulsi Vivaha ceremonies if you want to witness it at scale."
+}

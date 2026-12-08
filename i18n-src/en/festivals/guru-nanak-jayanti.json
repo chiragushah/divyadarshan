@@ -1,0 +1,149 @@
+{
+ "slug": "guru-nanak-jayanti",
+ "foodByRegion": [
+  {
+   "region": "Gurdwara langar (all regions)",
+   "note": "A free vegetarian meal served to all seated together: dal (such as maa di dal), roti, rice, seasonal sabzi, raita or salad and kheer; halwa is also served."
+  },
+  {
+   "region": "Punjab (homes and festive meals)",
+   "note": "Popular festive dishes include sarson da saag with makki di roti, chole with bhature or kulche, pinni and lassi or chaas, though none is exclusive to the day."
+  },
+  {
+   "region": "Family practice, Mohali and Patiala",
+   "note": "Families describe langar of dal, roti, rice, aloo gobhi or mixed vegetable sabzi, pickle and kheer, with kadha prashad."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Punjab and Sikh communities",
+   "note": "Traditional attire is common: men wear kurta-pyjama with a turban (dastar/pagri), and women wear Punjabi suits or salwar-kameez with a dupatta. Visitors cover their heads and remove their shoes in the gurdwara."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Gurdwaras (all regions)",
+   "note": "Karah (kadha) prasad, made from equal measures of whole-wheat flour, ghee and sugar with water, is placed before the Guru Granth Sahib and, after the ardas, shared with the congregation, who receive it in cupped hands."
+  },
+  {
+   "region": "Punjab homes",
+   "note": "Families prepare kadha prashad with heads covered and shoes removed, chanting \"Waheguru\" while cooking; some add no dry fruit, in keeping with the Gurus' emphasis on simplicity."
+  }
+ ],
+ "image": "/festivals/guru-nanak-jayanti.jpg",
+ "dates2026": "24 November 2026",
+ "dates2027": "14 November 2027 (confirm locally)",
+ "dateNote": "Gurpurab is celebrated on Kartik Purnima (the full moon of Kartik). The Gregorian date shifts across November each year.",
+ "mythology": "Guru Nanak Dev Ji, born in 1469 at Rai Bhoi di Talvandi (now Nankana Sahib, Pakistan), is the founder of Sikhism and the first of the ten Gurus. From a young age he taught the oneness of God (Ik Onkar), the equality of all people regardless of caste, creed or gender, honest living (kirat karni), remembrance of God (naam japna) and selfless sharing (vand chakna). After a divine experience at the river Bein, he declared “there is no Hindu, no Muslim” — only humanity before one God — and travelled across Asia on four great journeys (udasis) spreading his message through hymns.",
+ "history": "Guru Nanak laid the foundations of the Sikh faith, the institution of langar (the community kitchen open to all), and the sangat (congregation). Gurpurab is the most important festival of the Sikh calendar, observed wherever Sikhs live.",
+ "ritualSteps": [
+  {
+   "when": "Two days before",
+   "step": "The Akhand Path begins — a continuous 48-hour reading of the entire Guru Granth Sahib, concluding on the Gurpurab."
+  },
+  {
+   "when": "Day before",
+   "step": "The Nagar Kirtan procession, led by the Panj Pyare and the Palki of the Guru Granth Sahib, winds through the streets."
+  },
+  {
+   "when": "Amrit Vela (pre-dawn)",
+   "step": "Rise early for Asa di Var kirtan and prayers."
+  },
+  {
+   "when": "Through the day",
+   "step": "Attend katha and kirtan; serve and share in langar — the heart of Nanak’s message of equality."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Amritsar (Golden Temple)",
+   "note": "The most radiant celebration — lit with lamps and fireworks, with continuous kirtan, reflected in the sarovar."
+  },
+  {
+   "region": "Nankana Sahib (Pakistan)",
+   "note": "Guru Nanak’s birthplace draws pilgrims across the border."
+  },
+  {
+   "region": "Patna Sahib & Delhi",
+   "note": "Grand nagar kirtans and langars at the historic gurdwaras."
+  },
+  {
+   "region": "Worldwide",
+   "note": "Gurdwaras everywhere hold Akhand Path, nagar kirtan and langar."
+  }
+ ],
+ "attire": [
+  "Modest traditional wear; the head must be covered in the gurdwara",
+  "Women: salwar-kameez with a dupatta over the head",
+  "Men: kurta-pyjama with a turban or head covering",
+  "Many wear orange/saffron or white"
+ ],
+ "name": "Guru Nanak Jayanti",
+ "alsoKnown": "Gurpurab; Guru Nanak Gurpurab; Prakash Utsav",
+ "emoji": "☬",
+ "accent": "#F9A825",
+ "deity": "Guru Nanak Dev Ji (founder of Sikhism)",
+ "deityGroup": "Sikh",
+ "deityNote": "Celebrates the birth of Guru Nanak, the first Sikh Guru, who taught oneness of God, equality and selfless service.",
+ "season": "Autumn",
+ "months": [
+  11
+ ],
+ "whenText": "November (Kartik Purnima)",
+ "calendarBasis": "Kartik Purnima (full moon)",
+ "duration": "3 days of observance",
+ "regionText": "Punjab and Sikh communities across India and the world",
+ "significance": "Guru Nanak Jayanti — Gurpurab — celebrates the birth of Guru Nanak Dev Ji, the founder of Sikhism, who taught the oneness of God (Ik Onkar), the equality of all people regardless of caste or creed, honest living, and selfless service. Through his travels (udasis) and hymns, he laid the foundation of a faith centred on devotion, community and service. It is the most important festival in the Sikh calendar, observed with scripture, song and the langar that embodies Nanak’s message of equality and sharing.",
+ "howToCelebrate": [
+  "Hold the Akhand Path — a continuous 48-hour reading of the Guru Granth Sahib — concluding on the Gurpurab.",
+  "Take part in the Nagar Kirtan procession led by the Panj Pyare and the Palki of the Guru Granth Sahib.",
+  "Rise in the early-morning (Amrit Vela) for Asa di Var kirtan.",
+  "Serve and share in langar — the free community kitchen open to all."
+ ],
+ "howCelebrated": [
+  "Gurdwaras are illuminated; nagar kirtans fill the streets with hymns, Gatka displays and flower-decked floats.",
+  "Golden Temple, Amritsar: the most radiant celebration, lit with lamps and fireworks, with continuous kirtan.",
+  "Nankana Sahib (Guru Nanak’s birthplace) draws pilgrims across the border.",
+  "Langar is served everywhere; homes and gurdwaras glow with lights."
+ ],
+ "food": [
+  "Langar — dal, roti, sabzi, kheer for all",
+  "Kada prasad (sacred halwa)",
+  "Jalebi and festive sweets",
+  "Community-cooked vegetarian meals"
+ ],
+ "prasad": [
+  "Kada prasad",
+  "Langar as sanctified sharing",
+  "Karah (semolina/wheat halwa)"
+ ],
+ "dance": [
+  {
+   "name": "Kirtan & shabad",
+   "note": "Devotional hymn-singing from the Guru Granth Sahib is central; not a dance festival."
+  },
+  {
+   "name": "Gatka",
+   "note": "Traditional Sikh martial-arts display in the nagar kirtan."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Golden Temple (Harmandir Sahib)",
+   "slug": "golden-temple-amritsar",
+   "place": "Amritsar, Punjab"
+  },
+  {
+   "name": "Takht Sri Patna Sahib",
+   "q": "Patna Sahib gurdwara",
+   "place": "Patna, Bihar"
+  },
+  {
+   "name": "Bangla Sahib",
+   "q": "Bangla Sahib gurdwara Delhi",
+   "place": "New Delhi"
+  }
+ ],
+ "greeting": "Happy Gurpurab! Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh!",
+ "tip": "The Golden Temple on Gurpurab night — lamp-lit, reflected in the sarovar, with fireworks overhead — is unforgettable. Expect very large, peaceful crowds."
+}

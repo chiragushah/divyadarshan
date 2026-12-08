@@ -1,0 +1,153 @@
+{
+ "slug": "ratha-saptami",
+ "foodByRegion": [
+  {
+   "region": "South India (Andhra, Karnataka, Tamil Nadu)",
+   "note": "Sweet pongal and vadai are offered to Surya and then shared as prasadam. In South India milk is boiled over a fire in the open and offered to the Sun."
+  },
+  {
+   "region": "Puja offerings",
+   "note": "Rice, jaggery, flowers, betel leaves and nuts, coconut, bananas and other fruit, and milk are offered to Surya at the drawn chariot."
+  },
+  {
+   "region": "Tirumala",
+   "note": "TTD provides drinking water, milk, coffee and other food free of charge to devotees waiting in the galleries on the seven-vahana day."
+  },
+  {
+   "region": "Fasting observers",
+   "note": "Some devotees fast completely and others from sunrise to sunset."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Tirumala",
+   "note": "Under the temple dress code men wear a dhoti or kurta-pyjama, and women a saree or churidar kurta with a dupatta."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Arasavalli (Srikakulam)",
+   "note": "Devotees take teertha prasadam, believed to bring wealth and health, and the temple permits Nija Rupa Darshan (view of the deity's true form) on this day."
+  },
+  {
+   "region": "South Indian homes",
+   "note": "Sweet pongal and vadai offered to Surya are shared with the family as prasadam."
+  }
+ ],
+ "image": "/festivals/ratha-saptami.jpg",
+ "dates2026": "25 January 2026",
+ "dates2027": "13 February 2027",
+ "dateNote": "Ratha Saptami is the Saptami of the bright fortnight of Magha. Dates shift across January–February each year.",
+ "mythology": "Ratha Saptami marks Surya, the Sun God, turning his chariot — drawn by seven horses (the seven colours of light) and driven by Aruna — toward the northern hemisphere, heralding the spiritual onset of spring. It is observed as Surya Jayanti, the Sun God’s birthday (born to the sage Kashyapa and Aditi). As the Sun governs health and vitality in tradition, the day is a prayer for wellbeing and for the energy of the returning warmth.",
+ "history": "Surya worship is among the oldest Vedic traditions. Ratha Saptami is a major festival at the great Sun and Vishnu temples, and especially grand at Tirumala, where the deity is paraded on seven different vahanas in a single day.",
+ "ritualSteps": [
+  {
+   "when": "Dawn",
+   "step": "Bathe at sunrise, placing arka (ekka) leaves on the head and shoulders, and offer arghya to the rising Sun."
+  },
+  {
+   "when": "Worship",
+   "step": "Draw a chariot rangoli and worship Surya with red flowers, jaggery and the Aditya Hridayam / Gayatri."
+  },
+  {
+   "when": "Offering",
+   "step": "Cook chakkara pongal (jaggery rice) in the sun’s first light and offer it to Surya."
+  },
+  {
+   "when": "Practice",
+   "step": "Perform charity and Surya Namaskar (sun-salutations)."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Tirumala",
+   "note": "One of the most important festival days — the deity is taken in procession on seven vahanas through the day (Surya Prabha and others)."
+  },
+  {
+   "region": "Konark (Odisha)",
+   "note": "Grand special worship at the great Sun temple."
+  },
+  {
+   "region": "Arasavalli & Srikakulam (Andhra)",
+   "note": "Sunrise abhishekam at the famous Surya temples."
+  },
+  {
+   "region": "South Indian homes",
+   "note": "Chakkara pongal cooked and offered to the morning sun; women draw chariot kolams."
+  }
+ ],
+ "attire": [
+  "Traditional wear in warm tones — red, orange, yellow for the Sun",
+  "Women: silk or cotton sarees",
+  "Men: dhoti with angavastram for temple worship"
+ ],
+ "name": "Ratha Saptami",
+ "alsoKnown": "Magha Saptami; Surya Jayanti; Rathasapthami",
+ "emoji": "🌞",
+ "accent": "#F9A825",
+ "deity": "Surya (the Sun God)",
+ "deityGroup": "Surya",
+ "deityNote": "Marks the Sun turning his seven-horsed chariot toward the northern hemisphere; symbolically the Sun God’s birthday and the true onset of spring.",
+ "season": "Winter",
+ "months": [
+  1,
+  2
+ ],
+ "whenText": "January–February (seventh day of the bright fortnight of Magha)",
+ "calendarBasis": "Saptami of Shukla paksha, Magha",
+ "duration": "1 day",
+ "regionText": "Tirumala, Konark, Arasavalli and Surya temples across India",
+ "significance": "Ratha Saptami celebrates Surya, the Sun God, turning his chariot — drawn by seven horses — toward the north, heralding the end of winter and the spiritual onset of spring. Regarded as the Sun’s birthday (Surya Jayanti), it is a day of gratitude to the source of all light, energy and life, and of prayer for health and vitality (the Sun governs the body’s wellbeing in tradition). A holy bath at sunrise with ekka/arka leaves on the head, and arghya to the rising Sun, are the day’s central rites.",
+ "howToCelebrate": [
+  "Bathe at dawn, placing arka (ekka) leaves on the head and shoulders, and offer arghya to the rising Sun.",
+  "Draw a chariot rangoli and worship Surya with red flowers, jaggery and the Aditya Hridayam / Gayatri.",
+  "Cook the ritual chakkara pongal (jaggery rice) in the sun’s first light and offer it to Surya.",
+  "Perform charity and sun-salutations (Surya Namaskar)."
+ ],
+ "howCelebrated": [
+  "Tirumala: one of the most important festival days, when the deity is taken in procession on seven different vahanas through the day (Surya Prabha and others).",
+  "Konark (Odisha) and Arasavalli & Srikakulam (Andhra) Sun temples hold grand special worship.",
+  "Homes cook chakkara pongal and offer it with the morning sun; women draw chariot kolams.",
+  "Temples perform the Surya abhishekam at sunrise."
+ ],
+ "food": [
+  "Chakkara pongal (jaggery rice) — the signature offering",
+  "Milk and jaggery",
+  "Til and seasonal fruits",
+  "Satvik cooked-in-sunlight foods"
+ ],
+ "prasad": [
+  "Chakkara pongal offered to Surya",
+  "Arka leaves and red flowers",
+  "Jaggery and milk"
+ ],
+ "dance": [
+  {
+   "name": "Vahana processions (Tirumala)",
+   "note": "The utsava deity is paraded on multiple vahanas through Ratha Saptami day."
+  },
+  {
+   "name": "Surya Namaskar & temple seva",
+   "note": "Sun-salutations and sunrise abhishekam mark the worship."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Sri Venkateswara Temple",
+   "slug": "tirumala-venkateswara-temple",
+   "place": "Tirumala — grand Ratha Saptami vahana seva"
+  },
+  {
+   "name": "Konark Sun Temple",
+   "slug": "konark-sun-temple",
+   "place": "Odisha — the great Surya temple"
+  },
+  {
+   "name": "Arasavalli Sun Temple",
+   "q": "Arasavalli Sun temple Srikakulam",
+   "place": "Srikakulam, Andhra Pradesh"
+  }
+ ],
+ "greeting": "Happy Ratha Saptami! Surya Namaskar.",
+ "tip": "Tirumala’s Ratha Saptami is spectacular — the Lord is taken out on seven vahanas across a single day. Bathe and offer arghya to the Sun at dawn for the day’s full merit."
+}

@@ -1,0 +1,96 @@
+{
+ "slug": "appayya-jayanti",
+ "history": "Appayya Dikshita (Dikshitendra) is dated by many accounts to c. 1520-1593 CE, though Hindupedia gives 1554. He is credited with about a hundred Sanskrit works, among them the Sivarkamanidipika, Parimala, Siddhantaleshasangraha, Kuvalayananda and the devotional Atmarpana Stuti. His patron was Chinna Bomma Nayaka of Vellore, who supported him for nearly three decades; an inscription of 1582 at Adayapalam records Chinna Bomma's endowment of a college of 500 scholars studying the Sivarkamanidipika under him, and an inscription at the Kalakanteshwara temple records an endowment for 500 students. He is said to have died at the Nataraja temple in Chidambaram at about 72 or 73. Jayanti observances are recorded at Adayapalam (2015) and at Sri Sankaragurukulam, Srirangam (2019, with an earlier one noted for 1941).",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "At some centres a Mrityunjaya homam is performed; the 2019 Jayanti at Sri Sankaragurukulam, Srirangam (Sringeri tradition), opened with one."
+  },
+  {
+   "when": "Through the day",
+   "step": "Devotees hold a parayanam (group recitation) of his works; at Adayapalam in September 2015 one began on the day after the Kanchi Shankaracharya's visit."
+  },
+  {
+   "when": "Afternoon or evening",
+   "step": "Scholars or mutt representatives give a talk on his life and contribution; Srirangam held an evening lecture in 2019 and the Kanchi Shankaracharya spoke at Adayapalam in 2015."
+  },
+  {
+   "when": "Close",
+   "step": "At Adayapalam in 2015 special aarti was offered at the Kalakanteshwara and Ambal shrines and prasadam was blessed for devotees after the talk."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Adayapalam, Tamil Nadu",
+   "note": "Traditionally his native village, with the Kalakanteshwara and Ambal temples; in 2015 the Kanchi Shankaracharya arrived the day after the Jayanti, spoke on his role in Vedic and Shastric learning, and was received by descendants, including an 11th-generation member of his line."
+  },
+  {
+   "region": "Srirangam, Tamil Nadu",
+   "note": "Sri Sankaragurukulam, a Sringeri-associated institution, held a Jayanti on 14 October 2019 with a Mrityunjaya homam and an evening lecture; its journal records an earlier Jayanti there on 5 October 1941."
+  }
+ ],
+ "image": "/festivals/appayya-jayanti.jpg",
+ "name": "Sri Appayya Dikshitar Jayanti",
+ "alsoKnown": "Appayya Jayanti, Appayya Dikshitendra Jayanti",
+ "emoji": "🕉️",
+ "accent": "#862E9C",
+ "deity": "Honours Sri Appayya Dikshitar, the 16th-century Shaiva–Advaita scholar-saint",
+ "deityGroup": "Shiva",
+ "deityNote": "A towering poet-philosopher and devotee of Shiva, author of over 100 works, who defended Advaita and Shaiva Siddhanta.",
+ "season": "Winter",
+ "months": [
+  1,
+  2
+ ],
+ "whenText": "Observed by the Smarta / Advaita tradition — the date is reckoned by his birth-star (confirm locally)",
+ "calendarBasis": "His janma-nakshatra, kept by the Advaita mathas and his lineage",
+ "duration": "1 day",
+ "regionText": "Tamil Nadu — Adaiyapalam (his birthplace, near Arani) and Chidambaram; among Smarta brahmin communities",
+ "significance": "The Jayanti honours Sri Appayya Dikshitar, one of the greatest intellects of medieval India — a prolific poet, grammarian, logician and devotee of Lord Shiva. He composed devotional masterpieces such as the Shivarkamanidipika and Atmarpana Stuti, harmonised Advaita Vedanta with Shiva bhakti, and is revered for both his scholarship and his saintliness.",
+ "howToCelebrate": [
+  "Recite his hymns — the Atmarpana Stuti and Shiva stotras; honour his memory with Shiva puja.",
+  "Hold discourses on his works and on Advaita at mathas and Sanskrit schools.",
+  "Worship Shiva at the temple he was most devoted to; offer scholarship and charity in his name."
+ ],
+ "howCelebrated": [
+  "Adaiyapalam (Tamil Nadu): special worship at the Kalakanteshwara temple he built and his birthplace shrine.",
+  "Chidambaram & Advaita mathas: recitation of his stotras and Vedanta talks.",
+  "Smarta scholarly circles: lectures honouring his contribution to Sanskrit and philosophy."
+ ],
+ "food": [
+  "Sattvic festive meal",
+  "Temple prasad",
+  "Payasam"
+ ],
+ "prasad": [
+  "Vibhuti and tirtha",
+  "Bilva and fruit offered to Shiva",
+  "Panchamrit"
+ ],
+ "dance": [
+  {
+   "name": "Stotra recitation",
+   "note": "Chanting of the Atmarpana Stuti and his Shiva hymns."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Kalakanteshwara Temple, Adaiyapalam",
+   "q": "Kalakanteshwara temple Adaiyapalam",
+   "place": "Near Arani, Tamil Nadu — built by Appayya Dikshitar"
+  },
+  {
+   "name": "Nataraja Temple",
+   "q": "Chidambaram Nataraja temple",
+   "place": "Chidambaram, Tamil Nadu"
+  }
+ ],
+ "dateNote": "A saint’s jayanti observed chiefly in the Smarta/Advaita tradition and reckoned by his birth-star; the Gregorian date varies by year and lineage — confirm with the matha you follow.",
+ "mythology": "Appayya Dikshitar’s life is wreathed in accounts of his devotion and genius: it is said he once took a mind-steadying herb to test whether his love for Shiva was innate, and poured out the Atmarpana Stuti — a hymn of total self-surrender — proving his bhakti was his very nature. Patronised by the Vijayanagara and Vellore chiefs, he is remembered as a jivanmukta who wore his vast learning as pure devotion to Lord Shiva.",
+ "attire": [
+  "Simple traditional / white dress for the observance",
+  "Vibhuti and rudraksha among Shaiva devotees"
+ ],
+ "greeting": "Har Har Mahadev!",
+ "tip": "A quiet, scholarly observance — the fitting way to mark it is to read his Atmarpana Stuti, a hymn of complete surrender to Shiva."
+}

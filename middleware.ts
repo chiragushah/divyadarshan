@@ -19,6 +19,15 @@ function checkAuthRateLimit(ip) {
 
 export async function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl
+
+  // ?lang=hi / ?lang=en switches the site language (kept in a cookie) and drops the parameter from the address.
+  const langParam = request.nextUrl.searchParams.get('lang')
+  if (langParam === 'hi' || langParam === 'en') {
+    const url = request.nextUrl.clone(); url.searchParams.delete('lang')
+    const res = NextResponse.redirect(url)
+    res.cookies.set('dd_lang', langParam, { path: '/', maxAge: 31536000, sameSite: 'lax' })
+    return res
+  }
   const ip = request.headers.get('x-forwarded-for')?.split(',')[0].trim() || 'unknown'
 
   // Block path traversal attacks

@@ -1,0 +1,174 @@
+{
+ "slug": "varalakshmi-vratam",
+ "history": "Varalakshmi Vratam is known chiefly through its vrata katha rather than dated records. Popular accounts attribute the vow to the Skanda Purana, where Shiva describes it to Parvati as a vow beneficial to married women, though no dated textual source is documented. In the best-known story Charumati (of Kundinyapura in some tellings) is told in a dream to worship Lakshmi in Shravana, and prosperity follows; another telling names Padmavati of Kosala. Accounts differ on whether Lakshmi or Vishnu appears in the dream. The vow is observed on the Friday before Shravana Purnima, mainly in Tamil Nadu, Andhra Pradesh, Telangana and Karnataka.",
+ "ritualSteps": [
+  {
+   "when": "Day before (Thursday)",
+   "step": "Wash the puja vessels and lamps, and prepare the thoram: a turmeric-smeared sacred thread of nine strands with nine knots. In Tamil Nadu a padi pooja is done on Thursday evening, with turmeric and kumkum lines at the room entrances and a lamp lit."
+  },
+  {
+   "when": "Friday morning",
+   "step": "Bathe, dress in a silk saree, clean the puja area and draw a rice-flour rangoli. Spread a banana leaf and raw rice on a platform, traditionally in the north-east corner."
+  },
+  {
+   "when": "Before the puja",
+   "step": "Fill a copper, brass or silver kalasha with water, rice, betel leaves, turmeric, coins and flowers. Set mango leaves at the mouth and top it with a turmeric-smeared coconut wrapped in cloth, with the kalasha facing east."
+  },
+  {
+   "when": "Before the puja",
+   "step": "Fix the goddess's face (silver, brass or made of turmeric) to the coconut and adorn it with a new saree, jewellery and flowers. Light two lamps before it."
+  },
+  {
+   "when": "Start of the puja",
+   "step": "Worship Ganesha first, using a small turmeric Ganesha placed on a betel leaf, with jaggery as naivedyam."
+  },
+  {
+   "when": "Main puja",
+   "step": "Invite Lakshmi into the kalasha (avahanam) with flowers and akshata, then worship her with the Ashtottara Shatanamavali (108 names) and, in households that follow it, the sixteen-step shodashopachara. In Karnataka karpoora aarti is performed."
+  },
+  {
+   "when": "Main puja",
+   "step": "Worship the thoram, then tie it on the right wrist. In Tamil Nadu married women also wear a single turmeric thread (pongu nool) around the neck."
+  },
+  {
+   "when": "After worship",
+   "step": "Offer the naivedyam, read or hear the Varalakshmi vrata katha and perform mangala arati."
+  },
+  {
+   "when": "Afternoon or evening",
+   "step": "Invite married women and give vayanam or tamboolam: turmeric, kumkum, betel leaves and nuts, bananas, flowers and often a blouse piece or bangles."
+  },
+  {
+   "when": "Next day (Tamil Nadu: Saturday punar pooja)",
+   "step": "Offer a short puja and respectfully dismantle the kalasha at an auspicious time. Sip a little of the water as theertha and sprinkle or pour the rest around the house or at a tulsi plant. In some Tamil households the kalasha is instead kept in a vessel of rice to retain the goddess until the next year."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Tamil Nadu",
+   "note": "Also called Nonbu or Thorakrandhi pooja. A padi pooja is done on Thursday evening and a punar pooja on Saturday. In some households the goddess's face is turned west and the kalasham is placed inside a drum of rice."
+  },
+  {
+   "region": "Andhra Pradesh & Telangana",
+   "note": "The thora has nine strands and nine knots (navasutra). Soaked chickpeas and chalimidi feature among the offerings, and invited women are given turmeric, kumkum, betel leaves, bangles and blouse material."
+  },
+  {
+   "region": "Karnataka (Varamahalakshmi)",
+   "note": "An eight-petalled lotus rangoli marks the spot for the kalasha, which is dressed with a new saree, jewellery and sometimes coins or currency notes. In the evening women visit one another's homes to exchange sweets and offerings."
+  }
+ ],
+ "foodByRegion": [
+  {
+   "region": "Tamil Nadu",
+   "note": "Four varieties of kolukattai, payasam and vadai are made the day before as naivedyam."
+  },
+  {
+   "region": "Andhra Pradesh & Telangana",
+   "note": "Garelu, boorelu, pulihora, paramannam, pulagam and chalimidi, with soaked chickpeas and bananas, are commonly offered."
+  },
+  {
+   "region": "Karnataka",
+   "note": "Obbattu, kosambari, puliyogare, huli anna and hesarubele payasa; ven pongal is also prepared as the offering."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Tamil Nadu & Telugu households",
+   "note": "Women bathe and wear a silk saree with gold ornaments; married women wear kumkum and turmeric."
+  },
+  {
+   "region": "Karnataka",
+   "note": "Women wear bright saris and gold jewellery, and married women wear kumkum and turmeric on the forehead."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Tamil Nadu",
+   "note": "Cooked rice, chickpeas, fruit and betel leaves are offered to the participating women; thamboolam of coconut, betel leaf and nut, turmeric, kumkum, a blouse piece, a mirror and a comb is given to invited women."
+  },
+  {
+   "region": "Andhra Pradesh & Telangana",
+   "note": "Vayanam of turmeric, kumkum, betel leaves, bananas, flowers, bangles and blouse material is given, with soaked chickpeas and chalimidi from the naivedyam."
+  },
+  {
+   "region": "Karnataka",
+   "note": "Ven pongal is the offering, with avalakki and sweets shared among women visiting each other's homes."
+  }
+ ],
+ "image": "/festivals/varalakshmi-vratam.jpg",
+ "name": "Varalakshmi Vratam",
+ "alsoKnown": "Vara Lakshmi Vrata, Varamahalakshmi",
+ "emoji": "🪷",
+ "accent": "#B5179E",
+ "deity": "Goddess Varalakshmi (the boon-granting form of Lakshmi)",
+ "deityGroup": "Devi / Shakti",
+ "season": "Monsoon",
+ "months": [
+  7,
+  8
+ ],
+ "whenText": "July–August — the Friday before the full moon of Shravana",
+ "calendarBasis": "The Friday (Shravana Shukla Paksha) immediately preceding Shravana Purnima",
+ "duration": "1 day",
+ "regionText": "Tamil Nadu, Andhra Pradesh, Telangana, Karnataka and Maharashtra — above all a married-women’s festival",
+ "significance": "Worshipping Varalakshmi — the form of Lakshmi who grants boons — is said to equal worshipping the Ashta Lakshmi (the eight forms of wealth: prosperity, health, knowledge, progeny, courage, food, victory and fortune). Married women keep the vratam for the wellbeing, prosperity and long life of their husband and family.",
+ "howToCelebrate": [
+  "Set up a kalasha (sacred pot) adorned as the face of the Goddess — draped in a saree, decked with jewellery, turmeric and a coconut crowned with mango leaves.",
+  "Tie the sacred yellow thread (saradu) and perform the puja with turmeric, kumkum, flowers and nine kinds of offering; recite the Lakshmi ashtottara and Varalakshmi vratam katha.",
+  "Invite married women (sumangalis), offer tamboolam (betel, coconut, fruit, blouse-piece) and seek blessings."
+ ],
+ "howCelebrated": [
+  "Tamil Nadu & Andhra/Telangana: homes are cleaned and decorated with kolam/muggu; the kalasha-Goddess is worshipped and sumangalis exchange tamboolam.",
+  "Karnataka (Varamahalakshmi): grand home pujas with elaborate alankara of the Goddess’s face on the kalasha.",
+  "Maharashtra & diaspora: observed in Lakshmi temples and homes with the yellow thread and festive feast."
+ ],
+ "food": [
+  "Pulihora (tamarind rice) and sweet pongal",
+  "Payasam / kheer",
+  "Kosambari, vada and festive South Indian spread"
+ ],
+ "prasad": [
+  "Sweet pongal and payasam",
+  "Turmeric, kumkum and the sacred yellow thread",
+  "Coconut, fruit and tamboolam offered to the Goddess"
+ ],
+ "dance": [
+  {
+   "name": "Devotional kirtana",
+   "note": "Lakshmi bhajans and the vratam katha recited among the women of the household."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Ashtalakshmi Temple",
+   "q": "Ashtalakshmi temple Chennai",
+   "place": "Chennai, Tamil Nadu"
+  },
+  {
+   "name": "Sri Padmavathi Temple",
+   "q": "Padmavathi temple Tiruchanur",
+   "place": "Tiruchanur, Andhra Pradesh"
+  },
+  {
+   "name": "Mahalakshmi Temple",
+   "q": "Mahalakshmi temple Mumbai",
+   "place": "Mumbai, Maharashtra"
+  },
+  {
+   "name": "Kolhapur Mahalakshmi (Ambabai)",
+   "q": "Mahalakshmi temple Kolhapur",
+   "place": "Kolhapur, Maharashtra"
+  }
+ ],
+ "dates2026": "28 August 2026",
+ "dates2027": "~13 August 2027 (confirm locally)",
+ "dateNote": "Kept on the Friday on or just before Shravana Purnima, so it shifts each year between late July and late August. Friday is Lakshmi’s day.",
+ "mythology": "The Skanda Purana tells how Goddess Parvati asked Shiva for a vrata that would bless women with all auspiciousness. Shiva taught her the Varalakshmi vratam. In the story of Charumati of Kundinapura, Lakshmi appeared in a dream and asked her to keep the vrata; as Charumati and the women of the town worshipped, their homes filled with gold and prosperity — showing that sincere devotion to Varalakshmi brings every form of wealth.",
+ "attire": [
+  "Women wear new silk sarees — Kanjeevaram, Pochampally or Mysore silk in red, pink or gold",
+  "Full traditional jewellery, flowers in the hair",
+  "The Goddess herself is dressed in a fine saree on the kalasha"
+ ],
+ "greeting": "Varalakshmi Vratam Shubhakankshalu!",
+ "tip": "The heart of the day is at home — but a morning darshan at a Lakshmi temple like Ashtalakshmi or Kolhapur Mahalakshmi makes it complete."
+}

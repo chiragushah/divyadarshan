@@ -1,0 +1,48 @@
+{
+ "slug": "banashankari-amma-temple",
+ "temple_slug": "banashankari-amma-temple",
+ "name": "Banashankari Amma (Shakambhari), Banashankari Temple, Cholachagudda",
+ "kind": "Kuldevi",
+ "place": "Cholachagudda (near Badami)",
+ "district": "Bagalkot",
+ "state": "Karnataka",
+ "communities": [
+  "Devanga",
+  "Deshastha Brahmins (some)"
+ ],
+ "summary": "Banashankari, also called Shakambhari and regarded as an incarnation of Parvati, is worshipped at a temple in Cholachagudda near Badami. Wikipedia describes her as the tutelary deity of the Chalukyas, and as the tutelary deity of the Devanga community and of some Deshastha Brahmins.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Banashankari / Shakambhari, a form of Parvati"
+  },
+  {
+   "label": "Location",
+   "value": "Cholachagudda, about 5 km from Badami, Bagalkot district, Karnataka"
+  },
+  {
+   "label": "Tradition",
+   "value": "Tutelary deity of Chalukyas, Devanga community, some Deshastha Brahmins (Wikipedia)"
+  },
+  {
+   "label": "History",
+   "value": "Wikipedia says 7th-century origin; present temple built 1750 by Parusharam Agale"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Banashankari jatre (Jan-Feb) with rath procession; Teppotsava; Palleda Habba"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Banashankari Amma Temple",
+   "url": "https://en.wikipedia.org/wiki/Banashankari_Amma_Temple"
+  },
+  {
+   "title": "Outlook Traveller: Banashankari and Mahakuta, Temple Villages",
+   "url": "https://www.outlookindia.com/traveller/ot-getaway-guides/banashankari-mahakuta-temple-villages/"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Location, deity and festivals are consistent across both sources. Community claims (Devanga, Deshastha Brahmins) rest on Wikipedia alone; Outlook confirms only the Chalukya-era kuldevi role. Families should confirm with their own elders, since 'some Deshastha Brahmins' is not specific and no gotras are listed."
+}

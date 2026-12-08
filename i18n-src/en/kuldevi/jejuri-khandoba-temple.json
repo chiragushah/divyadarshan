@@ -1,0 +1,47 @@
+{
+ "slug": "jejuri-khandoba-temple",
+ "temple_slug": "jejuri-khandoba-temple",
+ "name": "Khandoba (Malhari Martand), Jejuri",
+ "kind": "Kuldevta",
+ "place": "Jejuri",
+ "district": "Pune (Purandar taluka)",
+ "state": "Maharashtra",
+ "communities": [
+  "Dhangar"
+ ],
+ "summary": "Khandoba, also called Khanderao or Khanderaya, is regarded as an avatar of Shiva. Wikipedia describes him as the kuladevata of many farming families, Brahmins and the nomadic Dhangar tribe. His hill temple is at Jejuri, in Purandar taluka of Pune district.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Khandoba / Khanderao / Khanderaya (also Martanda Bhairava, Malhari), regarded as an avatar of Shiva"
+  },
+  {
+   "label": "Location",
+   "value": "Hill temple, Jejuri, Purandar taluka, Pune district; about 50 km from Pune (Wikipedia)"
+  },
+  {
+   "label": "Tradition",
+   "value": "Legend of defeating the demon brothers Mani and Malla (Wikipedia)"
+  },
+  {
+   "label": "History",
+   "value": "Worship said to begin 12th-13th century; rebuilt in the Peshwa era; Portuguese church bells from Vasai (taken 1737) were gifted to the temple. Wikipedia's text and infobox disagree on the builder"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Somavati Amavasya, Champa Shashthi, Chaitra Purnima"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Khandoba Temple, Jejuri - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Khandoba_Temple,_Jejuri"
+  },
+  {
+   "title": "Khandobachi Jejuri - Incredible India (Ministry of Tourism)",
+   "url": "https://www.incredibleindia.gov.in/en/maharashtra/pune/khandobachi-jejuri"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Location, deity names, festivals and the broad community statements come from the two sources above. Families should confirm with their elders that Khandoba is their own kuladaivat, which branch or temple (Jejuri or another Khandoba seat) they trace to, and the family's own customs; neither source lists gotras or surnames."
+}

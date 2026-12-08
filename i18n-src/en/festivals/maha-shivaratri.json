@@ -1,0 +1,197 @@
+{
+ "slug": "maha-shivaratri",
+ "foodByRegion": [
+  {
+   "region": "North India",
+   "note": "Fasting meals are mostly grain substitutes served warm for the lingering winter chill; kuttu ki puri is popular."
+  },
+  {
+   "region": "Western India (Maharashtra and Gujarat)",
+   "note": "Fasting tables include sabudana dishes, rajgira breads and peanut-based dishes."
+  },
+  {
+   "region": "Kashmir (Herath)",
+   "note": "Kashmiri Pandits celebrate Herath over several days, with a feast that includes mutton and fish (gad) dishes such as rogan josh and yakhni, unlike the vegetarian fast elsewhere; the celebrations end with Salaam, an exchange of greetings."
+  },
+  {
+   "region": "Odisha and parts of Bengal",
+   "note": "Simple fruit-based fasting and milk offerings; at Lingaraj Temple, Bhubaneswar, devotees fast until the Mahadeep is carried up the spire around 10 PM or midnight, and the fast then ends."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Kashmir (Herath)",
+   "note": "Walnuts soaked in water are kept overnight in a clay pot and distributed as prasad in place of sweets; the pot is worshipped in the form of Watuk (Vatuk) Bhairav."
+  },
+  {
+   "region": "Varanasi",
+   "note": "Devotees offer milk, water, honey and bael leaves to the linga at Kashi Vishwanath."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Temples perform abhishekam with milk, curd, honey, sugarcane juice and water."
+  },
+  {
+   "region": "South India",
+   "note": "Abhishekam uses milk, tender coconut water, sandalwood paste, vibhuti and bilva leaves."
+  },
+  {
+   "region": "Western India",
+   "note": "Panchamrit of milk, curd, honey, sugar and ghee is distributed afterwards as prasad."
+  }
+ ],
+ "image": "/festivals/maha-shivaratri.jpg",
+ "attireByRegion": [
+  {
+   "region": "Varanasi & North India",
+   "note": "Simple white or earthy clothing for the all-night vigil; rudraksha malas and vibhuti (sacred ash) on the forehead."
+  },
+  {
+   "region": "Ujjain (Bhasma Aarti)",
+   "note": "Traditional dress for the pre-dawn aarti; men often in dhoti, draped with a shawl against the February cold."
+  },
+  {
+   "region": "Himalayan & ascetic orders",
+   "note": "Naga sadhus and aghoris in ash and minimal cloth; lay devotees in saffron."
+  },
+  {
+   "region": "South India (Chidambaram)",
+   "note": "Women in silk sarees, men in veshti with angavastram, for the Nataraja abhishekams and dance offerings."
+  }
+ ],
+ "dates2026": "15 February 2026",
+ "dates2027": "6 March 2027",
+ "dateNote": "Maha Shivaratri falls on the Chaturdashi of the dark fortnight of Phalguna (Magha in some regions). The worship is a night-long vigil through four prahars; the date shifts across Feb–March each year.",
+ "mythology": "Many sacred events are tied to this night. It is held to be the night Shiva performed the Tandava — the cosmic dance of creation, preservation and dissolution — and the night of his marriage to Parvati. It is also the night Shiva manifested as the Lingodbhava, an infinite column of fire whose top and base neither Brahma nor Vishnu could find, humbling their pride. And during the churning of the ocean, when the deadly halahala poison emerged, Shiva drank it to save creation, holding it in his throat (which turned blue — Neelkantha); the night-long vigil honours his sacrifice.",
+ "history": "Maha Shivaratri is attested in the Puranas and in centuries of temple tradition across the Shaiva world. The all-night abhishekam at the twelve Jyotirlingas, the Bhasma Aarti of Ujjain, and the gathering of ascetic orders (naga sadhus, aghoris) are traditions documented over many generations.",
+ "ritualSteps": [
+  {
+   "when": "Day",
+   "step": "Observe the fast (nirjala or fruit-only) and prepare for a night of worship rather than feasting."
+  },
+  {
+   "when": "First prahar (dusk)",
+   "step": "Bathe the Shiva-linga with water and milk; offer bilva (bael) leaves, chant “Om Namah Shivaya”."
+  },
+  {
+   "when": "Through four prahars (night)",
+   "step": "Repeat abhishekam each prahar with milk, curd, honey, ghee and sugar; offer bhang, dhatura and cold water; recite the Mahamrityunjaya mantra."
+  },
+  {
+   "when": "All night",
+   "step": "Keep the jagaran (vigil) — staying awake and inwardly alert is itself the worship; the planetary alignment is said to raise energy upward."
+  },
+  {
+   "when": "Next morning",
+   "step": "Break the fast after the final aarti with simple satvik food."
+  }
+ ],
+ "regional": [
+  {
+   "region": "The Jyotirlingas",
+   "note": "Kashi Vishwanath, Somnath, Mahakaleshwar and Kedarnath see lakhs queue through the night for linga darshan and abhishek."
+  },
+  {
+   "region": "Ujjain",
+   "note": "The unique Bhasma Aarti of Mahakaleshwar — the linga anointed with sacred ash before dawn (advance permission needed)."
+  },
+  {
+   "region": "Himalayan & ascetic orders",
+   "note": "Naga sadhus and aghoris gather; bhang, rudraksha and the trishul are central."
+  },
+  {
+   "region": "Chidambaram (Tamil Nadu)",
+   "note": "Shiva as Nataraja, the cosmic dancer — special abhishekams and classical dance offerings."
+  },
+  {
+   "region": "Across India",
+   "note": "Temples stay open all night; the continuous sound of bells and “Har Har Mahadev”."
+  }
+ ],
+ "attire": [
+  "Simple, clean traditional clothes suited to a night of worship",
+  "Many wear white or earthy tones; rudraksha malas and vibhuti (sacred ash)",
+  "Women: sarees or salwar suits in modest colours",
+  "Comfortable wear for the long night-vigil and temple queues"
+ ],
+ "name": "Maha Shivaratri",
+ "alsoKnown": "The Great Night of Shiva",
+ "emoji": "🔱",
+ "accent": "#1565C0",
+ "deity": "Lord Shiva",
+ "deityGroup": "Shiva",
+ "deityNote": "The night Shiva performs the cosmic dance of creation, preservation and dissolution; also marks the union of Shiva and Parvati.",
+ "season": "Winter",
+ "months": [
+  2,
+  3
+ ],
+ "whenText": "February–March (the 14th night of the dark fortnight of Phalguna/Magha)",
+ "calendarBasis": "Chaturdashi of Krishna paksha, Magha/Phalguna",
+ "duration": "1 night (observed through four prahars)",
+ "regionText": "All 12 Jyotirlingas and every Shiva temple in India",
+ "significance": "Maha Shivaratri, the “great night of Shiva,” is the most sacred night for the worship of Mahadeva. Tradition holds it to be the night Shiva performed the Tandava — the dance of cosmic creation, preservation and dissolution — and the night of his marriage to Parvati. Spiritually it is a night of stillness and ascent: the planetary positions are said to raise natural energy upward, so devotees keep vigil and stay awake, turning the night into a meditation. Fasting and the all-night worship of the Shiva-linga are believed to wash away accumulated sin and bestow liberation.",
+ "howToCelebrate": [
+  "Fast through the day (nirjala or fruit-only) and keep a night-long vigil (jagaran).",
+  "Perform the abhishekam of the Shiva-linga through the four prahars of the night — with water, milk, honey, curd, ghee and sugar.",
+  "Offer bilva (bael) leaves, bhang, dhatura and cold water; chant “Om Namah Shivaya” and the Mahamrityunjaya mantra.",
+  "Stay awake and inwardly alert — the vigil itself is the worship."
+ ],
+ "howCelebrated": [
+  "At the Jyotirlingas — Kashi Vishwanath, Somnath, Mahakaleshwar, Kedarnath — lakhs queue through the night for linga darshan and abhishek.",
+  "Ujjain: the unique Bhasma Aarti of Mahakaleshwar, the linga anointed with sacred ash.",
+  "Himalayan & ascetic traditions: Naga sadhus and aghoris gather; bhang and rudraksha are central.",
+  "Isha / Coimbatore and many cities: mass night-long satsang and meditation around the festival.",
+  "Across India: temples stay open all night; the sound of “Har Har Mahadev” and bells is continuous."
+ ],
+ "food": [
+  "Vrat fare — sabudana khichdi/vada, kuttu puri, singhare ki aloo",
+  "Thandai and bhang (traditional in the North)",
+  "Fruits, makhana, sweet-potato",
+  "Fast-breaking the next morning with simple satvik food"
+ ],
+ "prasad": [
+  "Bilva leaves, milk and water offered on the linga",
+  "Bhang, dhatura and cannabis-leaf (traditional offerings)",
+  "Panchamrit from the abhishekam"
+ ],
+ "dance": [
+  {
+   "name": "Natesha / Bharatanatyam before Nataraja",
+   "note": "At Chidambaram, Shiva as Nataraja — the cosmic dancer — is central; classical dancers perform in his honour."
+  },
+  {
+   "name": "Tandava-themed temple performances",
+   "note": "Shiva-tandava stotra recitation and dance across Shaiva temples."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Kashi Vishwanath (Jyotirlinga)",
+   "slug": "kashi-vishwanath-temple",
+   "place": "Varanasi, Uttar Pradesh"
+  },
+  {
+   "name": "Mahakaleshwar (Bhasma Aarti)",
+   "slug": "mahakaleshwar-temple",
+   "place": "Ujjain, Madhya Pradesh"
+  },
+  {
+   "name": "Somnath (Jyotirlinga)",
+   "slug": "somnath-temple",
+   "place": "Prabhas Patan, Gujarat"
+  },
+  {
+   "name": "Chidambaram Nataraja Temple",
+   "slug": "chidambaram-nataraja-temple",
+   "place": "Tamil Nadu"
+  },
+  {
+   "name": "Kedarnath",
+   "slug": "kedarnath-temple",
+   "place": "Uttarakhand (winter darshan at Ukhimath)"
+  }
+ ],
+ "greeting": "Har Har Mahadev!",
+ "tip": "Ujjain’s Bhasma Aarti on Shivaratri is extraordinary but needs advance permission/booking. For all-night linga abhishek, Kashi Vishwanath and Somnath are unmatched."
+}

@@ -1,0 +1,120 @@
+{
+ "slug": "holla-mohalla",
+ "foodByRegion": [
+  {
+   "region": "Anandpur Sahib (langar)",
+   "note": "Villagers around Anandpur run langars as sewa, supplying wheat flour, rice, vegetables, milk and sugar. Women cook, others wash utensils, and everyone eats together seated in rows (pangat). The food is vegetarian."
+  },
+  {
+   "region": "Nihang camps",
+   "note": "Nihang groups bring their own grain and cook, with breakfasts such as stuffed parathas or plain rotis depending on their means."
+  },
+  {
+   "region": "Sweets of the mela",
+   "note": "Halwa and jalebi are popular festive treats."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Anandpur Sahib and gurdwaras",
+   "note": "After the morning prayers and readings from the Guru Granth Sahib, karah prasad (wheat flour, ghee and sugar) is distributed to all in the sangat."
+  }
+ ],
+ "image": "/festivals/holla-mohalla.jpg",
+ "name": "Hola Mohalla",
+ "alsoKnown": "Holla Mohalla; the Sikh festival of valour",
+ "emoji": "⚔️",
+ "accent": "#1565C0",
+ "deity": "The Khalsa martial tradition (Guru Gobind Singh)",
+ "deityGroup": "Sikh",
+ "deityNote": "A Sikh festival of martial-arts displays and valour, begun by Guru Gobind Singh, held the day after Holi at Anandpur Sahib.",
+ "season": "Spring",
+ "months": [
+  3
+ ],
+ "whenText": "March (the day after Holi, in Chaitra)",
+ "calendarBasis": "Chaitra Krishna Pratipada — the day after Holi",
+ "duration": "3 days",
+ "dates2026": "5 March 2026 (day after Holi)",
+ "dates2027": "23 March 2027",
+ "dateNote": "Hola Mohalla is held the day after Holi and runs about three days. Dates shift with Holi, across March.",
+ "regionText": "Anandpur Sahib (Punjab) above all, and Sikh communities everywhere",
+ "significance": "Hola Mohalla is the Sikh festival of valour and martial spirit, a counterpoint to the colour-play of Holi. Established by the tenth Guru, Guru Gobind Singh, it is a time for the Khalsa to display courage, discipline and readiness through mock battles, martial arts and feats of horsemanship — a living reminder of the warrior-saint ideal and the duty to defend righteousness.",
+ "mythology": "Where Holi is play, Guru Gobind Singh gave the Sikhs Hola Mohalla as a day of “manly” valour — the masculine “Hola” to Holi’s feminine name — training the community in arms and courage. It embodies the sant-sipahi (saint-soldier) ideal at the heart of the Khalsa, founded by the same Guru.",
+ "history": "Guru Gobind Singh began Hola Mohalla at Anandpur Sahib in 1701, holding mock battles and military exercises to keep the Khalsa battle-ready. It has been observed there every year since and is now a grand three-day festival.",
+ "ritualSteps": [
+  {
+   "when": "Ardas & kirtan",
+   "step": "Begin with prayers and kirtan at the takht and gurdwaras."
+  },
+  {
+   "when": "Gatka & displays",
+   "step": "The Nihang Sikhs perform Gatka (martial arts), tent-pegging, bareback horse-riding and mock battles."
+  },
+  {
+   "when": "Nagar procession",
+   "step": "A grand procession of the Nihangs in their blue bana winds through Anandpur Sahib."
+  },
+  {
+   "when": "Langar",
+   "step": "Share in the langar that feeds the lakhs of pilgrims through the festival."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Anandpur Sahib (Punjab)",
+   "note": "The epicentre — three days of Nihang martial displays, processions and langar."
+  },
+  {
+   "region": "Punjab (statewide)",
+   "note": "Gurdwaras hold kirtan, Gatka displays and langar."
+  },
+  {
+   "region": "Sikh communities worldwide",
+   "note": "Mark the day with martial-arts demonstrations and seva."
+  }
+ ],
+ "food": [
+  "Langar — the free community meal for all",
+  "Kada prasad (sacred halwa)",
+  "Traditional Punjabi fare"
+ ],
+ "prasad": [
+  "Kada prasad",
+  "Langar as sanctified sharing"
+ ],
+ "dance": [
+  {
+   "name": "Gatka",
+   "note": "The Sikh martial art of the sword and staff — the heart of Hola Mohalla."
+  },
+  {
+   "name": "Nihang horsemanship",
+   "note": "Feats of bareback riding, tent-pegging and mock combat."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Takht Sri Keshgarh Sahib",
+   "q": "Anandpur Sahib gurdwara",
+   "place": "Anandpur Sahib — the birthplace of the Khalsa"
+  },
+  {
+   "name": "Golden Temple",
+   "slug": "golden-temple-amritsar",
+   "place": "Amritsar, Punjab"
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Anandpur Sahib (Nihangs)",
+   "note": "The Nihang Sikhs wear their distinctive deep-blue (and saffron) bana robes with tall, layered turbans (dumalla) and traditional weapons."
+  },
+  {
+   "region": "Punjab (general)",
+   "note": "Men in kurta-pyjama with turbans, women in salwar-kameez with dupatta; head covered in the gurdwara."
+  }
+ ],
+ "greeting": "Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh!",
+ "tip": "Anandpur Sahib during Hola Mohalla is unforgettable — the Nihang Sikhs’ Gatka and horsemanship are a thrilling display of the Khalsa’s warrior tradition."
+}

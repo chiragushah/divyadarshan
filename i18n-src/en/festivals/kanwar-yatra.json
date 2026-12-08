@@ -1,0 +1,159 @@
+{
+ "slug": "kanwar-yatra",
+ "foodByRegion": [
+  {
+   "region": "Meerut–Delhi camps",
+   "note": "Roadside camps run by organisations serve vegetarian meals cooked without onion and garlic, from poha, jalebi and chhole-puri to pulao, kheer, halwa and lassi, with kesar doodh in clay kulhads after the journey. Many camps now also serve modern snacks such as pasta and momos."
+  },
+  {
+   "region": "Fasting kanwariyas (camps in Uttar Pradesh and Delhi)",
+   "note": "Falahari meals of kuttu (buckwheat) and singhara (water chestnut) flour, potato curry and seasonal fruit; most devotees also fast on the Mondays of Shravan."
+  },
+  {
+   "region": "Sultanganj to Deoghar (Bihar–Jharkhand)",
+   "note": "Pilgrims keep to a vegetarian diet and brahmacharya; many avoid rice and salt, and some live only on fruit or fruit juice."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Haridwar and the Delhi–Uttar Pradesh highways",
+   "note": "Saffron clothes, worn barefoot on the walk, with the decorated kanwar carried on the shoulder."
+  },
+  {
+   "region": "Sultanganj to Deoghar (regular kanwariyas)",
+   "note": "Saffron clothes."
+  },
+  {
+   "region": "Sultanganj to Deoghar (Dak Bam)",
+   "note": "Those who run the route within about 24 hours wear white, with name and contact details written on the back, and carry a whistle, torch, stick and ghungroo belt."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Deoghar (Baidyanath Dham)",
+   "note": "Pilgrims bring back Deoghar peda, chuda and elaichi-dana as prasad."
+  },
+  {
+   "region": "Sultanganj and Baidyanath Dham",
+   "note": "Ganga water is collected at Ajgaibinath Dham, Sultanganj and carried about 105 km barefoot, without the containers touching the ground, to be offered to Shiva at Baidyanath; pilgrims may bathe in the Shivganga pond near the temple first."
+  }
+ ],
+ "image": "/festivals/kanwar-yatra.jpg",
+ "dates2026": "Through Shravan — ~10 July to 9 August 2026 (peaks on Shravan Shivaratri, ~11 Aug)",
+ "dates2027": "Through Shravan — late July to late August 2027",
+ "dateNote": "The Kanwar Yatra runs through the lunar month of Shravan; it peaks on the Mondays of Shravan and on Shravan Shivaratri (the Chaturdashi), when the Ganga water is poured on the linga. Dates shift across July–August.",
+ "mythology": "The yatra recalls the churning of the ocean (Samudra Manthan): when the deadly halahala poison emerged and threatened all creation, Lord Shiva drank it, and the gods poured Ganga water over him to cool its burning. Tradition also credits Ravana, and later Parashurama, as among the first kanwariyas who carried Ganga water to bathe the Shiva-linga. The cooling Ganga water offered to the linga in Shravan is an act of gratitude for that sacrifice.",
+ "history": "Once a smaller observance, the Kanwar Yatra has grown into one of the largest annual foot-pilgrimages on earth, with tens of millions of saffron-clad kanwariyas walking the routes of North India each Shravan.",
+ "ritualSteps": [
+  {
+   "when": "Collect",
+   "step": "Gather holy Ganga water in the kanwar pots from a sacred source — Haridwar, Gaumukh or Sultanganj."
+  },
+  {
+   "when": "The walk",
+   "step": "Walk barefoot, keeping the kanwar off the ground at all times; maintain celibacy, purity and satvik food."
+  },
+  {
+   "when": "Chant",
+   "step": "Move to the cry of “Bol Bam” and “Har Har Mahadev”; rest at the roadside shivirs (camps) that feed and shelter the pilgrims."
+  },
+  {
+   "when": "Jalabhishek",
+   "step": "Pour the carried Ganga water over the Shiva-linga — ideally on a Shravan Monday or Shravan Shivaratri."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Sultanganj → Deoghar",
+   "note": "The famed ~100 km Dak Bam barefoot route to Baidyanath Dham, one of the Jyotirlingas."
+  },
+  {
+   "region": "Haridwar & Gaumukh",
+   "note": "Major Ganga water-collection points; highways turn saffron with walking kanwariyas."
+  },
+  {
+   "region": "Kashi Vishwanath (Varanasi)",
+   "note": "Huge Shravan crowds for jalabhishek at the Jyotirlinga."
+  },
+  {
+   "region": "Neelkanth Mahadev (Uttarakhand)",
+   "note": "A major Shravan destination near Rishikesh."
+  }
+ ],
+ "attire": [
+  "Saffron (kesariya) clothing is the mark of the kanwariya",
+  "Barefoot throughout the walk",
+  "Simple, pure Shravan attire",
+  "A rudraksha mala and tilak of vibhuti"
+ ],
+ "name": "Kanwar Yatra",
+ "alsoKnown": "Kanvar Yatra; Bol Bam; the Shravan pilgrimage",
+ "emoji": "🧡",
+ "accent": "#2E7D32",
+ "deity": "Lord Shiva",
+ "deityGroup": "Shiva",
+ "deityNote": "During the holy month of Shravan, devotees (kanwariyas) carry Ganga water on foot to bathe the Shiva-linga; linked to the samudra-manthan, when Shiva drank the poison and was cooled with Ganga water.",
+ "season": "Monsoon",
+ "months": [
+  7,
+  8
+ ],
+ "whenText": "July–August (through the month of Shravan)",
+ "calendarBasis": "Shravan maas; peaks on the Mondays and on Shivaratri of Shravan",
+ "duration": "Through Shravan (weeks)",
+ "regionText": "North India — Haridwar, Gaumukh, Sultanganj→Deoghar, and Jyotirlinga routes",
+ "significance": "The Kanwar Yatra is a vast annual Shiva pilgrimage during the sacred month of Shravan. Devotees called kanwariyas, dressed in saffron, walk barefoot for tens or hundreds of kilometres carrying kanwars — decorated slings holding pots of holy water collected from the Ganga (at Haridwar, Gaumukh or Sultanganj) — to pour over the Shiva-linga at their home or a famous temple. It recalls the churning of the ocean, when Shiva swallowed the deadly halahala poison to save creation; the cooling Ganga water offered to the linga is an act of gratitude and devotion. It is among the largest and most intense foot-pilgrimages on earth.",
+ "howToCelebrate": [
+  "Collect holy Ganga water in the kanwar pots from a sacred source (Haridwar, Gaumukh, Sultanganj).",
+  "Walk barefoot and keep the kanwar off the ground at all times; maintain purity, celibacy and satvik food.",
+  "Chant “Bol Bam” and “Har Har Mahadev” through the journey.",
+  "Offer the carried Ganga water (jalabhishek) over the Shiva-linga, ideally on a Shravan Monday or Shravan Shivaratri."
+ ],
+ "howCelebrated": [
+  "Highways in the North turn saffron with millions of kanwariyas walking day and night in Shravan.",
+  "Sultanganj → Baidyanath Dham (Deoghar): the famed ~100 km barefoot Dak Bam route to one of the Jyotirlingas.",
+  "Haridwar and Gaumukh are major water-collection points; Kashi Vishwanath and Neelkanth Mahadev see huge crowds.",
+  "Camps (shivirs) along the routes offer the kanwariyas food, rest and medical aid."
+ ],
+ "food": [
+  "Strictly satvik Shravan food — no onion, garlic or non-veg",
+  "Fruit, milk and sabudana",
+  "Langar / bhandara at roadside camps",
+  "Fasting on Shravan Mondays"
+ ],
+ "prasad": [
+  "Ganga water (jalabhishek) and bilva leaves",
+  "Bhang and dhatura (traditional Shiva offerings)",
+  "Prasad from the Jyotirlinga temples"
+ ],
+ "dance": [
+  {
+   "name": "Bol Bam chants & DJ troupes",
+   "note": "Groups move to devotional “Bol Bam” songs; the atmosphere is part austerity, part celebration."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Kashi Vishwanath (Jyotirlinga)",
+   "slug": "kashi-vishwanath-temple",
+   "place": "Varanasi — Shravan jalabhishek"
+  },
+  {
+   "name": "Baidyanath Dham, Deoghar (Jyotirlinga)",
+   "q": "Baidyanath Dham Deoghar",
+   "place": "Jharkhand — the Dak Bam route"
+  },
+  {
+   "name": "Haridwar Har Ki Pauri",
+   "slug": "haridwar-har-ki-pauri",
+   "place": "Haridwar — Ganga water source"
+  },
+  {
+   "name": "Neelkanth Mahadev",
+   "q": "Neelkanth Mahadev Rishikesh",
+   "place": "near Rishikesh, Uttarakhand"
+  }
+ ],
+ "greeting": "Bol Bam! Har Har Mahadev!",
+ "tip": "Shravan Mondays and Shravan Shivaratri are the most charged (and most crowded) days for jalabhishek. If you drive in the North during Shravan, expect kanwar routes and plan around them."
+}

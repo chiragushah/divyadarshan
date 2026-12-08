@@ -1,0 +1,141 @@
+{
+ "slug": "dhanteras",
+ "foodByRegion": [
+  {
+   "region": "Tamil Nadu",
+   "note": "In Tamil homes a herbal marundu (lehyam) is made a day or two before Deepavali and eaten first thing on Deepavali morning; Wikipedia ties it to Dhanatrayodashi and Dhanvantari, which other sources did not confirm."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Maharashtra",
+   "note": "Dry coriander seeds (dhane) lightly pounded with jaggery (gul) are offered as naivedya."
+  },
+  {
+   "region": "Many regions",
+   "note": "Offerings include suji sheera or halwa, almonds and other nuts, milk and sugar, and panchamrit (milk, curd, ghee, honey and sugar); some regions make banana or carrot sweets."
+  }
+ ],
+ "image": "/festivals/dhanteras.jpg",
+ "attireByRegion": [
+  {
+   "region": "North India",
+   "note": "Festive new clothes to begin Diwali — sarees and suits for women, kurta-pyjama for men; gold bought and worn."
+  },
+  {
+   "region": "Gujarat & Rajasthan",
+   "note": "Bandhani and brocade; traders dress well for the Lakshmi-Kubera and Chopda (ledger) worship."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Traditional wear — nauvari sarees and kurta — for the evening Lakshmi puja and Yama Deepam."
+  }
+ ],
+ "dates2026": "6 November 2026",
+ "dates2027": "27 October 2027",
+ "dateNote": "Dhanteras is the Trayodashi of the dark fortnight of Kartik — the first of the five days of Diwali, two days before Lakshmi Puja. Dates shift with Diwali.",
+ "mythology": "Dhanteras marks the appearance of Lord Dhanvantari — the divine physician who rose from the churning of the ocean holding the pot of amrit, the patron deity of Ayurveda. It is also the day to welcome Lakshmi and Kubera, the treasurer of the gods, for the year ahead. A beloved legend tells of the young son of King Hima, fated to die of snakebite on the fourth day of his marriage; his clever wife kept him awake all night with stories and songs, and piled her gold ornaments and lit lamps at the door — so that when Yama came as a serpent, he was dazzled by the blaze and could not enter. The lamps (Yama Deepam) and the buying of gold trace to this tale.",
+ "history": "Observed as National Ayurveda Day in honour of Dhanvantari, Dhanteras is also one of the biggest gold- and utensil-buying days of the Indian year, opening the Diwali festival.",
+ "ritualSteps": [
+  {
+   "when": "Daytime",
+   "step": "Buy gold, silver or new metal utensils — a symbol of incoming prosperity."
+  },
+  {
+   "when": "Evening",
+   "step": "Clean and light the home; draw Lakshmi’s footprints and rangoli at the entrance."
+  },
+  {
+   "when": "Pradosh kaal",
+   "step": "Worship Lakshmi, Kubera and Dhanvantari for wealth and health."
+  },
+  {
+   "when": "After dusk",
+   "step": "Light the Yama Deepam — a lamp for Yama — at the doorway, facing south, for protection from untimely death."
+  }
+ ],
+ "regional": [
+  {
+   "region": "North & West India",
+   "note": "Markets boom with gold, silver and utensil buying; homes and shops are cleaned and lit."
+  },
+  {
+   "region": "Trading communities",
+   "note": "Businesses perform special Lakshmi–Kubera puja to open the festive financial season."
+  },
+  {
+   "region": "Ayurveda practitioners",
+   "note": "Honour Dhanvantari; the day is marked as Ayurveda Day."
+  }
+ ],
+ "attire": [
+  "Festive traditional wear to begin Diwali",
+  "Women: bright sarees or suits; Men: kurta-pyjama",
+  "New clothes and gold jewellery are auspicious"
+ ],
+ "name": "Dhanteras",
+ "alsoKnown": "Dhanatrayodashi; Dhanvantari Trayodashi; Yama Deepam",
+ "emoji": "🪙",
+ "accent": "#F9A825",
+ "deity": "Goddess Lakshmi, Lord Kubera & Lord Dhanvantari",
+ "deityGroup": "Devi / Shakti",
+ "deityNote": "Opens the five days of Diwali; worships Lakshmi and Kubera for prosperity and Dhanvantari (the physician of the gods) for health. “Dhan” = wealth.",
+ "season": "Autumn",
+ "months": [
+  10,
+  11
+ ],
+ "whenText": "October–November (thirteenth day of the dark fortnight of Kartik, two days before Diwali)",
+ "calendarBasis": "Trayodashi of Krishna paksha, Kartik",
+ "duration": "1 day",
+ "regionText": "All of North & West India; the start of the Diwali festival",
+ "significance": "Dhanteras opens the five-day Diwali festival with the worship of wealth, prosperity and health. It honours Goddess Lakshmi and Kubera, the treasurer of the gods, and also marks the appearance of Lord Dhanvantari — the divine physician who arose from the churning of the ocean bearing the pot of amrit, and the patron deity of Ayurveda (hence it is also observed as National Ayurveda Day). Buying gold, silver or new utensils on this day is believed to invite ever-growing fortune, and lamps lit at the threshold welcome Lakshmi. The Yama Deepam lamp is lit at night to ward off untimely death.",
+ "howToCelebrate": [
+  "Buy gold, silver, or new metal utensils — a symbol of incoming prosperity.",
+  "Clean and light the home; draw Lakshmi’s footprints and rangoli at the entrance.",
+  "Worship Lakshmi, Kubera and Dhanvantari in the evening (Pradosh kaal).",
+  "Light the Yama Deepam — a lamp for Yama — at the doorway after dusk for protection."
+ ],
+ "howCelebrated": [
+  "Markets boom with gold, silver and utensil buying — one of the biggest shopping days of the year.",
+  "Homes and shops are cleaned, lit and decorated to welcome Lakshmi.",
+  "Traders and businesses perform special Lakshmi–Kubera puja to open the festive season.",
+  "Ayurveda practitioners honour Dhanvantari; the day is marked as Ayurveda Day."
+ ],
+ "food": [
+  "Festive sweets and dry-fruit mithai",
+  "Besan and coconut ladoo",
+  "New-utensil first-use dishes",
+  "Prasad of batasha and sugar"
+ ],
+ "prasad": [
+  "Coriander seeds (dhania) — a traditional Dhanteras offering",
+  "Sweets and coins offered to Lakshmi-Kubera",
+  "Kheel-batasha"
+ ],
+ "dance": [
+  {
+   "name": "Lamp-lighting & aarti",
+   "note": "A home-and-market festival of lights and Lakshmi aarti rather than public dance."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Mahalaxmi Temple",
+   "q": "Mahalaxmi Temple Mumbai",
+   "place": "Mumbai — Lakshmi worship"
+  },
+  {
+   "name": "Sri Venkateswara Temple",
+   "slug": "tirumala-venkateswara-temple",
+   "place": "Tirupati — prosperity darshan"
+  },
+  {
+   "name": "Dhanvantari temples",
+   "q": "Dhanvantari temple",
+   "place": "Health & Ayurveda worship"
+  }
+ ],
+ "greeting": "Shubh Dhanteras!",
+ "tip": "Dhanteras is the most auspicious day of the year to buy gold or silver. Don’t forget the Yama Deepam lamp at the doorway after dusk — a lovely, lesser-known tradition."
+}

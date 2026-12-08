@@ -6,6 +6,8 @@ import { useSession, signOut } from "next-auth/react";
 import { ChevronDown, Menu, X } from "lucide-react";
 import Logo from "@/components/Logo";
 import GoogleTranslate from "@/components/translate/GoogleTranslate";
+import LangToggle from "@/components/i18n/LangToggle";
+import { useT } from "@/lib/i18n/client";
 import GaneshaStrip from "@/components/nav/GaneshaStrip";
 
 type Item = { href: string; label: string; desc: string };
@@ -101,6 +103,7 @@ export default function Navbar() {
   const [mobileGroup, setMobileGroup] = useState<string | null>(null);
   const barRef = useRef<HTMLDivElement>(null);
   const best = bestItem(pathname);
+  const t = useT();
 
   // Close menus on navigation, outside click and Escape.
   useEffect(() => { setOpen(null); setMobileOpen(false); }, [pathname]);
@@ -112,7 +115,7 @@ export default function Navbar() {
     return () => { document.removeEventListener("mousedown", onDown); document.removeEventListener("keydown", onKey); };
   }, []);
 
-  const firstName = session?.user?.name?.split(" ")[0] || "Account";
+  const firstName = session?.user?.name?.split(" ")[0] || t("Account");
   const accountItems: Item[] = [
     { href: "/profile", label: "Profile", desc: "" },
     { href: "/manifest/my-sankalpas", label: "My Sankalpas", desc: "" },
@@ -138,7 +141,7 @@ export default function Navbar() {
                   if (!g.items) {
                     return (
                       <Link key={g.label} href={g.href!} className="dd-top" data-active={active} aria-current={active ? "page" : undefined}>
-                        {g.label}
+                        {t(g.label)}
                       </Link>
                     );
                   }
@@ -147,15 +150,15 @@ export default function Navbar() {
                     <div key={g.label} style={{ position: "relative" }} onMouseEnter={() => setOpen(g.label)} onMouseLeave={() => setOpen(null)}>
                       <button className="dd-top" data-active={active} aria-haspopup="true" aria-expanded={isOpen}
                         onClick={() => setOpen(isOpen ? null : g.label)}>
-                        {g.label}
+                        {t(g.label)}
                         <ChevronDown size={14} aria-hidden style={{ opacity: .55, transform: isOpen ? "rotate(180deg)" : "none", transition: "transform .15s" }} />
                       </button>
                       {isOpen && (
                         <div className="dd-panel" role="menu">
                           {g.items.map((it) => (
                             <Link key={it.href} href={it.href} role="menuitem" className="dd-item" aria-current={best === it.href ? "page" : undefined}>
-                              <span className="t">{it.label}</span>
-                              <span className="d">{it.desc}</span>
+                              <span className="t">{t(it.label)}</span>
+                              <span className="d">{t(it.desc)}</span>
                             </Link>
                           ))}
                         </div>
@@ -166,6 +169,7 @@ export default function Navbar() {
               </div>
 
               <div style={{ display: "flex", alignItems: "center", marginLeft: "auto", gap: 4 }}>
+                <LangToggle />
                 <GoogleTranslate />
                 <span className="dd-div" aria-hidden />
                 {session ? (
@@ -182,26 +186,26 @@ export default function Navbar() {
                       <div className="dd-panel right" role="menu">
                         {accountItems.map((it) => (
                           <Link key={it.href} href={it.href} role="menuitem" className="dd-item" aria-current={pathname === it.href ? "page" : undefined}>
-                            <span className="t">{it.label}</span>
+                            <span className="t">{t(it.label)}</span>
                           </Link>
                         ))}
                         <div style={{ borderTop: "1px solid #eee9e1", margin: "6px 0" }} />
                         <button role="menuitem" onClick={() => signOut()} className="dd-item" style={{ width: "100%", textAlign: "left", background: "none", border: 0, borderLeft: "2px solid transparent", cursor: "pointer" }}>
-                          <span className="t">Sign out</span>
+                          <span className="t">{t("Sign out")}</span>
                         </button>
                       </div>
                     )}
                   </div>
                 ) : (
                   <>
-                    <Link href="/auth/signin" className="dd-ghost">Sign in</Link>
-                    <Link href="/auth/signup" className="dd-cta">Create account</Link>
+                    <Link href="/auth/signin" className="dd-ghost">{t("Sign in")}</Link>
+                    <Link href="/auth/signup" className="dd-cta">{t("Create account")}</Link>
                   </>
                 )}
               </div>
             </div>
 
-            <button className="flex md:hidden" aria-label={mobileOpen ? "Close menu" : "Open menu"} aria-expanded={mobileOpen}
+            <button className="flex md:hidden" aria-label={mobileOpen ? t("Close menu") : t("Open menu")} aria-expanded={mobileOpen}
               onClick={() => setMobileOpen(!mobileOpen)}
               style={{ marginLeft: "auto", padding: 8, borderRadius: 4, border: "1px solid #e6e1d9", background: "#fff", cursor: "pointer", alignItems: "center" }}>
               {mobileOpen ? <X size={20} color="#333" /> : <Menu size={20} color="#333" />}
@@ -213,19 +217,19 @@ export default function Navbar() {
           <div style={{ background: "#fff", borderTop: "1px solid #e6e1d9", padding: "4px 24px 20px", maxHeight: "calc(100vh - 110px)", overflowY: "auto" }}>
             {NAV.map((g) => {
               if (!g.items) {
-                return <Link key={g.label} href={g.href!} className="dd-m-link" onClick={() => setMobileOpen(false)}>{g.label}</Link>;
+                return <Link key={g.label} href={g.href!} className="dd-m-link" onClick={() => setMobileOpen(false)}>{t(g.label)}</Link>;
               }
               const isOpen = mobileGroup === g.label;
               return (
                 <div key={g.label}>
                   <button className="dd-m-head" aria-expanded={isOpen} onClick={() => setMobileGroup(isOpen ? null : g.label)}>
-                    {g.label}
+                    {t(g.label)}
                     <ChevronDown size={16} aria-hidden style={{ opacity: .6, transform: isOpen ? "rotate(180deg)" : "none" }} />
                   </button>
                   {isOpen && (
                     <div style={{ padding: "2px 0 8px", borderBottom: "1px solid #eee9e1" }}>
                       {g.items.map((it) => (
-                        <Link key={it.href} href={it.href} className="dd-m-sub" aria-current={best === it.href ? "page" : undefined} onClick={() => setMobileOpen(false)}>{it.label}</Link>
+                        <Link key={it.href} href={it.href} className="dd-m-sub" aria-current={best === it.href ? "page" : undefined} onClick={() => setMobileOpen(false)}>{t(it.label)}</Link>
                       ))}
                     </div>
                   )}
@@ -234,30 +238,30 @@ export default function Navbar() {
             })}
 
             <div style={{ padding: "16px 0 12px", borderBottom: "1px solid #eee9e1" }}>
-              <div style={{ fontSize: 12, color: "#7a7368", marginBottom: 8 }}>Language</div>
-              <GoogleTranslate />
+              <div style={{ fontSize: 12, color: "#7a7368", marginBottom: 8 }}>{t("Language")}</div>
+              <div style={{ display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}><LangToggle /><GoogleTranslate /></div>
             </div>
             <div id="mobile-pwa-install" style={{ marginTop: 12 }} />
             <button onClick={() => { setMobileOpen(false); (document.querySelector("[data-contribution-btn]") as HTMLElement)?.click(); }}
               style={{ width: "100%", margin: "14px 0 0", padding: "11px 0", borderRadius: 4, border: "1px solid #8B1A1A", background: "#fff", color: "#8B1A1A", fontWeight: 600, fontSize: 14, cursor: "pointer" }}>
-              Contribute to DivyaDarshanam
+              {t("Contribute to DivyaDarshanam")}
             </button>
 
             <div style={{ paddingTop: 16 }}>
               {session?.user ? (
                 <div>
-                  <div style={{ fontSize: 14, fontWeight: 600, color: "#1f1c18" }}>{session.user.name || "Pilgrim"}</div>
+                  <div style={{ fontSize: 14, fontWeight: 600, color: "#1f1c18" }}>{session.user.name || t("Pilgrim")}</div>
                   <div style={{ fontSize: 12.5, color: "#7a7368", marginBottom: 6 }}>{session.user.email}</div>
                   {accountItems.map((it) => (
-                    <Link key={it.href} href={it.href} className="dd-m-sub" style={{ paddingLeft: 0 }} onClick={() => setMobileOpen(false)}>{it.label}</Link>
+                    <Link key={it.href} href={it.href} className="dd-m-sub" style={{ paddingLeft: 0 }} onClick={() => setMobileOpen(false)}>{t(it.label)}</Link>
                   ))}
                   <button onClick={() => { signOut(); setMobileOpen(false); }}
-                    style={{ width: "100%", marginTop: 10, padding: "11px 0", borderRadius: 4, border: "1px solid #d9d3c8", background: "#fff", color: "#3a3631", fontSize: 14, fontWeight: 500, cursor: "pointer" }}>Sign out</button>
+                    style={{ width: "100%", marginTop: 10, padding: "11px 0", borderRadius: 4, border: "1px solid #d9d3c8", background: "#fff", color: "#3a3631", fontSize: 14, fontWeight: 500, cursor: "pointer" }}>{t("Sign out")}</button>
                 </div>
               ) : (
                 <div style={{ display: "flex", gap: 10 }}>
-                  <Link href="/auth/signin" onClick={() => setMobileOpen(false)} style={{ flex: 1, padding: "11px 0", borderRadius: 4, border: "1px solid #d9d3c8", color: "#1f1c18", fontSize: 14, fontWeight: 600, textDecoration: "none", textAlign: "center" }}>Sign in</Link>
-                  <Link href="/auth/signup" onClick={() => setMobileOpen(false)} className="dd-cta" style={{ flex: 1, textAlign: "center", padding: "11px 0" }}>Create account</Link>
+                  <Link href="/auth/signin" onClick={() => setMobileOpen(false)} style={{ flex: 1, padding: "11px 0", borderRadius: 4, border: "1px solid #d9d3c8", color: "#1f1c18", fontSize: 14, fontWeight: 600, textDecoration: "none", textAlign: "center" }}>{t("Sign in")}</Link>
+                  <Link href="/auth/signup" onClick={() => setMobileOpen(false)} className="dd-cta" style={{ flex: 1, textAlign: "center", padding: "11px 0" }}>{t("Create account")}</Link>
                 </div>
               )}
             </div>

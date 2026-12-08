@@ -1,0 +1,155 @@
+{
+ "slug": "onam",
+ "foodByRegion": [
+  {
+   "region": "Thrikkakara (Kochi)",
+   "note": "The Vamana temple serves Onasadya on Thiruonam: papad and banana chips, pickles, erissery, dal curry, sambar, olan, pachadi and ginger curry, ending with palada pradhaman and a spoonful of rasam sipped from the palm."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Kerala – women",
+   "note": "Kasavu (cream and gold-bordered) sarees are the preferred Onam dress."
+  },
+  {
+   "region": "Kerala – men",
+   "note": "A mundu paired with a matching shirt."
+  },
+  {
+   "region": "South Kerala – Onakkodi",
+   "note": "New clothes (onakkodi) are given as gifts, especially to close relatives, and worn on Thiruonam to welcome Mahabali."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Thrikkakara Temple",
+   "note": "Poovada is described as the main offering on Thiruonam day; a mud form of Thrikkakarayappan is placed on a banana leaf and coated with rice-flour batter."
+  }
+ ],
+ "image": "/festivals/onam.jpg",
+ "dates2026": "26 August 2026 (Thiruvonam); the 10 days run ~17–26 Aug",
+ "dates2027": "12 September 2027 (Thiruvonam)",
+ "dateNote": "Onam follows the Malayalam solar calendar — Thiruvonam asterism in the month of Chingam — and the ten-day festival (Atham to Thiruvonam) shifts across August–September each year.",
+ "mythology": "Onam celebrates the homecoming of King Mahabali, a just and generous asura ruler under whom, legend says, Kerala knew a golden age where all were equal and none went hungry. Alarmed by his growing power and popularity, the gods sent Vishnu as the dwarf Vamana, who begged Mahabali for as much land as he could cover in three steps. When the king agreed, Vamana grew to cosmic size and covered the earth and sky in two strides; for the third, the humble Mahabali offered his own head, and was pushed to the netherworld. Moved by his devotion, Vishnu granted him one boon: to return and visit his beloved people once every year. Onam is that annual homecoming.",
+ "history": "Onam is Kerala’s most important festival, crossing all communities and faiths. The Vallam Kali snake-boat races and the Thrikkakara Vamana temple traditions are centuries old; Onam is the official state festival of Kerala.",
+ "ritualSteps": [
+  {
+   "when": "Atham (day 1)",
+   "step": "Begin the pookalam — a flower carpet that grows larger and more intricate each of the ten days to welcome Mahabali."
+  },
+  {
+   "when": "Through the days",
+   "step": "Set out the Onathappan (clay pyramids representing Vamana/Mahabali) and worship them; buy new clothes (Onakkodi)."
+  },
+  {
+   "when": "Thiruvonam (day 10)",
+   "step": "Serve the Onasadya — a grand vegetarian feast of 20–30+ dishes on a banana leaf — at midday."
+  },
+  {
+   "when": "Celebration",
+   "step": "Vallam Kali boat races, Pulikali tiger-dance, Thiruvathira and temple festivities fill the day."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Thrikkakara (Kochi)",
+   "note": "The Vamana temple — the ritual home of Onam, with the grandest ten-day festival."
+  },
+  {
+   "region": "Aranmula & Alappuzha",
+   "note": "The spectacular snake-boat races (Aranmula Uthrattathi and the Nehru Trophy), crews of 100+ rowers."
+  },
+  {
+   "region": "Thrissur",
+   "note": "Pulikali — painted “tiger” dancers parade through the streets."
+  },
+  {
+   "region": "Across Kerala",
+   "note": "Homes compete in pookalam and prepare the Onasadya; a festival of equality and shared abundance."
+  }
+ ],
+ "attire": [
+  "Kerala’s traditional kasavu — cream cotton with a gold border",
+  "Women: kasavu saree or set-mundu (mundum neriyathum), often with jasmine in the hair",
+  "Men: kasavu mundu with a shirt or angavastram",
+  "The cream-and-gold look is the signature of Onam"
+ ],
+ "name": "Onam",
+ "alsoKnown": "Thiruvonam — Kerala’s harvest festival",
+ "emoji": "🌼",
+ "accent": "#2E7D32",
+ "deity": "Lord Vamana (Vishnu avatar) & King Mahabali",
+ "deityGroup": "Vishnu & Avatars",
+ "deityNote": "Welcomes the beloved asura-king Mahabali on his annual visit to his people; Vamana, Vishnu’s dwarf avatar, is central to the legend.",
+ "season": "Monsoon",
+ "months": [
+  8,
+  9
+ ],
+ "whenText": "August–September (the asterism Thiruvonam in the Malayalam month of Chingam)",
+ "calendarBasis": "Malayalam solar calendar — ten days ending on Thiruvonam",
+ "duration": "10 days",
+ "regionText": "Kerala and Malayali communities everywhere",
+ "significance": "Onam is Kerala’s grand harvest festival and the homecoming of the legendary King Mahabali — a just and generous asura ruler under whom, legend says, Kerala knew a golden age of equality and plenty. To check his growing power, Vishnu took the form of the dwarf Vamana and, in three strides, sent Mahabali to the netherworld — but granted him one boon: to visit his beloved people once a year. Onam celebrates that annual return, a festival of homecoming, equality, gratitude and shared abundance that crosses all communities in Kerala.",
+ "howToCelebrate": [
+  "Lay a pookalam — an intricate circular flower carpet — growing larger over the ten days to welcome Mahabali.",
+  "Set out the Onathappan (a clay pyramid representing Vamana/Mahabali) and worship it.",
+  "Serve the Onasadya — a grand vegetarian feast of 20–30+ dishes on a banana leaf.",
+  "Wear new clothes (Onakkodi) and honour the spirit of equality and welcome."
+ ],
+ "howCelebrated": [
+  "Homes compete in elaborate pookalam flower carpets and prepare the Onasadya.",
+  "Vallam Kali — the spectacular snake-boat races, with crews of a hundred rowers — draw huge crowds (Aranmula, Nehru Trophy).",
+  "Pulikali (tiger dance), Thiruvathira, and temple festivities fill the ten days.",
+  "Thrikkakara Temple (the Vamana temple) is the ritual centre of Onam."
+ ],
+ "food": [
+  "Onasadya — the great banana-leaf feast",
+  "Payasam (ada pradhaman, palada)",
+  "Avial, olan, thoran, sambar, rasam",
+  "Banana chips and sharkara varatti"
+ ],
+ "prasad": [
+  "Offerings to Onathappan / Vamana",
+  "Payasam",
+  "Fresh flowers and new harvest"
+ ],
+ "dance": [
+  {
+   "name": "Thiruvathira Kali",
+   "note": "Graceful circular women’s dance around a lamp, central to Onam."
+  },
+  {
+   "name": "Pulikali (tiger dance)",
+   "note": "Painted “tiger” dancers parade, especially in Thrissur."
+  },
+  {
+   "name": "Kathakali",
+   "note": "Kerala’s majestic classical dance-drama is staged during the season."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Thrikkakara Vamana Temple",
+   "q": "Thrikkakara temple",
+   "place": "Kochi — the home of Onam"
+  },
+  {
+   "name": "Guruvayur Sri Krishna Temple",
+   "slug": "guruvayur-krishna-temple",
+   "place": "Thrissur, Kerala"
+  },
+  {
+   "name": "Padmanabhaswamy Temple",
+   "q": "Padmanabhaswamy Thiruvananthapuram",
+   "place": "Thiruvananthapuram, Kerala"
+  },
+  {
+   "name": "Aranmula Parthasarathy (boat race)",
+   "q": "Aranmula temple",
+   "place": "Aranmula, Kerala"
+  }
+ ],
+ "greeting": "Happy Onam! Onam Ashamsakal!",
+ "tip": "Thiruvonam is the main day, but the ten-day build-up is the real experience — time it with a snake-boat race (Aranmula or the Nehru Trophy at Alappuzha)."
+}

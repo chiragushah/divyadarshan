@@ -1,0 +1,134 @@
+{
+ "slug": "thrissur-pooram",
+ "foodByRegion": [
+  {
+   "region": "Thrissur, Kerala",
+   "note": "Festival food often includes the Kerala sadya, along with temple prasadam; visitors also eat payasam and Kerala-style dishes at stalls and eateries."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Kerala",
+   "note": "Many people wear traditional Kerala dress, such as the kasavu saree or mundu, which suits the temple setting and long hours in crowds."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Vadakkunnathan Temple, Thrissur",
+   "note": "Devotees come for darshan and make offerings at the temple, and temple prasadam is part of festival food; specific items were not confirmed."
+  }
+ ],
+ "image": "/festivals/thrissur-pooram.jpg",
+ "dates2026": "26 April 2026",
+ "dates2027": "May 2027 (Pooram asterism in Medam — confirm locally)",
+ "dateNote": "Thrissur Pooram falls on the Pooram nakshatra in the Malayalam month of Medam (April–May), when the moon rises with the Pooram star. Dates shift across April–May each year.",
+ "mythology": "Unlike penance festivals, Thrissur Pooram is a civic and devotional spectacle. Its presiding deity is Lord Shiva as Vadakkunnathan, but the festival centres on two Bhagavathy (Goddess) temples — Paramekkavu and Thiruvambady — whose deities are brought in grand procession to pay homage to Shiva, each fielding a magnificent line of caparisoned elephants and percussion. It is a celebration of art, rhythm, colour and the friendly rivalry of the two temple groups.",
+ "history": "Thrissur Pooram was founded around 1798 by Sakthan Thampuran, the Maharaja of Cochin, after the local temples were excluded from the older Aarattupuzha Pooram; he invited them to Thrissur and organised them into the two competing groups, creating what is now Kerala’s grandest temple festival.",
+ "ritualSteps": [
+  {
+   "when": "Ezhunnallippu",
+   "step": "Each temple brings its deity in procession atop richly caparisoned elephants, with ornamental parasols and fans."
+  },
+  {
+   "when": "Ilanjithara Melam",
+   "step": "A massive two-hour percussion ensemble of hundreds of drummers and horn-players before the Vadakkunnathan temple."
+  },
+  {
+   "when": "Kudamattam",
+   "step": "The rhythmic, competitive exchange of brilliantly coloured ceremonial parasols atop the elephants — the crowd roars at each flourish."
+  },
+  {
+   "when": "Vedikettu (pre-dawn)",
+   "step": "Two competing firework displays light the night sky to close the festival."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Thrissur (Kerala)",
+   "note": "The one and only Thrissur Pooram — 30+ caparisoned elephants before the Vadakkunnathan temple, lakhs of spectators."
+  },
+  {
+   "region": "Paramekkavu & Thiruvambady",
+   "note": "The two rival temple groups whose processions and Kudamattam define the Pooram."
+  },
+  {
+   "region": "Across central Kerala",
+   "note": "The Pooram season brings many related temple festivals, but Thrissur is the grandest."
+  }
+ ],
+ "attire": [
+  "Kerala traditional wear in the summer heat",
+  "Women: cotton kasavu or settu-mundu",
+  "Men: mundu with a light shirt",
+  "Light, breathable clothing and a cap/umbrella for the sun and crowds"
+ ],
+ "name": "Thrissur Pooram",
+ "alsoKnown": "The Pooram of PADAI Thrissur — the festival of festivals",
+ "emoji": "🐘",
+ "accent": "#EF6C00",
+ "deity": "Goddess (Paramekkavu & Thiruvambady Bhagavathy); Lord Shiva (Vadakkunnathan)",
+ "deityGroup": "Devi / Shakti",
+ "deityNote": "Two temple deities (Paramekkavu and Thiruvambady) pay homage to Lord Shiva at the Vadakkunnathan Temple with a grand assembly of caparisoned elephants.",
+ "season": "Summer",
+ "months": [
+  4,
+  5
+ ],
+ "whenText": "April–May (Pooram asterism in the Malayalam month of Medam)",
+ "calendarBasis": "Pooram nakshatra in Medam",
+ "duration": "~36 hours of celebration",
+ "regionText": "Thrissur, Kerala — the cultural capital of the state",
+ "significance": "Thrissur Pooram is Kerala’s grandest temple festival — a dazzling, 200-year-old spectacle centred on the Vadakkunnathan Shiva Temple. Two rival temple groups, Paramekkavu and Thiruvambady, bring their Bhagavathy (Goddess) deities in grand procession to pay homage, each fielding a magnificent line of caparisoned elephants, percussion orchestras and the famous Kudamattam (parasol exchange). It is less a ritual of penance than a communal celebration of art, rhythm, colour and civic pride, drawing lakhs of spectators.",
+ "howToCelebrate": [
+  "The participating temples bring their deities in ezhunnallippu — processions of richly caparisoned elephants.",
+  "Perform the Ilanjithara Melam — a massive two-hour percussion ensemble of hundreds of drummers and horn-players.",
+  "Hold the Kudamattam — the rhythmic, competitive exchange of brilliantly coloured ceremonial parasols atop the elephants.",
+  "Close with the spectacular pre-dawn fireworks (Vedikettu)."
+ ],
+ "howCelebrated": [
+  "Thirty-plus caparisoned elephants line up before the Vadakkunnathan temple in a breathtaking display.",
+  "The Ilanjithara Melam is considered one of the finest percussion performances in the world.",
+  "Crowds roar at each flourish of the Kudamattam parasol exchange.",
+  "Two competing firework displays light the night sky before dawn."
+ ],
+ "food": [
+  "Kerala sadya (feast)",
+  "Payasam",
+  "Banana chips and local sweets",
+  "Street food around the Thekkinkadu maidan"
+ ],
+ "prasad": [
+  "Offerings to Vadakkunnathan Shiva and the Bhagavathy",
+  "Flowers and coconut",
+  "Temple prasadam"
+ ],
+ "dance": [
+  {
+   "name": "Panchavadyam & Ilanjithara Melam",
+   "note": "Monumental Kerala temple-percussion ensembles — the musical soul of the Pooram."
+  },
+  {
+   "name": "Kathakali & folk arts",
+   "note": "Kerala’s classical and ritual arts are staged through the festival."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Vadakkunnathan Temple",
+   "q": "Vadakkunnathan Thrissur",
+   "place": "Thrissur — the heart of the Pooram"
+  },
+  {
+   "name": "Paramekkavu Bhagavathy Temple",
+   "q": "Paramekkavu temple Thrissur",
+   "place": "Thrissur, Kerala"
+  },
+  {
+   "name": "Guruvayur Sri Krishna Temple",
+   "slug": "guruvayur-krishna-temple",
+   "place": "Nearby — combine the visit"
+  }
+ ],
+ "greeting": "Happy Thrissur Pooram!",
+ "tip": "The Ilanjithara Melam (afternoon percussion) and the pre-dawn competitive fireworks are the two unmissable highlights. Arrive early for a spot near the Vadakkunnathan temple."
+}

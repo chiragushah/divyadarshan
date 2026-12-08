@@ -1,0 +1,159 @@
+{
+ "slug": "nag-panchami",
+ "foodByRegion": [
+  {
+   "region": "Coastal Maharashtra and Karnataka",
+   "note": "Patholi: rice-flour batter with coconut and jaggery, steamed in turmeric leaves."
+  },
+  {
+   "region": "Karnataka",
+   "note": "Karida kadubu: steamed rice-flour dumplings filled with grated coconut, green chilli, ginger and cumin, served with ghee."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Puran poli, kheer and chakli are prepared and offered as naivedya during the puja."
+  },
+  {
+   "region": "Tamil Nadu",
+   "note": "Paal kozhukattai: rice-flour dumplings simmered in sweetened milk with cardamom."
+  },
+  {
+   "region": "West Bengal",
+   "note": "Raskadam: chenna balls soaked in sugar syrup and coated in khoya."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Maharashtra",
+   "note": "Milk, flowers, sweets and turmeric are offered to clay or metal snake idols; milk and honey are poured into anthills decorated with flowers and turmeric paste."
+  },
+  {
+   "region": "Gujarat",
+   "note": "Milk and rice are offered to snake idols; snake images are drawn on walls with geru (red soil paste)."
+  },
+  {
+   "region": "Tamil Nadu",
+   "note": "Turmeric, vermilion and milk are offered to silver, stone or mud snake images and at snake pits; snake-shaped kolams are drawn."
+  },
+  {
+   "region": "Andhra Pradesh and Telangana",
+   "note": "Turmeric, kumkum and milk are offered to small snake figures, and oil lamps are lit near snake holes."
+  },
+  {
+   "region": "West Bengal",
+   "note": "Flowers, milk and sweets are offered at shrines of the serpent goddess Manasa."
+  }
+ ],
+ "image": "/festivals/nag-panchami.jpg",
+ "dates2026": "17 August 2026",
+ "dates2027": "6 August 2027",
+ "dateNote": "Nag Panchami is the Panchami (fifth day) of the bright fortnight of Shravana, the holy monsoon month of Shiva. Dates shift across July–August each year.",
+ "mythology": "Nag Panchami worships the Nagas, the divine serpents of Hindu cosmology: Shesha, the thousand-hooded serpent on whom Vishnu reclines; Vasuki, who coils around Shiva’s neck and served as the churning-rope of the ocean; and Takshaka and others who guard the earth’s treasures and waters. A beloved story is Krishna subduing the venomous serpent Kaliya in the Yamuna, dancing on its hoods until it submitted and left the river in peace. The monsoon brings snakes closer to homes, so the festival is both reverence and a prayer for protection from snakebite, and for progeny and the removal of Kal Sarpa Dosha.",
+ "history": "Serpent worship is among the oldest strands of Indian religion, predating and woven into Vedic tradition. Shrines to Naga stones, anthills and serpent deities are found across the subcontinent.",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "Worship an image, idol or anthill of the Naga; draw serpent figures at the doorway with turmeric or sandal."
+  },
+  {
+   "when": "Offering",
+   "step": "Offer milk, turmeric, flowers, rice and vermilion to the serpent deity."
+  },
+  {
+   "when": "Observances",
+   "step": "Avoid digging the earth, ploughing or cutting (to not harm serpents); many keep a fast."
+  },
+  {
+   "when": "For dosha",
+   "step": "Those with Kal Sarpa Dosha perform special Naga puja (Sarpa Samskara) at serpent kshetras."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Maharashtra (Battis Shirala)",
+   "note": "Historically famous for its Nag Panchami observances and serpent processions."
+  },
+  {
+   "region": "Karnataka (Kukke Subramanya)",
+   "note": "The great serpent kshetra — Sarpa Samskara and Nagaradhane rituals."
+  },
+  {
+   "region": "Ujjain (Nagchandreshwar)",
+   "note": "The shrine atop Mahakaleshwar opens for darshan only on Nag Panchami — once a year."
+  },
+  {
+   "region": "Bengal",
+   "note": "Worship of Manasa, the serpent goddess, during the monsoon."
+  }
+ ],
+ "attire": [
+  "Simple traditional wear for the puja",
+  "Clean, modest clothing",
+  "No special dress code beyond festive traditional attire"
+ ],
+ "name": "Nag Panchami",
+ "alsoKnown": "Naga Panchami; serpent worship",
+ "emoji": "🐍",
+ "accent": "#00838F",
+ "deity": "Nagas (serpent deities); Lord Shiva",
+ "deityGroup": "Shiva",
+ "deityNote": "Worship of the divine serpents — especially Shesha, Vasuki and Takshaka — closely linked to Shiva, who wears the serpent Vasuki.",
+ "season": "Monsoon",
+ "months": [
+  7,
+  8
+ ],
+ "whenText": "July–August (fifth day of the bright fortnight of Shravana)",
+ "calendarBasis": "Panchami of Shukla paksha, Shravana",
+ "duration": "1 day",
+ "regionText": "Maharashtra, Karnataka, Bengal, Rajasthan and across India",
+ "significance": "Nag Panchami is the worship of the Nagas, the divine serpents of Hindu cosmology, during the holy month of Shravana. Serpents are revered as guardians of the earth’s treasures and waters, as the bed (Shesha) on which Vishnu reclines, and as the ornament of Lord Shiva. The monsoon brings snakes closer to human habitation, and the festival is both reverence and a plea for protection from snakebite, as well as worship for fertility, progeny and the removal of Kal Sarpa Dosha in astrology.",
+ "howToCelebrate": [
+  "Worship images or live depictions of the Naga, offering milk, turmeric, flowers and rice.",
+  "Draw serpent figures at the doorway and worship them.",
+  "Observe a fast and avoid digging the earth or cutting (to not harm serpents) on this day.",
+  "Those with Kal Sarpa Dosha perform special Naga puja at serpent shrines."
+ ],
+ "howCelebrated": [
+  "Snake idols, anthills and Naga stones are worshipped with milk and vermilion.",
+  "Battis Shirala (Maharashtra) is historically famous for its Nag Panchami observances.",
+  "Kukke Subramanya (Karnataka) and other serpent kshetras see special Sarpa Samskara and Ashlesha Bali rituals.",
+  "Women pray for the wellbeing of brothers and family, echoing serpent-brother legends."
+ ],
+ "food": [
+  "Milk-based sweets and kheer",
+  "No frying / grinding traditionally (to avoid “hurting” the serpent)",
+  "Steamed foods — dindaand patoli",
+  "Jowar/rice preparations"
+ ],
+ "prasad": [
+  "Milk and turmeric offered to the Naga",
+  "Lotus and wildflowers",
+  "Puffed rice and sweets"
+ ],
+ "dance": [
+  {
+   "name": "Nagamandala / Nagaradhane (Karnataka)",
+   "note": "Ritual serpent-worship performance with elaborate serpent kolam and trance dance."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Kukke Subramanya Temple",
+   "slug": "kukke-subramanya-temple",
+   "place": "Karnataka — great serpent kshetra"
+  },
+  {
+   "name": "Mannarasala Nagaraja Temple",
+   "q": "Mannarasala temple",
+   "place": "Kerala — famed Naga temple"
+  },
+  {
+   "name": "Mahakaleshwar (Nagchandreshwar)",
+   "slug": "mahakaleshwar-temple",
+   "place": "Ujjain — opens only on Nag Panchami"
+  }
+ ],
+ "greeting": "Happy Nag Panchami!",
+ "tip": "The Nagchandreshwar shrine atop Mahakaleshwar in Ujjain opens for darshan only once a year — on Nag Panchami. If you’re anywhere near Ujjain, don’t miss it."
+}

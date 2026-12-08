@@ -1,0 +1,45 @@
+{
+ "slug": "bahucharaji-temple",
+ "temple_slug": "bahucharaji-temple",
+ "name": "Bahuchara Mata (Bahucharaji), Becharaji",
+ "kind": "Kuldevi",
+ "place": "Becharaji (Bahucharaji)",
+ "district": "Mehsana",
+ "state": "Gujarat",
+ "communities": [],
+ "summary": "Bahuchara Mata is a goddess of Gujarat with her main temple at Becharaji in Mehsana district. According to the legend recorded by CPREEC, she was the daughter of a Charan who chose self-immolation with her sisters rather than surrender to a marauder. She is described as the kuldevi of many castes in Gujarat, and is the patron goddess of the hijra community.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Bahuchara Mata, shown seated on a rooster"
+  },
+  {
+   "label": "Location",
+   "value": "Becharaji town, Mehsana district, Gujarat"
+  },
+  {
+   "label": "Tradition",
+   "value": "Considered a Shakti Peetha (Sati's hands said to have fallen) per CPREEC"
+  },
+  {
+   "label": "History",
+   "value": "Legend: Charan daughter whose caravan was attacked by Bapiya; Wikipedia notes weak sourcing on parts"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Navaratri; Chaitra and Ashadhi Purnima fairs; Sami tree worship at Dussehra"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bahuchar Mata Temple, Becharaji",
+   "url": "https://en.wikipedia.org/wiki/Bahuchar_Mata_Temple,_Becharaji"
+  },
+  {
+   "title": "CPREEC Eco-Heritage: Bahucharaji",
+   "url": "https://ecoheritage.cpreec.org/bahucharaji/"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Location, Navaratri and the hijra reverence are from Wikipedia; the legend, Shakti Peetha claim, other festivals and 'kuldevi of many castes' are from CPREEC. Both are general sources; no source lists specific castes, gotras or surnames. A family should confirm with elders that their kuldevi is this Becharaji shrine and not another Bahuchara Mata temple."
+}

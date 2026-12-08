@@ -1,0 +1,48 @@
+{
+ "slug": "tulja-bhavani-temple",
+ "temple_slug": "tulja-bhavani-temple",
+ "name": "Tulja Bhavani (Bhavani Amba), Tuljapur",
+ "kind": "Kuldevi",
+ "place": "Tuljapur",
+ "district": "Dharashiv (formerly Osmanabad)",
+ "state": "Maharashtra",
+ "communities": [
+  "Maratha clans (unspecified)",
+  "Other Marathi castes (unspecified)"
+ ],
+ "summary": "Tulja Bhavani is worshipped at Tuljapur in Dharashiv district, on the Yamunachala hill. Wikipedia, citing Pattanaik, calls her the kuldevi of many Maratha clans, and, citing ul Hassan, says she is revered by or is the family deity of many other Marathi castes. Which specific clans or families is not listed.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Bhavani (Amba Bhavani), a form of Durga; the goddess is said to be swayambhu (self-manifested)"
+  },
+  {
+   "label": "Location",
+   "value": "Tuljapur, Dharashiv district, Maharashtra; about 45 km from Solapur"
+  },
+  {
+   "label": "Tradition",
+   "value": "Counted among the 51 Shakti Pithas (per Wikipedia); kuldevi of many Maratha clans"
+  },
+  {
+   "label": "History",
+   "value": "Wikipedia says built in the 12th century CE by Mahamandaleshwara Maradadeva of the Kadamb dynasty"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Navaratri, Dussehra; also Ganesh Chaturthi, Holi, Diwali (Wikipedia infobox)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Tulja Bhavani Temple",
+   "url": "https://en.wikipedia.org/wiki/Tulja_Bhavani_Temple"
+  },
+  {
+   "title": "Hindutone: Tulja Bhavani Temple, Tuljapur (secondary, unverified)",
+   "url": "https://hindutone.com/temples/tulja-bhavani-temple-tuljapur-shakti-peetha/"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Location, deity and the 12th-century Kadamb attribution come from Wikipedia (which cites Pattanaik, ul Hassan and Bansal) and the Hindutone page agrees on location and builder. Which specific clans, surnames or gotras have Tulja Bhavani as kuldevi is not listed in either source, so families should confirm with their own elders and family priest."
+}

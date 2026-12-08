@@ -1,0 +1,143 @@
+{
+ "slug": "guru-purnima",
+ "foodByRegion": [
+  {
+   "region": "Ashrams and mathas",
+   "note": "Worship is often followed by a feast for disciples, at which prasada and charnamrita are shared."
+  },
+  {
+   "region": "Rajasthan",
+   "note": "Devotees visit temples, perform aarti, chant hymns in praise of their gurus and give food and clothes to the needy."
+  },
+  {
+   "region": "Nepal",
+   "note": "Observed as Teachers' Day; students give teachers gifts such as delicacies and garlands."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Nepal",
+   "note": "Students give teachers a topi, a cap made of local fabric, along with garlands."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Ashrams and mathas",
+   "note": "Charnamrita, the water used to wash the guru's feet, and prasada are shared after padapuja, the worship of the guru's sandals, which stand for his feet."
+  },
+  {
+   "region": "Temples (Vyasa Puja)",
+   "note": "Vyasa Puja at temples features floral offerings and symbolic gifts; in Kerala it includes Vedic hymn chanting and discourses."
+  }
+ ],
+ "image": "/festivals/guru-purnima.jpg",
+ "dates2026": "29 July 2026",
+ "dates2027": "18 July 2027",
+ "dateNote": "Guru Purnima is the full moon (Purnima) of Ashadha. Dates shift across July each year.",
+ "mythology": "Guru Purnima is also Vyasa Purnima — the birthday of Sage Veda Vyasa, who compiled the four Vedas, authored the Mahabharata and the eighteen Puranas, and is revered as the adi-guru, the first teacher. The word guru means one who removes the darkness (“gu”) of ignorance and reveals the light (“ru”) of knowledge. For Buddhists, this full moon is the day the Buddha gave his first sermon at Sarnath, setting the Wheel of Dharma in motion; it is significant in Jain tradition too.",
+ "history": "The day of honouring one’s teacher is ancient and cross-traditional. Ashrams, maths and guru-lineages across India observe it as their most important gathering of the year.",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "Offer worship and gratitude (guru-dakshina) to one’s spiritual guru and teachers; perform Vyasa Puja."
+  },
+  {
+   "when": "Study",
+   "step": "Read or hear the scriptures; renew spiritual practice — mantra, meditation and study — under the guru’s guidance."
+  },
+  {
+   "when": "Padapuja",
+   "step": "In many lineages, perform padapuja (worship of the guru’s feet) and receive blessings."
+  },
+  {
+   "when": "Observance",
+   "step": "Keep the day with satsang, fasting or charity."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Ashrams & maths",
+   "note": "Vyasa Puja, padapuja of the guru, and discourses; disciples travel to their lineage seat."
+  },
+  {
+   "region": "Sarnath (Varanasi)",
+   "note": "Buddhists mark the Buddha’s first sermon."
+  },
+  {
+   "region": "Classical arts",
+   "note": "Music and dance students specially venerate their gurus and begin new compositions."
+  },
+  {
+   "region": "Shirdi & saint shrines",
+   "note": "Large gatherings at the seats of revered gurus and saints."
+  }
+ ],
+ "attire": [
+  "Simple, clean traditional wear; many wear white",
+  "Modest clothing for satsang and temple/ashram visits"
+ ],
+ "name": "Guru Purnima",
+ "alsoKnown": "Vyasa Purnima; Ashadhi Purnima",
+ "emoji": "🙏",
+ "accent": "#6A1B9A",
+ "deity": "Sage Veda Vyasa; the Guru principle",
+ "deityGroup": "Multi-faith",
+ "deityNote": "Honours Veda Vyasa (compiler of the Vedas) and all gurus — spiritual teachers who dispel the darkness of ignorance.",
+ "season": "Monsoon",
+ "months": [
+  7
+ ],
+ "whenText": "July (full moon of Ashadha)",
+ "calendarBasis": "Ashadha Purnima",
+ "duration": "1 day",
+ "regionText": "Observed across India at ashrams, maths and by Buddhists and Jains too",
+ "significance": "Guru Purnima honours the guru — the teacher who removes the darkness (“gu”) of ignorance and reveals the light (“ru”) of knowledge. It celebrates Sage Veda Vyasa, who compiled the Vedas, authored the Mahabharata and the Puranas, and is regarded as the adi-guru. The day is one of gratitude: disciples honour their spiritual and academic teachers and the lineage of wisdom passed from guru to shishya. Buddhists mark it as the day the Buddha gave his first sermon at Sarnath, and it is important in Jain tradition as well.",
+ "howToCelebrate": [
+  "Offer worship and gratitude (guru-dakshina) to one’s guru and teachers.",
+  "Perform Vyasa Puja and read or hear the scriptures.",
+  "Renew spiritual practice — mantra, meditation and study — under the guru’s guidance.",
+  "Observe the day with satsang, fasting or charity."
+ ],
+ "howCelebrated": [
+  "Ashrams and maths across India hold Vyasa Puja, padapuja of the guru, and discourses.",
+  "Disciples travel to their guru or lineage seat to offer respects.",
+  "Sarnath and Buddhist centres mark the Buddha’s first teaching.",
+  "Students honour academic mentors; music and dance gurus are specially venerated by their students."
+ ],
+ "food": [
+  "Satvik feast / langar at ashrams",
+  "Kheer and festive sweets",
+  "Fruits offered to the guru",
+  "Simple fasting food for observers"
+ ],
+ "prasad": [
+  "Charanamrit and tulsi from the guru’s worship",
+  "Blessed sweets",
+  "Flowers offered at the guru’s feet"
+ ],
+ "dance": [
+  {
+   "name": "Guru-vandana recitals",
+   "note": "Classical musicians and dancers offer their art to their gurus on this day."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Ashrams, maths & guru-seats",
+   "q": "guru ashram temple",
+   "place": "Visit your lineage’s seat"
+  },
+  {
+   "name": "Sarnath (Buddhist first sermon)",
+   "q": "Sarnath temple",
+   "place": "Varanasi, Uttar Pradesh"
+  },
+  {
+   "name": "Shirdi Sai Baba Samadhi",
+   "q": "Shirdi Sai Baba",
+   "place": "Shirdi, Maharashtra"
+  }
+ ],
+ "greeting": "Happy Guru Purnima! Guru Brahma, Guru Vishnu…",
+ "tip": "If you have a spiritual or artistic guru, this is the traditional day to visit them. Ashrams hold their biggest gatherings of the year around Guru Purnima."
+}

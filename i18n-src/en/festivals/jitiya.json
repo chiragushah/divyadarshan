@@ -1,0 +1,125 @@
+{
+ "slug": "jitiya",
+ "foodByRegion": [
+  {
+   "region": "Bihar (Nahay-khay, day 1)",
+   "note": "After the ritual bath, madua (ragi) roti and noni saag, which is cooked without onion or garlic, are eaten."
+  },
+  {
+   "region": "Bihar (Paran)",
+   "note": "Kushi kerao (soaked dried peas), poro saag and pakoda are listed for the day the fast is broken; rice-flour porridge and cucumber are also taken, and in some places noni saag and madua roti."
+  },
+  {
+   "region": "Bihar (festive foods)",
+   "note": "Thekua, madua halwa and pirukiya are listed as festive foods."
+  },
+  {
+   "region": "Nepal Terai (Mithila and Tharu)",
+   "note": "On the first day, married women traditionally eat millet bread and fish; vegetarians take gamhari kheer. Late at night before the fast, a light meal of curd, beaten rice (chura), fruit and sweets called othangan is eaten."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Nepal Terai (Mithila)",
+   "note": "Mustard oil and khari seeds are offered on sponge-gourd leaves to Jimutavahana, and the oil is then applied to the forehead as a blessing."
+  },
+  {
+   "region": "Nepal Terai",
+   "note": "Chura, curd, amot, jaggery, kheer and fruit are offered to the gods and to ancestors, then shared. Clay birds and a clay jackal are placed at the Jimutavahana worship site."
+  },
+  {
+   "region": "Bihar and Jharkhand",
+   "note": "After the third-day bath, naivedya is offered and the fast is broken with rice-flour porridge and cucumber, and in some places noni saag and madua roti."
+  }
+ ],
+ "image": "/festivals/jitiya.jpg",
+ "name": "Jitiya",
+ "alsoKnown": "Jivitputrika; Jiutiya; Jitiya Vrat",
+ "emoji": "🤱",
+ "accent": "#8E24AA",
+ "deity": "Jimutavahana (and the eagle & jackal of the legend)",
+ "deityGroup": "Other deities",
+ "deityNote": "A three-day fast by mothers for the long life and wellbeing of their children, centred on the legend of the selfless prince Jimutavahana.",
+ "season": "Autumn",
+ "months": [
+  9,
+  10
+ ],
+ "whenText": "September–October (Ashtami of the dark fortnight of Ashwin)",
+ "calendarBasis": "Krishna paksha Ashtami, Ashwin — within the Pitru Paksha fortnight",
+ "duration": "3 days",
+ "dates2026": "~3 October 2026 (confirm locally; parana on the morning of 4 October)",
+ "dates2027": "~23 September 2027 (confirm locally)",
+ "dateNote": "Jitiya falls on Ashwin Krishna Ashtami, during Pitru Paksha. The nirjala fast runs the middle day of the three. Dates shift across September–October. In 2026 Ashtami is in force from the morning of 3 October to just before sunrise on 4 October, so the fast is kept on 3 October and broken on the morning of the 4th.",
+ "regionText": "Bihar, Jharkhand, eastern Uttar Pradesh and the Nepal Terai",
+ "significance": "Jitiya (Jivitputrika) is a demanding three-day vrat observed by mothers for the long life, health and prosperity of their children. The central day is a strict nirjala (waterless) fast. It is one of the most important women’s festivals of the Mithila and Magadha regions, an expression of a mother’s love and sacrifice for her children.",
+ "mythology": "The festival honours Jimutavahana, a compassionate prince who offered his own body to Garuda, the eagle, to save a young Naga (serpent) being devoured — and was restored to life by the goddess for his selflessness. A companion folk tale tells of an eagle (chil) and a jackal (siyarin) who observed the Jitiya fast together; the jackal broke it out of hunger while the eagle kept it faithfully, and in later births the faithful one’s children thrived while the other’s did not — teaching the power of the sincere vrat.",
+ "history": "Jitiya is an age-old regional vrat of the Maithili and Bhojpuri heartland, passed down through generations of women and now observed across the Bihar–Jharkhand–eastern UP belt and the Nepal Terai.",
+ "ritualSteps": [
+  {
+   "when": "Nahay-Khay (day 1)",
+   "step": "Bathe and eat a pure satvik meal to begin the vrat."
+  },
+  {
+   "when": "Khur Jitiya (day 2)",
+   "step": "Observe the strict nirjala (waterless) fast all day and night; hear the Jitiya katha of Jimutavahana."
+  },
+  {
+   "when": "Paran (day 3)",
+   "step": "Break the fast after sunrise with traditional foods, blessing the children."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Bihar & eastern UP",
+   "note": "Mothers keep the nirjala fast and gather to hear the katha; a major family observance."
+  },
+  {
+   "region": "Jharkhand",
+   "note": "Widely observed with community fasting and worship near water bodies."
+  },
+  {
+   "region": "Nepal Terai (Mithila)",
+   "note": "Observed with the same rigour across the Maithili region."
+  }
+ ],
+ "food": [
+  "Noni saag, marua (ragi) roti and rice — traditional Paran foods",
+  "Jhor bhat and seasonal vegetables",
+  "Sattu and fruit"
+ ],
+ "prasad": [
+  "Offerings to Jimutavahana",
+  "Traditional Paran dishes shared in the family"
+ ],
+ "dance": [
+  {
+   "name": "Folk songs (Jitiya geet)",
+   "note": "Traditional songs rather than dance carry the festival’s devotion."
+  }
+ ],
+ "temples": [
+  {
+   "name": "River ghats & local temples",
+   "q": "temple near me",
+   "place": "Observed at home and near water bodies"
+  },
+  {
+   "name": "Vishnupad Temple, Gaya",
+   "q": "Gaya Vishnupad temple",
+   "place": "Bihar — the region’s great tirtha"
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Bihar & eastern UP",
+   "note": "Traditional sarees in auspicious colours; married women in full shringar for the vrat and katha."
+  },
+  {
+   "region": "Mithila (Bihar/Nepal)",
+   "note": "Maithili traditional wear, often red or yellow bordered sarees."
+  }
+ ],
+ "greeting": "Happy Jitiya! / Jivitputrika ki shubhkamnayein!",
+ "tip": "Jitiya is a strict three-day vrat with a waterless middle day. It falls during Pitru Paksha — check the exact Ashtami date for your region."
+}

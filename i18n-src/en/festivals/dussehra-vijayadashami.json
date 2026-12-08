@@ -1,0 +1,187 @@
+{
+ "slug": "dussehra-vijayadashami",
+ "prasadByRegion": [
+  {
+   "region": "Tamil Nadu and Karnataka",
+   "note": "Sundal (tempered legumes) is made daily during Navaratri and offered as prasad on Vijayadashami."
+  },
+  {
+   "region": "Odisha",
+   "note": "Temple prasad includes ghee-cooked rice with lentils and chhena sweets."
+  },
+  {
+   "region": "Bengal",
+   "note": "In Kolkata married women offer vermilion and sweets to Durga before sindoor khela."
+  },
+  {
+   "region": "Uttar Pradesh and Delhi",
+   "note": "Food is offered to the deity as bhog before it is served to the family."
+  }
+ ],
+ "image": "/festivals/dussehra-vijayadashami.jpg",
+ "foodByRegion": [
+  {
+   "region": "Gujarat",
+   "note": "Fafda-jalebi — the quintessential Dussehra morning treat."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Shira and sweets after the Seemollanghan and Shami-leaf exchange."
+  },
+  {
+   "region": "North India",
+   "note": "Jalebi, imarti and festive sweets after the Ravana-dahan."
+  },
+  {
+   "region": "West Bengal",
+   "note": "Sweets and sandesh shared after Sindoor Khela."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "North India",
+   "note": "Festive kurta-pyjama and sarees; yellow and red tones for the Ramlila and Ravana-dahan crowds."
+  },
+  {
+   "region": "Mysuru & Karnataka",
+   "note": "Mysore silk sarees and traditional Kannada wear for the royal Dasara procession."
+  },
+  {
+   "region": "West Bengal",
+   "note": "Red-and-white sarees for Sindoor Khela and Bisarjan on Vijayadashami."
+  },
+  {
+   "region": "Himachal (Kullu)",
+   "note": "Traditional hill wear — Kullu shawls, pattu and the distinctive Kullu topi (cap) — for the valley’s week-long Dussehra."
+  }
+ ],
+ "dates2026": "20 October 2026",
+ "dates2027": "9 October 2027",
+ "dateNote": "Vijayadashami is the tenth lunar day (Dashami) of Ashwin Shukla paksha, the day after Navaratri ends. The date shifts across late September–October each year.",
+ "mythology": "Dussehra marks two victories of good over evil on the same tenth day. In the North it is the day Lord Rama killed the ten-headed demon-king Ravana of Lanka to rescue Sita — the culmination of the Ramayana — after invoking the Goddess (Durga) for strength. In the East it is the day Goddess Durga slew the buffalo-demon Mahishasura. It is also tied to the Mahabharata: on this day the Pandavas recovered their weapons from the Shami tree after their year of hiding, which is why warriors and artisans worship their tools (Ayudha Puja) and the Shami/Apta tree on Vijayadashami.",
+ "history": "The Ramlila theatrical tradition and the burning of Ravana effigies are documented from at least the medieval period across the Hindi belt. Kullu’s week-long Dussehra, where hundreds of village deities converge, received international fair status; Mysuru’s Dasara procession is a royal tradition over four centuries old.",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "Worship Rama and/or Durga; seek the strength to overcome one’s inner “Ravana” of ego, anger and vice."
+  },
+  {
+   "when": "Ayudha Puja",
+   "step": "Clean and worship the tools, books, instruments and vehicles of one’s trade — the implements by which livelihood flows."
+  },
+  {
+   "when": "Vidyarambham",
+   "step": "An auspicious day to begin a child’s education or any new learning (Aksharabhyasam)."
+  },
+  {
+   "when": "Seemollanghana",
+   "step": "Cross the village boundary and exchange Shami/Apta leaves as symbolic “gold” — a blessing for new ventures and journeys."
+  },
+  {
+   "when": "Dusk",
+   "step": "Watch the Ravana-vadh — towering effigies of Ravana, Kumbhakarna and Meghnad, packed with fireworks, set ablaze after the Ramlila."
+  }
+ ],
+ "regional": [
+  {
+   "region": "North India",
+   "note": "Ten days of Ramlila climaxing in the burning of giant Ravana effigies at dusk before roaring crowds."
+  },
+  {
+   "region": "Kullu (Himachal)",
+   "note": "A week-long Dussehra that begins when others end — 300+ village deities are carried in palanquin procession to honour Raghunath ji."
+  },
+  {
+   "region": "Mysuru (Karnataka)",
+   "note": "The grand finale of Dasara — the golden howdah of Chamundeshwari on a caparisoned elephant through illuminated streets."
+  },
+  {
+   "region": "Bengal & East",
+   "note": "Durga’s immersion (Bisarjan) with Sindoor Khela, women smearing one another with vermilion in farewell."
+  },
+  {
+   "region": "South India",
+   "note": "Ayudha Puja and Vidyarambham; Saraswati worship for students and artisans."
+  }
+ ],
+ "attire": [
+  "Traditional festive wear — new or best clothes",
+  "Women: silk sarees and salwar suits in bright, auspicious colours",
+  "Men: kurta-pyjama or dhoti-kurta",
+  "Yellow and red tones are considered auspicious for the victory day"
+ ],
+ "name": "Dussehra",
+ "alsoKnown": "Vijayadashami; Dasara",
+ "emoji": "🏹",
+ "accent": "#E65100",
+ "deity": "Lord Rama; Goddess Durga",
+ "deityGroup": "Vishnu & Avatars",
+ "deityNote": "The tenth day — Rama’s victory over Ravana in the North; Durga’s victory over Mahishasura in the East; also honours Saraswati and tools (Ayudha Puja).",
+ "season": "Autumn",
+ "months": [
+  10
+ ],
+ "whenText": "October (tenth day of Ashwin, after Navaratri)",
+ "calendarBasis": "Dashami of Ashwin Shukla paksha",
+ "duration": "1 day (climax of the Navaratri period)",
+ "regionText": "Kullu, Mysuru, Varanasi, Delhi and across North India",
+ "significance": "Vijayadashami, the “victory tenth,” marks the triumph of good over evil on two fronts: Lord Rama’s slaying of the ten-headed king Ravana to rescue Sita, and Goddess Durga’s destruction of Mahishasura. It is considered one of the most auspicious days of the year to begin any new venture, learning or journey. In the martial and artisan traditions it is Ayudha Puja — the day weapons, tools and instruments are cleaned, worshipped and blessed.",
+ "howToCelebrate": [
+  "Worship Rama and/or Durga and seek the blessing to overcome one’s inner “Ravana” of ego and vice.",
+  "Perform Ayudha Puja / Shastra Puja — honour the tools of one’s trade, books and vehicles.",
+  "Cross the Shami tree / exchange its leaves as “gold” (Seemollanghana), an auspicious act for new beginnings.",
+  "Begin a child’s education (Vidyarambham / Aksharabhyasam) — an especially blessed day to start learning."
+ ],
+ "howCelebrated": [
+  "North India: towering effigies of Ravana, Kumbhakarna and Meghnad are burned at dusk after Ramlila, crowds roaring as the fireworks-laden figures blaze.",
+  "Kullu (Himachal): a week-long Dussehra where 300+ village deities are carried in procession to honour Raghunath ji — it begins when others end.",
+  "Mysuru: the grand finale of Dasara — the gold howdah of Chamundeshwari on a caparisoned elephant through illuminated streets.",
+  "Bengal & East: Durga’s immersion (Bisarjan) with sindoor-khela, women smearing each other with vermilion.",
+  "South India: Ayudha Puja and Vidyarambham; Saraswati worship for students."
+ ],
+ "food": [
+  "Jalebi & fafda (a Dussehra staple in Gujarat)",
+  "Shami-leaf and apta-leaf exchange",
+  "Festive sweets and savouries",
+  "Bengal: sweets after sindoor-khela"
+ ],
+ "prasad": [
+  "Offerings to Rama and Durga",
+  "Blessed Shami / Apta leaves",
+  "Vehicles and tools garlanded and offered lemon & kumkum"
+ ],
+ "dance": [
+  {
+   "name": "Ramlila theatre",
+   "note": "Ten-day enactment of the Ramayana climaxing in the Ravana-vadh."
+  },
+  {
+   "name": "Mysuru folk troupes & Dollu Kunitha",
+   "note": "Drum-dance troupes accompany the Jamboo Savari procession."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Kullu Raghunath Temple",
+   "q": "Kullu Raghunath",
+   "place": "Kullu, Himachal — 300+ deities gather"
+  },
+  {
+   "name": "Chamundeshwari Temple",
+   "slug": "mysore-chamundeshwari-temple",
+   "place": "Mysuru, Karnataka"
+  },
+  {
+   "name": "Ram Lalla / Ram Mandir",
+   "slug": "ram-lalla-temple",
+   "place": "Ayodhya, Uttar Pradesh"
+  },
+  {
+   "name": "Kashi Vishwanath",
+   "slug": "kashi-vishwanath-temple",
+   "place": "Varanasi — grand Ramlila tradition"
+  }
+ ],
+ "greeting": "Shubh Vijayadashami!",
+ "tip": "Kullu Dussehra is the contrarian’s choice — it starts on Vijayadashami and runs a week, with hundreds of palanquin-borne village gods converging on the valley."
+}

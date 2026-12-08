@@ -1,0 +1,49 @@
+{
+ "slug": "jeen-mata-temple",
+ "temple_slug": "jeen-mata-temple",
+ "name": "Jeen Mata (Jayanti Mata), Jeen Mata Temple",
+ "kind": "Kuldevi",
+ "place": "Raiwasa (Ralawata), Aravalli hills",
+ "district": "Sikar",
+ "state": "Rajasthan",
+ "communities": [
+  "Shekhawat Rajput",
+  "Meena",
+  "Jeengar"
+ ],
+ "summary": "Jeen Mata is regarded as an incarnation of Durga, worshipped at a hilltop shrine in the Aravalli hills of Sikar district. According to local legend she was the daughter of King Ghangh of Ghoghu and sister of Harsha, who is regarded as an incarnation of Bhairon. Several Rajasthani communities are named by published pages as holding her as kuldevi.",
+ "facts": [
+  {
+   "label": "Deity",
+   "value": "Jeen Mata (Jayanti Mata), regarded as Durga"
+  },
+  {
+   "label": "Location",
+   "value": "Aravalli hills, Sikar district, Rajasthan"
+  },
+  {
+   "label": "Tradition",
+   "value": "Known as a Shakti Peeth; Harsh Bhairav shrine on the hilltop"
+  },
+  {
+   "label": "History",
+   "value": "Date unknown; local belief says about 1000 to 1200 years old, rebuilt by the Pandavas"
+  },
+  {
+   "label": "Main festivals",
+   "value": "Navratri, with a fair held at the temple"
+  }
+ ],
+ "sources": [
+  {
+   "title": "The Divine India: Jeen Mata Temple",
+   "url": "https://www.thedivineindia.com/amp/5803.html"
+  },
+  {
+   "title": "BhaktiBharat: Jeen Mata Mandir",
+   "url": "https://www.bhaktibharat.com/amp/en/mandir/jeen-mata-mandir"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "Legend, location and the first community list come from The Divine India; Navratri fair and the broader list from BhaktiBharat. Both are devotional/tourism sites, not scholarly. Families should confirm with their elders, especially for the broader communities, since the two lists conflict."
+}

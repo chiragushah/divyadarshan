@@ -1,0 +1,158 @@
+{
+ "slug": "mahavir-jayanti",
+ "foodByRegion": [
+  {
+   "region": "Gujarat",
+   "note": "Jain households prepare dishes without onion, garlic or root vegetables, such as dudhi muthia, sev tameta, kobi vatana nu shaak and fada ni khichdi, with sweets like shrikhand, lapsi and mohanthal."
+  },
+  {
+   "region": "Rajasthan",
+   "note": "Gatte ki sabzi, kadhi and moong dal are among the dishes listed for the day, cooked without root vegetables."
+  },
+  {
+   "region": "Karnataka and Maharashtra",
+   "note": "Rice- and lentil-based preparations predominate."
+  },
+  {
+   "region": "Fasting households (all regions)",
+   "note": "Practice varies: some devotees keep a full 24-hour fast, others take a simple meal or only fruit and vegetables, and the fast is usually followed by a simple vegetarian family meal."
+  },
+  {
+   "region": "Charity",
+   "note": "Some communities cook meals for people in need as part of the day's giving; the food avoids root vegetables."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Monastic communities",
+   "note": "Svetambara monks and nuns wear white; Digambara monks are unclothed and Digambara nuns wear white. This is standing monastic discipline, not a festival costume."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Jain temples (all regions)",
+   "note": "During the Janma Kalyanak abhishek and puja, devotees bathe the image of Mahavira and offer items such as milk, rice and fruit."
+  },
+  {
+   "region": "Home feast",
+   "note": "At the end of the day, lay families return home to a celebratory vegetarian feast with distinctive recipes."
+  }
+ ],
+ "image": "/festivals/mahavir-jayanti.jpg",
+ "dates2026": "31 March 2026",
+ "dates2027": "18 April 2027",
+ "dateNote": "Mahavir Jayanti (Mahavir Janma Kalyanak) is the Trayodashi of the bright fortnight of Chaitra. Dates shift across March–April each year.",
+ "mythology": "Mahavir Jayanti celebrates the birth of Lord Mahavira around 599 BCE at Kundagrama near Vaishali, as Prince Vardhamana, son of King Siddhartha and Queen Trishala — who, tradition says, saw fourteen (or sixteen) auspicious dreams before his birth. At thirty he renounced the world, and after twelve and a half years of severe penance attained kevala jnana (omniscience). As the 24th and last Tirthankara, he crystallised the Jain path: ahimsa (non-violence to all life), satya (truth), asteya (non-stealing), brahmacharya (chastity) and aparigraha (non-attachment), showing the way to liberation of the soul.",
+ "history": "Mahavira was a contemporary of the Buddha and reorganised the ancient Jain sangha (founded by the 23rd Tirthankara Parshvanatha) into a fourfold community. Mahavir Jayanti is the most important festival for Jains worldwide.",
+ "ritualSteps": [
+  {
+   "when": "Morning",
+   "step": "Perform the ceremonial abhishek (anointing) of the Tirthankara idol — the Janma Kalyanak ritual."
+  },
+  {
+   "when": "Procession",
+   "step": "Carry the idol in a rath yatra through the community with devotion and song."
+  },
+  {
+   "when": "Reflection",
+   "step": "Engage in prayer, meditation, scripture study and discourses on Mahavira’s teachings."
+  },
+  {
+   "when": "Observance",
+   "step": "Practise charity, strict vegetarianism and non-violence; many observe fasts."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Gujarat (Palitana)",
+   "note": "Pilgrimage to Shatrunjaya — the hill of a thousand Jain temples — peaks around this time."
+  },
+  {
+   "region": "Rajasthan (Ranakpur, Nakoda)",
+   "note": "Grand abhishek and processions at the great marble temples."
+  },
+  {
+   "region": "Karnataka (Shravanabelagola)",
+   "note": "Worship at the colossal Gomateshwara (Bahubali) statue."
+  },
+  {
+   "region": "Jharkhand (Sammed Shikharji)",
+   "note": "The supreme Jain tirtha where twenty Tirthankaras attained moksha."
+  }
+ ],
+ "attire": [
+  "Simple white clothing is traditional for Jains",
+  "Modest, pure attire reflecting non-attachment",
+  "Women: white or light sarees/suits",
+  "Men: white kurta-pyjama"
+ ],
+ "name": "Mahavir Jayanti",
+ "alsoKnown": "Mahavir Janma Kalyanak",
+ "emoji": "🕉️",
+ "accent": "#00897B",
+ "deity": "Lord Mahavira (24th Tirthankara of Jainism)",
+ "deityGroup": "Jain",
+ "deityNote": "Celebrates the birth of Mahavira, the 24th and last Tirthankara, who taught ahimsa (non-violence), truth and non-attachment.",
+ "season": "Spring",
+ "months": [
+  4
+ ],
+ "whenText": "March–April (thirteenth day of the bright fortnight of Chaitra)",
+ "calendarBasis": "Chaitra Shukla Trayodashi",
+ "duration": "1 day",
+ "regionText": "Jain communities across India — Gujarat, Rajasthan, Maharashtra, Karnataka",
+ "significance": "Mahavir Jayanti celebrates the birth of Lord Mahavira, the 24th and last Tirthankara of Jainism, whose teachings crystallised the Jain path: ahimsa (non-violence to all living beings), satya (truth), asteya (non-stealing), brahmacharya (chastity) and aparigraha (non-attachment). Born a prince, he renounced the world to attain enlightenment (kevala jnana) and showed the way to liberation of the soul. It is the most important festival for Jains, observed with devotion, reflection and compassion toward all life.",
+ "howToCelebrate": [
+  "Perform the ceremonial abhishek (anointing) of the Tirthankara idol with the Janma Kalyanak ritual.",
+  "Carry the idol in a rath yatra / procession through the community.",
+  "Engage in prayer, meditation, scripture study and listening to Mahavira’s teachings.",
+  "Practise charity, non-violence and vegetarianism with special resolve; many observe fasts."
+ ],
+ "howCelebrated": [
+  "Jain temples are decorated; grand processions and idol abhishek mark the day.",
+  "Discourses on Mahavira’s life and teachings are held; alms and charity are given.",
+  "Pilgrimages to Jain tirthas — Palitana, Ranakpur, Shravanabelagola, Sammed Shikharji — peak around this time.",
+  "Acts of compassion toward animals and the needy are central."
+ ],
+ "food": [
+  "Strictly satvik, vegetarian Jain food (no root vegetables)",
+  "Milk-based sweets",
+  "Simple, pure fare; many fast",
+  "Community meals after the puja"
+ ],
+ "prasad": [
+  "Offerings during the Janma Kalyanak abhishek",
+  "Fruits and dry fruits",
+  "Sanctified sweets"
+ ],
+ "dance": [
+  {
+   "name": "Devotional stavan & bhakti",
+   "note": "Jain hymns (stavan) and processional devotion rather than dance."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Ranakpur Jain Temple",
+   "slug": "ranakpur-jain-temple",
+   "place": "Rajasthan — marble masterpiece"
+  },
+  {
+   "name": "Palitana (Shatrunjaya)",
+   "q": "Palitana Jain temple",
+   "place": "Gujarat — hill of a thousand temples"
+  },
+  {
+   "name": "Shravanabelagola (Gomateshwara)",
+   "q": "Shravanabelagola",
+   "place": "Karnataka"
+  },
+  {
+   "name": "Nakoda Jain Temple",
+   "slug": "nakoda-jain-temple",
+   "place": "Rajasthan"
+  }
+ ],
+ "greeting": "Happy Mahavir Jayanti! Jai Jinendra!",
+ "tip": "Pair the festival with a visit to a great Jain tirtha — Ranakpur and Palitana are architectural wonders and deeply serene on Mahavir Jayanti."
+}

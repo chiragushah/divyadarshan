@@ -1,0 +1,199 @@
+{
+ "slug": "krishna-janmashtami",
+ "image": "/festivals/krishna-janmashtami.jpg",
+ "foodByRegion": [
+  {
+   "region": "Braj & North India",
+   "note": "Dhaniya panjiri, makhan-mishri, charanamrit and kheer for the midnight celebration."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Gopalkala (poha, curd, butter) and dahi for the Dahi Handi."
+  },
+  {
+   "region": "Gujarat & West",
+   "note": "Shrikhand-puri and milk sweets."
+  },
+  {
+   "region": "Udupi & South India",
+   "note": "Chakli, appam and the elaborate Chhappan Bhog."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Braj & North India",
+   "note": "Dhaniya (coriander-seed) panjiri and makhan-mishri — the signature midnight prasad."
+  },
+  {
+   "region": "Udupi & South India",
+   "note": "Chakli, appam and the elaborate Chhappan Bhog."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Gopalkala — a mix of poha, curd and butter — shared after Dahi Handi."
+  },
+  {
+   "region": "ISKCON & Vaishnava temples",
+   "note": "Chhappan Bhog (56 items) and tulsi-laden charanamrit."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Braj & North India",
+   "note": "Yellow and peacock-blue/green honour Krishna; children dressed as baby Krishna (peacock feather, flute) and Radha."
+  },
+  {
+   "region": "Maharashtra (Dahi Handi)",
+   "note": "Govinda teams in shorts and jerseys with saffron bandanas for the human-pyramid pot-breaking."
+  },
+  {
+   "region": "Gujarat (Dwarka)",
+   "note": "Traditional wear — women in bandhani sarees and chaniya choli, men in kurta."
+  },
+  {
+   "region": "Kerala & Karnataka (Guruvayur, Udupi)",
+   "note": "Kasavu and silk; boys dressed as Krishna for the Shobha Yatra processions."
+  }
+ ],
+ "dates2026": "4 September 2026",
+ "dates2027": "24 August 2027",
+ "dateNote": "Janmashtami is the Ashtami of the dark fortnight of Bhadrapada; the birth is marked at midnight (Nishita Kaal). Smarta and Vaishnava traditions sometimes observe it on consecutive days — confirm your tradition’s date. Dahi Handi is the following day.",
+ "mythology": "Krishna, the eighth avatar of Vishnu, was born at midnight in a Mathura prison to Devaki and Vasudeva. The tyrant-king Kamsa, Devaki’s brother, had been warned that her eighth child would kill him, and had slain her first seven. On the stormy night of Krishna’s birth, the prison guards fell asleep and the chains broke; Vasudeva carried the infant across the flooding Yamuna — the river parting and the serpent Shesha shielding them — to safety in Gokul, where Krishna grew up as the beloved butter-thief, the divine lover of Vrindavan, and later the charioteer who delivered the Bhagavad Gita at Kurukshetra.",
+ "history": "Krishna worship is ancient and pan-Indian, from the Bhagavata Purana to the bhakti movements of Chaitanya in Bengal and the Alvars in the South. The public Dahi Handi human-pyramid tradition grew in Maharashtra; the midnight celebrations of Mathura–Vrindavan and the temple traditions of Dwarka, Udupi and Guruvayur are centuries old.",
+ "ritualSteps": [
+  {
+   "when": "Day",
+   "step": "Observe the fast (often waterless) through the day; decorate a jhanki depicting Krishna’s birth and the crossing of the Yamuna."
+  },
+  {
+   "when": "Evening to midnight",
+   "step": "Keep vigil with bhajan and kirtan; recount the birth story and sing of Krishna’s leelas."
+  },
+  {
+   "when": "Midnight (Nishita Kaal)",
+   "step": "At 12, bathe the infant-Krishna idol (abhishek) with panchamrit, place him in a decorated cradle (jhula) and rock it; perform aarti."
+  },
+  {
+   "when": "After the birth",
+   "step": "Offer makhan-mishri, panjiri and the Chhappan Bhog (56 items); break the fast with prasad."
+  },
+  {
+   "when": "Next day",
+   "step": "Dahi Handi — human pyramids (govindas) break a high-hung pot of curd, re-enacting Krishna’s butter-stealing."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Mathura & Vrindavan",
+   "note": "The epicentre — temple-wide midnight celebrations, jhankis and days of Raslila theatre in Krishna’s own land."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Dahi Handi the next day — towering govinda pyramids in Mumbai and Pune compete for the pot and prize."
+  },
+  {
+   "region": "Dwarka & Gujarat",
+   "note": "Grand darshan and processions at Krishna’s legendary kingdom."
+  },
+  {
+   "region": "Udupi (Karnataka)",
+   "note": "Krishna Janmashtami and Vittla Pindi, with the famous Paryaya tradition and Kanakana Kindi darshan."
+  },
+  {
+   "region": "Kerala (Guruvayur) & ISKCON worldwide",
+   "note": "Elaborate abhishek, Chhappan Bhog and all-night kirtan; children dressed as Krishna and Radha."
+  }
+ ],
+ "attire": [
+  "Traditional wear; yellow and peacock-blue/green honour Krishna’s colours",
+  "Children often dressed as baby Krishna (with peacock feather) or Radha",
+  "Women: silk sarees, often yellow or blue",
+  "Men: kurta-pyjama or dhoti-kurta"
+ ],
+ "name": "Krishna Janmashtami",
+ "alsoKnown": "Gokulashtami; Sri Krishna Jayanti",
+ "emoji": "🦚",
+ "accent": "#283593",
+ "deity": "Lord Krishna (eighth avatar of Vishnu)",
+ "deityGroup": "Vishnu & Avatars",
+ "deityNote": "Celebrates the midnight birth of Krishna in Mathura’s prison to Devaki and Vasudeva.",
+ "season": "Monsoon",
+ "months": [
+  8,
+  9
+ ],
+ "whenText": "August–September (eighth night of the dark fortnight of Bhadrapada)",
+ "calendarBasis": "Ashtami of Krishna paksha, Bhadrapada — birth celebrated at midnight",
+ "duration": "1–2 days (Dahi Handi the next day)",
+ "regionText": "Mathura–Vrindavan, Dwarka, Udupi, and Maharashtra (Dahi Handi)",
+ "significance": "Janmashtami celebrates the birth of Lord Krishna, the eighth avatar of Vishnu, born at midnight in a Mathura prison to free the world from the tyranny of the demon-king Kamsa. Krishna’s life — the mischievous butter-thief of Gokul, the divine lover of Vrindavan, the charioteer who delivered the Bhagavad Gita at Kurukshetra — embodies divine love, dharma and joy. The festival honours the moment the Divine descends to earth to restore righteousness, as promised in the Gita.",
+ "howToCelebrate": [
+  "Fast through the day and break it only after the midnight birth-moment (Nishita Kaal).",
+  "Keep vigil with bhajan and kirtan until midnight; at 12, bathe the infant-Krishna idol (abhishek) and rock it in a cradle (jhula).",
+  "Offer makhan-mishri, panchamrit and 56 items (Chhappan Bhog) to the Lord.",
+  "Decorate a jhanki depicting Krishna’s birth and the crossing of the Yamuna."
+ ],
+ "howCelebrated": [
+  "Mathura & Vrindavan: the epicentre — temple-wide midnight celebrations, jhankis, and days of raslila theatre.",
+  "Maharashtra: Dahi Handi the next day — human pyramids (govindas) break a high-hung pot of curd, re-enacting Krishna’s butter-stealing.",
+  "Dwarka & Gujarat: grand darshan and processions at Krishna’s legendary kingdom.",
+  "Udupi (Karnataka): Krishna Janmashtami and the following Vittla Pindi with the Paryaya tradition.",
+  "ISKCON temples worldwide: elaborate abhishek, Chhappan Bhog and all-night kirtan."
+ ],
+ "food": [
+  "Makhan-mishri (butter & sugar)",
+  "Panjiri (roasted flour with ghee, nuts)",
+  "Dhaniya panjiri prasad",
+  "Shrikhand, pedha and milk sweets",
+  "Chhappan Bhog — a 56-dish offering"
+ ],
+ "prasad": [
+  "Makhan-mishri and panchamrit",
+  "Dhaniya (coriander-seed) panjiri",
+  "Tulsi-laden charanamrit",
+  "Chhappan Bhog distributed to devotees"
+ ],
+ "dance": [
+  {
+   "name": "Raslila (Braj)",
+   "note": "Devotional dance-drama of Krishna and the gopis — the soul of Vrindavan’s celebration."
+  },
+  {
+   "name": "Kathak",
+   "note": "The classical form itself grew from Krishna-leela story-telling; performed widely on Janmashtami."
+  },
+  {
+   "name": "Dahi Handi / Govinda troupes",
+   "note": "Acrobatic human-pyramid teams in Maharashtra."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Krishna Janmabhoomi",
+   "slug": "krishna-janmabhoomi-temple",
+   "place": "Mathura — Krishna’s birthplace"
+  },
+  {
+   "name": "Banke Bihari Temple",
+   "slug": "banke-bihari-temple",
+   "place": "Vrindavan, Uttar Pradesh"
+  },
+  {
+   "name": "Dwarkadhish Temple",
+   "q": "Dwarkadhish Dwarka",
+   "place": "Dwarka, Gujarat"
+  },
+  {
+   "name": "Udupi Sri Krishna Temple",
+   "q": "Udupi Krishna",
+   "place": "Udupi, Karnataka"
+  },
+  {
+   "name": "Guruvayur Temple",
+   "slug": "guruvayur-krishna-temple",
+   "place": "Kerala — the “Dwarka of the South”"
+  }
+ ],
+ "greeting": "Jai Shri Krishna! Happy Janmashtami!",
+ "tip": "Mathura–Vrindavan is unforgettable at midnight but intensely crowded. For a calmer, deeply devotional darshan, Guruvayur and Udupi are superb."
+}

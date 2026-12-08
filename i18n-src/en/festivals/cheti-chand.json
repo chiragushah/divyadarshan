@@ -1,0 +1,141 @@
+{
+ "slug": "cheti-chand",
+ "foodByRegion": [
+  {
+   "region": "Sindhi households (India and diaspora)",
+   "note": "Tahiri (also tairi), a sweet yellow rice dish, is the signature festive dish, with black chana offered alongside."
+  },
+  {
+   "region": "Community gatherings",
+   "note": "Sai bhaji and other Sindhi dishes are shared after the puja."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Sindhi communities",
+   "note": "Families wear clean, preferably new, traditional clothes on the morning of the festival; processions are described as colourful with traditional dress."
+  },
+  {
+   "region": "Ajmer, Jaipur, Udaipur and Mumbai",
+   "note": "Shobha Yatras held in these cities feature participants in traditional attire."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Home Bahrana Sahib",
+   "note": "A kalash with a coconut on top, covered with cloth and decorated with flowers and leaves, stands with a lamp (jyot), sugar candy (misri), cardamom (fota), fruit, akha and a murti of Jhulelal. After worship it is carried to a river or lake and immersed."
+  },
+  {
+   "region": "Sindhi households",
+   "note": "Akha, a sweet of rice, ghee, sugar and flour, is the main offering to Jhulelal; tahiri is also shared as prasad."
+  }
+ ],
+ "image": "/festivals/cheti-chand.jpg",
+ "dates2026": "20 March 2026 (the day after Ugadi)",
+ "dates2027": "8 April 2027",
+ "dateNote": "Cheti Chand is the Dwitiya of the bright fortnight of Chaitra — the day after Ugadi/Gudi Padwa — and marks the Sindhi new year. Dates shift across March–April.",
+ "mythology": "Cheti Chand celebrates the birth of Jhulelal (also called Uderolal), the patron deity of the Sindhi community, revered as an incarnation of Varuna, the god of water. Legend tells that a tyrant named Mirkhshah threatened to force the Sindhi Hindus to convert to his faith. The community prayed for forty days (Chaliho) to the river Indus (Sindhu); Varuna answered, and was born as the child Uderolal at Nasarpur, who grew to confront the tyrant — appearing as a youth, an old man, and a mighty warrior on horseback with waters rising at his command — until Mirkhshah relented and granted the Sindhis freedom of faith.",
+ "history": "Cheti Chand is the most important festival of Sindhi identity and heritage, carrying the memory of the community’s roots by the Indus; it is celebrated by Sindhis across India and the world as their new year.",
+ "ritualSteps": [
+  {
+   "when": "Worship",
+   "step": "Worship Jhulelal and prepare the Baharana Sahib — a thali with a lit diya (jyot), water, sweets, a coconut and crystallised sugar."
+  },
+  {
+   "when": "The procession",
+   "step": "Take out the Bahrana Sahib in a grand procession (Chetichand Mela) to a river or the sea."
+  },
+  {
+   "when": "Offering to water",
+   "step": "Float lamps and offer the Baharana to the water in Jhulelal’s honour."
+  },
+  {
+   "when": "Celebration",
+   "step": "Sing the palav (praise of Jhulelal), share Sindhi festive food, and exchange new-year greetings."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Sindhi communities",
+   "note": "Grand processions (Bahrana Sahib) to a river or sea with music, Chhej dance and Jhulelal bhajan."
+  },
+  {
+   "region": "Temples & community halls",
+   "note": "Special Jhulelal puja and bhajan gatherings."
+  },
+  {
+   "region": "Worldwide diaspora",
+   "note": "Celebrated wherever Sindhis live, as a festival of heritage, music and cuisine."
+  }
+ ],
+ "attire": [
+  "Sindhi traditional festive wear in bright colours",
+  "Women: colourful sarees or lehengas with Sindhi embroidery and mirror-work",
+  "Men: kurta-pyjama",
+  "New clothes for the new year"
+ ],
+ "name": "Cheti Chand",
+ "alsoKnown": "Jhulelal Jayanti; Sindhi New Year",
+ "emoji": "🌊",
+ "accent": "#0277BD",
+ "deity": "Lord Jhulelal (Uderolal) — revered as an incarnation of Varuna, the water deity",
+ "deityGroup": "Other deities",
+ "deityNote": "Celebrates the birth of Jhulelal, the patron saint-deity of the Sindhi community, worshipped as an avatar of Varun Dev (the god of water); marks the Sindhi new year.",
+ "season": "Spring",
+ "months": [
+  3,
+  4
+ ],
+ "whenText": "March–April (second day of the bright fortnight of Chaitra, the day after Ugadi)",
+ "calendarBasis": "Dwitiya of Shukla paksha, Chaitra",
+ "duration": "1 day",
+ "regionText": "Sindhi communities across India (and worldwide)",
+ "significance": "Cheti Chand marks the Sindhi new year and the birth of Jhulelal (also called Uderolal), the beloved patron deity of the Sindhi people, revered as an incarnation of Varuna, the god of water. Legend tells that when a tyrant threatened to force the Sindhi Hindus to convert, they prayed to the Indus (Sindhu) river, and Varuna was born as Jhulelal to protect their faith and freedom. The festival celebrates community identity, faith and the life-giving power of water; the river and the diya floated upon it are central to its worship.",
+ "howToCelebrate": [
+  "Worship Jhulelal and offer the Baharana Sahib — a thali with a lit diya, water, sweets and a coconut.",
+  "Float lamps on a river or water body in Jhulelal’s honour.",
+  "Hold community prayers and sing the praise of Jhulelal (palav).",
+  "Begin the new year with new clothes, feasting and good wishes."
+ ],
+ "howCelebrated": [
+  "Sindhi communities take out grand processions (Bahrana Sahib) to a river or sea with music and dance.",
+  "Temples and community halls hold special Jhulelal puja and bhajan.",
+  "Families prepare festive Sindhi dishes and exchange new-year greetings.",
+  "A celebration of Sindhi heritage, music and cuisine."
+ ],
+ "food": [
+  "Sindhi festive dishes — tahiri (sweet rice), sai bhaji",
+  "Koki and Sindhi sweets",
+  "Lola and mitho lolo",
+  "Prasad of sweets and coconut"
+ ],
+ "prasad": [
+  "Baharana Sahib (diya, water, coconut, sweets)",
+  "Akha (rice & sugar) offering",
+  "Floated lamps on the water"
+ ],
+ "dance": [
+  {
+   "name": "Chhej (Sindhi stick dance)",
+   "note": "Energetic Sindhi folk dance performed in the Cheti Chand processions."
+  },
+  {
+   "name": "Jhulelal bhajan & palav",
+   "note": "Devotional songs in praise of Jhulelal."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Jhulelal temples",
+   "q": "Jhulelal temple",
+   "place": "Sindhi community temples"
+  },
+  {
+   "name": "Riverfront processions",
+   "q": "temple near me",
+   "place": "Bahrana Sahib to a river or sea"
+  }
+ ],
+ "greeting": "Cheti Chand jyon lakh lakh wadhayun! / Jhulelal Bedo Paar!",
+ "tip": "Cheti Chand is the day to experience Sindhi culture — the Bahrana Sahib procession to the water, with Chhej dancing and Jhulelal bhajans, is its colourful heart."
+}

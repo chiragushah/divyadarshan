@@ -1,0 +1,166 @@
+{
+ "slug": "pitru-paksha",
+ "foodByRegion": [
+  {
+   "region": "North India",
+   "note": "Chawal ki kheer, lapsi, pua or malpua, pumpkin, arbi, lauki and parwal dishes, with vada or phulori in some families."
+  },
+  {
+   "region": "Maharashtra",
+   "note": "Tandalachi kheer, puran poli, god shevaya; lal bhoplyachi bhaji, karlyachi bhaji, patvadi, aluchi vadi and amsul chutney, with chana dal or urad dal vada."
+  },
+  {
+   "region": "Andhra Pradesh & Telangana",
+   "note": "Garelu or vada and payasam for naivedyam, with dadhyodanam (seasoned curd rice)."
+  },
+  {
+   "region": "Tamil Nadu (Brahmin srardham)",
+   "note": "Pachadi, parikai pitla, rasam, curd and payasam with urad vadai, adhirasam and ellurundai, followed by three fruits such as banana, mango and jackfruit; no onion or garlic, served on banana leaf."
+  }
+ ],
+ "attireByRegion": [
+  {
+   "region": "Tamil Nadu (Brahmin communities)",
+   "note": "Madi vastram: the karta, spouse, siblings and cook wear madi clothes, men a panchakacham with an angavastram and women a nine-yard saree, after a head bath."
+  }
+ ],
+ "prasadByRegion": [
+  {
+   "region": "Gaya (Bihar)",
+   "note": "Pinda daan is performed on the banks of the Phalgu and at Vishnupad and Akshayavat; Rama is said to have offered pinda for his father Dasharatha at Gaya, and a Sita pind daan tradition continues at the Phalgu."
+  },
+  {
+   "region": "West Bengal (Mahalaya)",
+   "note": "Thousands gather at the Hooghly ghats early on Mahalaya morning to offer tarpan, water offerings with prayers, for departed ancestors."
+  },
+  {
+   "region": "Across India",
+   "note": "Pinda (rice balls bound with ghee, milk, sugar and honey) and tarpan water with black sesame and barley are offered; food is offered to crows before the Brahmins are fed."
+  },
+  {
+   "region": "Tamil Nadu (Brahmin communities)",
+   "note": "At least three Brahmins are invited to the srardham meal; leftovers go to cows or are buried."
+  }
+ ],
+ "image": "/festivals/pitru-paksha.jpg",
+ "dates2026": "27 September – 10 October 2026 (Sarva Pitru Amavasya / Mahalaya on 10 Oct)",
+ "dates2027": "~16 September – 30 September 2027 (Sarva Pitru Amavasya / Mahalaya on 30 Sep)",
+ "dateNote": "Pitru Paksha is the dark fortnight (Krishna paksha) from Bhadrapada Purnima to Ashwin Amavasya — sixteen days ending on Mahalaya Amavasya, which flows straight into Navaratri. Dates shift across September–October.",
+ "mythology": "A famous story explains the fortnight: the warrior Karna, on dying, was offered gold and jewels in the afterlife but no food — because in life he had given gold in charity but never offered food and water to his ancestors (not knowing his true lineage). Allowed to return to earth for sixteen days, he offered shraddha and tarpan to his forebears; those days became Pitru Paksha. Through this fortnight the ancestors (pitrs) are believed to descend closer to the living, and offering them food and water repays the debt owed to one’s forebears.",
+ "history": "Shraddha rites are prescribed in the Dharmashastras and the Garuda Purana. Gaya in Bihar has been the supreme tirtha for pind daan for millennia, drawing pilgrims from across India and the world during this fortnight.",
+ "ritualSteps": [
+  {
+   "when": "On the ancestor’s tithi",
+   "step": "Perform shraddha for each departed elder on the lunar day of their passing, offering pinda (rice balls) and tarpan (water with sesame)."
+  },
+  {
+   "when": "The offering",
+   "step": "Feed Brahmins, the needy, and especially cows, crows and dogs — the ancestors are believed to partake through them."
+  },
+  {
+   "when": "Restraint",
+   "step": "Avoid new purchases, auspicious beginnings and celebrations through the fortnight; keep a simple life."
+  },
+  {
+   "when": "At a tirtha",
+   "step": "Perform pind daan at Gaya, Haridwar, Prayagraj, Nashik (Trimbakeshwar) or Rameswaram for the liberation of ancestors."
+  },
+  {
+   "when": "Mahalaya (final day)",
+   "step": "Offer shraddha to all ancestors on Sarva Pitru Amavasya; in Bengal, Mahalaya dawn ushers in Durga Puja."
+  }
+ ],
+ "regional": [
+  {
+   "region": "Gaya (Bihar)",
+   "note": "The Pitru Paksha Mela — the supreme place for pind daan at the Vishnupad Temple and the Falgu river."
+  },
+  {
+   "region": "Riverbank tirthas",
+   "note": "Haridwar, Varanasi, Prayagraj, Nashik and Rameswaram are major shraddha centres."
+  },
+  {
+   "region": "Across India",
+   "note": "Families perform shraddha at home or on riverbanks, led by a priest."
+  },
+  {
+   "region": "Bengal",
+   "note": "Mahalaya is deeply significant as the dawn of Durga Puja, with the Mahishasuramardini recital at daybreak."
+  }
+ ],
+ "attire": [
+  "Simple, clean clothing — often white — for the rites",
+  "Men performing shraddha traditionally wear a dhoti and the sacred thread",
+  "Modest, unostentatious attire befitting a period of remembrance"
+ ],
+ "name": "Pitru Paksha",
+ "alsoKnown": "Shraddha Paksha; Mahalaya Paksha; Kanagat; Pitru Pokkho",
+ "emoji": "🪔",
+ "accent": "#546E7A",
+ "deity": "The Pitrs (ancestors) & Lord Yama; Lord Vishnu",
+ "deityGroup": "Other deities",
+ "deityNote": "A fortnight to honour and nourish departed ancestors (pitrs) through shraddha and tarpan; Vishnu/Gaya is central to the rites of liberation of ancestors.",
+ "season": "Autumn",
+ "months": [
+  9,
+  10
+ ],
+ "whenText": "September–October (the dark fortnight of Bhadrapada/Ashwin, ending on Mahalaya Amavasya)",
+ "calendarBasis": "Krishna paksha from Bhadrapada Purnima to Ashwin Amavasya — 16 days",
+ "duration": "16 days",
+ "regionText": "All of India; Gaya (Bihar) is the supreme place for shraddha",
+ "significance": "Pitru Paksha is a solemn sixteen-day period set aside to honour, remember and spiritually nourish one’s departed ancestors (pitrs). Hindu tradition holds that during this fortnight the ancestors descend closer to the living, and that offering shraddha (rites) and tarpan (libations of water and sesame) repays the debt owed to forebears, eases their onward journey, and secures their blessings. It is a time of gratitude and duty rather than celebration — and it leads directly into Navaratri, as Mahalaya Amavasya closes the fortnight and the Goddess is welcomed the next day.",
+ "howToCelebrate": [
+  "Perform shraddha for ancestors on the tithi (lunar day) of their passing, offering pinda (rice balls) and tarpan.",
+  "Feed Brahmins, the needy, cows, crows and dogs as part of the rite (the ancestors are believed to partake).",
+  "Observe restraint — many avoid new purchases, auspicious beginnings and celebrations during the fortnight.",
+  "Visit a tirtha such as Gaya for the pind daan that liberates ancestors."
+ ],
+ "howCelebrated": [
+  "Gaya (Bihar): the Pitru Paksha Mela draws pilgrims from across India and the world for pind daan at the Vishnupad Temple and the Falgu river.",
+  "Families perform shraddha at home or on riverbanks, led by a priest, with offerings to the pitrs.",
+  "Haridwar, Varanasi, Prayagraj, Nashik (Trimbakeshwar) and Rameswaram are major shraddha tirthas.",
+  "Mahalaya (the final day) is especially significant in Bengal as the dawn of Durga Puja."
+ ],
+ "food": [
+  "Satvik shraddha-bhoj (the ancestors’ favourite foods prepared)",
+  "Kheer, rice and seasonal vegetables",
+  "No onion/garlic; food offered first to crows, cows and the needy",
+  "Simple fare; many avoid feasting"
+ ],
+ "prasad": [
+  "Pinda (rice balls) and tarpan with til & water",
+  "Food offered to crows, cows and Brahmins",
+  "Tulsi and sesame"
+ ],
+ "dance": [
+  {
+   "name": "Solemn rites, not celebration",
+   "note": "Pitru Paksha is observed with shraddha and tarpan — a period of remembrance rather than festivity or dance."
+  }
+ ],
+ "temples": [
+  {
+   "name": "Vishnupad Temple, Gaya",
+   "q": "Gaya Vishnupad temple",
+   "place": "Bihar — the supreme pind daan tirtha"
+  },
+  {
+   "name": "Trimbakeshwar",
+   "q": "Trimbakeshwar Nashik",
+   "place": "Nashik — Godavari shraddha"
+  },
+  {
+   "name": "Ramanathaswamy",
+   "q": "Rameswaram Ramanathaswamy",
+   "place": "Rameswaram — ancestral rites"
+  },
+  {
+   "name": "Har Ki Pauri",
+   "slug": "haridwar-har-ki-pauri",
+   "place": "Haridwar — tarpan on the Ganga"
+  }
+ ],
+ "greeting": "A period of shraddha and remembrance of ancestors.",
+ "tip": "If performing ancestral rites, Gaya during Pitru Paksha is the most sacred place in India for pind daan. Note that this fortnight is traditionally avoided for new purchases or auspicious beginnings."
+}
