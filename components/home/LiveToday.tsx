@@ -1,10 +1,12 @@
 'use client'
+import { readCityCookie } from '@/components/panchang/CityTools'
 import { useEffect, useState } from 'react'
 import { useT, useLang } from '@/lib/i18n/client'
 
 interface Today { city: string; date: string; month: string; paksha: string; tithi: string; nakshatra: string; sunrise: string; sunset: string; abhijit: string | null; rahu: string; best: string | null; flags: string[] }
 
-export function useToday(city = 'Mumbai') {
+export function useToday(cityArg?: string) {
+  const city = cityArg || readCityCookie() || 'Mumbai'
   const [t, setT] = useState<Today | null>(null)
   const lang = useLang()
   useEffect(() => {

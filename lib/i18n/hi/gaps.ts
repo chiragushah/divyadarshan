@@ -274,5 +274,9 @@ const hi: Record<string, string> = {
   "Do I lose my points when I use them?": "इस्तेमाल करने पर क्या मेरे अंक घट जाते हैं?",
   "Your level is based on everything you have earned, so using points for a membership lowers your balance but never your level.": "आपका स्तर आपके कुल कमाए अंकों पर आधारित है, इसलिए सदस्यता में अंक इस्तेमाल करने से शेष अंक घटते हैं, स्तर कभी नहीं।",
   "A friend joined with your invite": "आपके आमंत्रण से एक मित्र जुड़े",
+  // Panchang city
+  "Location is off. Choose your city from the list.": "लोकेशन बंद है। सूची से अपना शहर चुनें।",
+  "Use my location": "मेरी लोकेशन से",
+  "All times are for {city}. Sunrise, and every time worked out from it, changes from city to city, by about 4 minutes for each degree east or west. When comparing with another panchang, choose the same city.": "सभी समय {city} के लिए हैं। सूर्योदय, और उससे निकले सभी समय, शहर-शहर बदलते हैं, पूर्व या पश्चिम में हर एक अंश पर लगभग 4 मिनट। किसी और पंचांग से मिलान करते समय वही शहर चुनें।",
 }
 export default hi

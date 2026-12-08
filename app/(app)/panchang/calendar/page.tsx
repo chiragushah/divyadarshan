@@ -1,4 +1,6 @@
 import Link from 'next/link'
+import { preferredCity } from '@/lib/panchang/cityPref'
+import { RememberCity } from '@/components/panchang/CityTools'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import { CITIES } from '@/lib/cityCoords'
 import { FESTIVALS } from '@/lib/data/festivals'
@@ -30,7 +32,7 @@ export default function PanchangCalendarPage({ searchParams }: { searchParams: {
   let y = mm ? +mm[1] : t.y
   let m = mm ? +mm[2] : t.m
   if (m < 1 || m > 12 || y < 1950 || y > 2100) { y = t.y; m = t.m }
-  const loc = resolveCity(first(searchParams.city))
+  const loc = resolveCity(preferredCity(first(searchParams.city)))
   const daysIn = new Date(Date.UTC(y, m, 0)).getUTCDate()
   const firstDow = new Date(Date.UTC(y, m - 1, 1)).getUTCDay()
   const todayKey = key(t.y, t.m, t.d)
@@ -54,6 +56,7 @@ export default function PanchangCalendarPage({ searchParams }: { searchParams: {
 
   return (
     <div>
+      <RememberCity city={loc.name} />
       <div style={{ background: 'linear-gradient(135deg, #8B1A1A 0%, #C0570A 100%)', color: 'white', padding: '36px 24px 40px' }}>
         <div className="max-w-6xl mx-auto">
           <Link href="/panchang" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: 'rgba(255,255,255,0.9)', textDecoration: 'none', fontSize: 13, marginBottom: 12 }}>
@@ -68,7 +71,7 @@ export default function PanchangCalendarPage({ searchParams }: { searchParams: {
         <form method="get" action="/panchang/calendar" className="card card-p" style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center', marginBottom: 18 }}>
           <Link href={mq(prev)} aria-label={tr('Previous month')} className="btn btn-ghost" style={{ padding: '6px 10px' }}><ArrowLeft size={16} /></Link>
           <input type="month" name="month" defaultValue={`${y}-${String(m).padStart(2, '0')}`} style={{ padding: '7px 10px', border: '1px solid #00000025', borderRadius: 8, fontSize: 14 }} aria-label={tr('Month')} />
-          <select name="city" defaultValue={loc.name} style={{ padding: '7px 10px', border: '1px solid #00000025', borderRadius: 8, fontSize: 14, maxWidth: 220 }} aria-label={tr('City')}>
+          <select key={loc.name} name="city" defaultValue={loc.name} style={{ padding: '7px 10px', border: '1px solid #00000025', borderRadius: 8, fontSize: 14, maxWidth: 220 }} aria-label={tr('City')}>
             {CITIES.map(c => <option key={c.name} value={c.name}>{tr(c.name)}</option>)}
           </select>
           <button type="submit" className="btn btn-primary" style={{ padding: '7px 16px' }}>{tr('Show')}</button>

@@ -132,6 +132,17 @@ function moonTimes(date: Date, loc: Location) {
   return { rise: rise?.date ?? null, set: set?.date ?? null }
 }
 
+/** Moonrise and moonset shown to readers: the first of each on the calendar date (IST), by the standard rule
+ *  (upper limb at the horizon, with refraction). This is what most published panchangs print, including a moonrise
+ *  that falls before sunrise. */
+function moonTimesForDate(dayStart: Date, loc: Location) {
+  const obs = new Astronomy.Observer(loc.lat, loc.lng, 0)
+  const end = dayStart.getTime() + MS_DAY
+  const rise = Astronomy.SearchRiseSet(Astronomy.Body.Moon, obs, +1, dayStart, 1)
+  const set = Astronomy.SearchRiseSet(Astronomy.Body.Moon, obs, -1, dayStart, 1)
+  return { rise: rise && rise.date.getTime() < end ? rise.date : null, set: set && set.date.getTime() < end ? set.date : null }
+}
+
 // ── segments (tithi / nakshatra / yoga / karana in force across the Hindu day) ──
 export interface Segment { index: number; name: string; extra?: string; end: string }
 
@@ -267,6 +278,7 @@ export function computePanchang(y: number, m: number, d: number, loc: Location):
   if (!rise || !set) throw new Error('Sunrise/sunset not available for this location and date')
   const nextRise = sunTimes(new Date(dayStart.getTime() + MS_DAY), loc).rise!
   const moon = moonTimes(rise, loc)
+  const moonShown = moonTimesForDate(dayStart, loc)
 
   const rs = rise.getTime(), ss = set.getTime(), nr = nextRise.getTime()
   const dayLen = ss - rs
@@ -338,8 +350,8 @@ export function computePanchang(y: number, m: number, d: number, loc: Location):
     sunrise: rise.toISOString(),
     sunset: set.toISOString(),
     nextSunrise: nextRise.toISOString(),
-    moonrise: moon.rise && moon.rise.getTime() < nextRise.getTime() ? moon.rise.toISOString() : null,
-    moonset: moon.set && moon.set.getTime() < nextRise.getTime() ? moon.set.toISOString() : null,
+    moonrise: moonShown.rise ? moonShown.rise.toISOString() : null,
+    moonset: moonShown.set ? moonShown.set.toISOString() : null,
     dayLengthMin: Math.round(dayLen / MS_MIN),
     tithis, nakshatras, yogas, karanas,
     paksha: tithiNum <= 15 ? 'Shukla' : 'Krishna',

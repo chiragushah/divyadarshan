@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import { ArrowLeft, ArrowRight, CalendarDays, Sun, Moon } from 'lucide-react'
 import { CITIES } from '@/lib/cityCoords'
+import { preferredCity } from '@/lib/panchang/cityPref'
+import { RememberCity, UseMyLocation } from '@/components/panchang/CityTools'
 import { FESTIVALS } from '@/lib/data/festivals'
 import { festivalDateInYear } from '@/lib/festivalDates'
 import { computePanchang, parseDateKey, todayIST, hinduToday, fmtTime, fmtEnd, tithiLabel } from '@/lib/panchang/engine'
@@ -53,7 +55,7 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
   const rawDate = first(searchParams.date)
   const dateOk = parseDateKey(rawDate)
   const badDate = !!rawDate && !dateOk
-  const loc = resolveCity(first(searchParams.city))
+  const loc = resolveCity(preferredCity(first(searchParams.city)))
   const { y, m, d } = dateOk ?? hinduToday(loc)
   const p = computePanchang(y, m, d, loc)
   const plan = buildPlan(p)
@@ -118,15 +120,18 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
         <form method="get" action="/panchang" className="card card-p" style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center', marginBottom: 20 }}>
           <Link href={qs(key(prev.y, prev.m, prev.d))} aria-label={t('Previous day')} className="btn btn-ghost" style={{ padding: '6px 10px' }}><ArrowLeft size={16} /></Link>
           <input type="date" name="date" defaultValue={dateKey} min="1950-01-01" max="2100-12-31" style={{ padding: '7px 10px', border: '1px solid #00000025', borderRadius: 8, fontSize: 14 }} aria-label={t('Date')} />
-          <select name="city" defaultValue={loc.name} style={{ padding: '7px 10px', border: '1px solid #00000025', borderRadius: 8, fontSize: 14, maxWidth: 220 }} aria-label={t('City')}>
+          <select key={loc.name} name="city" defaultValue={loc.name} style={{ padding: '7px 10px', border: '1px solid #00000025', borderRadius: 8, fontSize: 14, maxWidth: 220 }} aria-label={t('City')}>
             {CITIES.map(c => <option key={c.name} value={c.name}>{t(c.name)}</option>)}
           </select>
           <button type="submit" className="btn btn-primary" style={{ padding: '7px 16px' }}>{t('Show')}</button>
           <Link href={qs(key(next.y, next.m, next.d))} aria-label={t('Next day')} className="btn btn-ghost" style={{ padding: '6px 10px' }}><ArrowRight size={16} /></Link>
           <Link href={`/panchang`} style={{ fontSize: 13.5, color: 'var(--crimson)', marginLeft: 4 }}>{t('Today')}</Link>
+          <UseMyLocation base="/panchang" date={dateOk ? dateKey : undefined} />
           <Link href={`/panchang/calendar?month=${y}-${String(m).padStart(2, '0')}&city=${encodeURIComponent(loc.name)}`} style={{ marginLeft: 'auto', display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 13.5, color: 'var(--crimson)', fontWeight: 600 }}>
             <CalendarDays size={15} /> {t('Month view')}
           </Link>
+          <p style={{ flexBasis: '100%', fontSize: 13, color: 'var(--muted2)', margin: 0 }}>{t('All times are for {city}. Sunrise, and every time worked out from it, changes from city to city, by about 4 minutes for each degree east or west. When comparing with another panchang, choose the same city.', { city })}</p>
+          <RememberCity city={loc.name} />
         </form>
 
         {badDate && (
