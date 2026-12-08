@@ -5,6 +5,7 @@ import connectDB from '@/lib/mongodb/connect'
 import { KarmaEvent } from '@/models/Karma'
 import { KARMA_ACTIONS, levelFor, istDay, type KarmaAction } from '@/lib/karma'
 import { awardKarma, panchangStreak } from '@/lib/karmaServer'
+import { getT } from '@/lib/i18n/server'
 
 export const dynamic = 'force-dynamic'
 const me = async () => (await getServerSession(authOptions))?.user?.email?.toLowerCase() || null
@@ -12,7 +13,7 @@ const me = async () => (await getServerSession(authOptions))?.user?.email?.toLow
 // Your own karma: total, level, streak, this week by day, breakdown and recent activity.
 export async function GET() {
   const email = await me()
-  if (!email) return NextResponse.json({ error: 'Please sign in' }, { status: 401 })
+  if (!email) return NextResponse.json({ error: getT()('Please sign in') }, { status: 401 })
   try {
     await connectDB()
     const [agg, byAction, recent, streak] = await Promise.all([
@@ -33,7 +34,7 @@ export async function GET() {
       recent: recent.map((r: any) => ({ label: r.label, points: r.points, at: r.createdAt })),
     })
   } catch {
-    return NextResponse.json({ error: 'Could not load your karma right now' }, { status: 503 })
+    return NextResponse.json({ error: getT()('Could not load your karma right now') }, { status: 503 })
   }
 }
 
@@ -43,10 +44,10 @@ export async function POST(req: NextRequest) {
   if (!email) return NextResponse.json({ awarded: 0 })
   const b = await req.json().catch(() => ({}))
   const action = b.action as KarmaAction
-  if (!KARMA_ACTIONS[action]?.client) return NextResponse.json({ error: 'Not allowed' }, { status: 400 })
+  if (!KARMA_ACTIONS[action]?.client) return NextResponse.json({ error: getT()('Not allowed') }, { status: 400 })
   let ref = String(b.ref || '').replace(/[^a-z0-9/_-]/gi, '').slice(0, 80)
   if (action === 'panchang_daily') ref = istDay()
-  if (!ref) return NextResponse.json({ error: 'Missing ref' }, { status: 400 })
+  if (!ref) return NextResponse.json({ error: getT()('Missing ref') }, { status: 400 })
   const r = await awardKarma(email, action, ref)
   return NextResponse.json(r)
 }

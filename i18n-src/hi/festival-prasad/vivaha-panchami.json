@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "विवाह की खीर।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "laddu",
+   "variant": "north-boondi",
+   "note": "विवाह की मिठाई।"
+  },
+  {
+   "kind": "offering",
+   "title": "राम–सीता का श्रृंगार",
+   "note": "नए वस्त्र, फूल और सिंदूर सीता को चढ़ाएँ।"
+  }
+ ]
+}

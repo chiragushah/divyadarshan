@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "kerala-ada-pradhaman",
+   "note": "Payasam is offered at Kalady in Kerala."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "For the abhishek of Shiva."
+  },
+  {
+   "kind": "offering",
+   "title": "Tirtha and vibhuti",
+   "note": "Take sanctified water and vibhuti at the shrine."
+  }
+ ]
+}

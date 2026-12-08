@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "कृष्ण को चढ़ाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "तुलसी वाला चरणामृत।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "मखाने की या सादी दूध की खीर।"
+  },
+  {
+   "kind": "offering",
+   "title": "फल और मखाना",
+   "note": "फल और सादा भुना मखाना चढ़ाएँ।"
+  }
+ ]
+}

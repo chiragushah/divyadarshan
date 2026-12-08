@@ -1,0 +1,50 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "tamil-paal-payasam",
+   "note": "वरलक्ष्मी के लिए पाल पायसम।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "sweet-pongal",
+   "variant": "tamil-sakkarai",
+   "note": "सक्करई पोंगल दूसरा पारंपरिक भोग है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "andhra-bobbatlu",
+   "note": "तेलुगु घरों में बोब्बट्लु चढ़ाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "karnataka-holige",
+   "note": "कर्नाटक में होळिगे बनाई जाती है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "puliyodarai",
+   "variant": "andhra-pulihora",
+   "note": "पुलिहोरा थाली का हिस्सा है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "sundal",
+   "variant": "tamil-nadu",
+   "note": "घर आने वाली महिलाओं को तांबूलम के साथ परोसा जाता है।"
+  },
+  {
+   "kind": "offering",
+   "title": "हल्दी, कुमकुम और पीला धागा",
+   "note": "पूजा के बाद दाईं कलाई पर पवित्र पीला धागा (नोन्बु सरडु) बाँधें।"
+  },
+  {
+   "kind": "offering",
+   "title": "नारियल, फल और तांबूलम",
+   "note": "नारियल, फल, पान और सुपारी चढ़ाएँ, और घर आने वाली महिलाओं को तांबूलम दें।"
+  }
+ ]
+}

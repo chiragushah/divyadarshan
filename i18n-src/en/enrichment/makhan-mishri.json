@@ -1,0 +1,40 @@
+{
+ "info": {
+  "origin": "The story of the child Krishna stealing butter is part of the Bhagavata Purana's account of his childhood in Gokul. Verse 10.8.29, in a translation on Vedabase, says he thinks of ways to steal curd, butter and milk. Then he eats and drinks them. In Mathura, Vrindavan and Gokul he is remembered as Makhan Chor. The Daily Pioneer describes fresh white butter mixed with mishri crystals as an offering to Bal Krishna. It says the offering is closely tied to Mathura and Vrindavan. This is a practice of devotion. It is not a dish with a dated beginning.\n\nAt Nathdwara, in the Pushtimarg tradition, there is the Gwal darshan. Inditales and a Hindu-blog article on Gwal seva describe it. At this darshan Shrinathji is told that his cows are well. He is offered makhan mishri and other milk-based foods. I found no inscription or early text that records the pairing of butter and mishri itself.",
+  "temples": [
+   {
+    "name": "Shrinathji Temple",
+    "place": "Nathdwara, Rajasthan",
+    "note": "At the Gwal darshan the deity is told that the cows in his cowshed are well. He is offered makhan mishri and other milk-based foods (Inditales). Another account lists puri, batashe and dahi along with it (hindu-blog)."
+   }
+  ],
+  "sources": [
+   "https://inditales.com/?p=10195",
+   "https://www.hindu-blog.com/2022/11/gvala-seva-at-nathdwara-shrinathji.html",
+   "https://vedabase.net/sb/10/8/29.htm",
+   "https://dailypioneer.com/news/makkhan-se-prasad-krishnas-story-through-food",
+   "https://oteats.outlooktraveller.com/features/guides/here-are-the-culinary-rituals-associated-with-janmashtami-from-across-india",
+   "https://www.bruitemagazine.com/?p=6518",
+   "https://www.nathdwaratemple.org/darshan/Gwal",
+   "https://en.wikipedia.org/wiki/Jain_vegetarianism",
+   "https://jainqq.org/pagetext/Handbook_of_Jainology/001346/169"
+  ]
+ },
+ "variants": {
+  "braj": {
+   "nutrition": {
+    "portion": "1 serving (about 14 g butter with about 5 g mishri, 19 g)",
+    "kcal": 120,
+    "carbs_g": 5,
+    "protein_g": 0.1,
+    "fat_g": 11.4,
+    "sugar_g": 5
+   },
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "It has no grain, pulse or salt. So it suits Ekadashi, Janmashtami and Monday fasts well. Use unsalted butter, as the recipe already says. Mishri is generally accepted in vrat food.",
+   "diabetic": "Mostly fat with a little sugar; a small serving gives few carbohydrates but is high in saturated fat for its size. Using only a pinch of mishri and keeping to a spoonful keeps the sugar low."
+  }
+ }
+}

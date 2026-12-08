@@ -1,25 +1,29 @@
 export const dynamic = 'force-dynamic'
-import type { Metadata } from 'next'
 import Link from 'next/link'
 import { BookOpen, Star, Users, Wallet } from 'lucide-react'
+import { getT } from '@/lib/i18n/server'
 
-export const metadata: Metadata = { title: 'My Yatra — DivyaDarshanam' }
+export function generateMetadata() {
+  const t = getT()
+  return { title: t('My Yatra — DivyaDarshanam') }
+}
 
 export default function YatraPage() {
+  const t = getT()
   return (
     <div className="max-w-6xl mx-auto px-6 py-10">
-      <div className="section-title">Your Pilgrimage Life</div>
-      <h1 className="font-serif text-4xl font-medium mb-2">My Yatra</h1>
-      <p className="text-sm mb-10" style={{ color: 'var(--muted)' }}>Your personal pilgrimage hub — journal, savings, planning, and memories.</p>
+      <div className="section-title">{t('Your Pilgrimage Life')}</div>
+      <h1 className="font-serif text-4xl font-medium mb-2">{t('My Yatra')}</h1>
+      <p className="text-sm mb-10" style={{ color: 'var(--muted)' }}>{t('Your personal pilgrimage hub — journal, savings, planning, and memories.')}</p>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
         {YATRA_SECTIONS.map(s => (
           <Link key={s.href} href={s.href}
             className="card card-p group hover:-translate-y-1 transition-all duration-200 flex flex-col block">
             <div className="mb-3" style={{ color: 'var(--crimson)' }}>{s.icon}</div>
-            <h2 className="font-serif text-xl font-medium mb-1.5">{s.title}</h2>
-            <p className="text-sm leading-relaxed flex-1" style={{ color: 'var(--muted)' }}>{s.desc}</p>
-            <div className="mt-4 text-xs font-semibold" style={{ color: 'var(--crimson)' }}>{s.cta} →</div>
+            <h2 className="font-serif text-xl font-medium mb-1.5">{t(s.title)}</h2>
+            <p className="text-sm leading-relaxed flex-1" style={{ color: 'var(--muted)' }}>{t(s.desc)}</p>
+            <div className="mt-4 text-xs font-semibold" style={{ color: 'var(--crimson)' }}>{t(s.cta)} →</div>
           </Link>
         ))}
       </div>

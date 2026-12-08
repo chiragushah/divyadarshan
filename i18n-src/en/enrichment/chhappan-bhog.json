@@ -1,0 +1,52 @@
+{
+ "info": {
+  "origin": "No dated early text, inscription or temple record for the number 56 was found. So it is best to treat the Govardhan account as a tradition retold by temples and writers. It is not a recorded origin. What the sources do record is present-day practice.\n\nOpen magazine reports on Nathdwara in Rajasthan. It says the Shrinathji image left Mathura in 1670. In 1672 it settled at Sinhad, under Mewar's Sisodia rulers. Sinhad later grew into Nathdwara. This was in the time of Aurangzeb. A heritage article says Chhappan Bhog is part of the regular offering there. It is extra grand at Janmashtami, Diwali, Holi and Annakut. A Pushtimarg site describes the Annakut at Nathdwara. It also mentions a chappan-bhog festival that inspired an early 19th-century painting.\n\nAt Puri, shreekhetra.com says 56 items are prepared every day for the Jagannath temple. They are offered in six sets of meals. Outlook Traveller describes the daily offering as no fewer than 56 dishes. The lists differ from temple to temple. Puri's list includes khaja, khira and dalama.",
+  "temples": [
+   {
+    "name": "Shrinathji Temple",
+    "place": "Nathdwara, Rajasthan",
+    "note": "A heritage article reports Chhappan Bhog as part of the temple's regular offering. It is extra grand at Janmashtami, Diwali, Holi and Annakut. The site pushti-marg.net describes the Annakut display there."
+   },
+   {
+    "name": "Shri Jagannath Temple",
+    "place": "Puri, Odisha",
+    "note": "shreekhetra.com says 56 food items are prepared daily and offered in six sets of meals. Outlook Traveller says the daily offering has no fewer than 56 dishes."
+   }
+  ],
+  "sources": [
+   "https://openthemagazine.com/columns/lost-found-histories/the-travels-of-a-deity",
+   "https://cultureandheritage.org/2024/02/chhappan-bhog-of-shri-nathji-temple-nathdwara-rajasthan-a-divine-feast-for-the-deity.html",
+   "https://pushti-marg.net/divali.htm",
+   "https://shreekhetra.com/chappan-bhoga-jagannath.html",
+   "https://outlooktraveller.com/amp/story/explore/food-and-drink/puri-divine-feast",
+   "https://www.mintageworld.com/media/detail/5089-the-flavour-of-indian-food-part-2-56-food-offering-chhappan-bhog/",
+   "https://en.wikipedia.org/wiki/Shrinathji_Temple",
+   "https://en.wikipedia.org/wiki/Cuisine_of_Odisha",
+   "https://magazines.odisha.gov.in/Orissareview/june2006/engpdf/14-15.pdf"
+  ]
+ },
+ "variants": {
+  "braj-pushtimarg": {
+   "allergens": [
+    "Milk",
+    "Gluten (wheat)",
+    "Tree nuts (almonds, cashews, pistachios)",
+    "Peanuts"
+   ],
+   "fasting": "As a whole, this is not suitable for a fast. The plan includes rice, wheat puris, dals, kadhi and many fried savouries. A small vrat-friendly bhog can be put together only from fruit, milk sweets and makhan-mishri. Each dish then needs its own check.",
+   "jain": "Drop the aloo sabzi, replace carrot halwa with doodhi or pumpkin halwa, and use dry ginger powder in place of fresh ginger. Check that the pickle, chutney and any bought sweets carry no root vegetables or onion.",
+   "diabetic": "This is mostly sweets, fried items and refined flour. So a full plate is a very large sugar and fat load. Do not eat a full offering. It is more practical to taste a spoonful of two or three items and leave the syrupy sweets for others."
+  },
+  "south-indian": {
+   "allergens": [
+    "Milk",
+    "Gluten (wheat)",
+    "Tree nuts (cashews, optional)",
+    "Peanuts"
+   ],
+   "fasting": "As a whole, this is not suitable for a fast. It is built on rice, dal, semolina and fried snacks. Only the fruit, the plain milk-based items and the tulsi-tambulam parts could belong to a vrat. The sweets and snacks would need separate checking.",
+   "jain": "Leave out fresh ginger. Leave out the root vegetables in the kootu, poriyal and sambar. Use dry ginger powder in the curd rice. Choose gourds, raw banana and beans. Check the sambar powder and tempering for anything beyond what your household uses.",
+   "diabetic": "Several items are sweet and ghee-rich (kesari, laddu, payasam, Mysore pak), so keep to a small spoon of one or two. Choose the rasam, kootu, poriyal and curd rice for the main plate."
+  }
+ }
+}

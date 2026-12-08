@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panakam",
+   "variant": "telangana-andhra",
+   "note": "उग्र देवता को ठंडक देने वाला भोग।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panakam",
+   "variant": "karnataka",
+   "note": "नींबू और अदरक वाला पानका।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kosambari",
+   "variant": "andhra-vadapappu",
+   "note": "साथ में भिगोई हुई मूँग दाल।"
+  },
+  {
+   "kind": "offering",
+   "title": "चंदन का लेप (चंदनम)",
+   "note": "उग्र रूप को शीतल करने के लिए देवता पर चंदन का लेप लगाएँ।"
+  }
+ ]
+}

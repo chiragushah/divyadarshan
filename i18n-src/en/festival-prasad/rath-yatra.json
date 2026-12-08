@@ -1,0 +1,33 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "puri-mahaprasad",
+   "variant": "odisha-puri",
+   "note": "The Abadha plate at Puri."
+  },
+  {
+   "kind": "recipe",
+   "dish": "khaja",
+   "variant": "odisha-puri",
+   "note": "Puri’s layered sweet."
+  },
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "odisha-khechudi",
+   "note": "Khechudi of the Jagannath temple."
+  },
+  {
+   "kind": "recipe",
+   "dish": "dalma",
+   "variant": "odisha",
+   "note": "Offered with rice and khechudi."
+  },
+  {
+   "kind": "offering",
+   "title": "Tulsi and the deities’ nirmalya",
+   "note": "Nirmalya is the previous day’s offering that is returned to devotees; it is received with reverence and not discarded."
+  }
+ ]
+}

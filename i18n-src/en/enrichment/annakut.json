@@ -1,0 +1,64 @@
+{
+ "info": {
+  "origin": "Annakut belongs to Govardhan Puja. This is kept on the first day of the bright half of Kartika, the day after Diwali. Britannica adds that the day also opens the new year in the Vikrama calendar. Hindu tradition tells the story of how Krishna lifted Govardhan hill. He did this to shelter the people of Braj from storms sent by Indra. The heaped food recalls that event.\n\nNathdwara in Rajasthan is the seat of Shrinathji in the Pushtimarg tradition. Annakut is among the temple's major festivals there. A heritage account says the image was moved from Govardhan and installed at Nathdwara in 1672. A local news report describes very large amounts of rice and other dishes made from the new crop being offered. After that, Bhil families take heaps of the rice home as prasad. BAPS Swaminarayan temples also hold Annakut. BAPS reports a Guinness record of 1,247 dishes at its Neasden mandir in London in 2000. No dated record of the first Annakut was found.",
+  "temples": [
+   {
+    "name": "Shrinathji Temple",
+    "place": "Nathdwara, Rajasthan",
+    "note": "Annakut is listed among the temple's major festivals, when thousands of food items are offered to Shrinathji. A local news report describes rice and other dishes from the new crop being offered. Bhil families then take heaps of the rice home as prasad."
+   },
+   {
+    "name": "BAPS Shri Swaminarayan Mandir",
+    "place": "Neasden, London, UK",
+    "note": "BAPS reports a Guinness World Record for 1,247 vegetarian dishes offered at its Annakut on 27 October 2000."
+   }
+  ],
+  "sources": [
+   "https://www.britannica.com/topic/Goverdhan-Puja",
+   "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/G/Govardhan_Puja",
+   "https://cultureandheritage.org/shrinathji-temple-nathdwara-rajasthan",
+   "https://udaipurtimes.com/celebrations/goverdhan-pooja-and-annakoot-following-diwali/c74416-w2859-cid101615-s10699.htm",
+   "https://rasonly.com/current-affairs/353-year-old-govardhan-puja-tradition-in-nathdwara-rajasthan",
+   "https://www.baps.org/News/2000/3rd-Guinness-World-Record-for-Annakut-1926.aspx",
+   "https://www.baps.org/About-BAPS/WhatPeopleSay/AwardsandRecognitions.aspx",
+   "https://www.baps.org/News/2019/Diwali-and-Annakut-Celebration-2019-17959.aspx"
+  ]
+ },
+ "variants": {
+  "nathdwara-rajasthan": {
+   "nutrition": {
+    "portion": "1 plate, one-tenth of the whole spread (about 700 g: rice, sabzi, kadhi and bajra khichdi)",
+    "kcal": 554,
+    "carbs_g": 92.3,
+    "protein_g": 13.9,
+    "fat_g": 14.1,
+    "sugar_g": 5.3
+   },
+   "allergens": [
+    "Milk",
+    "Mustard"
+   ],
+   "fasting": "This is a spread of grains, pulses and gram flour (rice, bajra, moong, besan). So it is not a vrat dish. Annakut is itself a feast day, not a fast. It is not suitable for Ekadashi or Navratri.",
+   "jain": "Potato, sweet potato, suran (yam), carrot and the ginger paste are root vegetables. So a Jain household would use only above-ground vegetables, such as raw banana, beans, pumpkin and peas. They would leave out ginger. Some Jain families also avoid brinjal.",
+   "diabetic": "A full plate is high in starch (about 90 g of carbohydrate), though low in added sugar. Make half the plate vegetables and kadhi. Take a smaller rice portion. Use the bajra and moong khichdi in place of some rice. This slows the rise in blood sugar."
+  },
+  "braj-govardhan": {
+   "nutrition": {
+    "portion": "1 serving of the sabzi only, one-ninth of the dish (about 80 g of raw vegetables with its oil)",
+    "kcal": 97,
+    "carbs_g": 13,
+    "protein_g": 1.4,
+    "fat_g": 4.7,
+    "sugar_g": 2.2
+   },
+   "allergens": [
+    "Milk",
+    "Gluten (wheat)",
+    "Mustard"
+   ],
+   "fasting": "This is not a vrat dish. It is a feast served with rice, wheat puris, kadhi and sweets. It uses regular salt and many spices. Govardhan Puja is a feast day, not a fasting day.",
+   "jain": "The recipe depends on potato, radish, turnip and carrot, which are root vegetables. A Jain household would keep to pumpkin, beans, peas and cauliflower and leave the root vegetables out.",
+   "diabetic": "The sabzi itself has little sugar (about 2 g per serving). The carbohydrate load comes from the potatoes and the side dishes (puris, rice, kheer, jalebi, laddu). Choose sabzi with fewer potatoes and a small portion of rice or puri. Take one sweet in place of three. This is the practical way to lower the load."
+  }
+ }
+}

@@ -3,8 +3,10 @@
 import { useState } from 'react'
 import ContributionModal from './ContributionModal'
 import { Heart } from 'lucide-react'
+import { useT } from '@/lib/i18n/client'
 
 export default function ContributionBanner() {
+  const t = useT()
   const [open, setOpen] = useState(false)
 
   return (
@@ -24,7 +26,7 @@ export default function ContributionBanner() {
           animation: 'pulse-btn 3s ease-in-out infinite',
         }}>
         <Heart size={16} />
-        Contribute to DivyaDarshanam
+        {t('Contribute to DivyaDarshanam')}
       </button>
       <style dangerouslySetInnerHTML={{ __html: `
         @keyframes pulse-btn {

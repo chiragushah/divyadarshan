@@ -5,15 +5,17 @@ import connectDB from '@/lib/mongodb/connect'
 import { Sankalp } from '@/models/Sankalp'
 import { awardKarma } from '@/lib/karmaServer'
 import { istDay } from '@/lib/karma'
+import { getT } from '@/lib/i18n/server'
 
 export const dynamic = 'force-dynamic'
 
 export async function POST(req: NextRequest) {
+  const t = getT()
   try {
     const session = await getServerSession(authOptions)
     const body = await req.json()
     if (!body.intention || !body.deity) {
-      return NextResponse.json({ error: 'Intention and deity are required' }, { status: 400 })
+      return NextResponse.json({ error: t('Intention and deity are required') }, { status: 400 })
     }
     await connectDB()
     const sankalp = await Sankalp.create({
@@ -25,11 +27,12 @@ export async function POST(req: NextRequest) {
     const karma = await awardKarma(session?.user?.email, 'sankalp', istDay())   // once a day
     return NextResponse.json({ success: true, id: sankalp._id, karma })
   } catch(e) {
-    return NextResponse.json({ error: 'Something went wrong' }, { status: 500 })
+    return NextResponse.json({ error: t('Something went wrong') }, { status: 500 })
   }
 }
 
 export async function GET(req: NextRequest) {
+  const t = getT()
   await connectDB()
   const { searchParams } = new URL(req.url)
   const type = searchParams.get('type')
@@ -43,18 +46,19 @@ export async function GET(req: NextRequest) {
   if (type === 'temple') {
     const slug = searchParams.get('slug')
     const sankalpas = await Sankalp.find({ temple_slug: slug, privacy: { $in: ['anonymous','public'] }, status: 'active' }).sort({ createdAt: -1 }).limit(20).lean()
-    return NextResponse.json({ sankalpas: sankalpas.map((s: any) => ({ ...s, user_name: s.privacy === 'anonymous' ? 'A Pilgrim' : s.user_name, user_email: '' })) })
+    return NextResponse.json({ sankalpas: sankalpas.map((s: any) => ({ ...s, user_name: s.privacy === 'anonymous' ? t('A Pilgrim') : s.user_name, user_email: '' })) })
   }
 
   // Public wall
   const sankalpas = await Sankalp.find({ privacy: { $in: ['anonymous','public'] }, status: 'active' }).sort({ createdAt: -1 }).limit(30).lean()
-  return NextResponse.json({ sankalpas: sankalpas.map((s: any) => ({ ...s, user_name: s.privacy === 'anonymous' ? 'A Pilgrim' : s.user_name, user_email: '' })) })
+  return NextResponse.json({ sankalpas: sankalpas.map((s: any) => ({ ...s, user_name: s.privacy === 'anonymous' ? t('A Pilgrim') : s.user_name, user_email: '' })) })
 }
 
 export async function PATCH(req: NextRequest) {
+  const t = getT()
   const { id, status, fulfilled_note } = await req.json()
   const session = await getServerSession(authOptions)
-  if (!session?.user?.email) return NextResponse.json({ error: 'Not authenticated' }, { status: 401 })
+  if (!session?.user?.email) return NextResponse.json({ error: t('Not authenticated') }, { status: 401 })
   await connectDB()
   await Sankalp.updateOne(
     { _id: id, user_email: session.user.email },

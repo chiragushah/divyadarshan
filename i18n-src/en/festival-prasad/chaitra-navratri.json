@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kanya-pujan",
+   "variant": "up-delhi",
+   "note": "Ashtami / Navami offering to the nine girls."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kanya-pujan",
+   "variant": "punjab-himachal",
+   "note": "Punjabi–Pahari version with atta halwa."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "For the abhishek of the Goddess."
+  },
+  {
+   "kind": "offering",
+   "title": "Barley shoots (jau) from the ghatasthapana",
+   "note": "Sow barley in a clay tray on Day 1, water it daily and offer the green shoots to the Goddess on the final day."
+  }
+ ]
+}

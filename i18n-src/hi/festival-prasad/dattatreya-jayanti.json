@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "sunthavda",
+   "variant": "maharashtra",
+   "note": "महाराष्ट्र का प्रसाद।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "maharashtra-datta",
+   "note": "भिक्षा की खिचड़ी।"
+  },
+  {
+   "kind": "offering",
+   "title": "तीर्थ और पादुका तीर्थ",
+   "note": "दत्त की पादुकाओं का जल ग्रहण करें।"
+  }
+ ]
+}

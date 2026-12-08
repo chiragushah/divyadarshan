@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "narkel-naru-sandesh",
+   "variant": "bengal",
+   "note": "भाई फोंटा की मिठाइयाँ।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "भाई के लिए खीर।"
+  },
+  {
+   "kind": "offering",
+   "title": "चावल और रोली से तिलक",
+   "note": "बहन रोली और चावल से तिलक लगाती है।"
+  }
+ ]
+}

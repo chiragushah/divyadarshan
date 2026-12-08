@@ -1,4 +1,6 @@
+'use client'
 import Link from 'next/link'
+import { useT } from '@/lib/i18n/client'
 
 interface Circuit {
   id: string
@@ -12,6 +14,7 @@ interface Circuit {
 }
 
 export default function CircuitCard({ circuit }: { circuit: Circuit }) {
+  const t = useT()
   return (
     <Link href={`/circuit/${circuit.id}`}
       className="card card-p group hover:-translate-y-1 transition-all duration-200 flex flex-col block">
@@ -34,7 +37,7 @@ export default function CircuitCard({ circuit }: { circuit: Circuit }) {
 
       <div className="flex flex-wrap gap-1 mb-3">
         {circuit.tags.map(tag => (
-          <span key={tag} className="badge-gold text-[9px]">{tag}</span>
+          <span key={tag} className="badge-gold text-[9px]">{t(tag)}</span>
         ))}
       </div>
 
@@ -42,7 +45,7 @@ export default function CircuitCard({ circuit }: { circuit: Circuit }) {
         <div style={{ color: 'var(--muted2)' }}>
           {circuit.duration_days} · {circuit.budget_range}
         </div>
-        <span className="font-semibold" style={{ color: 'var(--crimson)' }}>Explore →</span>
+        <span className="font-semibold" style={{ color: 'var(--crimson)' }}>{t('Explore →')}</span>
       </div>
     </Link>
   )

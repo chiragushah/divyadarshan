@@ -1,0 +1,33 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "maharashtra-gujarat-sheera",
+   "note": "The traditional sheera."
+  },
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "andhra-annavaram",
+   "note": "Annavaram-style godhuma rava."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panjiri",
+   "variant": "punjab-atta",
+   "note": "The North Indian panjiri or sinni."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "For the deity’s abhishek."
+  },
+  {
+   "kind": "offering",
+   "title": "Tulsi and fruit",
+   "note": "Offer tulsi, bananas and the season’s fruit."
+  }
+ ]
+}

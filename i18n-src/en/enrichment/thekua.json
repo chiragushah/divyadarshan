@@ -1,0 +1,47 @@
+{
+ "info": {
+  "origin": "Thekua is the special prasad of Chhath. Chhath is a festival of Sun worship kept mainly in Bihar, Jharkhand and eastern Uttar Pradesh, and also in Nepal. India's Utsav portal lists it among the prasad offerings with kheer, kasar and seasonal fruits. Hinduism Today calls it the festival's own special prasad. Accounts describe it as made from wheat flour and jaggery and fried in ghee. It is prepared on the evening of Kharna, the second day, or the next morning. Cooks prefer whole wheat to refined flour for a crisp outside. It is also called Thokwa.\n\nChhath is described as a thanksgiving after the harvest. Freshly cut sugarcane is among the offerings. We found no dated text, inscription or temple record that names thekua, so its age is not stated here.",
+  "sources": [
+   "https://thebetterindia.com/265598/bihar-chhath-puja-thekua-food-science-health-benefits-sweet",
+   "https://www.hinduismtoday.com/hpi/?p=3670",
+   "https://utsav.gov.in/view-event/chhath-puja",
+   "https://www.incredibleindia.gov.in/en/festivals-and-events/chhath-puja",
+   "https://www.sahapedia.org/chhath-puja-origin-of-the-festival-and-the-story-of-devasena"
+  ]
+ },
+ "variants": {
+  "bihar-thekua": {
+   "nutrition": {
+    "portion": "1 thekua (about 30 g, one-twentieth of the recipe)",
+    "kcal": 134,
+    "carbs_g": 16.8,
+    "protein_g": 1.9,
+    "fat_g": 7.1,
+    "sugar_g": 7.4
+   },
+   "allergens": [
+    "Gluten (wheat)",
+    "Milk",
+    "Tree nuts (almonds or cashews, optional)"
+   ],
+   "fasting": "Made from wheat flour, so it is not suitable for Ekadashi or other grain-free fasts. It is eaten as prasad after the Chhath offering, not during the devotees' own fast.",
+   "diabetic": "About 7 g of sugar per piece, with wheat flour and ghee, so it is calorie-dense. Take half a piece, and avoid extra jaggery; whole wheat and fennel are already the better choices here."
+  },
+  "purvanchal-kasar": {
+   "nutrition": {
+    "portion": "1 laddu (about 40 g, one-fifteenth of the recipe)",
+    "kcal": 174,
+    "carbs_g": 29.4,
+    "protein_g": 1.5,
+    "fat_g": 5.6,
+    "sugar_g": 13
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (almonds or cashews, optional)"
+   ],
+   "fasting": "Made from rice flour, so it is not suitable for grain-free fasts. It is a Chhath prasad eaten after the offering rather than a fasting food.",
+   "diabetic": "About 13 g of sugar and a starchy rice-flour base in each laddu, so it is a sweet to share. A half laddu with other food is a more measured portion than a whole one."
+  }
+ }
+}

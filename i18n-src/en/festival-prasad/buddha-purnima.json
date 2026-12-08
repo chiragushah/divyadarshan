@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "sujata-kheer",
+   "note": "The milk-rice of Sujata."
+  },
+  {
+   "kind": "offering",
+   "title": "Flowers, lamps and incense",
+   "note": "Offer flowers, lamps and incense at the Buddha image."
+  },
+  {
+   "kind": "offering",
+   "title": "Fruit",
+   "note": "Offer fruit to the monks."
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "modak",
+   "variant": "maharashtra",
+   "note": "इक्कीस उकडीचे मोदक।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "modak",
+   "variant": "tamil-karnataka",
+   "note": "पूरणम कोळुकट्टै (कडुबु)।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "modak",
+   "variant": "goa-konkan",
+   "note": "गोवा और कोंकण में पातोळी और नेवरी।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "sundal",
+   "variant": "tamil-nadu",
+   "note": "चना सुंडल।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "sundal",
+   "variant": "andhra-guggillu",
+   "note": "आंध्र में गुग्गिल्लु।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "मूर्ति का अभिषेक।"
+  },
+  {
+   "kind": "offering",
+   "title": "दूर्वा घास और लाल गुड़हल",
+   "note": "तीन-तीन में बँधी दूर्वा की 21 पत्तियाँ और लाल गुड़हल चढ़ाएँ।"
+  }
+ ]
+}

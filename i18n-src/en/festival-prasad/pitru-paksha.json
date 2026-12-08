@@ -1,0 +1,32 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "pinda",
+   "variant": "north-gaya",
+   "note": "Pinda in the Gaya tradition."
+  },
+  {
+   "kind": "recipe",
+   "dish": "pinda",
+   "variant": "south-tamil",
+   "note": "Pinda and shraddha bhojan in the South."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "Shraddha kheer."
+  },
+  {
+   "kind": "offering",
+   "title": "Food for crows, cows and Brahmins",
+   "note": "Keep aside the first portions for the crow, cow and dog."
+  },
+  {
+   "kind": "offering",
+   "title": "Tulsi and sesame",
+   "note": "Use black sesame and tulsi in the rite."
+  }
+ ]
+}

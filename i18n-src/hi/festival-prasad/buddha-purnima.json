@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "sujata-kheer",
+   "note": "सुजाता की खीर (दूध-चावल)।"
+  },
+  {
+   "kind": "offering",
+   "title": "फूल, दीपक और धूप",
+   "note": "बुद्ध की प्रतिमा के सामने फूल, दीपक और धूप चढ़ाएँ।"
+  },
+  {
+   "kind": "offering",
+   "title": "फल",
+   "note": "भिक्षुओं को फल भेंट करें।"
+  }
+ ]
+}

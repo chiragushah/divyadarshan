@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "Tulsi water."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "For the tulsi pooja."
+  },
+  {
+   "kind": "offering",
+   "title": "Tulsi leaves and sweets",
+   "note": "Offer a tulsi garland and any pure-vegetarian sweet."
+  }
+ ]
+}

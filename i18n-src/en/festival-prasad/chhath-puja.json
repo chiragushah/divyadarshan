@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "thekua",
+   "variant": "bihar-thekua",
+   "note": "The signature Chhath prasad."
+  },
+  {
+   "kind": "recipe",
+   "dish": "thekua",
+   "variant": "purvanchal-kasar",
+   "note": "Kasar laddu in the soop."
+  },
+  {
+   "kind": "offering",
+   "title": "Fruit in the bamboo soop",
+   "note": "Arrange fruit, sugarcane, coconut and thekua in the bamboo soop and carry it to the water."
+  }
+ ]
+}

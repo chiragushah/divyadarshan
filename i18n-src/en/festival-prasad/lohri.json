@@ -1,0 +1,16 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "lohri-til-rewari",
+   "variant": "punjab",
+   "note": "Thrown into the bonfire and shared."
+  },
+  {
+   "kind": "recipe",
+   "dish": "tilgul",
+   "variant": "gujarat-chikki",
+   "note": "Til chikki."
+  }
+ ]
+}

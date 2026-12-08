@@ -4,19 +4,21 @@ import { authOptions } from '@/lib/auth/options'
 import connectDB from '@/lib/mongodb/connect'
 import { Contribution } from '@/models/Contribution'
 import nodemailer from 'nodemailer'
+import { getT } from '@/lib/i18n/server'
 
 export const dynamic = 'force-dynamic'
 
 export async function POST(req: NextRequest) {
+  const t = getT()
   try {
     const body = await req.json()
     const { name, email, phone, city, occupation, amount, interest, message } = body
 
     if (!name || !email || !amount) {
-      return NextResponse.json({ error: 'Name, email and amount are required' }, { status: 400 })
+      return NextResponse.json({ error: t('Name, email and amount are required') }, { status: 400 })
     }
     if (amount < 5000) {
-      return NextResponse.json({ error: 'Minimum contribution is Rs. 5,000' }, { status: 400 })
+      return NextResponse.json({ error: t('Minimum contribution is Rs. 5,000') }, { status: 400 })
     }
 
     await connectDB()
@@ -107,7 +109,7 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ success: true, id: contribution._id })
   } catch(err) {
     console.error('Contribution error:', err)
-    return NextResponse.json({ error: 'Something went wrong' }, { status: 500 })
+    return NextResponse.json({ error: t('Something went wrong') }, { status: 500 })
   }
 }
 

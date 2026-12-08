@@ -1,0 +1,32 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "pinda",
+   "variant": "north-gaya",
+   "note": "गया परंपरा में पिंड।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "pinda",
+   "variant": "south-tamil",
+   "note": "दक्षिण भारत में पिंड और श्राद्ध भोजन।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "श्राद्ध की खीर।"
+  },
+  {
+   "kind": "offering",
+   "title": "कौए, गाय और ब्राह्मणों के लिए भोजन",
+   "note": "पहला हिस्सा कौए, गाय और कुत्ते के लिए अलग रखें।"
+  },
+  {
+   "kind": "offering",
+   "title": "तुलसी और तिल",
+   "note": "इस विधि में काले तिल और तुलसी का इस्तेमाल करें।"
+  }
+ ]
+}

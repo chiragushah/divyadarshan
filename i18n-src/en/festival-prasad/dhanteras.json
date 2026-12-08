@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panjiri",
+   "variant": "braj-dhaniya",
+   "note": "Coriander (dhaniya) is the traditional Dhanteras offering; panjiri uses it as the base."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheel-batasha",
+   "variant": "north-india-lakshmi",
+   "note": "Offered to Lakshmi–Kubera."
+  },
+  {
+   "kind": "offering",
+   "title": "Coriander seeds with jaggery",
+   "note": "Offer whole coriander seeds mixed with jaggery (dhaniya-gud) and keep some in the tijori after the puja."
+  },
+  {
+   "kind": "offering",
+   "title": "New utensils and coins",
+   "note": "Place a new utensil, gold or silver coin and a few coins before Lakshmi–Kubera before using them."
+  }
+ ]
+}

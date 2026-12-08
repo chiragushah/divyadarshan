@@ -2,9 +2,11 @@
 import { useState } from 'react'
 import { CalendarPlus, Check } from 'lucide-react'
 import { buildICS } from '@/lib/festivalDates'
+import { useT } from '@/lib/i18n/client'
 
 export default function AddToCalendar({ title, dateISO, description, url, compact }:
   { title: string; dateISO: string; description?: string; url?: string; compact?: boolean }) {
+  const t = useT()
   const [done, setDone] = useState(false)
 
   function handle() {
@@ -14,7 +16,9 @@ export default function AddToCalendar({ title, dateISO, description, url, compac
       const href = URL.createObjectURL(blob)
       const a = document.createElement('a')
       a.href = href
-      a.download = `${title.replace(/[^a-z0-9]/gi, '-').toLowerCase()}.ics`
+      // A Hindi title has no Latin letters, so fall back to a plain file name.
+      const base = title.replace(/[^a-z0-9]/gi, '-').toLowerCase()
+      a.download = `${/[a-z0-9]/.test(base) ? base : 'divyadarshanam-festival'}.ics`
       document.body.appendChild(a)
       a.click()
       document.body.removeChild(a)
@@ -35,7 +39,7 @@ export default function AddToCalendar({ title, dateISO, description, url, compac
         color: done ? 'white' : 'var(--crimson)',
         transition: 'all .15s', whiteSpace: 'nowrap',
       }}>
-      {done ? <><Check size={14} /> Reminder added</> : <><CalendarPlus size={14} /> Add reminder</>}
+      {done ? <><Check size={14} /> {t('Reminder added')}</> : <><CalendarPlus size={14} /> {t('Add reminder')}</>}
     </button>
   )
 }

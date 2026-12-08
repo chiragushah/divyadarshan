@@ -1,0 +1,40 @@
+{
+ "info": {
+  "origin": "Puri's Mahaprasad is cooked in the Jagannath temple kitchen in earthen pots over firewood. The temple is reported to offer fifty-six kinds of dishes. The Orissa Review is a state government magazine. It credits the 13th-century king Anangabhima Dev with setting up the temple's daily rituals. Reports of the number of clay hearths (stoves) differ widely, so no count is given here.\n\nLocal people explain the name Abadha as a-badha, 'not served'. The food is offered in the pot it was cooked in, without being divided into portions. It is offered to Jagannath and then to Goddess Bimala. After that it is called Mahaprasad. It is carried to Ananda Bazar, at the north-east corner of the outer enclosure. There pilgrims buy the wet (Sankhudi) and dry (Sukhila) types daily. Kotha Bhoga, also called Raja Bhoga, goes to the servitors (temple servants) as their share and is not sold.",
+  "temples": [
+   {
+    "name": "Shree Jagannath Temple",
+    "place": "Puri, Odisha",
+    "note": "Mahaprasad is cooked in earthen pots on firewood in the temple kitchen. It is offered to Jagannath and Bimala. It is sold daily at Ananda Bazar as wet (Sankhudi) and dry (Sukhila) prasad."
+   }
+  ],
+  "sources": [
+   "https://shreekhetra.com/mahaprasad.html",
+   "https://business-standard.com/amp/article/news-ians/jagananth-temple-mahaprasad-700-cooks-50-000-mouths-rs-10-lakh-business-foodie-trail-puri-115072900377_1.html",
+   "https://www.outlooktraveller.com/experiences/food-and-drink/puri-divine-feast",
+   "https://magazines.odisha.gov.in/Orissareview/2009/June/engpdf/84-87.pdf",
+   "https://en.wikipedia.org/wiki/Mahaprasad_",
+   "https://en.wikipedia.org/wiki/Rosaghara",
+   "https://www.freepressjournal.in/weekend/step-inside-puris-rosha-ghara-the-sacred-kitchen-feeding-thousands-daily"
+  ]
+ },
+ "variants": {
+  "odisha-puri": {
+   "nutrition": {
+    "portion": "1 plate, 1/5.5 of the rice, kanika, santula and saga (about 450 g; khechudi, dalma, khaja not included)",
+    "kcal": 693,
+    "carbs_g": 127.8,
+    "protein_g": 10.7,
+    "fat_g": 17,
+    "sugar_g": 34.1
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "This is a full meal of rice, sweet rice and vegetables. So in many households it is not suitable for grain-free fasts such as Ekadashi. It is an offering and a feast, not a vrat plate.",
+   "jain": "Santula uses ginger and brinjal, and kanika and saga use cumin. Jain households usually leave out ginger and brinjal. They use dry ginger only if their practice allows it.",
+   "diabetic": "A large plate of rice and sweet kanika, with about 34 g of sugar and 128 g of carbohydrate. Eating a small portion of kanika, a smaller rice portion and more of the santula and saga lowers the glycaemic hit."
+  }
+ }
+}

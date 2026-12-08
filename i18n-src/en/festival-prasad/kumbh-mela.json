@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "maharashtra-datta",
+   "note": "Bhandara khichdi is served in the akhara kitchens."
+  },
+  {
+   "kind": "offering",
+   "title": "Ganga-jal and floating diya",
+   "note": "Float a diya at the river."
+  },
+  {
+   "kind": "offering",
+   "title": "Vibhuti from the akharas",
+   "note": "Receive vibhuti from the sadhus of the akharas."
+  }
+ ]
+}

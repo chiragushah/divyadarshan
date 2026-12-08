@@ -5,6 +5,7 @@ import { routeAI, SYSTEM_PROMPTS } from '@/lib/ai/router'
 import connectDB from '@/lib/mongodb/connect'
 import { SearchLog, AIUsageLog } from '@/models'
 import { Temple } from '@/models'
+import { getT, getLang } from '@/lib/i18n/server'
 
 export const dynamic = 'force-dynamic'
 
@@ -42,6 +43,6 @@ export async function POST(req: NextRequest) {
     const result = await routeAI('search', SYSTEM_PROMPTS.search, query)
     return NextResponse.json({ results: [], aiSuggestion: result.content, provider: result.provider })
   } catch (err: any) {
-    return NextResponse.json({ error: err.message }, { status: 500 })
+    return NextResponse.json({ error: getLang() === 'hi' ? getT()('Search is not working right now. Please try again.') : err.message }, { status: 500 })
   }
 }

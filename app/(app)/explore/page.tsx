@@ -4,10 +4,15 @@ import type { Metadata } from 'next'
 import connectDB from '@/lib/mongodb/connect'
 import { Temple } from '@/models'
 import ExploreClient from './ExploreClient'
+import { getT, getLang } from '@/lib/i18n/server'
+import { templeL } from '@/lib/i18n/content'
 
-export const metadata: Metadata = {
-  title: 'Explore Temples — DivyaDarshanam',
-  description: 'Browse 294+ sacred temples across India. Filter by deity, state and more.',
+export function generateMetadata(): Metadata {
+  const t = getT()
+  return {
+    title: t('Explore Temples — DivyaDarshanam'),
+    description: t('Browse 294+ sacred temples across India. Filter by deity, state and more.'),
+  }
 }
 
 interface Props {
@@ -68,7 +73,12 @@ export default async function ExplorePage({ searchParams }: Props) {
   const allCities = (await Temple.distinct('city', cityQuery) as string[])
     .filter(Boolean)
     .sort((a, b) => a.localeCompare(b))
-  const data = temples.map((t: any) => ({ ...honestLive(t), id: t._id.toString() }))
+  const lang = getLang()
+  // Display fields in the reader's language; English deity/state/categories kept in _en for the seasonal scoring.
+  const data = temples.map((t: any) => {
+    const en = { ...honestLive(t), id: t._id.toString() }
+    return { ...templeL(en, lang), _en: { deity: en.deity, state: en.state, categories: en.categories } }
+  })
 
   return (
     <ExploreClient

@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "sunthavda",
+   "variant": "maharashtra",
+   "note": "The Maharashtra prasad."
+  },
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "maharashtra-datta",
+   "note": "Alms khichdi."
+  },
+  {
+   "kind": "offering",
+   "title": "Tirtha and paduka tirtha",
+   "note": "Take the water from Datta’s padukas."
+  }
+ ]
+}

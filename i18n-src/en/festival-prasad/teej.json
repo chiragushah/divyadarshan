@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "ghewar",
+   "variant": "rajasthan",
+   "note": "The Teej gift-sweet from mother to daughter."
+  },
+  {
+   "kind": "recipe",
+   "dish": "thandai",
+   "variant": "rajasthan",
+   "note": "Served to the women at the Teej gathering."
+  },
+  {
+   "kind": "offering",
+   "title": "Green chunri, mehendi and bangles",
+   "note": "Offer the green chunri and bangles to Gauri, and apply mehendi the evening before."
+  }
+ ]
+}

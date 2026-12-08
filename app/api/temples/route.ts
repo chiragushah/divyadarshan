@@ -3,6 +3,8 @@ import { honestLive } from '@/lib/liveStatus'
 import connectDB from '@/lib/mongodb/connect'
 import { Temple } from '@/models'
 import { rateLimit, sanitizeQuery, getIP, rateLimitResponse } from '@/lib/security'
+import { getLang } from '@/lib/i18n/server'
+import { templeL } from '@/lib/i18n/content'
 
 export const dynamic = 'force-dynamic'
 
@@ -12,6 +14,8 @@ export async function GET(req: NextRequest) {
   if (!rl.allowed) return rateLimitResponse(rl.resetIn)
   await connectDB()
   const { searchParams } = new URL(req.url)
+  // Filters, search and sorting run on English data; only the returned display fields are localized.
+  const lang = getLang()
 
   // Nearby temples using Haversine distance
   const nearby = searchParams.get('nearby')
@@ -40,6 +44,7 @@ export async function GET(req: NextRequest) {
         .filter(t => t.distance <= radius)
         .sort((a, b) => a.distance - b.distance)
         .slice(0, 30)
+        .map(t => templeL(t, lang))
 
       return NextResponse.json({ temples: results })
     }
@@ -103,6 +108,6 @@ export async function GET(req: NextRequest) {
     Temple.countDocuments(filter),
   ])
 
-  const data = (temples as any[]).map((t: any) => ({ ...t, id: t._id.toString() }))
+  const data = (temples as any[]).map((t: any) => templeL({ ...t, id: t._id.toString() }, lang))
   return NextResponse.json({ temples: data, total, page })
 }

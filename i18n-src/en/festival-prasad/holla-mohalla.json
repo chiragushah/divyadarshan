@@ -1,0 +1,15 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "sikh-kada-prasad",
+   "note": "Kada prasad."
+  },
+  {
+   "kind": "offering",
+   "title": "Langar",
+   "note": "The community kitchen runs through the festival."
+  }
+ ]
+}

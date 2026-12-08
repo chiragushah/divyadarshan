@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "narkel-naru-sandesh",
+   "variant": "bengal",
+   "note": "Bhai Phonta sweets."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "Kheer for the brother."
+  },
+  {
+   "kind": "offering",
+   "title": "Tilak with rice and roli",
+   "note": "The sister applies tilak with roli and rice."
+  }
+ ]
+}

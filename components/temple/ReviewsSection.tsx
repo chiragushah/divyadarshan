@@ -3,11 +3,28 @@ import { useState, useEffect } from 'react'
 import { useSession } from 'next-auth/react'
 import Link from 'next/link'
 import { Lightbulb } from 'lucide-react'
-import { relativeTime } from '@/lib/utils'
+import { useT } from '@/lib/i18n/client'
+import type { TFn } from '@/lib/i18n'
 import type { Review } from '@/types'
+
+const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December']
+
+function relativeTimeL(date: string, t: TFn): string {
+  const diff = Date.now() - new Date(date).getTime()
+  const mins = Math.floor(diff / 60000)
+  if (mins < 60) return t('{n}m ago', { n: mins })
+  const hrs = Math.floor(mins / 60)
+  if (hrs < 24) return t('{n}h ago', { n: hrs })
+  const days = Math.floor(hrs / 24)
+  if (days < 30) return t('{n}d ago', { n: days })
+  const months = Math.floor(days / 30)
+  if (months < 12) return t('{n}mo ago', { n: months })
+  return t('{n}y ago', { n: Math.floor(months / 12) })
+}
 
 export default function ReviewsSection({ templeId, templeName }: { templeId: number; templeName: string }) {
   const { data: session } = useSession()
+  const t = useT()
   const [reviews, setReviews] = useState<Review[]>([])
   const [loading, setLoading] = useState(true)
   const [showForm, setShowForm] = useState(false)
@@ -44,22 +61,22 @@ export default function ReviewsSection({ templeId, templeName }: { templeId: num
     <section>
       <div className="flex items-center justify-between mb-5">
         <div>
-          <h2 className="font-serif text-2xl font-medium">Pilgrim Reviews</h2>
-          {avgRating && <p className="text-sm" style={{ color: 'var(--muted2)' }}>★ {avgRating} · {reviews.length} reviews</p>}
+          <h2 className="font-serif text-2xl font-medium">{t('Pilgrim Reviews')}</h2>
+          {avgRating && <p className="text-sm" style={{ color: 'var(--muted2)' }}>★ {avgRating} · {reviews.length === 1 ? t('1 review') : t('{n} reviews', { n: reviews.length })}</p>}
         </div>
         {session
-          ? <button onClick={() => setShowForm(f => !f)} className="btn btn-secondary btn-sm">{showForm ? 'Cancel' : 'Write a review'}</button>
-          : <Link href="/auth/signin" className="btn btn-secondary btn-sm">Sign in to review</Link>}
+          ? <button onClick={() => setShowForm(f => !f)} className="btn btn-secondary btn-sm">{showForm ? t('Cancel') : t('Write a review')}</button>
+          : <Link href="/auth/signin" className="btn btn-secondary btn-sm">{t('Sign in to review')}</Link>}
       </div>
 
       {/* Write Review Form */}
       {showForm && (
         <form onSubmit={submit} className="card card-p mb-6">
-          <h3 className="font-serif text-lg font-medium mb-4">Your Experience at {templeName}</h3>
+          <h3 className="font-serif text-lg font-medium mb-4">{t('Your Experience at {name}', { name: templeName })}</h3>
 
           {/* Star rating */}
           <div className="mb-4">
-            <label className="label">Rating</label>
+            <label className="label">{t('Rating')}</label>
             <div className="flex gap-1">
               {[1,2,3,4,5].map(s => (
                 <button key={s} type="button"
@@ -72,10 +89,10 @@ export default function ReviewsSection({ templeId, templeName }: { templeId: num
           </div>
 
           <div className="mb-3">
-            <label className="label">Your Experience</label>
+            <label className="label">{t('Your Experience')}</label>
             <textarea
               className="input h-28 resize-none"
-              placeholder="Share your darshan experience, what moved you, what to know before visiting…"
+              placeholder={t('Share your darshan experience, what moved you, what to know before visiting…')}
               value={form.body}
               onChange={e => setForm(f => ({ ...f, body: e.target.value }))}
               required />
@@ -83,23 +100,23 @@ export default function ReviewsSection({ templeId, templeName }: { templeId: num
 
           <div className="grid grid-cols-2 gap-3 mb-4">
             <div>
-              <label className="label">Pilgrim Tips (optional)</label>
-              <textarea className="input h-20 resize-none" placeholder="Practical tips for other pilgrims…"
+              <label className="label">{t('Pilgrim Tips (optional)')}</label>
+              <textarea className="input h-20 resize-none" placeholder={t('Practical tips for other pilgrims…')}
                 value={form.pilgrim_tips} onChange={e => setForm(f => ({ ...f, pilgrim_tips: e.target.value }))} />
             </div>
             <div>
-              <label className="label">Month of Visit</label>
+              <label className="label">{t('Month of Visit')}</label>
               <select className="input" value={form.visit_month} onChange={e => setForm(f => ({ ...f, visit_month: e.target.value }))}>
-                <option value="">Select month…</option>
-                {['January','February','March','April','May','June','July','August','September','October','November','December'].map(m => (
-                  <option key={m} value={m}>{m}</option>
+                <option value="">{t('Select month…')}</option>
+                {MONTHS.map(m => (
+                  <option key={m} value={m}>{t(m)}</option>
                 ))}
               </select>
             </div>
           </div>
 
           <button type="submit" disabled={submitting} className="btn btn-primary">
-            {submitting ? 'Submitting…' : 'Submit Review'}
+            {submitting ? t('Submitting…') : t('Submit Review')}
           </button>
         </form>
       )}
@@ -111,7 +128,7 @@ export default function ReviewsSection({ templeId, templeName }: { templeId: num
         </div>
       ) : reviews.length === 0 ? (
         <div className="text-center py-12 text-sm" style={{ color: 'var(--muted2)' }}>
-          No reviews yet. Be the first pilgrim to share your experience.
+          {t('No reviews yet. Be the first pilgrim to share your experience.')}
         </div>
       ) : (
         <div className="space-y-4">
@@ -127,11 +144,11 @@ export default function ReviewsSection({ templeId, templeName }: { templeId: num
                   </div>
                   <div>
                     <div className="text-sm font-medium" style={{ color: 'var(--ink)' }}>
-                      {(review as any).user?.name || 'Anonymous Pilgrim'}
+                      {(review as any).user?.name || t('Anonymous Pilgrim')}
                     </div>
                     <div className="text-xs" style={{ color: 'var(--muted2)' }}>
-                      {review.visit_month && `Visited ${review.visit_month} · `}
-                      {relativeTime(review.created_at)}
+                      {review.visit_month && `${t('Visited {month}', { month: t(review.visit_month) })} · `}
+                      {relativeTimeL(review.created_at, t)}
                     </div>
                   </div>
                 </div>
@@ -140,7 +157,7 @@ export default function ReviewsSection({ templeId, templeName }: { templeId: num
               <p className="text-sm leading-relaxed mb-2" style={{ color: 'var(--muted)' }}>{review.body}</p>
               {review.pilgrim_tips && (
                 <div className="mt-2 px-3 py-2 rounded-lg text-xs" style={{ background: 'var(--ivory2)', color: 'var(--muted)' }}>
-                  <Lightbulb size={14} style={{ display: 'inline', verticalAlign: '-2px' }} /> <strong>Tip:</strong> {review.pilgrim_tips}
+                  <Lightbulb size={14} style={{ display: 'inline', verticalAlign: '-2px' }} /> <strong>{t('Tip:')}</strong> {review.pilgrim_tips}
                 </div>
               )}
             </div>

@@ -2,10 +2,14 @@ export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { CloudRain, Flame, Flower2, Leaf, Lightbulb, Snowflake, Sparkles, Sun } from 'lucide-react'
+import { getT } from '@/lib/i18n/server'
 
-export const metadata: Metadata = {
-  title: 'Festival Calendar — DivyaDarshanam',
-  description: 'Month-wise guide to Hindu temple festivals and pilgrimage seasons across India.',
+export function generateMetadata(): Metadata {
+  const t = getT()
+  return {
+    title: t('Festival Calendar — DivyaDarshanam'),
+    description: t('Month-wise guide to Hindu temple festivals and pilgrimage seasons across India.'),
+  }
 }
 
 const MONTHS = [
@@ -222,14 +226,15 @@ const FESTIVAL_GUIDE: Record<string, string> = {
 }
 
 export default function CalendarPage() {
+  const t = getT()
   const currentMonth = new Date().getMonth()
 
   return (
     <div className="max-w-5xl mx-auto px-6 py-10">
-      <div className="section-title">Plan Around Auspicious Dates</div>
-      <h1 className="font-serif text-4xl font-medium mb-2">Festival Calendar</h1>
+      <div className="section-title">{t('Plan Around Auspicious Dates')}</div>
+      <h1 className="font-serif text-4xl font-medium mb-2">{t('Festival Calendar')}</h1>
       <p className="text-sm mb-10" style={{ color: 'var(--muted)' }}>
-        Month-wise guide to temple festivals, pilgrimage seasons, and auspicious dates across India.
+        {t('Month-wise guide to temple festivals, pilgrimage seasons, and auspicious dates across India.')}
       </p>
 
       <div className="space-y-6">
@@ -241,15 +246,15 @@ export default function CalendarPage() {
               <div>
                 <h2 className="font-serif text-xl font-medium"
                   style={{ color: i === currentMonth ? '#FAF7F2' : 'var(--ink)' }}>
-                  {m.month}
+                  {t(m.month)}
                   {i === currentMonth && (
                     <span className="ml-2 text-xs font-sans font-semibold px-2 py-0.5 rounded-full"
-                      style={{ background: 'rgba(237,217,163,.2)', color: '#EDD9A3' }}>This Month</span>
+                      style={{ background: 'rgba(237,217,163,.2)', color: '#EDD9A3' }}>{t('This Month')}</span>
                   )}
                 </h2>
                 <p className="text-xs mt-0.5"
                   style={{ color: i === currentMonth ? 'rgba(237,224,196,.6)' : 'var(--muted2)' }}>
-                  {m.season} · Best for: {m.best_for.join(', ')}
+                  {t('{season} · Best for: {places}', { season: t(m.season), places: m.best_for.map(b => t(b)).join(', ') })}
                 </p>
               </div>
               <span className="inline-flex items-center" style={{ color: i === currentMonth ? '#FAF7F2' : 'var(--saffron)' }}>{m.icon}</span>
@@ -266,15 +271,15 @@ export default function CalendarPage() {
                       {guideSlug ? (
                         <Link href={`/festivals/${guideSlug}`} className="font-medium text-sm inline-flex items-center gap-1"
                           style={{ color: 'var(--crimson)', textDecoration: 'none' }}>
-                          <span style={{ borderBottom: '1px dotted var(--crimson)' }}>{f.name}</span>
+                          <span style={{ borderBottom: '1px dotted var(--crimson)' }}>{t(f.name)}</span>
                           <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded-full"
-                            style={{ background: 'rgba(139,26,26,0.08)', color: 'var(--crimson)' }}>Guide →</span>
+                            style={{ background: 'rgba(139,26,26,0.08)', color: 'var(--crimson)' }}>{t('Guide →')}</span>
                         </Link>
                       ) : (
-                        <span className="font-medium text-sm" style={{ color: 'var(--ink)' }}>{f.name}</span>
+                        <span className="font-medium text-sm" style={{ color: 'var(--ink)' }}>{t(f.name)}</span>
                       )}
-                      <span className="text-xs ml-2" style={{ color: 'var(--crimson)' }}>{f.temples}</span>
-                      <p className="text-xs mt-0.5" style={{ color: 'var(--muted)' }}>{f.desc}</p>
+                      <span className="text-xs ml-2" style={{ color: 'var(--crimson)' }}>{t(f.temples)}</span>
+                      <p className="text-xs mt-0.5" style={{ color: 'var(--muted)' }}>{t(f.desc)}</p>
                     </div>
                   </div>
                   )
@@ -283,13 +288,13 @@ export default function CalendarPage() {
 
               <div className="flex items-start gap-2 px-3 py-2.5 rounded-lg text-xs"
                 style={{ background: 'var(--ivory2)', color: 'var(--muted)' }}>
-                <Lightbulb size={15} style={{ flexShrink: 0, marginTop: 1 }} /> {m.tip}
+                <Lightbulb size={15} style={{ flexShrink: 0, marginTop: 1 }} /> {t(m.tip)}
               </div>
 
               <div className="mt-3">
                 <Link href={`/plan?destination=${encodeURIComponent(m.best_for[0])}&days=5`}
                   className="btn btn-secondary btn-sm text-xs">
-                  Plan {m.month} trip →
+                  {t('Plan {month} trip →', { month: t(m.month) })}
                 </Link>
               </div>
             </div>

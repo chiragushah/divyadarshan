@@ -1,0 +1,32 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "maharashtra-gujarat-sheera",
+   "note": "इसे केसर या हल्दी से पीला बनाएँ — यह इस दिन का रंग है (केसरी शीरा)।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "bengal-bhoger-khichuri",
+   "note": "बंगाल की सरस्वती पूजा का भोग।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "labra",
+   "variant": "bengal",
+   "note": "खिचुड़ी के साथ परोसा जाता है।"
+  },
+  {
+   "kind": "offering",
+   "title": "पीले फूल और बोरोई",
+   "note": "गेंदा और सरसों के फूल चढ़ाएँ; बंगाल में बोरोई (बेर) पूजा के बाद ही चढ़ाया जाता है।"
+  },
+  {
+   "kind": "offering",
+   "title": "किताबें, कलम और स्याही",
+   "note": "किताबें, वाद्य यंत्र और कलम देवी के चरणों में रखें और उस दिन पढ़ाई न करें।"
+  }
+ ]
+}

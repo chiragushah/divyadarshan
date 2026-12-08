@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "karthigai-pori",
+   "variant": "tamil-nadu",
+   "note": "दीप जलाने के समय चढ़ाए जाने वाले मुरमुरे और गुड़।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "appam",
+   "variant": "tamil-nei-appam",
+   "note": "पोरी के साथ चढ़ाया जाने वाला नेई अप्पम।"
+  },
+  {
+   "kind": "offering",
+   "title": "विभूति और दीपक",
+   "note": "शाम को दीपों की पंक्तियाँ जलाएँ और माथे पर विभूति लगाएँ।"
+  }
+ ]
+}

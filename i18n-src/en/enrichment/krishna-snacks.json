@@ -1,0 +1,58 @@
+{
+ "info": {
+  "origin": "Krishna Janmashtami snacks follow the picture of the child Krishna of Gokul, who steals butter and curd. He is a favourite subject of Bhagavata Purana paintings. One example is a Punjab Hills folio of about 1780 at the Metropolitan Museum. In Tamil Nadu, people draw tiny footprints in rice-flour paste to welcome the baby god. The footprints go from the entrance towards the puja room. The offerings include uppu seedai, vella seedai and kai murukku.\n\nIn Udupi, the Sri Krishna Matha is said to have been set up around 1238 CE by Madhvacharya. It still prepares chakli (chakkuli) and laddus in lakhs as Janmashtami prasad. These are given out on Vittal Pindi day. No dated origin for the snacks themselves is recorded.",
+  "temples": [
+   {
+    "name": "Sri Krishna Matha",
+    "place": "Udupi, Karnataka",
+    "note": "Chakli (chakkuli) and laddus are prepared in lakhs as prasad for Janmashtami. They are given out on Vittal Pindi day. Deccan Chronicle and Deccan Herald report around 1 to 1.5 lakh chaklis each year. Kodubale and avalakki are not mentioned in these reports."
+   }
+  ],
+  "sources": [
+   "https://oteats.outlooktraveller.com/features/guides/here-are-the-culinary-rituals-associated-with-janmashtami-from-across-india",
+   "https://www.deccanchronicle.com/southern-states/karnataka/laddus-chaklis-and-festive-fervour-grip-udupi-ahead-of-janmashtami-1984549",
+   "https://www.deccanherald.com/temple-town-gears-krishna-690648.html",
+   "https://udayavani.com/english-news/sri-krishna-matha-glorious-krishna-janmashtami-celebrations-in-udupi",
+   "https://karnatakatourism.org/tour-item/udupi-sri-krishna-temple/",
+   "https://metmuseum.org/art/collection/search/662776"
+  ]
+ },
+ "variants": {
+  "tamil-seedai": {
+   "nutrition": {
+    "portion": "One-sixth of the recipe: about 7 seedai and one-sixth of the vella aval (about 90 g)",
+    "kcal": 319,
+    "carbs_g": 48.8,
+    "protein_g": 3.6,
+    "fat_g": 12.5,
+    "sugar_g": 14.6
+   },
+   "allergens": [
+    "Milk",
+    "Sesame",
+    "Tree nuts (cashew, optional)"
+   ],
+   "fasting": "This is not suitable for a grain fast. It uses rice flour and urad dal flour. Fried snacks with regular salt are normally for the evening feast after the vrat. Many families fast until midnight, then offer these.",
+   "jain": "Fits as written, with hing not used in this version. Check that the jaggery is clean.",
+   "diabetic": "Fried rice snacks plus jaggery aval is a high-carb, energy-dense combination. Take two or three seedai and a small spoon of aval rather than the full portion."
+  },
+  "karnataka-chakli": {
+   "nutrition": {
+    "portion": "One-sixth of the recipe: about 4 chakli and one-sixth of the sihi avalakki (about 90 g)",
+    "kcal": 326,
+    "carbs_g": 49.4,
+    "protein_g": 3.8,
+    "fat_g": 12.9,
+    "sugar_g": 14.6
+   },
+   "allergens": [
+    "Milk",
+    "Sesame",
+    "Peanuts (optional)"
+   ],
+   "fasting": "This is not suitable for a grain fast. It uses rice flour and roasted gram flour, and the dish is fried. These are generally made ahead and eaten after the fast is broken.",
+   "jain": "Asafoetida is optional and the recipe says to skip it for hing-free homes; otherwise nothing needs to change.",
+   "diabetic": "Both parts are starch-heavy and the aval is sweetened with jaggery. One chakli with a small spoon of avalakki is more modest than a full portion; roasted gram adds a little protein."
+  }
+ }
+}

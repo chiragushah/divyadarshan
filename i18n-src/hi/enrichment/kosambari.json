@@ -1,0 +1,47 @@
+{
+ "info": {
+  "origin": "कोसंबरी या वडपप्पु का तारीख़ वाला कोई ग्रंथ या मंदिर रिकॉर्ड हमें नहीं मिला, इसलिए किसी इतिहास का दावा नहीं किया गया है। स्रोत जो दिखाते हैं, वह आज की परंपरा है। कोसंबरी भिगोई मूँग दाल, खीरे और नारियल का सलाद है। इसे कर्नाटक का व्यंजन बताया जाता है, जो नैवेद्यम के रूप में परोसा जाता है। राम नवमी पर मंदिरों में इसे प्रसाद के रूप में दिया जाता है, अक्सर पानकम के साथ जोड़ी में। कर्नाटक के एक अख़बार के अनुसार राम नवमी पर सार्वजनिक स्टॉलों पर पानक और कोसंबरी बाँटने का रिवाज बहुत पुराना है। वडपप्पु इस व्यंजन का आंध्र वाला रूप है। लेकिन त्योहार में इसकी भूमिका का कोई भरोसेमंद स्रोत नहीं मिला।",
+  "sources": [
+   "https://www.cuisineindiasociety.in/recipes/kosambari/",
+   "https://www.boldsky.com/yoga-spirituality/ram-navami-2023-panakam-and-kosambari-the-traditional-naivedyams-for-navami-145284.html",
+   "https://udayavani.com/?p=1451752",
+   "https://www.dailypioneer.com/2025/sunday-edition/karnataka--a-celebration-of-history---gustatory-experiences-.html",
+   "https://www.slurrp.com/article/ram-navami-special-traditional-bhog-recipes-from-across-india-1774428328682",
+   "https://en.wikipedia.org/wiki/Kosambari",
+   "https://telanganatoday.com/sri-rama-navami-celebrated-in-grand-traditional-manner-at-bhadrachalam",
+   "https://www.thehansindia.com/news/cities/khammam/bhadrachalam-a-grand-celebration-of-spirituality-and-tradition-872826",
+   "https://utsav.gov.in/view-event/sreerama-navami"
+  ]
+ },
+ "variants": {
+  "karnataka-kosambari": {
+   "nutrition": {
+    "portion": "1 सर्विंग, रेसिपी का चौथाई हिस्सा (लगभग 90 ग्राम)",
+    "kcal": 125,
+    "carbs_g": 18.2,
+    "protein_g": 6.4,
+    "fat_g": 3.5,
+    "sugar_g": 2.8
+   },
+   "allergens": [
+    "सरसों"
+   ],
+   "fasting": "इसमें मूँग की धुली दाल है, इसलिए यह दाल छोड़ने वाले व्रतों के लिए ठीक नहीं है। इसे पारंपरिक रूप से राम नवमी का व्रत खोलने के लिए खाया जाता है, व्रत के दौरान नहीं। सख़्त व्रत के लिए दाल हटानी होगी, जिससे व्यंजन ही बदल जाएगा।",
+   "jain": "गाजर ज़मीन के नीचे उगती है, इसलिए उसे हटा दें और खीरा ज़्यादा डालें। हींग वैकल्पिक है। इसे तभी डालें जब यह ऐसी जगह से ली गई हो जिसे आपका परिवार मानता हो।",
+   "diabetic": "मूँग दाल प्रोटीन और फ़ाइबर देती है, और चीनी कम है (प्रति सर्विंग लगभग 3 ग्राम), इसलिए यह हल्का व्यंजन है। नारियल और तड़के का तेल कम रखें और इसे छोटी सर्विंग मानें।"
+  },
+  "andhra-vadapappu": {
+   "nutrition": {
+    "portion": "1 सर्विंग, रेसिपी का चौथाई हिस्सा (लगभग 70 ग्राम)",
+    "kcal": 106,
+    "carbs_g": 16.7,
+    "protein_g": 6.2,
+    "fat_g": 2,
+    "sugar_g": 2
+   },
+   "fasting": "इसमें मूँग की धुली दाल है, इसलिए यह दाल छोड़ने वाले व्रतों के लिए ठीक नहीं है। इसे राम नवमी के भोग के बाद खाया जाता है। किसी भी व्रत में नमक की जगह सेंधा नमक लेना होगा।",
+   "jain": "ताज़ा अदरक जड़ है, इसलिए जैन परिवार आम तौर पर इसे छोड़ देते हैं, या मान्य हो तो केवल सोंठ लेते हैं।",
+   "diabetic": "चीनी कम है (प्रति सर्विंग लगभग 2 ग्राम) और दाल से कुछ प्रोटीन मिलता है। उतना ही लें जितना प्रसाद में मिले, और ध्यान रखें कि इसे मीठे पानकम के साथ खाया जाता है।"
+  }
+ }
+}

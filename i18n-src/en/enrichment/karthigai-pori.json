@@ -1,0 +1,38 @@
+{
+ "info": {
+  "origin": "Karthigai Deepam is a lamp festival of Tamil Nadu. The Ilankai Tamil Sangam article and the Tiruvannamalai district website say it is mentioned in the Sangam anthology Akananuru. They also cite Natrinai and the poet Avvaiyar. The dates given for Sangam literature vary, from the 2nd to 5th century CE to about 200 BCE to 300 CE. These pages do not quote the verses. None of them connects pori to those texts.\n\nAt Tiruvannamalai, Wikipedia says the festival lasts ten days. It ends with a lamp lit in a very large pot of ghee on top of the Arunachala hill. Wikipedia adds that the festival was celebrated as early as the Chola period. Pori urundai, puffed rice with jaggery, is described as the festival's neivedyam. A folk story links its shape to the rice balls that elephants ate, and ties it to the anai vilakku. The Ilankai Tamil Sangam article also links the month to the Krittika stars who cared for Murugan.",
+  "temples": [
+   {
+    "name": "Arunachaleswarar Temple",
+    "place": "Tiruvannamalai, Tamil Nadu",
+    "note": "A temple-offerings blog (single source) describes a special naivedyam of pori urundai (puffed rice and jaggery syrup). It is offered on Karthigai Deepam day. The festival lasts ten days and ends with the Deepam on the hill (Wikipedia, utsav.gov.in)."
+   }
+  ],
+  "sources": [
+   "https://sangam.org/?p=18650",
+   "https://tiruvannamalai.nic.in/?p=23428",
+   "https://utsav.gov.in/view-event/maha-deepam-festival-thiruvannamalai-1",
+   "https://en.wikipedia.org/wiki/Arunachalesvara_Temple",
+   "https://www.hindu-blog.com/2023/05/food-offering-at-tiruvannamalai.html",
+   "https://www.hindu-blog.com/2017/10/pori-urundai-prasadam-offered-on-day-of.html",
+   "https://www.dailypioneer.com/news/renewing-faith-under-the-krittika-star"
+  ]
+ },
+ "variants": {
+  "tamil-nadu": {
+   "nutrition": {
+    "portion": "1 urundai (about 26 g)",
+    "kcal": 101,
+    "carbs_g": 21.5,
+    "protein_g": 1,
+    "fat_g": 1.3,
+    "sugar_g": 13
+   },
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "Puffed rice is a grain, so this is not suitable for a fast that avoids grains. It is usually made for the festival evening offering, not for fasting days.",
+   "diabetic": "Over half of each urundai's weight is jaggery, giving about 13 g of sugar in a small ball. Having one, with the roasted gram and coconut doing a little to slow absorption, is a better choice than several."
+  }
+ }
+}

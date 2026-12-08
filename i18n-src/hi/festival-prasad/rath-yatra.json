@@ -1,0 +1,33 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "puri-mahaprasad",
+   "variant": "odisha-puri",
+   "note": "पुरी में अबढ़ा की थाली।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "khaja",
+   "variant": "odisha-puri",
+   "note": "पुरी की परतों वाली मिठाई।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "odisha-khechudi",
+   "note": "जगन्नाथ मंदिर की खेचुड़ी।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "dalma",
+   "variant": "odisha",
+   "note": "चावल और खेचुड़ी के साथ चढ़ाया जाता है।"
+  },
+  {
+   "kind": "offering",
+   "title": "तुलसी और देवताओं का निर्माल्य",
+   "note": "निर्माल्य पिछले दिन का भोग है जो भक्तों को लौटाया जाता है; इसे श्रद्धा से ग्रहण किया जाता है और फेंका नहीं जाता।"
+  }
+ ]
+}

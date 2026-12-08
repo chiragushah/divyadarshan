@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "The abhishek on the Shivalinga, with bilva (omit tulsi)."
+  },
+  {
+   "kind": "recipe",
+   "dish": "thandai",
+   "variant": "braj-up",
+   "note": "Thandai (without bhang) is the festive drink."
+  },
+  {
+   "kind": "offering",
+   "title": "Bilva leaves, milk and water",
+   "note": "Offer three-leaved bilva with the smooth side up, with milk and water."
+  },
+  {
+   "kind": "offering",
+   "title": "Bhang and dhatura",
+   "note": "These are traditional offerings, but are not recommended for home puja. Offer plain thandai in place of bhang."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "info": {
+  "origin": "According to Incredible India, Narali Purnima falls on the Shravan full moon. Hindu fishing communities on the Konkan coast and in Mumbai keep it. The Jio Institute exhibit describes processions at Versova Koliwada. People carry coconuts in a pot filled with water. They offer these to Varuna, whom the Kolis call Darya Raja, for safety on long sea journeys. It says the festival marks the end of the monsoon and the start of the new fishing season. This comes after a two-month government ban on fishing.\n\nNarali bhat is one of the festival's naivedya items. The Jio exhibit describes it as coconut milk with rice and dry fruits. The site eSamskriti describes it as a festival rice dish flavoured with coconut and jaggery. It says the dish is prepared for offerings and for community feasts. No early written record of narali bhat itself was found.",
+  "sources": [
+   "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/narali-pournima",
+   "https://exhibits.jioinstitute.edu.in/spotlight/the-koli-festival-of-narali-purnima",
+   "https://esamskriti.com/e/Culture/Festivals/Narali-Purnima-is-a-Festival-of-Coastal-Communities-1.aspx",
+   "https://utsav.gov.in/view-event/narali-purnima",
+   "https://en.wikipedia.org/wiki/Narali_Poornima"
+  ]
+ },
+ "variants": {
+  "maharashtra-konkan": {
+   "nutrition": {
+    "portion": "1 serving, one-fifth of the recipe (about 1 cup)",
+    "kcal": 394,
+    "carbs_g": 65.4,
+    "protein_g": 4.2,
+    "fat_g": 13.4,
+    "sugar_g": 28
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "It is a rice dish, so it is not suitable for Ekadashi or Navratri fasts that avoid grains.",
+   "diabetic": "This is the heaviest dish in carbohydrate here (about 65 g per serving, 28 g of it sugar). A half portion is more sensible; the coconut and ghee slow it slightly but do not offset the jaggery."
+  }
+ }
+}

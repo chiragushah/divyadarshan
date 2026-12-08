@@ -1,0 +1,60 @@
+{
+ "info": {
+  "origin": "Unniyappam is best recorded in Kerala temple offerings. Kerala Tourism describes the Kottarakkara Mahaganapathi temple as famous for its unniyappam offering. The temple's own account of its origin tells of a Thampuran who vowed to cover the idol fully with unniyappam. This is temple legend, not recorded history.\n\nAt Sabarimala, appam and aravana are the major offerings, and the Travancore Devaswom Board sells them. Sales reach record levels in the Mandalam-Makaravilakku season, which runs from November to January. A food article describes the appam as a batter of rice flour, very ripe bananas, jaggery, coconut, sesame and cardamom. It is fried in a cast-iron pan with half-round hollows. In 2018 the Board asked the Central Food Technological Research Institute (CFTRI) to help. The aim was to improve the quality, taste and shelf-life of the appam and aravana. No dated early reference was found for the Kerala form. Nothing was confirmed for the Tamil Karthigai nei appam.",
+  "temples": [
+   {
+    "name": "Sabarimala Sree Dharma Sastha (Ayyappa) Temple",
+    "place": "Sabarimala, Kerala",
+    "note": "Appam and aravana are the major offerings, sold by the Travancore Devaswom Board. Sales are heaviest in the Mandalam-Makaravilakku season, November to January."
+   },
+   {
+    "name": "Kottarakkara Sree Mahaganapathi Temple",
+    "place": "Kottarakkara, Kollam district, Kerala",
+    "note": "Kerala Tourism calls the temple famous for its unniyappam offering. The temple's own history says a Thampuran vowed to cover the idol with unniyappam (a temple legend)."
+   }
+  ],
+  "sources": [
+   "https://www.keralatourism.org/temples/kollam/kottarakkara-mahaganapathi",
+   "https://www.kottarakaratemple.org/ktrSMGT_vzp.php",
+   "https://english.metrovaartha.com/news/kerala/appam-aravana-sales-in-sabarimala-rise-by-rs-1834-crore",
+   "https://www.slurrp.com/article/sweet-tidings-at-sabarimala-1669525121725",
+   "https://www.onmanorama.com/news/kerala/2018/04/29/sabarimala-appam-and-aravana-to-be-more-delicious-with-a-cftri-touch.html",
+   "https://www.business-standard.com/article/pti-stories/sabarimala-prasadam-to-get-makeover-with-cftri-touch-118042900278_1.html",
+   "https://gokshetra.com/kottarakkara-ganapathy-temple-darshan-guide/"
+  ]
+ },
+ "variants": {
+  "kerala-unniyappam": {
+   "nutrition": {
+    "portion": "1 unniyappam (about 35 g, one-twentieth of the recipe)",
+    "kcal": 102,
+    "carbs_g": 17.1,
+    "protein_g": 0.9,
+    "fat_g": 3.6,
+    "sugar_g": 8.3
+   },
+   "allergens": [
+    "Milk",
+    "Sesame"
+   ],
+   "fasting": "Made from rice, so it is not suitable for fasts that avoid grains (Ekadashi, many Navratri fasts). It cannot be sensibly rebuilt with kuttu or sabudana, which would give a different dish.",
+   "diabetic": "About 8 g of sugar from jaggery and banana in each piece, plus a starchy rice base. One appam is a modest portion; eating it with a protein or after a meal, not alone, softens the sugar rise."
+  },
+  "tamil-nei-appam": {
+   "nutrition": {
+    "portion": "1 nei appam (about 35 g, one-fifteenth of the recipe)",
+    "kcal": 115,
+    "carbs_g": 19.9,
+    "protein_g": 0.9,
+    "fat_g": 3.6,
+    "sugar_g": 10.4
+   },
+   "allergens": [
+    "Gluten (wheat)",
+    "Milk"
+   ],
+   "fasting": "Contains rice flour and wheat flour, so it is not suitable for grain-free fasts. It is a feast-day sweet (Karthigai Deepam) rather than a fasting food.",
+   "diabetic": "Each appam carries about 10 g of sugar and starchy flour, and it is fried. One piece is a sensible portion; avoid eating it hot and alone on an empty stomach."
+  }
+ }
+}

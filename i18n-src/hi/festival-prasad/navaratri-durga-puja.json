@@ -1,0 +1,50 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "bengal-bhoger-khichuri",
+   "note": "दुर्गा पंडाल से परोसा जाने वाला अन्न-भोग।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "labra",
+   "variant": "bengal",
+   "note": "पंडाल में खिचुड़ी के साथ परोसा जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "bengal-payesh",
+   "note": "बंगाल का भोग पायेश के साथ पूरा होता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "sundal",
+   "variant": "tamil-nadu",
+   "note": "गोलू में नौ दिनों में नौ दालें।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kanya-pujan",
+   "variant": "up-delhi",
+   "note": "अष्टमी / नवमी पर नौ कन्याओं को चढ़ाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kanya-pujan",
+   "variant": "punjab-himachal",
+   "note": "आटे के हलवे वाला पंजाबी–पहाड़ी रूप।"
+  },
+  {
+   "kind": "offering",
+   "title": "देवी के रूप के अनुसार नौ दिन का भोग",
+   "note": "आम तौर पर माना जाने वाला क्रम: दिन 1 शुद्ध घी; 2 चीनी; 3 दूध या खीर; 4 मालपुआ; 5 केले; 6 शहद; 7 गुड़; 8 नारियल; 9 तिल। परिवारों में यह अलग-अलग होता है।"
+  },
+  {
+   "kind": "offering",
+   "title": "कुमकुम, चूड़ियाँ और लाल चुनरी",
+   "note": "श्रृंगार के रूप में लाल चुनरी, चूड़ियाँ, कुमकुम और मेहंदी चढ़ाएँ; बाद में ये सुहागिन महिलाओं को दी जाती हैं।"
+  }
+ ]
+}

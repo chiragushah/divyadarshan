@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "sweet-pongal",
+   "variant": "tamil-sakkarai",
+   "note": "Cooked outdoors; the first portion goes to Surya."
+  },
+  {
+   "kind": "recipe",
+   "dish": "ven-pongal",
+   "variant": "tamil-nadu-temple",
+   "note": "Savoury pongal served beside it."
+  },
+  {
+   "kind": "offering",
+   "title": "Sugarcane and turmeric",
+   "note": "Tie a fresh turmeric plant around the pot and place sugarcane beside it."
+  }
+ ]
+}

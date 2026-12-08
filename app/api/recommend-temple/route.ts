@@ -4,6 +4,7 @@ import { authOptions } from '@/lib/auth/options'
 import connectDB from '@/lib/mongodb/connect'
 import { TempleRecommendation } from '@/models/TempleRecommendation'
 import nodemailer from 'nodemailer'
+import { getT } from '@/lib/i18n/server'
 
 export const dynamic = 'force-dynamic'
 
@@ -12,7 +13,7 @@ export async function POST(req: NextRequest) {
     const body = await req.json()
     const { name, state, city, deity, recommender_name, recommender_email } = body
     if (!name || !state || !city || !deity || !recommender_name || !recommender_email) {
-      return NextResponse.json({ error: 'Temple name, state, city, deity and your contact details are required' }, { status: 400 })
+      return NextResponse.json({ error: getT()('Temple name, state, city, deity and your contact details are required') }, { status: 400 })
     }
     await connectDB()
     const session = await getServerSession(authOptions)
@@ -44,7 +45,7 @@ export async function POST(req: NextRequest) {
 
     return NextResponse.json({ success: true, id: rec._id })
   } catch(err) {
-    return NextResponse.json({ error: 'Something went wrong' }, { status: 500 })
+    return NextResponse.json({ error: getT()('Something went wrong. Please try again.') }, { status: 500 })
   }
 }
 

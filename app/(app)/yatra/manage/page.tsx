@@ -3,6 +3,7 @@ export const dynamic = 'force-dynamic'
 import { useState, useEffect } from 'react'
 import { useSession } from 'next-auth/react'
 import Link from 'next/link'
+import { useT } from '@/lib/i18n/client'
 import { Calendar, Check, ChevronDown, ChevronUp, Clock, Landmark, Loader2, Lock, LockOpen, Map, MapPin, Pencil, Plus, Save, Send, Star, Ticket, Trash2, Users, Zap } from 'lucide-react'
 
 interface Destination {
@@ -45,6 +46,7 @@ interface Plan {
 const STEPS = ['Plan Details', 'Destinations', 'Travel Groups', 'Review & Publish']
 
 export default function YatraManagePage() {
+  const t = useT()
   const { data: session, status } = useSession()
   const [plans, setPlans]           = useState<Plan[]>([])
   const [view, setView]             = useState<'list' | 'create' | 'detail'>('list')
@@ -166,7 +168,7 @@ export default function YatraManagePage() {
   }
 
   async function deletePlan(planId: string) {
-    if (!confirm('Delete this plan?')) return
+    if (!confirm(t('Delete this plan?'))) return
     await fetch('/api/group-yatra?id=' + planId, { method: 'DELETE' })
     setPlans(prev => prev.filter((p: any) => p._id !== planId))
     if (selectedPlan?._id === planId) { setSelected(null); setView('list') }
@@ -174,8 +176,8 @@ export default function YatraManagePage() {
 
   if (status === 'unauthenticated') return (
     <div className="max-w-lg mx-auto px-6 py-20 text-center">
-      <h1 className="font-serif text-3xl mb-4">Sign in required</h1>
-      <Link href="/auth/signin" className="btn btn-primary">Sign In</Link>
+      <h1 className="font-serif text-3xl mb-4">{t('Sign in required')}</h1>
+      <Link href="/auth/signin" className="btn btn-primary">{t('Sign In')}</Link>
     </div>
   )
 
@@ -190,15 +192,15 @@ export default function YatraManagePage() {
       {/* Header */}
       <div className="flex items-start justify-between mb-8">
         <div>
-          <div className="section-title">Yatra Organiser</div>
-          <h1 className="font-serif text-3xl font-medium">Manage Group Yatras</h1>
+          <div className="section-title">{t('Yatra Organiser')}</div>
+          <h1 className="font-serif text-3xl font-medium">{t('Manage Group Yatras')}</h1>
           <p className="text-sm mt-1" style={{ color: 'var(--muted)' }}>
-            Create multi-destination group pilgrimages — assigned or open to all pilgrims.
+            {t('Create multi-destination group pilgrimages — assigned or open to all pilgrims.')}
           </p>
         </div>
         {view !== 'create' && (
           <button onClick={() => { resetForm(); setView('create') }} className="btn btn-primary flex items-center gap-2">
-            <Plus size={16} /> Create Group Yatra
+            <Plus size={16} /> {t('Create Group Yatra')}
           </button>
         )}
       </div>
@@ -211,12 +213,12 @@ export default function YatraManagePage() {
           ) : plans.length === 0 ? (
             <div className="text-center py-20">
               <div style={{ marginBottom: 16 }}><Landmark size={48} style={{ color: 'var(--crimson)', display: 'inline-block' }} /></div>
-              <h2 className="font-serif text-2xl font-medium mb-3">No group yatras yet</h2>
+              <h2 className="font-serif text-2xl font-medium mb-3">{t('No group yatras yet')}</h2>
               <p className="text-sm mb-6" style={{ color: 'var(--muted)' }}>
-                Create your first group yatra plan — assign members or open it to all pilgrims.
+                {t('Create your first group yatra plan — assign members or open it to all pilgrims.')}
               </p>
               <button onClick={() => { resetForm(); setView('create') }} className="btn btn-primary">
-                Create Your First Yatra
+                {t('Create Your First Yatra')}
               </button>
             </div>
           ) : (
@@ -234,13 +236,13 @@ export default function YatraManagePage() {
                             <span className="text-xs px-2.5 py-1 rounded-full font-semibold"
                               style={{ background: plan.status === 'published' ? 'var(--pastel-green)' : 'var(--pastel-amber)', color: plan.status === 'published' ? '#166534' : '#92400E', border: plan.status === 'published' ? '1px solid #BBF7D0' : '1px solid #FDE68A' }}>
                               <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                                {plan.status === 'published' ? <><Check size={12} /> Published</> : <><Pencil size={12} /> Draft</>}
+                                {plan.status === 'published' ? <><Check size={12} /> {t('Published')}</> : <><Pencil size={12} /> {t('Draft')}</>}
                               </span>
                             </span>
                             <span className="text-xs px-2.5 py-1 rounded-full font-semibold"
                               style={{ background: plan.mode === 'open' ? 'var(--pastel-blue)' : 'var(--pastel-red)', color: plan.mode === 'open' ? '#1D4ED8' : 'var(--crimson)', border: plan.mode === 'open' ? '1px solid #BFDBFE' : '1px solid #FFCCCC' }}>
                               <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                                {plan.mode === 'open' ? <><LockOpen size={12} /> Open to Join</> : <><Lock size={12} /> Assigned</>}
+                                {plan.mode === 'open' ? <><LockOpen size={12} /> {t('Open to Join')}</> : <><Lock size={12} /> {t('Assigned')}</>}
                               </span>
                             </span>
                           </div>
@@ -258,21 +260,21 @@ export default function YatraManagePage() {
 
                           <div className="flex flex-wrap gap-4 text-sm" style={{ color: 'var(--muted)' }}>
                             <span className="flex items-center gap-1"><Calendar size={13} />{plan.travel_dates}</span>
-                            <span className="flex items-center gap-1"><Users size={13} />{plan.total_persons} pilgrims</span>
+                            <span className="flex items-center gap-1"><Users size={13} />{t('{n} pilgrims', { n: plan.total_persons })}</span>
                             {plan.mode === 'open' && plan.total_seats && (
-                              <span className="flex items-center gap-1"><Star size={13} />{plan.total_seats} total seats</span>
+                              <span className="flex items-center gap-1"><Star size={13} />{t('{n} total seats', { n: plan.total_seats })}</span>
                             )}
-                            <span>{plan.duration_days} days</span>
+                            <span>{plan.duration_days === 1 ? t('1 day') : t('{n} days', { n: plan.duration_days })}</span>
                           </div>
                         </div>
 
                         <div className="flex items-center gap-2 flex-shrink-0">
                           <button onClick={() => { setSelected(plan); setView('detail') }}
-                            className="btn btn-secondary btn-sm">View</button>
+                            className="btn btn-secondary btn-sm">{t('View')}</button>
                           {plan.status === 'draft' && (
                             <button onClick={() => publishPlan(plan._id)} disabled={publishing}
                               className="btn btn-primary btn-sm flex items-center gap-1.5">
-                              <Send size={12} /> Publish
+                              <Send size={12} /> {t('Publish')}
                             </button>
                           )}
                           <button onClick={() => deletePlan(plan._id)}
@@ -314,7 +316,7 @@ export default function YatraManagePage() {
                   }}>
                     {step > i ? '✓' : i + 1}
                   </span>
-                  {s}
+                  {t(s)}
                 </button>
                 {i < STEPS.length - 1 && (
                   <div style={{ width: 24, height: 1.5, background: step > i ? '#BBF7D0' : 'var(--border)', flexShrink: 0 }} />
@@ -328,25 +330,25 @@ export default function YatraManagePage() {
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
               <div className="lg:col-span-2 space-y-6">
                 <div className="card card-p">
-                  <h2 className="font-serif text-xl font-medium mb-5">Plan Details</h2>
+                  <h2 className="font-serif text-xl font-medium mb-5">{t('Plan Details')}</h2>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div className="md:col-span-2">
-                      <label className="label">Yatra Title *</label>
-                      <input className="input" placeholder="e.g. Char Dham Yatra June 2026, Ashtavinayak Circuit 2026"
+                      <label className="label">{t('Yatra Title')} *</label>
+                      <input className="input" placeholder={t('e.g. Char Dham Yatra June 2026, Ashtavinayak Circuit 2026')}
                         value={form.title} onChange={e => setForm(f => ({ ...f, title: e.target.value }))} />
                     </div>
                     <div>
-                      <label className="label">Travel Dates *</label>
-                      <input className="input" placeholder="e.g. 15-25 June 2026"
+                      <label className="label">{t('Travel Dates')} *</label>
+                      <input className="input" placeholder={t('e.g. 15-25 June 2026')}
                         value={form.travel_dates} onChange={e => setForm(f => ({ ...f, travel_dates: e.target.value }))} />
                     </div>
                     <div>
-                      <label className="label">Total Duration (Days) *</label>
+                      <label className="label">{t('Total Duration (Days)')} *</label>
                       <input className="input" type="number" min={1} max={60}
                         value={form.duration_days} onChange={e => setForm(f => ({ ...f, duration_days: parseInt(e.target.value) || 1 }))} />
                     </div>
                     <div className="md:col-span-2">
-                      <label className="label">Mode *</label>
+                      <label className="label">{t('Mode')} *</label>
                       <div className="grid grid-cols-2 gap-3">
                         {[
                           { val: 'open', icon: <LockOpen size={24} />, title: 'Open Yatra', desc: 'Any registered user can browse and join available seats' },
@@ -359,30 +361,30 @@ export default function YatraManagePage() {
                               background: form.mode === opt.val ? 'var(--pastel-red)' : 'var(--white)',
                             }}>
                             <div className="mb-2" style={{ color: form.mode === opt.val ? 'var(--crimson)' : 'var(--ink)' }}>{opt.icon}</div>
-                            <div className="font-semibold text-sm mb-1" style={{ color: form.mode === opt.val ? 'var(--crimson)' : 'var(--ink)' }}>{opt.title}</div>
-                            <div className="text-xs" style={{ color: 'var(--muted)' }}>{opt.desc}</div>
+                            <div className="font-semibold text-sm mb-1" style={{ color: form.mode === opt.val ? 'var(--crimson)' : 'var(--ink)' }}>{t(opt.title)}</div>
+                            <div className="text-xs" style={{ color: 'var(--muted)' }}>{t(opt.desc)}</div>
                           </button>
                         ))}
                       </div>
                     </div>
                     <div className="md:col-span-2">
-                      <label className="label">Description</label>
+                      <label className="label">{t('Description')}</label>
                       <textarea className="input h-24 resize-none"
-                        placeholder="Describe this yatra — significance, what to expect, who it's for…"
+                        placeholder={t("Describe this yatra — significance, what to expect, who it's for…")}
                         value={form.description} onChange={e => setForm(f => ({ ...f, description: e.target.value }))} />
                     </div>
                     <div className="md:col-span-2">
-                      <label className="label">What's Included</label>
+                      <label className="label">{t("What's Included")}</label>
                       <textarea className="input h-20 resize-none"
-                        placeholder="e.g. All temple darshans, group transportation between destinations, accommodation guidance…"
+                        placeholder={t('e.g. All temple darshans, group transportation between destinations, accommodation guidance…')}
                         value={form.what_included} onChange={e => setForm(f => ({ ...f, what_included: e.target.value }))} />
                     </div>
                     <div className="md:col-span-2">
-                      <label className="label">Highlights (up to 5)</label>
+                      <label className="label">{t('Highlights (up to 5)')}</label>
                       <div className="space-y-2">
                         {form.highlights.map((h, i) => (
                           <div key={i} className="flex gap-2">
-                            <input className="input" placeholder={`e.g. Kedarnath trek at sunrise`}
+                            <input className="input" placeholder={t('e.g. Kedarnath trek at sunrise')}
                               value={h} onChange={e => setForm(f => ({ ...f, highlights: f.highlights.map((x, idx) => idx === i ? e.target.value : x) }))} />
                             {form.highlights.length > 1 && (
                               <button onClick={() => setForm(f => ({ ...f, highlights: f.highlights.filter((_, idx) => idx !== i) }))}
@@ -392,7 +394,7 @@ export default function YatraManagePage() {
                         ))}
                         {form.highlights.length < 5 && (
                           <button onClick={() => setForm(f => ({ ...f, highlights: [...f.highlights, ''] }))}
-                            className="btn btn-ghost btn-sm flex items-center gap-1"><Plus size={13} /> Add highlight</button>
+                            className="btn btn-ghost btn-sm flex items-center gap-1"><Plus size={13} /> {t('Add highlight')}</button>
                         )}
                       </div>
                     </div>
@@ -401,21 +403,21 @@ export default function YatraManagePage() {
               </div>
               <div>
                 <div className="card card-p sticky top-4">
-                  <h3 className="font-serif text-lg font-medium mb-3">Mode Guide</h3>
+                  <h3 className="font-serif text-lg font-medium mb-3">{t('Mode Guide')}</h3>
                   <div className="space-y-3">
                     <div className="p-3 rounded-xl" style={{ background: 'var(--pastel-blue)', border: '1px solid #BFDBFE' }}>
-                      <div className="text-xs font-bold mb-1" style={{ color: '#1D4ED8', display: 'flex', alignItems: 'center', gap: 4 }}><LockOpen size={13} /> Open Yatra</div>
-                      <div className="text-xs" style={{ color: '#1E40AF' }}>Published publicly. Any pilgrim can see it and join a group from their city. You set available seats per group.</div>
+                      <div className="text-xs font-bold mb-1" style={{ color: '#1D4ED8', display: 'flex', alignItems: 'center', gap: 4 }}><LockOpen size={13} /> {t('Open Yatra')}</div>
+                      <div className="text-xs" style={{ color: '#1E40AF' }}>{t('Published publicly. Any pilgrim can see it and join a group from their city. You set available seats per group.')}</div>
                     </div>
                     <div className="p-3 rounded-xl" style={{ background: 'var(--pastel-red)', border: '1px solid #FFCCCC' }}>
-                      <div className="text-xs font-bold mb-1" style={{ color: 'var(--crimson)', display: 'flex', alignItems: 'center', gap: 4 }}><Lock size={13} /> Assigned Yatra</div>
-                      <div className="text-xs" style={{ color: 'var(--crimson)' }}>Private. You assign specific people by name. Plan appears directly in their profile. No public listing.</div>
+                      <div className="text-xs font-bold mb-1" style={{ color: 'var(--crimson)', display: 'flex', alignItems: 'center', gap: 4 }}><Lock size={13} /> {t('Assigned Yatra')}</div>
+                      <div className="text-xs" style={{ color: 'var(--crimson)' }}>{t('Private. You assign specific people by name. Plan appears directly in their profile. No public listing.')}</div>
                     </div>
                   </div>
                   <button onClick={() => form.title && form.travel_dates ? setStep(1) : null}
                     disabled={!form.title || !form.travel_dates}
                     className="btn btn-primary w-full justify-center mt-4">
-                    Next: Add Destinations →
+                    {t('Next: Add Destinations')} →
                   </button>
                 </div>
               </div>
@@ -429,12 +431,12 @@ export default function YatraManagePage() {
                 <div className="card card-p">
                   <div className="flex items-center justify-between mb-5">
                     <div>
-                      <h2 className="font-serif text-xl font-medium">Temples & Destinations</h2>
-                      <p className="text-sm mt-1" style={{ color: 'var(--muted)' }}>Add all temples in the order they will be visited</p>
+                      <h2 className="font-serif text-xl font-medium">{t('Temples & Destinations')}</h2>
+                      <p className="text-sm mt-1" style={{ color: 'var(--muted)' }}>{t('Add all temples in the order they will be visited')}</p>
                     </div>
                     <button onClick={() => setDestinations(d => [...d, { temple_name: '', city: '', state: '', slug: '', sequence: d.length + 1, nights: 1 }])}
                       className="btn btn-secondary btn-sm flex items-center gap-1.5">
-                      <Plus size={13} /> Add Temple
+                      <Plus size={13} /> {t('Add Temple')}
                     </button>
                   </div>
 
@@ -446,7 +448,7 @@ export default function YatraManagePage() {
                             {i + 1}
                           </div>
                           <span className="text-sm font-semibold" style={{ color: 'var(--muted)' }}>
-                            {i === 0 ? 'First Stop' : i === destinations.length - 1 ? 'Final Stop' : `Stop ${i + 1}`}
+                            {i === 0 ? t('First Stop') : i === destinations.length - 1 ? t('Final Stop') : t('Stop {n}', { n: i + 1 })}
                           </span>
                           {destinations.length > 1 && (
                             <button onClick={() => setDestinations(d => d.filter((_, idx) => idx !== i).map((x, idx) => ({ ...x, sequence: idx + 1 })))}
@@ -455,25 +457,25 @@ export default function YatraManagePage() {
                         </div>
                         <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
                           <div className="md:col-span-2">
-                            <label className="label">Temple Name *</label>
-                            <input className="input" placeholder="e.g. Kedarnath Temple"
+                            <label className="label">{t('Temple Name')} *</label>
+                            <input className="input" placeholder={t('e.g. Kedarnath Temple')}
                               value={dest.temple_name}
                               onChange={e => setDestinations(d => d.map((x, idx) => idx === i ? { ...x, temple_name: e.target.value } : x))} />
                           </div>
                           <div>
-                            <label className="label">City *</label>
-                            <input className="input" placeholder="e.g. Kedarnath"
+                            <label className="label">{t('City')} *</label>
+                            <input className="input" placeholder={t('e.g. Kedarnath')}
                               value={dest.city}
                               onChange={e => setDestinations(d => d.map((x, idx) => idx === i ? { ...x, city: e.target.value } : x))} />
                           </div>
                           <div>
-                            <label className="label">State *</label>
-                            <input className="input" placeholder="e.g. Uttarakhand"
+                            <label className="label">{t('State')} *</label>
+                            <input className="input" placeholder={t('e.g. Uttarakhand')}
                               value={dest.state}
                               onChange={e => setDestinations(d => d.map((x, idx) => idx === i ? { ...x, state: e.target.value } : x))} />
                           </div>
                           <div>
-                            <label className="label">Nights Here</label>
+                            <label className="label">{t('Nights Here')}</label>
                             <input className="input" type="number" min={1} max={10}
                               value={dest.nights}
                               onChange={e => setDestinations(d => d.map((x, idx) => idx === i ? { ...x, nights: parseInt(e.target.value) || 1 } : x))} />
@@ -486,7 +488,7 @@ export default function YatraManagePage() {
               </div>
               <div>
                 <div className="card card-p sticky top-4">
-                  <h3 className="font-serif text-lg font-medium mb-3">Route Preview</h3>
+                  <h3 className="font-serif text-lg font-medium mb-3">{t('Route Preview')}</h3>
                   <div className="space-y-2 mb-4">
                     {destinations.filter(d => d.temple_name).map((d, i) => (
                       <div key={i} className="flex items-start gap-2">
@@ -495,21 +497,21 @@ export default function YatraManagePage() {
                           <div style={{ width: 20, height: 20, borderRadius: '50%', background: 'var(--crimson)', color: 'white', fontSize: 10, fontWeight: 700, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>{i + 1}</div>
                           <div>
                             <div className="text-sm font-medium" style={{ color: 'var(--ink)' }}>{d.temple_name}</div>
-                            <div className="text-xs" style={{ color: 'var(--muted)' }}>{d.city}{d.state ? ', ' + d.state : ''} · {d.nights}n</div>
+                            <div className="text-xs" style={{ color: 'var(--muted)' }}>{d.city}{d.state ? ', ' + d.state : ''} · {t('{n}n', { n: d.nights })}</div>
                           </div>
                         </div>
                       </div>
                     ))}
                     {destinations.every(d => !d.temple_name) && (
-                      <p className="text-xs" style={{ color: 'var(--muted2)' }}>Add temples to see route preview</p>
+                      <p className="text-xs" style={{ color: 'var(--muted2)' }}>{t('Add temples to see route preview')}</p>
                     )}
                   </div>
                   <div className="flex gap-2">
-                    <button onClick={() => setStep(0)} className="btn btn-ghost btn-sm">← Back</button>
+                    <button onClick={() => setStep(0)} className="btn btn-ghost btn-sm">← {t('Back')}</button>
                     <button onClick={() => destinations.every(d => d.temple_name && d.city) ? setStep(2) : null}
                       disabled={!destinations.every(d => d.temple_name && d.city)}
                       className="btn btn-primary btn-sm flex-1 justify-center">
-                      Next: Travel Groups →
+                      {t('Next: Travel Groups')} →
                     </button>
                   </div>
                 </div>
@@ -525,17 +527,17 @@ export default function YatraManagePage() {
                   <div className="flex items-center justify-between mb-5">
                     <div>
                       <h2 className="font-serif text-xl font-medium">
-                        {form.mode === 'assigned' ? 'Assigned Members' : 'Travel Groups by City'}
+                        {form.mode === 'assigned' ? t('Assigned Members') : t('Travel Groups by City')}
                       </h2>
                       <p className="text-sm mt-1" style={{ color: 'var(--muted)' }}>
                         {form.mode === 'assigned'
-                          ? 'Add specific people — each gets a personalised travel plan in their profile'
-                          : 'Define groups from different cities with available seats'}
+                          ? t('Add specific people — each gets a personalised travel plan in their profile')
+                          : t('Define groups from different cities with available seats')}
                       </p>
                     </div>
                     <button onClick={() => setGroups(g => [...g, { name: '', city: '', persons: 1, seats: 10, is_assigned: form.mode === 'assigned' }])}
                       className="btn btn-secondary btn-sm flex items-center gap-1.5">
-                      <Plus size={13} /> Add {form.mode === 'assigned' ? 'Member' : 'Group'}
+                      <Plus size={13} /> {form.mode === 'assigned' ? t('Add Member') : t('Add Group')}
                     </button>
                   </div>
 
@@ -544,26 +546,26 @@ export default function YatraManagePage() {
                       <div key={i} className="p-4 rounded-xl border" style={{ borderColor: group.travel_plan ? '#BBF7D0' : 'var(--border)', background: group.travel_plan ? 'var(--pastel-green)' : 'var(--bg)' }}>
                         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-3">
                           <div className="md:col-span-2">
-                            <label className="label">{form.mode === 'assigned' ? 'Member Name' : 'Group Name'}</label>
-                            <input className="input" placeholder={form.mode === 'assigned' ? 'e.g. Chirag Shah' : 'e.g. Mumbai Group'}
+                            <label className="label">{form.mode === 'assigned' ? t('Member Name') : t('Group Name')}</label>
+                            <input className="input" placeholder={form.mode === 'assigned' ? t('e.g. Chirag Shah') : t('e.g. Mumbai Group')}
                               value={group.name}
                               onChange={e => setGroups(g => g.map((x, idx) => idx === i ? { ...x, name: e.target.value } : x))} />
                           </div>
                           <div>
-                            <label className="label">Starting City</label>
-                            <input className="input" placeholder="e.g. Mumbai"
+                            <label className="label">{t('Starting City')}</label>
+                            <input className="input" placeholder={t('e.g. Mumbai')}
                               value={group.city}
                               onChange={e => setGroups(g => g.map((x, idx) => idx === i ? { ...x, city: e.target.value } : x))} />
                           </div>
                           <div>
-                            <label className="label">Persons</label>
+                            <label className="label">{t('Persons')}</label>
                             <input className="input" type="number" min={1}
                               value={group.persons}
                               onChange={e => setGroups(g => g.map((x, idx) => idx === i ? { ...x, persons: parseInt(e.target.value) || 1 } : x))} />
                           </div>
                           {form.mode === 'open' && (
                             <div>
-                              <label className="label">Total Seats</label>
+                              <label className="label">{t('Total Seats')}</label>
                               <input className="input" type="number" min={1}
                                 value={group.seats}
                                 onChange={e => setGroups(g => g.map((x, idx) => idx === i ? { ...x, seats: parseInt(e.target.value) || 1 } : x))} />
@@ -576,12 +578,12 @@ export default function YatraManagePage() {
                             disabled={!group.city || !destinations[0]?.temple_name || group.generating}
                             className="btn btn-secondary btn-sm flex items-center gap-1.5">
                             {group.generating
-                              ? <><Loader2 size={12} className="animate-spin" /> Generating…</>
-                              : <><Zap size={12} /> Generate Travel Plan</>}
+                              ? <><Loader2 size={12} className="animate-spin" /> {t('Generating…')}</>
+                              : <><Zap size={12} /> {t('Generate Travel Plan')}</>}
                           </button>
                           {group.estimated_cost && (
                             <span className="text-sm font-semibold" style={{ color: 'var(--crimson)' }}>
-                              ₹{group.estimated_cost.toLocaleString('en-IN')} est.
+                              {t('₹{amount} est.', { amount: group.estimated_cost.toLocaleString('en-IN') })}
                             </span>
                           )}
                           {groups.length > 1 && (
@@ -604,7 +606,7 @@ export default function YatraManagePage() {
                     <button onClick={generateAllPlans}
                       disabled={!destinations[0]?.temple_name || groups.every(g => !!g.travel_plan)}
                       className="btn btn-secondary flex items-center gap-2">
-                      <Zap size={14} /> Generate All Travel Plans at Once
+                      <Zap size={14} /> {t('Generate All Travel Plans at Once')}
                     </button>
                   </div>
                 </div>
@@ -612,7 +614,7 @@ export default function YatraManagePage() {
 
               <div>
                 <div className="card card-p sticky top-4">
-                  <h3 className="font-serif text-lg font-medium mb-4">Summary</h3>
+                  <h3 className="font-serif text-lg font-medium mb-4">{t('Summary')}</h3>
                   <div className="space-y-3 mb-5">
                     {[
                       ['Groups', groups.length],
@@ -621,15 +623,15 @@ export default function YatraManagePage() {
                       ...(totalCost > 0 ? [['Est. Travel Cost', '₹' + totalCost.toLocaleString('en-IN')]] : []),
                     ].map(([label, value]: any) => (
                       <div key={label} className="flex justify-between text-sm py-2 border-b" style={{ borderColor: 'var(--border)' }}>
-                        <span style={{ color: 'var(--muted)' }}>{label}</span>
+                        <span style={{ color: 'var(--muted)' }}>{t(label)}</span>
                         <span className="font-semibold" style={{ color: label.includes('Cost') ? 'var(--crimson)' : 'var(--ink)' }}>{value}</span>
                       </div>
                     ))}
                   </div>
                   <div className="flex gap-2">
-                    <button onClick={() => setStep(1)} className="btn btn-ghost btn-sm">← Back</button>
+                    <button onClick={() => setStep(1)} className="btn btn-ghost btn-sm">← {t('Back')}</button>
                     <button onClick={() => setStep(3)} className="btn btn-primary btn-sm flex-1 justify-center">
-                      Review & Publish →
+                      {t('Review & Publish')} →
                     </button>
                   </div>
                 </div>
@@ -647,23 +649,23 @@ export default function YatraManagePage() {
                     <span className="text-xs px-2 py-1 rounded-full font-semibold"
                       style={{ background: form.mode === 'open' ? 'rgba(96,165,250,.2)' : 'rgba(252,165,165,.2)', color: form.mode === 'open' ? '#93C5FD' : '#FCA5A5', border: form.mode === 'open' ? '1px solid rgba(96,165,250,.3)' : '1px solid rgba(252,165,165,.3)' }}>
                       <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                        {form.mode === 'open' ? <><LockOpen size={12} /> Open Yatra</> : <><Lock size={12} /> Assigned Yatra</>}
+                        {form.mode === 'open' ? <><LockOpen size={12} /> {t('Open Yatra')}</> : <><Lock size={12} /> {t('Assigned Yatra')}</>}
                       </span>
                     </span>
                   </div>
-                  <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.75rem', fontWeight: 700, marginBottom: 8 }}>{form.title || 'Your Yatra Title'}</h2>
+                  <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.75rem', fontWeight: 700, marginBottom: 8 }}>{form.title || t('Your Yatra Title')}</h2>
                   <div className="flex flex-wrap gap-4 text-sm" style={{ color: 'rgba(237,224,196,.6)' }}>
                     <span className="flex items-center gap-1.5"><Calendar size={13} /> {form.travel_dates}</span>
-                    <span className="flex items-center gap-1.5"><Clock size={13} /> {form.duration_days} days</span>
-                    <span className="flex items-center gap-1.5"><Users size={13} /> {totalPersons} pilgrims</span>
-                    {form.mode === 'open' && <span className="flex items-center gap-1.5"><Ticket size={13} /> {totalSeats} seats</span>}
+                    <span className="flex items-center gap-1.5"><Clock size={13} /> {form.duration_days === 1 ? t('1 day') : t('{n} days', { n: form.duration_days })}</span>
+                    <span className="flex items-center gap-1.5"><Users size={13} /> {t('{n} pilgrims', { n: totalPersons })}</span>
+                    {form.mode === 'open' && <span className="flex items-center gap-1.5"><Ticket size={13} /> {t('{n} seats', { n: totalSeats })}</span>}
                   </div>
                 </div>
 
                 <div className="p-6 space-y-5">
                   {/* Destinations */}
                   <div>
-                    <div className="section-title">Route</div>
+                    <div className="section-title">{t('Route')}</div>
                     <div className="flex flex-wrap gap-2">
                       {destinations.filter(d => d.temple_name).map((d, i) => (
                         <div key={i} className="flex items-center gap-2">
@@ -679,14 +681,14 @@ export default function YatraManagePage() {
 
                   {/* Groups */}
                   <div>
-                    <div className="section-title">Travel Groups ({groups.length})</div>
+                    <div className="section-title">{t('Travel Groups ({n})', { n: groups.length })}</div>
                     <div className="grid grid-cols-2 gap-2">
                       {groups.filter(g => g.city).map((g, i) => (
                         <div key={i} className="flex items-center justify-between p-3 rounded-xl"
                           style={{ background: 'var(--bg)', border: '1.5px solid var(--border)' }}>
                           <div>
-                            <div className="text-sm font-medium">{g.name || g.city + ' Group'}</div>
-                            <div className="text-xs flex items-center gap-1" style={{ color: 'var(--muted)' }}><MapPin size={12} /> {g.city} · {g.persons} persons</div>
+                            <div className="text-sm font-medium">{g.name || t('{city} Group', { city: g.city })}</div>
+                            <div className="text-xs flex items-center gap-1" style={{ color: 'var(--muted)' }}><MapPin size={12} /> {g.city} · {t('{n} persons', { n: g.persons })}</div>
                           </div>
                           {g.estimated_cost && (
                             <div className="text-sm font-semibold" style={{ color: 'var(--crimson)' }}>
@@ -701,7 +703,7 @@ export default function YatraManagePage() {
                   {/* Highlights */}
                   {form.highlights.filter(h => h).length > 0 && (
                     <div>
-                      <div className="section-title">Highlights</div>
+                      <div className="section-title">{t('Highlights')}</div>
                       <div className="space-y-1">
                         {form.highlights.filter(h => h).map((h, i) => (
                           <div key={i} className="flex items-center gap-2 text-sm" style={{ color: 'var(--ink2)' }}>
@@ -715,14 +717,14 @@ export default function YatraManagePage() {
               </div>
 
               <div className="flex gap-3">
-                <button onClick={() => setStep(2)} className="btn btn-ghost">← Back</button>
+                <button onClick={() => setStep(2)} className="btn btn-ghost">← {t('Back')}</button>
                 <button onClick={savePlan} disabled={saving} className="btn btn-secondary flex items-center gap-2">
-                  {saving ? <><Loader2 size={14} className="animate-spin" /> Saving…</> : <><Save size={14} /> Save as Draft</>}
+                  {saving ? <><Loader2 size={14} className="animate-spin" /> {t('Saving…')}</> : <><Save size={14} /> {t('Save as Draft')}</>}
                 </button>
                 <button onClick={async () => { await savePlan() }} disabled={saving}
                   className="btn btn-primary flex items-center gap-2 flex-1 justify-center"
                   style={{ background: '#16A34A', borderColor: '#16A34A' }}>
-                  {saving ? <><Loader2 size={14} className="animate-spin" /> Publishing…</> : <><Send size={14} /> Save & Publish</>}
+                  {saving ? <><Loader2 size={14} className="animate-spin" /> {t('Publishing…')}</> : <><Send size={14} /> {t('Save & Publish')}</>}
                 </button>
               </div>
             </div>
@@ -741,22 +743,22 @@ export default function YatraManagePage() {
                     <span className="text-xs px-2 py-1 rounded-full font-semibold"
                       style={{ background: selectedPlan.mode === 'open' ? 'rgba(96,165,250,.2)' : 'rgba(252,165,165,.2)', color: selectedPlan.mode === 'open' ? '#93C5FD' : '#FCA5A5' }}>
                       <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                        {selectedPlan.mode === 'open' ? <><LockOpen size={12} /> Open Yatra</> : <><Lock size={12} /> Assigned Yatra</>}
+                        {selectedPlan.mode === 'open' ? <><LockOpen size={12} /> {t('Open Yatra')}</> : <><Lock size={12} /> {t('Assigned Yatra')}</>}
                       </span>
                     </span>
                     <span className="text-xs px-2 py-1 rounded-full font-semibold"
                       style={{ background: (selectedPlan as any).status === 'published' ? 'rgba(74,222,128,.15)' : 'rgba(252,211,77,.15)', color: (selectedPlan as any).status === 'published' ? '#86EFAC' : '#FDE68A' }}>
                       <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
-                        {(selectedPlan as any).status === 'published' ? <><Check size={12} /> Published</> : <><Pencil size={12} /> Draft</>}
+                        {(selectedPlan as any).status === 'published' ? <><Check size={12} /> {t('Published')}</> : <><Pencil size={12} /> {t('Draft')}</>}
                       </span>
                     </span>
                   </div>
                   <h2 style={{ fontFamily: 'var(--font-serif)', fontSize: '1.75rem', fontWeight: 700, color: 'white', marginBottom: 8 }}>{selectedPlan.title}</h2>
                   <div className="flex flex-wrap gap-4 text-sm" style={{ color: 'rgba(237,224,196,.6)' }}>
                     <span className="flex items-center gap-1.5"><Calendar size={13} /> {selectedPlan.travel_dates}</span>
-                    <span className="flex items-center gap-1.5"><Clock size={13} /> {selectedPlan.duration_days} days</span>
-                    <span className="flex items-center gap-1.5"><Users size={13} /> {selectedPlan.total_persons} pilgrims</span>
-                    {selectedPlan.mode === 'open' && selectedPlan.total_seats && <span className="flex items-center gap-1.5"><Ticket size={13} /> {selectedPlan.total_seats} seats</span>}
+                    <span className="flex items-center gap-1.5"><Clock size={13} /> {selectedPlan.duration_days === 1 ? t('1 day') : t('{n} days', { n: selectedPlan.duration_days })}</span>
+                    <span className="flex items-center gap-1.5"><Users size={13} /> {t('{n} pilgrims', { n: selectedPlan.total_persons })}</span>
+                    {selectedPlan.mode === 'open' && selectedPlan.total_seats && <span className="flex items-center gap-1.5"><Ticket size={13} /> {t('{n} seats', { n: selectedPlan.total_seats })}</span>}
                   </div>
                 </div>
                 <div className="flex gap-2 flex-shrink-0">
@@ -765,12 +767,12 @@ export default function YatraManagePage() {
                       className="btn btn-sm flex items-center gap-1.5"
                       style={{ background: 'rgba(255,255,255,.15)', color: 'white', border: '1px solid rgba(255,255,255,.2)' }}>
                       {publishing ? <Loader2 size={12} className="animate-spin" /> : <Send size={12} />}
-                      Publish
+                      {t('Publish')}
                     </button>
                   ) : (
                     <span className="text-xs px-3 py-1.5 rounded-lg"
                       style={{ background: 'rgba(74,222,128,.15)', color: '#86EFAC' }}>
-                      Live — visible to all users
+                      {t('Live — visible to all users')}
                     </span>
                   )}
                 </div>
@@ -779,7 +781,7 @@ export default function YatraManagePage() {
 
             {/* Route */}
             <div className="p-6 border-b" style={{ borderColor: 'var(--border)' }}>
-              <div className="section-title mb-3">Pilgrimage Route</div>
+              <div className="section-title mb-3">{t('Pilgrimage Route')}</div>
               <div className="flex flex-wrap gap-3 items-center">
                 {(selectedPlan.destinations || []).map((d, i) => (
                   <div key={i} className="flex items-center gap-3">
@@ -789,7 +791,7 @@ export default function YatraManagePage() {
                         style={{ background: 'var(--pastel-amber)', border: '1px solid #FDE68A', color: '#92400E' }}>
                         <Landmark size={14} /> {d.temple_name}
                       </div>
-                      <div className="text-xs mt-1" style={{ color: 'var(--muted)' }}>{d.city} · {d.nights}n</div>
+                      <div className="text-xs mt-1" style={{ color: 'var(--muted)' }}>{d.city} · {t('{n}n', { n: d.nights })}</div>
                     </div>
                   </div>
                 ))}
@@ -799,16 +801,16 @@ export default function YatraManagePage() {
 
           {/* Travel plans grid */}
           <div>
-            <h3 className="font-serif text-xl font-medium mb-4">Travel Plans by Group</h3>
+            <h3 className="font-serif text-xl font-medium mb-4">{t('Travel Plans by Group')}</h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {(selectedPlan.groups || []).map((group, i) => (
                 <div key={i} className="card card-p">
                   <div className="flex items-start justify-between mb-3">
                     <div>
-                      <h4 className="font-serif text-lg font-medium">{group.name || group.city + ' Group'}</h4>
+                      <h4 className="font-serif text-lg font-medium">{group.name || t('{city} Group', { city: group.city })}</h4>
                       <p className="text-xs flex items-center gap-1 flex-wrap" style={{ color: 'var(--muted)' }}>
-                        <MapPin size={12} /> From {group.city} · <Users size={12} /> {group.persons} persons
-                        {selectedPlan.mode === 'open' && group.seats && <> · <Ticket size={12} /> {group.seats} seats</>}
+                        <MapPin size={12} /> {t('From {city}', { city: group.city })} · <Users size={12} /> {t('{n} persons', { n: group.persons })}
+                        {selectedPlan.mode === 'open' && group.seats && <> · <Ticket size={12} /> {t('{n} seats', { n: group.seats })}</>}
                       </p>
                     </div>
                     {group.estimated_cost && (
@@ -816,7 +818,7 @@ export default function YatraManagePage() {
                         <div className="font-serif text-lg font-medium" style={{ color: 'var(--crimson)' }}>
                           ₹{group.estimated_cost.toLocaleString('en-IN')}
                         </div>
-                        <div className="text-xs" style={{ color: 'var(--muted)' }}>est. travel</div>
+                        <div className="text-xs" style={{ color: 'var(--muted)' }}>{t('est. travel')}</div>
                       </div>
                     )}
                   </div>
@@ -826,12 +828,12 @@ export default function YatraManagePage() {
                       {group.travel_plan}
                     </div>
                   ) : (
-                    <p className="text-xs" style={{ color: 'var(--muted2)' }}>No travel plan generated yet</p>
+                    <p className="text-xs" style={{ color: 'var(--muted2)' }}>{t('No travel plan generated yet')}</p>
                   )}
                   {selectedPlan.mode === 'open' && (
                     <div className="mt-3 flex items-center justify-between">
                       <span className="text-xs" style={{ color: 'var(--muted2)' }}>
-                        {group.joined_by?.length || 0} / {group.seats || group.persons} seats filled
+                        {t('{n} / {total} seats filled', { n: group.joined_by?.length || 0, total: group.seats || group.persons })}
                       </span>
                       <div className="h-1.5 rounded-full flex-1 mx-3 overflow-hidden" style={{ background: 'var(--border)' }}>
                         <div className="h-full rounded-full" style={{
@@ -850,12 +852,12 @@ export default function YatraManagePage() {
           <div className="card card-p">
             <div className="flex items-center justify-between mb-4">
               <div>
-                <h3 className="font-serif text-xl font-medium">Combined Group Itinerary</h3>
-                <p className="text-sm mt-0.5" style={{ color: 'var(--muted)' }}>Day-by-day plan covering all {selectedPlan.destinations?.length} destinations</p>
+                <h3 className="font-serif text-xl font-medium">{t('Combined Group Itinerary')}</h3>
+                <p className="text-sm mt-0.5" style={{ color: 'var(--muted)' }}>{t('Day-by-day plan covering all {n} destinations', { n: selectedPlan.destinations?.length || 0 })}</p>
               </div>
               <button onClick={() => generateItinerary(selectedPlan._id)} disabled={genItinerary}
                 className="btn btn-secondary flex items-center gap-2">
-                {genItinerary ? <><Loader2 size={14} className="animate-spin" /> Generating…</> : <><Zap size={14} /> {selectedPlan.combined_itinerary ? 'Regenerate' : 'Generate'} Itinerary</>}
+                {genItinerary ? <><Loader2 size={14} className="animate-spin" /> {t('Generating…')}</> : <><Zap size={14} /> {selectedPlan.combined_itinerary ? t('Regenerate Itinerary') : t('Generate Itinerary')}</>}
               </button>
             </div>
             {selectedPlan.combined_itinerary ? (
@@ -866,12 +868,12 @@ export default function YatraManagePage() {
             ) : (
               <div className="text-center py-10" style={{ color: 'var(--muted2)' }}>
                 <div className="mb-3"><Map size={32} style={{ display: 'inline-block' }} /></div>
-                <p className="text-sm">Click Generate to create a complete day-by-day itinerary covering all your destinations</p>
+                <p className="text-sm">{t('Click Generate to create a complete day-by-day itinerary covering all your destinations')}</p>
               </div>
             )}
           </div>
 
-          <button onClick={() => setView('list')} className="btn btn-ghost">← Back to all plans</button>
+          <button onClick={() => setView('list')} className="btn btn-ghost">← {t('Back to all plans')}</button>
         </div>
       )}
     </div>

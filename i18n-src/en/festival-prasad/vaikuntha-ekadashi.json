@@ -1,0 +1,33 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "puliyodarai",
+   "variant": "tamil-nadu",
+   "note": "The Sri Vaishnava temple prasadam."
+  },
+  {
+   "kind": "recipe",
+   "dish": "ven-pongal",
+   "variant": "tamil-nadu-temple",
+   "note": "Temple pongal."
+  },
+  {
+   "kind": "recipe",
+   "dish": "laddu",
+   "variant": "tirupati",
+   "note": "Tirumala-style laddu."
+  },
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "sri-vaishnava-south",
+   "note": "Tirtham from the Perumal."
+  },
+  {
+   "kind": "offering",
+   "title": "Tulsi",
+   "note": "Offer tulsi leaves, but do not pluck them on Ekadashi; use leaves plucked the previous day."
+  }
+ ]
+}

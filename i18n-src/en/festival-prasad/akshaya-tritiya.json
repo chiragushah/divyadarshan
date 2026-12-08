@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panakam",
+   "variant": "maharashtra-kairi-panha",
+   "note": "Aam panha is the day’s cooling offering."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "Used in Vishnu abhishek."
+  },
+  {
+   "kind": "offering",
+   "title": "Sandalwood paste (chandan)",
+   "note": "At Simhachalam, the Lord’s image is covered in sandalwood paste all year and revealed only on this day. At home, apply chandan to the deity’s image."
+  },
+  {
+   "kind": "offering",
+   "title": "Barley and summer fruits",
+   "note": "Offer barley (jau), cucumber, mango and watermelon as the day’s first fruit."
+  }
+ ]
+}

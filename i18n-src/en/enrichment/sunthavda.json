@@ -1,0 +1,52 @@
+{
+ "info": {
+  "origin": "Sunthavda appears in the Sai Satcharita. This is the account of Sai Baba of Shirdi written by the devotee Hemadpant. One chapter tells of the first Rama Navami festival at Shirdi, held in the early 1910s. In it a devotee named Radhakrishnabai is to prepare sunthavada for the celebration. The Sansthan's English text writes it as sunthwada. It describes it as sweetmeats of ginger-powder mixed with sugar.\n\nThis is the earliest written mention found. The earlier history is not well recorded, and recipes differ from home to home.",
+  "temples": [
+   {
+    "name": "Sai Baba Temple (Shirdi Sansthan)",
+    "place": "Shirdi, Maharashtra",
+    "note": "The Sai Satcharita records that sunthavada (ginger powder with sugar) was prepared as a sweet. It was made for the first Rama Navami celebration at Shirdi. Whether it is given out at the temple today is not confirmed here."
+   }
+  ],
+  "sources": [
+   "https://saibaba.org/satcharitra/sai6.html",
+   "https://www.sai.org.in/sites/default/files/sai-samarth-charita-english-chapter6.pdf",
+   "https://www.boldsky.com/yoga-spirituality/shirdi-sai-baba/2006/chapter-6-part-2.html"
+  ]
+ },
+ "variants": {
+  "maharashtra": {
+   "nutrition": {
+    "portion": "1 small serving, one-twelfth of the recipe (about 25 g)",
+    "kcal": 119,
+    "carbs_g": 12.1,
+    "protein_g": 1.2,
+    "fat_g": 8,
+    "sugar_g": 7.8
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (almonds, cashews)"
+   ],
+   "fasting": "It suits most fasts, as it uses no grain, pulse or regular salt. But check the ghee, jaggery and poppy seeds. Dry ginger, coconut, nuts and jaggery are commonly accepted in vrat.",
+   "diabetic": "Jaggery and coconut make it sugar and fat dense even in a small portion. Keep to one spoonful or small piece. Eat it after a meal, not alone. The ginger does not cancel out the sugar."
+  },
+  "dry-powder-janmashtami": {
+   "nutrition": {
+    "portion": "1 small spoonful (about 10 g), one-seventeenth of the batch",
+    "kcal": 47,
+    "carbs_g": 6.4,
+    "protein_g": 0.7,
+    "fat_g": 2.5,
+    "sugar_g": 4.4
+   },
+   "fasting": "It is made with nuts, seeds, dry ginger and sugar, with no grain or pulse. So it generally fits fasts that allow dry fruits. Check that your fast allows sugar.",
+   "diabetic": "Mostly nuts and seeds with a little sugar: about 4 g sugar a spoonful. A spoonful at a time is traditional.",
+   "allergens": [
+    "Tree nuts (almond, cashew)",
+    "Sesame"
+   ],
+   "jain": "Dry ginger is a root-derived spice; Jain households that avoid it can substitute extra cardamom and fennel."
+  }
+ }
+}

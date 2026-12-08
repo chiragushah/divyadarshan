@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "maharashtra-datta",
+   "note": "अखाड़ों की रसोई में भंडारे की खिचड़ी परोसी जाती है।"
+  },
+  {
+   "kind": "offering",
+   "title": "गंगाजल और बहता दीया",
+   "note": "नदी में दीया बहाएँ।"
+  },
+  {
+   "kind": "offering",
+   "title": "अखाड़ों की विभूति",
+   "note": "अखाड़ों के साधुओं से विभूति ग्रहण करें।"
+  }
+ ]
+}

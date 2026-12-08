@@ -1,6 +1,7 @@
 'use client'
 import { useState } from 'react'
 import Link from 'next/link'
+import { useT, useLang } from '@/lib/i18n/client'
 
 const YT_BASE = 'https://www.youtube.com/results?search_query='
 
@@ -159,32 +160,36 @@ function YouTubeIcon() {
 }
 
 function Shloka({ hi, en, meaning, beej, youtube_query, name }: { hi: string; en: string; meaning: string; beej?: string; youtube_query: string; name: string }) {
+  const t = useT()
+  const lang = useLang()
   return (
     <div className="sk-shloka">
       {beej && <p className="sk-beej">{beej}</p>}
       <p className="sk-sanskrit">{hi}</p>
-      <p className="sk-translit">{en}</p>
-      <p className="sk-meaning">{meaning}</p>
+      {/* The Roman transliteration is for English readers; in Hindi the Devanagari line above already is the mantra. */}
+      {lang !== 'hi' && <p className="sk-translit">{en}</p>}
+      <p className="sk-meaning">{t(meaning)}</p>
       <a className="sk-listen" href={YT_BASE + youtube_query} target="_blank" rel="noopener noreferrer">
-        <YouTubeIcon /> Listen to the {name} mantra
+        <YouTubeIcon /> {t('Listen to the {name} mantra', { name: t(name) })}
       </a>
-      <p className="sk-fine">Opens a YouTube search so you can choose the version you prefer. 108 repetitions is traditional.</p>
+      <p className="sk-fine">{t('Opens a YouTube search so you can choose the version you prefer. 108 repetitions is traditional.')}</p>
     </div>
   )
 }
 
 function DeityCard({ d }: { d: typeof DEITIES[number] }) {
   const [open, setOpen] = useState(false)
+  const t = useT()
   return (
     <article className="sk-card" style={{ borderLeftColor: d.accent }}>
-      <h3 className="sk-card-name">{d.name}</h3>
-      <p className="sk-card-domain">{d.domain}</p>
+      <h3 className="sk-card-name">{t(d.name)}</h3>
+      <p className="sk-card-domain">{t(d.domain)}</p>
       <dl className="sk-meta">
-        <div><dt>Chant on</dt><dd>{d.chant}</dd></div>
-        <div><dt>Visit</dt><dd><Link href={`/temple/${d.temple_slug}`}>{d.temple}</Link></dd></div>
+        <div><dt>{t('Chant on')}</dt><dd>{t(d.chant)}</dd></div>
+        <div><dt>{t('Visit')}</dt><dd><Link href={`/temple/${d.temple_slug}`}>{t(d.temple)}</Link></dd></div>
       </dl>
       <button type="button" className="sk-toggle" aria-expanded={open} onClick={() => setOpen(o => !o)}>
-        {open ? 'Hide the shloka' : 'Read the shloka'}
+        {open ? t('Hide the shloka') : t('Read the shloka')}
       </button>
       {open && <Shloka hi={d.shloka_hi} en={d.shloka_en} meaning={d.meaning} youtube_query={d.youtube_query} name={d.name} />}
     </article>
@@ -193,16 +198,18 @@ function DeityCard({ d }: { d: typeof DEITIES[number] }) {
 
 function GrahaCard({ g }: { g: typeof NAVAGRAHA[number] }) {
   const [open, setOpen] = useState(false)
+  const t = useT()
+  const lang = useLang()
   return (
     <article className="sk-card sk-card--graha" style={{ borderLeftColor: g.accent }}>
-      <h3 className="sk-card-name">{g.name} <span className="sk-planet">{g.planet}</span></h3>
-      <p className="sk-card-domain">{g.domain}</p>
+      <h3 className="sk-card-name">{t(g.name)} {lang !== 'hi' && <span className="sk-planet">{g.planet}</span>}</h3>
+      <p className="sk-card-domain">{t(g.domain)}</p>
       <dl className="sk-meta">
-        <div><dt>Chant on</dt><dd>{g.chant}</dd></div>
-        <div><dt>Gemstone</dt><dd>{g.gemstone}</dd></div>
+        <div><dt>{t('Chant on')}</dt><dd>{t(g.chant)}</dd></div>
+        <div><dt>{t('Gemstone')}</dt><dd>{t(g.gemstone)}</dd></div>
       </dl>
       <button type="button" className="sk-toggle" aria-expanded={open} onClick={() => setOpen(o => !o)}>
-        {open ? 'Hide the shloka' : 'Read the shloka'}
+        {open ? t('Hide the shloka') : t('Read the shloka')}
       </button>
       {open && <Shloka hi={g.shloka_hi} en={g.shloka_en} meaning={g.meaning} beej={g.beej} youtube_query={g.youtube_query} name={g.name} />}
     </article>
@@ -212,6 +219,7 @@ function GrahaCard({ g }: { g: typeof NAVAGRAHA[number] }) {
 // ─── Page ───────────────────────────────────────────────────────────────────
 
 export default function ManifestLanding() {
+  const t = useT()
   return (
     <div className="sk">
       <style dangerouslySetInnerHTML={{ __html: `
@@ -317,45 +325,47 @@ export default function ManifestLanding() {
       <section className="sk-vow" aria-labelledby="sk-vow-title">
         <div className="sk-flame" aria-hidden="true" />
         <h1 id="sk-vow-title" className="sk-vow-hi" lang="sa">अहं संकल्पं करोमि</h1>
-        <p className="sk-vow-en">I make this sacred intention.</p>
+        <p className="sk-vow-en">{t('I make this sacred intention.')}</p>
         <p className="sk-vow-p">
-          A Sankalp is a vow of intention made before a deity — spoken with clarity, offered with devotion, and kept with effort.
-          Every puja in every temple begins with one. Write yours here.
+          {t('A Sankalp is a vow of intention made before a deity — spoken with clarity, offered with devotion, and kept with effort. Every puja in every temple begins with one. Write yours here.')}
         </p>
         <div className="sk-actions">
-          <Link href="/manifest/write" className="sk-btn sk-btn--primary">Write my Sankalp</Link>
-          <a href="#how" className="sk-btn sk-btn--ghost">See how it works</a>
+          <Link href="/manifest/write" className="sk-btn sk-btn--primary">{t('Write my Sankalp')}</Link>
+          <a href="#how" className="sk-btn sk-btn--ghost">{t('See how it works')}</a>
         </div>
-        <p className="sk-trust">Private by default. Yours alone until you choose to share.</p>
+        <p className="sk-trust">{t('Private by default. Yours alone until you choose to share.')}</p>
       </section>
 
       {/* How it works */}
       <section className="sk-section" id="how" aria-labelledby="sk-how">
-        <h2 id="sk-how" className="sk-h2">How a Sankalp works</h2>
-        <p className="sk-lede">A Sankalp is not a wish thrown at the universe. It is a deliberate declaration in three parts, the same way a priest helps you make it in a temple.</p>
+        <h2 id="sk-how" className="sk-h2">{t('How a Sankalp works')}</h2>
+        <p className="sk-lede">{t('A Sankalp is not a wish thrown at the universe. It is a deliberate declaration in three parts, the same way a priest helps you make it in a temple.')}</p>
         <ol className="sk-steps" style={{ listStyle: 'none', padding: 0, margin: 0 }}>
           <li className="sk-step">
             <p className="sk-step-n">1</p>
-            <h3>Write it clearly</h3>
-            <p>Not <em>“I want success”</em> but <em>“I want my business to cross ₹1 crore by Diwali 2026.”</em> Your deity responds to honesty; you respond to specificity.</p>
+            <h3>{t('Write it clearly')}</h3>
+            <p>{t('Not {a} but {b} Your deity responds to honesty; you respond to specificity.').split(/(\{a\}|\{b\})/).map((part, i) =>
+              part === '{a}' ? <em key={i}>{t('“I want success”')}</em>
+              : part === '{b}' ? <em key={i}>{t('“I want my business to cross ₹1 crore by Diwali 2026.”')}</em>
+              : part)}</p>
           </li>
           <li className="sk-step">
             <p className="sk-step-n">2</p>
-            <h3>Dedicate it to a deity</h3>
-            <p>Every intention has a divine energy that governs it — Ganesha for beginnings, Lakshmi for abundance, Durga for strength. Choose the one whose domain matches what you seek.</p>
+            <h3>{t('Dedicate it to a deity')}</h3>
+            <p>{t('Every intention has a divine energy that governs it — Ganesha for beginnings, Lakshmi for abundance, Durga for strength. Choose the one whose domain matches what you seek.')}</p>
           </li>
           <li className="sk-step">
             <p className="sk-step-n">3</p>
-            <h3>Promise a gratitude yatra</h3>
-            <p>Commit to visiting that temple in person when it comes true. That promise is accountability — it turns a wish into a vow, and a vow into a plan.</p>
+            <h3>{t('Promise a gratitude yatra')}</h3>
+            <p>{t('Commit to visiting that temple in person when it comes true. That promise is accountability — it turns a wish into a vow, and a vow into a plan.')}</p>
           </li>
         </ol>
       </section>
 
       {/* Deity guidance */}
       <section className="sk-section" aria-labelledby="sk-deities">
-        <h2 id="sk-deities" className="sk-h2">Who do you turn to?</h2>
-        <p className="sk-lede">Find the deity whose domain matches your intention. Each card gives you the shloka to chant, what it means, and a temple to visit when you give thanks.</p>
+        <h2 id="sk-deities" className="sk-h2">{t('Who do you turn to?')}</h2>
+        <p className="sk-lede">{t('Find the deity whose domain matches your intention. Each card gives you the shloka to chant, what it means, and a temple to visit when you give thanks.')}</p>
         <div className="sk-grid">
           {DEITIES.map(d => <DeityCard key={d.name} d={d} />)}
         </div>
@@ -363,10 +373,10 @@ export default function ManifestLanding() {
 
       {/* Navagraha */}
       <section className="sk-section" aria-labelledby="sk-graha">
-        <h2 id="sk-graha" className="sk-h2">Navagraha shanti</h2>
-        <p className="sk-lede">The nine planets govern career, relationships, health and wealth. When one is afflicted in your chart, its mantra pacifies it. If you are unsure which planet is at work, begin with the shloka for all nine.</p>
+        <h2 id="sk-graha" className="sk-h2">{t('Navagraha shanti')}</h2>
+        <p className="sk-lede">{t('The nine planets govern career, relationships, health and wealth. When one is afflicted in your chart, its mantra pacifies it. If you are unsure which planet is at work, begin with the shloka for all nine.')}</p>
         <div className="sk-master">
-          <h3>For all nine planets together</h3>
+          <h3>{t('For all nine planets together')}</h3>
           <Shloka hi={NAVAGRAHA_COLLECTIVE.shloka_hi} en={NAVAGRAHA_COLLECTIVE.shloka_en} meaning={NAVAGRAHA_COLLECTIVE.meaning} youtube_query={NAVAGRAHA_COLLECTIVE.youtube_query} name="Navagraha" />
         </div>
         <div className="sk-grid">
@@ -376,19 +386,19 @@ export default function ManifestLanding() {
 
       {/* Closing */}
       <section className="sk-close" aria-labelledby="sk-close">
-        <h2 id="sk-close" className="sk-h2">Ready to make your vow?</h2>
-        <p>Write with faith, act with effort, and let the journey unfold.</p>
+        <h2 id="sk-close" className="sk-h2">{t('Ready to make your vow?')}</h2>
+        <p>{t('Write with faith, act with effort, and let the journey unfold.')}</p>
         <div className="sk-actions">
-          <Link href="/manifest/write" className="sk-btn sk-btn--primary">Write my Sankalp</Link>
+          <Link href="/manifest/write" className="sk-btn sk-btn--primary">{t('Write my Sankalp')}</Link>
         </div>
-        <p style={{ marginTop: 16 }}><Link href="/manifest/my-sankalpas" className="sk-link">Already written one? See my Sankalpas</Link></p>
+        <p style={{ marginTop: 16 }}><Link href="/manifest/my-sankalpas" className="sk-link">{t('Already written one? See my Sankalpas')}</Link></p>
 
         <details className="sk-disc" id="disclaimer">
-          <summary>Please read: what this is, and what it isn't</summary>
+          <summary>{t("Please read: what this is, and what it isn't")}</summary>
           {DISCLAIMER.map(item => (
             <div key={item.title} className="sk-disc-item">
-              <h4>{item.title}</h4>
-              <p>{item.text}</p>
+              <h4>{t(item.title)}</h4>
+              <p>{t(item.text)}</p>
             </div>
           ))}
         </details>

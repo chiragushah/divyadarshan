@@ -1,0 +1,57 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panakam",
+   "variant": "telangana-andhra",
+   "note": "भद्राचलम के सीता राम कल्याणम में बाँटा जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panakam",
+   "variant": "karnataka",
+   "note": "कर्नाटक का नींबू–अदरक वाला पानका।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panakam",
+   "variant": "maharashtra-kairi-panha",
+   "note": "महाराष्ट्र में कच्चे आम का पन्हा।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kosambari",
+   "variant": "karnataka-kosambari",
+   "note": "पानका के साथ परोसा जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kosambari",
+   "variant": "andhra-vadapappu",
+   "note": "आंध्र में पानकम के साथ परोसा जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panjiri",
+   "variant": "braj-dhaniya",
+   "note": "बाल राम को उत्तर भारत का भोग।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "sunthavda",
+   "variant": "maharashtra",
+   "note": "महाराष्ट्र में दोपहर की जन्म आरती के बाद बाँटा जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "तुलसी वाला चरणामृत।"
+  },
+  {
+   "kind": "offering",
+   "title": "तुलसी और फल",
+   "note": "तुलसी के पत्ते, केले और मौसम के फल चढ़ाएँ।"
+  }
+ ]
+}

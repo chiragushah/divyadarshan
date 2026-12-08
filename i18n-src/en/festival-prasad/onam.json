@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "kerala-ada-pradhaman",
+   "note": "The closing course of the Onam sadya."
+  },
+  {
+   "kind": "recipe",
+   "dish": "appam",
+   "variant": "kerala-unniyappam",
+   "note": "Offered with the sadya."
+  },
+  {
+   "kind": "offering",
+   "title": "Onathappan and fresh flowers",
+   "note": "Install a clay Onathappan pyramid at the doorway, decorate it with flowers and offer rice flour paste and a fruit."
+  }
+ ]
+}

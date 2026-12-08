@@ -1,0 +1,45 @@
+{
+ "info": {
+  "origin": "Gopalkala is a Maharashtrian dish linked to Gokulashtami and the Dahi Handi pot-breaking. Amar Chitra Katha says the pot holds a specially made festival dish called gopalkala. It describes the dish as traditionally made potluck-style. Neighbours or community members each bring one or two ingredients, and these are mixed together. Common items such as flattened rice and spices let families with more or less money all take part. Dairy foods have the place of honour because Krishna is believed to have loved them. The recipe is not fixed. Curd, milk, puffed or flattened rice, cucumber, fruit and pickles are all listed.\n\nSlurrp says it is served as bhog during Janmashtami. It says the same mixture fills the pot hung high for Dahi Handi. But its explanation rests on tradition and folklore, and it cites no scripture. No temple record or early text naming gopalkala was found, so its age is not certain.",
+  "sources": [
+   "https://www.amarchitrakatha.com/history_details/the-significance-of-gopalkala/",
+   "https://www.slurrp.com/article/janmashtami-2022-why-gopalkala-is-integral-to-this-festival-1660284839013",
+   "https://www.trawell.in/maharashtra/pandharpur/sri-gopalkrishna-temple"
+  ]
+ },
+ "variants": {
+  "maharashtra": {
+   "nutrition": {
+    "portion": "1 serving, one-seventh of the recipe (about 1/2 cup)",
+    "kcal": 106,
+    "carbs_g": 13.4,
+    "protein_g": 3.5,
+    "fat_g": 4.5,
+    "sugar_g": 4.3
+   },
+   "allergens": [
+    "Milk",
+    "Peanuts"
+   ],
+   "fasting": "Poha is flattened rice, so it is not used in Ekadashi or Navratri fasts that avoid grains. Gopalkala is traditionally made after Janmashtami, on the day of Dahi Handi.",
+   "jain": "Leave out the grated ginger (a root); the rest of the recipe fits as written.",
+   "diabetic": "Fairly low in sugar (about 4 g per serving), but poha digests quickly. Cucumber, curd and peanuts slow it down; a small portion with these is the practical approach."
+  },
+  "karnataka-mosaru-avalakki": {
+   "nutrition": {
+    "portion": "1 serving (about 220 g), roughly one-third of the recipe",
+    "kcal": 215,
+    "carbs_g": 26.4,
+    "protein_g": 5.7,
+    "fat_g": 9.9,
+    "sugar_g": 6.3
+   },
+   "fasting": "Poha is a grain, so it suits the Janmashtami feast, not a grain-free fast.",
+   "diabetic": "Curd and poha: moderate carbs, very little sugar. Fresh curd adds protein.",
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashew)"
+   ]
+  }
+ }
+}

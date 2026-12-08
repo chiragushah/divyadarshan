@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "व्रत खोलने के लिए मिठाई।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kanya-pujan",
+   "variant": "punjab-himachal",
+   "note": "पंजाबी घरों में आटे का हलवा और पूरी आम हैं।"
+  },
+  {
+   "kind": "offering",
+   "title": "चंद्रमा को अर्घ्य",
+   "note": "छलनी से चंद्रमा को जल अर्पित करें, फिर छलनी से अपने पति को देखें।"
+  },
+  {
+   "kind": "offering",
+   "title": "करवे से मिठाई और फल",
+   "note": "करवे (मिट्टी के घड़े) में मिठाई और फल भरें और किसी बुज़ुर्ग महिला को दें।"
+  }
+ ]
+}

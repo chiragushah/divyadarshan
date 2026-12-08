@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "ghewar",
+   "variant": "rajasthan",
+   "note": "The sweet of Gangaur and Teej in Rajasthan."
+  },
+  {
+   "kind": "recipe",
+   "dish": "thandai",
+   "variant": "rajasthan",
+   "note": "Kesar-badam thandai served to the women."
+  },
+  {
+   "kind": "offering",
+   "title": "Sindoor, bangles and sweets for Gauri",
+   "note": "Offer sindoor, mehendi and bangles to Gauri’s clay figure and distribute sweets to the women who fasted."
+  },
+  {
+   "kind": "offering",
+   "title": "Fresh grass (doob) and spring flowers",
+   "note": "The women bring doob grass and flowers in decorated pots (kalash) on their heads."
+  }
+ ]
+}

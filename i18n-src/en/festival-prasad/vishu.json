@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "kerala-ada-pradhaman",
+   "note": "The Vishu sadya payasam."
+  },
+  {
+   "kind": "recipe",
+   "dish": "appam",
+   "variant": "kerala-unniyappam",
+   "note": "Offered alongside."
+  },
+  {
+   "kind": "offering",
+   "title": "Vishukkani",
+   "note": "Arrange rice, fruit, konna flowers, a mirror, gold, a coin and a lamp in a bell-metal uruli and view it first thing in the morning."
+  }
+ ]
+}

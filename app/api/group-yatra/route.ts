@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { getT } from '@/lib/i18n/server'
 import { getServerSession } from 'next-auth'
 import { authOptions } from '@/lib/auth/options'
 import connectDB from '@/lib/mongodb/connect'
@@ -39,7 +40,7 @@ export async function GET(req: NextRequest) {
 export async function POST(req: NextRequest) {
   await connectDB()
   const session = await getServerSession(authOptions)
-  if (!session?.user?.email) return NextResponse.json({ error: 'Login required' }, { status: 401 })
+  if (!session?.user?.email) return NextResponse.json({ error: getT()('Login required') }, { status: 401 })
 
   const body = await req.json()
   const { action } = body
@@ -132,7 +133,7 @@ Format as Day 1, Day 2 etc. with clear headings.`
 export async function PATCH(req: NextRequest) {
   await connectDB()
   const session = await getServerSession(authOptions)
-  if (!session?.user?.email) return NextResponse.json({ error: 'Login required' }, { status: 401 })
+  if (!session?.user?.email) return NextResponse.json({ error: getT()('Login required') }, { status: 401 })
 
   const { action, planId, groupIndex } = await req.json()
 
@@ -143,13 +144,13 @@ export async function PATCH(req: NextRequest) {
 
   if (action === 'join') {
     const plan = await GroupYatraPlan.findById(planId)
-    if (!plan) return NextResponse.json({ error: 'Plan not found' }, { status: 404 })
+    if (!plan) return NextResponse.json({ error: getT()('Plan not found') }, { status: 404 })
     const group = plan.groups[groupIndex]
-    if (!group) return NextResponse.json({ error: 'Group not found' }, { status: 404 })
-    if (group.is_assigned) return NextResponse.json({ error: 'This is a private group' }, { status: 403 })
+    if (!group) return NextResponse.json({ error: getT()('Group not found') }, { status: 404 })
+    if (group.is_assigned) return NextResponse.json({ error: getT()('This is a private group') }, { status: 403 })
     const seats = group.seats || group.persons
-    if ((group.joined_by?.length || 0) >= seats) return NextResponse.json({ error: 'No seats available' }, { status: 400 })
-    if (group.joined_by?.includes(session.user.email!)) return NextResponse.json({ error: 'Already joined' }, { status: 400 })
+    if ((group.joined_by?.length || 0) >= seats) return NextResponse.json({ error: getT()('No seats available') }, { status: 400 })
+    if (group.joined_by?.includes(session.user.email!)) return NextResponse.json({ error: getT()('Already joined') }, { status: 400 })
     group.joined_by = [...(group.joined_by || []), session.user.email!]
     await plan.save()
     return NextResponse.json({ success: true })
@@ -157,7 +158,7 @@ export async function PATCH(req: NextRequest) {
 
   if (action === 'leave') {
     const plan = await GroupYatraPlan.findById(planId)
-    if (!plan) return NextResponse.json({ error: 'Plan not found' }, { status: 404 })
+    if (!plan) return NextResponse.json({ error: getT()('Plan not found') }, { status: 404 })
     const group = plan.groups[groupIndex]
     if (group) {
       group.joined_by = (group.joined_by || []).filter((e: string) => e !== session.user.email!)
@@ -166,13 +167,13 @@ export async function PATCH(req: NextRequest) {
     return NextResponse.json({ success: true })
   }
 
-  return NextResponse.json({ error: 'Unknown action' }, { status: 400 })
+  return NextResponse.json({ error: getT()('Unknown action') }, { status: 400 })
 }
 
 export async function DELETE(req: NextRequest) {
   await connectDB()
   const session = await getServerSession(authOptions)
-  if (!session?.user?.email) return NextResponse.json({ error: 'Login required' }, { status: 401 })
+  if (!session?.user?.email) return NextResponse.json({ error: getT()('Login required') }, { status: 401 })
   const { searchParams } = new URL(req.url)
   await GroupYatraPlan.findOneAndDelete({ _id: searchParams.get('id'), created_by: session.user.email })
   return NextResponse.json({ success: true })

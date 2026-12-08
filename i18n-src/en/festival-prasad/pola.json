@@ -1,0 +1,15 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "maharashtra",
+   "note": "Offered to the decorated bullocks."
+  },
+  {
+   "kind": "offering",
+   "title": "Grains and jaggery",
+   "note": "Feed the bullocks jaggery and grain after worship."
+  }
+ ]
+}

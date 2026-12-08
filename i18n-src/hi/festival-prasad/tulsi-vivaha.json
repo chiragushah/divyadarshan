@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "तुलसी वाला चरणामृत।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "शालिग्राम के अभिषेक के लिए।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "विवाह की मिठाई।"
+  },
+  {
+   "kind": "offering",
+   "title": "गन्ना और आँवला",
+   "note": "गन्ने के डंठलों से मंडप बनाएँ और आँवला व मौसम के दूसरे फल चढ़ाएँ।"
+  }
+ ]
+}

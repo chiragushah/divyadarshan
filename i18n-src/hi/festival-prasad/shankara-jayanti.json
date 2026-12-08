@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "kerala-ada-pradhaman",
+   "note": "केरल के कालडी में पायसम चढ़ाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "शिव के अभिषेक के लिए।"
+  },
+  {
+   "kind": "offering",
+   "title": "तीर्थ और विभूति",
+   "note": "मंदिर में पवित्र जल और विभूति ग्रहण करें।"
+  }
+ ]
+}

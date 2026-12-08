@@ -1,0 +1,51 @@
+{
+ "info": {
+  "origin": "Pana Sankranti, also called Maha Bishuba Sankranti, is the Odia new year. It comes when the Sun enters Mesha (Aries), around 13 or 14 April. A new Odia almanac (panji) starts on that day. The day is also kept as Hanuman's birthday, and devotees spend it visiting temples.\n\nPana is a cold sweet drink. Odisha media describe it as made with wood apple, jaggery and seasonal fruits. It is offered to deities and shared with the community. A cultural article describes a small earthen pot with a hole in its base, hung over the tulsi plant. The pot is filled with water or pana so that it drips onto the plant. It is refilled daily through the month. OdishaTV reports on a special pana at Puri's Srimandir on the day. It is made of chhena, jaggery, banana, milk, cardamom, pepper and chhatua, and it is offered as bhog. The report places this within the Hanuman rituals at Singhadwara. No early written record of pana was found, so no great age is claimed.",
+  "temples": [
+   {
+    "name": "Shri Jagannath Temple (Srimandir)",
+    "place": "Puri, Odisha",
+    "note": "On Maha Bishuba Sankranti a special pana is reported as offered as bhog. It is made of chhena, jaggery, banana, milk, cardamom, pepper and chhatua. The report places this within the Hanuman rituals at Singhadwara. It does not say who receives it (OdishaTV, 2023)."
+   }
+  ],
+  "sources": [
+   "https://odishatv.in/news/odisha/maha-bishuba-sankranti-special-rituals-held-at-srimandir-new-odia-almanac-comes-into-effect-201646",
+   "https://odishatv.in/news/odisha/odia-new-year-begins-pana-sankranti-hanuman-jayanti-special-rituals-odisha-260310",
+   "https://esamskriti.com/e/Culture/Festivals/How-PANA-SANKRANTI-is-celebrated-in-Odisha-1.aspx",
+   "https://www.newsonair.gov.in/maha-vishuba-sankranti-and-pana-sankranti-mark-beginning-of-odia-new-year",
+   "https://www.dailypioneer.com/2021/state-editions/pana-sankranti-marks-advent-of-odia-ny.html"
+  ]
+ },
+ "variants": {
+  "odisha": {
+   "nutrition": {
+    "portion": "1 glass (about 240 ml), one-seventh of the batch",
+    "kcal": 144,
+    "carbs_g": 30.2,
+    "protein_g": 2.2,
+    "fat_g": 1.9,
+    "sugar_g": 19.2
+   },
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "Bela pana has no grains, pulses or regular salt. So it fits many fruit-and-milk vrats. It uses only curd or milk, jaggery and fruit. Skip the optional lime or pepper if your fast excludes them.",
+   "diabetic": "About 19 g of sugar per glass from jaggery, banana and bael pulp. Bael is high in natural sugar. To keep the load lower, take a half glass and use less jaggery. Use thicker curd, not extra fruit."
+  },
+  "odisha-adhara-pana": {
+   "nutrition": {
+    "portion": "1 glass (about 200 ml), one-tenth of the recipe",
+    "kcal": 273,
+    "carbs_g": 48.6,
+    "protein_g": 6.9,
+    "fat_g": 6.2,
+    "sugar_g": 35.5
+   },
+   "fasting": "Not for a grain-free fast: it contains parched rice and roasted chickpea flour. Fine for a milk-and-fruit fast only if you leave those two out.",
+   "diabetic": "High in sugar (about 35 g a glass) from sugar, fruit and khoya. A half glass is plenty; make it with less sugar since the fruit already sweetens it.",
+   "allergens": [
+    "Milk"
+   ]
+  }
+ }
+}

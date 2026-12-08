@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "thekua",
+   "variant": "bihar-thekua",
+   "note": "छठ का ख़ास प्रसाद।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "thekua",
+   "variant": "purvanchal-kasar",
+   "note": "सूप में कसार के लड्डू।"
+  },
+  {
+   "kind": "offering",
+   "title": "बाँस के सूप में फल",
+   "note": "बाँस के सूप में फल, गन्ना, नारियल और ठेकुआ सजाएँ और उसे पानी तक ले जाएँ।"
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "info": {
+  "origin": "Milk-and-rice dishes are old in Indian literature. The names come from Sanskrit kshira (milk) and payasa. The food historian K. T. Achaya, as cited on Wikipedia, describes payasam as a regular part of temple prasada. The Valmiki Ramayana (Bala Kanda, sarga 16) tells of a divine being who rises from King Dasharatha's sacrificial fire. The being carries a vessel of payasa, and the king shares it among his queens. Pali sources tell of the milk-rice that the village woman Sujata offered the Buddha just before his Enlightenment. The IGNCA's Jataka pages cite the Sutta Nipata and Dhammapada commentaries for this story.\n\nTemple kitchens keep their own forms. The Orissa Review lists Bhoga Kshiri in the evening offering at the Jagannath temple in Puri. It is a liquid dish of rice, milk, sugar and spices. The same review lists Bundia Khiri among the temple's daily bhogas. At Ambalappuzha in Kerala, Kerala Tourism calls palpayasam the temple's main offering. Local legend gives two stories of how it began. One is a chess game with Krishna, and the other is a debt of rice. No dated record was found for either story.",
+  "temples": [
+   {
+    "name": "Ambalappuzha Sree Krishna Swamy Temple",
+    "place": "Ambalappuzha, Alappuzha district, Kerala",
+    "note": "Kerala Tourism calls palpayasam the temple's main offering. Palpayasam is a sweet porridge of milk and rice. The Travancore Devaswom Board's page mentions a daily Palpayasa Nedyam."
+   },
+   {
+    "name": "Shri Jagannath Temple",
+    "place": "Puri, Odisha",
+    "note": "The Orissa Review lists Bhoga Kshiri (rice, milk, sugar and spices) in the evening Badasinhara Dhupa. It also lists Bundia Khiri among the daily bhogas."
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Kheer",
+   "https://sanskritdocuments.org/sites/valmikiramayan/baala/sarga16/balaitrans16.htm",
+   "https://ignca.gov.in/online-digital-resources/jataka-stories/088-sujata/",
+   "https://magazines.odisha.gov.in/Orissareview/june2006/engpdf/14-15.pdf",
+   "https://shreekhetra.com/chappan-bhoga-jagannath.html",
+   "https://travancoredevaswomboard.org/2012/07/08/ambalappuzha-sree-krishnaswami-temple/",
+   "https://www.keralatourism.org/temples/alappuzha/ambalapuzha-sree-krishna",
+   "https://www.hindu-blog.com/2020/12/ambalapuzha-palpayasam-history-chess.html"
+  ]
+ },
+ "variants": {
+  "north-sharad-purnima": {
+   "nutrition": {
+    "portion": "1 serving, one-seventh of the recipe (a small bowl)",
+    "kcal": 259,
+    "carbs_g": 32.8,
+    "protein_g": 8.3,
+    "fat_g": 10.9,
+    "sugar_g": 26.6
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (almonds, pistachios or chironji)"
+   ],
+   "fasting": "Rice is a grain, so this is not suitable for Ekadashi or Navratri fasts as written. For a vrat, people usually cook the kheer the same way with samak (barnyard millet) rice or soaked sabudana. The milk, sugar, ghee, saffron, cardamom and nuts are all normally accepted.",
+   "diabetic": "Roughly 27 g of sugar per bowl is a high load. Keep to a small portion, and do not eat it with other sweets. More milk and nuts and less rice or sugar make it less sharply sweet. Ask your own clinician about sweets in your plan."
+  },
+  "bengal-payesh": {
+   "nutrition": {
+    "portion": "1 serving, one-sixth of the recipe (a small bowl)",
+    "kcal": 230,
+    "carbs_g": 29.6,
+    "protein_g": 7.7,
+    "fat_g": 9.2,
+    "sugar_g": 22.7
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "Gobindobhog rice is a grain. So as written, this does not suit grain-free fasts such as Ekadashi or Navratri. Samak rice can replace it for a vrat pudding. But you lose the special smell of Gobindobhog rice. In Bengali homes, payesh is more often offered in the puja itself than made for a fast.",
+   "diabetic": "About 23 g of sugar per serving, mostly from added sugar or gur; nolen gur is not lower in sugar than sugar. Keep to one small serving and have it after a meal rather than on an empty stomach."
+  },
+  "kerala-ada-pradhaman": {
+   "nutrition": {
+    "portion": "1 serving, one-eighth of the recipe (a small bowl)",
+    "kcal": 423,
+    "carbs_g": 52.3,
+    "protein_g": 3.4,
+    "fat_g": 23.7,
+    "sugar_g": 35.5
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "Ada is made from rice, so it is not suitable for grain-free fasts. I know of no ready substitute that gives the same pradhaman. It is a dish for the sadya (feast) and for temple vazhipadu (offerings), not a vrat food.",
+   "diabetic": "This is the heaviest of the payasams here. Each bowl has about 35 g of sugar, mostly from jaggery, plus coconut fat. Jaggery raises blood sugar much like sugar does. Serve a very small bowl, and treat it as an occasional festival portion."
+  },
+  "tamil-paal-payasam": {
+   "nutrition": {
+    "portion": "1 serving, one-sixth of the recipe (a small bowl)",
+    "kcal": 233,
+    "carbs_g": 33.4,
+    "protein_g": 6.3,
+    "fat_g": 8.6,
+    "sugar_g": 26.4
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "As written, the raw rice makes it unsuitable for grain-free fasts. For a vrat, people commonly cook paal payasam with sabudana or samak rice instead. They use the same slow milk method. Edible camphor and cardamom are fine.",
+   "diabetic": "About 26 g of sugar per serving; the long simmering concentrates the milk sugar as well. A smaller bowl is the practical lever; reducing the added sugar a little still works because the milk itself sweetens it."
+  },
+  "odisha-khiri": {
+   "nutrition": {
+    "portion": "1 serving, one-sixth of the recipe (a small bowl)",
+    "kcal": 205,
+    "carbs_g": 28,
+    "protein_g": 6.6,
+    "fat_g": 7.7,
+    "sugar_g": 20.7
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "The new-crop rice makes this a grain dish, so it is not suitable for fasts that exclude grains. It is cooked for Nuakhai and temple bhog rather than as a fasting food.",
+   "diabetic": "This has the least added sugar of the kheers here, about 21 g per serving, though it is still a sweet. Keep to a small portion and avoid the extra sugar at the table."
+  },
+  "sujata-kheer": {
+   "nutrition": {
+    "portion": "1 serving, one-sixth of the recipe (a small bowl)",
+    "kcal": 156,
+    "carbs_g": 20.7,
+    "protein_g": 6,
+    "fat_g": 5.6,
+    "sugar_g": 14.4
+   },
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "As written, the rice makes it unsuitable for Ekadashi or Navratri fasts. The usual way to adapt it is samak rice cooked in milk with honey or jaggery. It is a Buddhist remembrance offering and not tied to a Hindu vrat.",
+   "jain": "Jain households avoid honey, so use jaggery or sugar instead; the recipe already lists jaggery as an alternative.",
+   "diabetic": "With about 14 g of sugar per bowl, this is the lightest of the kheers here. But honey and jaggery still count as sugar. Take a small bowl. Let it cool slightly before you add the sweetener, so you can judge how much you need."
+  }
+ }
+}

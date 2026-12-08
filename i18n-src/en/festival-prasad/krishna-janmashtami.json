@@ -1,0 +1,58 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "makhan-mishri",
+   "variant": "braj",
+   "note": "Offered at midnight at the birth aarti."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panjiri",
+   "variant": "braj-dhaniya",
+   "note": "The signature midnight prasad."
+  },
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "Tulsi-laden charanamrit after the abhishek."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "For Krishna’s abhishek at midnight."
+  },
+  {
+   "kind": "recipe",
+   "dish": "gopalkala",
+   "variant": "maharashtra",
+   "note": "Served after the Dahi Handi."
+  },
+  {
+   "kind": "recipe",
+   "dish": "krishna-snacks",
+   "variant": "tamil-seedai",
+   "note": "Seedai, murukku and aval in Tamil Nadu."
+  },
+  {
+   "kind": "recipe",
+   "dish": "krishna-snacks",
+   "variant": "karnataka-chakli",
+   "note": "Udupi’s chakli and sihi avalakki."
+  },
+  {
+   "kind": "recipe",
+   "dish": "chhappan-bhog",
+   "variant": "braj-pushtimarg",
+   "note": "The 56-dish offering."
+  },
+  {
+   "kind": "recipe",
+   "dish": "chhappan-bhog",
+   "variant": "south-indian",
+   "note": "The South Indian Krishna bhog."
+  }
+ ]
+}

@@ -2,10 +2,14 @@ export const dynamic = 'force-dynamic'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Castle, Flame, Globe, HandHeart, Landmark, Mountain, Music, Route, Swords, Waves, Zap } from 'lucide-react'
+import { getT } from '@/lib/i18n/server'
 
-export const metadata: Metadata = {
-  title: 'Pilgrimage Circuits — DivyaDarshanam',
-  description: '12 curated pilgrimage circuits across India. Char Dham, Ashtavinayak, Jyotirlinga, Shakti Peetha routes with duration and budget.',
+export function generateMetadata(): Metadata {
+  const t = getT()
+  return {
+    title: t('Pilgrimage Circuits — DivyaDarshanam'),
+    description: t('12 curated pilgrimage circuits across India. Char Dham, Ashtavinayak, Jyotirlinga, Shakti Peetha routes with duration and budget.'),
+  }
 }
 
 const CIRCUITS = [
@@ -96,12 +100,13 @@ const CIRCUITS = [
 ]
 
 export default function CircuitsPage() {
+  const t = getT()
   return (
     <div className="max-w-6xl mx-auto px-6 py-10">
-      <div className="section-title">Curated Pilgrimage Routes</div>
-      <h1 className="font-serif text-4xl font-medium mb-2">Pilgrimage Circuits</h1>
+      <div className="section-title">{t('Curated Pilgrimage Routes')}</div>
+      <h1 className="font-serif text-4xl font-medium mb-2">{t('Pilgrimage Circuits')}</h1>
       <p className="text-sm mb-6" style={{ color: 'var(--muted)' }}>
-        12 carefully curated pilgrimage routes across India — from weekend Ashtavinayak to lifetime Jyotirlinga journeys.
+        {t('12 carefully curated pilgrimage routes across India — from weekend Ashtavinayak to lifetime Jyotirlinga journeys.')}
       </p>
 
       {/* Auto Circuit Builder CTA */}
@@ -109,14 +114,14 @@ export default function CircuitsPage() {
         <Route size={28} style={{ color: 'var(--saffron)', flexShrink: 0 }} />
         <div style={{ flex: 1, minWidth: 200 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span style={{ fontWeight: 700, fontSize: 16, color: 'var(--ink)' }}>Build your own circuit</span>
-            <span style={{ fontSize: 10, fontWeight: 800, letterSpacing: '.08em', textTransform: 'uppercase', padding: '3px 8px', borderRadius: 100, background: 'var(--crimson)', color: 'white' }}>New</span>
+            <span style={{ fontWeight: 700, fontSize: 16, color: 'var(--ink)' }}>{t('Build your own circuit')}</span>
+            <span style={{ fontSize: 10, fontWeight: 800, letterSpacing: '.08em', textTransform: 'uppercase', padding: '3px 8px', borderRadius: 100, background: 'var(--crimson)', color: 'white' }}>{t('New')}</span>
           </div>
           <div style={{ fontSize: 13, color: 'var(--muted)', marginTop: 3 }}>
-            Enter any city or use your location — get a temple circuit within 100–300 km, sequenced and mapped. From anywhere, not just the famous routes.
+            {t('Enter any city or use your location — get a temple circuit within 100–300 km, sequenced and mapped. From anywhere, not just the famous routes.')}
           </div>
         </div>
-        <span style={{ fontSize: 14, fontWeight: 700, color: 'var(--crimson)', whiteSpace: 'nowrap' }}>Try it →</span>
+        <span style={{ fontSize: 14, fontWeight: 700, color: 'var(--crimson)', whiteSpace: 'nowrap' }}>{t('Try it →')}</span>
       </Link>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -127,8 +132,8 @@ export default function CircuitsPage() {
               <div className="flex items-center gap-3">
                 <span style={{ color: '#FAF7F2', display: 'inline-flex' }}>{c.icon}</span>
                 <div>
-                  <h2 className="font-serif text-lg font-medium leading-tight" style={{ color: '#FAF7F2' }}>{c.name}</h2>
-                  <p className="text-xs" style={{ color: 'rgba(237,224,196,.6)' }}>{c.region}</p>
+                  <h2 className="font-serif text-lg font-medium leading-tight" style={{ color: '#FAF7F2' }}>{t(c.name)}</h2>
+                  <p className="text-xs" style={{ color: 'rgba(237,224,196,.6)' }}>{t(c.region)}</p>
                 </div>
               </div>
             </div>
@@ -136,38 +141,38 @@ export default function CircuitsPage() {
             {/* Body */}
             <div className="p-5 flex-1 flex flex-col">
               <div className="flex flex-wrap gap-1.5 mb-3">
-                {c.tags.map(t => <span key={t} className="badge-gold text-[9px]">{t}</span>)}
+                {c.tags.map(tag => <span key={tag} className="badge-gold text-[9px]">{t(tag)}</span>)}
               </div>
 
-              <p className="text-sm leading-relaxed flex-1 mb-4" style={{ color: 'var(--muted)' }}>{c.desc}</p>
+              <p className="text-sm leading-relaxed flex-1 mb-4" style={{ color: 'var(--muted)' }}>{t(c.desc)}</p>
 
               {/* Stats */}
               <div className="grid grid-cols-3 gap-2 mb-4 text-center">
                 {[
                   { label: 'Temples', value: c.temples },
-                  { label: 'Duration', value: c.days + 'd' },
+                  { label: 'Duration', value: t('{n}d', { n: c.days }) },
                   { label: 'Budget', value: c.budget.split('–')[0] },
                 ].map(s => (
                   <div key={s.label} className="rounded-lg py-2" style={{ background: 'var(--ivory2)' }}>
                     <div className="font-serif text-base font-medium" style={{ color: 'var(--crimson)' }}>{s.value}</div>
-                    <div className="text-[9px] uppercase tracking-wider" style={{ color: 'var(--muted2)' }}>{s.label}</div>
+                    <div className="text-[9px] uppercase tracking-wider" style={{ color: 'var(--muted2)' }}>{t(s.label)}</div>
                   </div>
                 ))}
               </div>
 
               {/* Stops preview */}
               <div className="mb-4">
-                <div className="text-[9px] font-bold uppercase tracking-widest mb-1.5" style={{ color: 'var(--muted2)' }}>Key Stops</div>
+                <div className="text-[9px] font-bold uppercase tracking-widest mb-1.5" style={{ color: 'var(--muted2)' }}>{t('Key Stops')}</div>
                 <div className="flex flex-wrap gap-1">
                   {c.stops.slice(0, 4).map(s => (
                     <span key={s} className="text-[10px] px-2 py-0.5 rounded"
                       style={{ background: 'var(--ivory2)', color: 'var(--muted)', border: '1px solid var(--border)' }}>
-                      {s.split(' ')[0]}
+                      {t(s).split(' ')[0]}
                     </span>
                   ))}
                   {c.stops.length > 4 && (
                     <span className="text-[10px] px-2 py-0.5 rounded" style={{ color: 'var(--muted2)' }}>
-                      +{c.stops.length - 4} more
+                      {t('+{n} more', { n: c.stops.length - 4 })}
                     </span>
                   )}
                 </div>
@@ -177,11 +182,11 @@ export default function CircuitsPage() {
               <div className="flex gap-2">
                 <Link href={`/plan?destination=${encodeURIComponent(c.name)}&days=${c.days.split('–')[0]}`}
                   className="btn btn-primary btn-sm flex-1 justify-center text-xs">
-                  Plan this Circuit
+                  {t('Plan this Circuit')}
                 </Link>
                 <Link href={`/plan/budget?destination=${encodeURIComponent(c.name)}`}
                   className="btn btn-secondary btn-sm text-xs px-3">
-                  Budget
+                  {t('Budget')}
                 </Link>
               </div>
             </div>

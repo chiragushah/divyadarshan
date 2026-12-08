@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheel-batasha",
+   "variant": "north-india-lakshmi",
+   "note": "Puffed rice and sweets for the Naga."
+  },
+  {
+   "kind": "recipe",
+   "dish": "modak",
+   "variant": "goa-konkan",
+   "note": "Steamed rolls (patoli / patolya) are made in parts of Konkan around Nag Panchami."
+  },
+  {
+   "kind": "offering",
+   "title": "Milk and turmeric",
+   "note": "Offer milk, rice, turmeric and flowers at a serpent image or ant-hill. Many families avoid frying or cutting on this day."
+  },
+  {
+   "kind": "offering",
+   "title": "Lotus and wildflowers",
+   "note": "Offer a lotus or whatever wildflowers are in season."
+  }
+ ]
+}

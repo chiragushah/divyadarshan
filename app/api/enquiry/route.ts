@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { getToken } from 'next-auth/jwt'
 import connectDB from '@/lib/mongodb/connect'
 import { Enquiry, Package } from '@/models'
+import { getT, getLang } from '@/lib/i18n/server'
 export const dynamic = 'force-dynamic'
 export async function POST(req: NextRequest) {
   try {
@@ -18,6 +19,6 @@ export async function POST(req: NextRequest) {
     }
     return NextResponse.json({ success: true, id: enquiry._id })
   } catch(err: any) {
-    return NextResponse.json({ error: err.message }, { status: 500 })
+    return NextResponse.json({ error: getLang() === 'hi' ? getT()('Could not send your enquiry. Please try again.') : err.message }, { status: 500 })
   }
 }

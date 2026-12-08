@@ -1,0 +1,39 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "gujiya",
+   "variant": "braj-up",
+   "note": "ब्रज में सबसे पहले कृष्ण और राधा को चढ़ाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "thandai",
+   "variant": "braj-up",
+   "note": "मथुरा और वाराणसी का होली का पेय।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "makhan-mishri",
+   "variant": "braj",
+   "note": "कृष्ण का सबसे ख़ास भोग।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "maharashtra",
+   "note": "नैवेद्य के रूप में होलिका दहन की आग में डाला जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "कृष्ण के अभिषेक के लिए।"
+  },
+  {
+   "kind": "offering",
+   "title": "पंखुड़ियाँ और गुलाल",
+   "note": "रंग खेलने से पहले देवता को फूलों की पंखुड़ियाँ (फूलों की होली) और प्राकृतिक हर्बल गुलाल चढ़ाएँ।"
+  }
+ ]
+}

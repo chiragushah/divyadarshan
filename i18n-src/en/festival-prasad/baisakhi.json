@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "sikh-kada-prasad",
+   "note": "Kada prasad at the gurdwara."
+  },
+  {
+   "kind": "recipe",
+   "dish": "ugadi-pachadi",
+   "variant": "tamil-nadu-puthandu",
+   "note": "Maanga pachadi at Puthandu."
+  },
+  {
+   "kind": "offering",
+   "title": "Vishukkani",
+   "note": "Arrange rice, fruits and konna flowers in Kerala."
+  },
+  {
+   "kind": "offering",
+   "title": "Langar",
+   "note": "Share the langar meal with everyone."
+  }
+ ]
+}

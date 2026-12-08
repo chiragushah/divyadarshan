@@ -1,0 +1,63 @@
+{
+ "info": {
+  "origin": "Sweet filled dumplings called modaka appear in old Indian food writing. But the accounts we could open are not the original texts. A medieval Sanskrit text, the Manasollasa, is attributed to the Chalukya king Someshvara III. It is reported to describe a rice-flour dumpling with a sweet filling flavoured with cardamom and camphor. The same article warns that this is not necessarily today's steamed coconut-and-jaggery modak.\n\nThe link with Ganesha is traced mainly through art. Art historian Saili Palande Datar points to sculpture from about the 6th century CE, including work at Ellora. It shows Ganesha with a modak-like sweet. The forms differ by region. There are steamed rice-flour modaks on the coast and fried wheat-flour ones in the Ghats. Tamil Brahmin cooking, as in the book Samaithu Par, has four kinds of modakam with different fillings. Datar suggests the Thanjavur Marathas may have connected the Marathi and Tamil forms. But this is only a possibility.",
+  "temples": [
+   {
+    "name": "Arulmigu Karpaga Vinayagar Temple",
+    "place": "Pillayarpatti, Sivagangai district, Tamil Nadu",
+    "note": "The ten-day Vinayagar Chaturthi festival here is reported to end with a very large offering of modhagam. It is said to weigh over 27 kg and to use about 18 measures of rice. It is given out as prasadam. The state festival portal says devotees offer the deity his favourite kozhakattai."
+   }
+  ],
+  "sources": [
+   "https://www.downtoearth.org.in/food/ganesh-chaturthi-the-modak-s-history-reflects-its-strong-ties-to-the-land-here-is-how-84629",
+   "https://oteats.outlooktraveller.com/features/guides/this-is-the-story-and-history-behind-lord-ganeshas-favourite-modak",
+   "https://utsav.gov.in/view-event/vinayagar-chaturthi-festival-at-arulmigu-karpaga-vinayagar-temple-pillayarpatti",
+   "https://www.outlooktraveller.com/experiences/places-of-interest/pillayarpatti-the-tamil-nadu-temple-where-ganesha-is-carved-into-living-rock"
+  ]
+ },
+ "variants": {
+  "maharashtra": {
+   "nutrition": {
+    "portion": "1 modak (about 50 g), one-eleventh of the recipe",
+    "kcal": 154,
+    "carbs_g": 25.4,
+    "protein_g": 1.3,
+    "fat_g": 5.4,
+    "sugar_g": 12.1
+   },
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "It is made with rice flour. So it is not suitable for Ekadashi or Navratri fasts that exclude grains. Ordinary salt is also used. Some families sometimes try a shell of samak (barnyard millet) flour. But the dough handles differently, and it is not the traditional modak.",
+   "diabetic": "Roughly 12 g of sugar per modak, mostly from jaggery, which acts much like sugar in the body. One modak is a sensible portion; eating it after a meal rather than alone, and using less jaggery, lowers the sugar load."
+  },
+  "tamil-karnataka": {
+   "nutrition": {
+    "portion": "1 kozhukattai (about 45 g), one-thirteenth of the recipe",
+    "kcal": 125,
+    "carbs_g": 23.3,
+    "protein_g": 1.7,
+    "fat_g": 2.8,
+    "sugar_g": 10.2
+   },
+   "allergens": [
+    "Milk",
+    "Sesame"
+   ],
+   "fasting": "It uses rice flour and chana dal (a pulse). So it does not fit fasts that exclude grains and pulses, such as Ekadashi or Navratri. There is no workable vrat substitute for this particular dumpling.",
+   "diabetic": "About 10 g of sugar per piece, mostly from jaggery. The chana dal adds a little protein and fibre, which helps slightly. But one piece is a sensible portion. Less jaggery in the filling lowers the load."
+  },
+  "goa-konkan": {
+   "nutrition": {
+    "portion": "1 patoli (about 55 g), one-eleventh of the recipe",
+    "kcal": 142,
+    "carbs_g": 27.7,
+    "protein_g": 1.5,
+    "fat_g": 2.8,
+    "sugar_g": 12.1
+   },
+   "fasting": "It is made from rice batter. So it is not suitable for Ekadashi, Navratri or other fasts that exclude grains. It also uses ordinary salt. There is no honest vrat substitute for the rice batter.",
+   "diabetic": "About 12 g of sugar per piece from the jaggery filling, on top of starchy rice batter. Keep to one piece and have it with a meal. Less jaggery or more fresh coconut in the filling reduces the sugar a little."
+  }
+ }
+}

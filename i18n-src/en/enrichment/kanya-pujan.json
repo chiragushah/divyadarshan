@@ -1,0 +1,65 @@
+{
+ "info": {
+  "origin": "The worship of young girls as forms of the Goddess is part of both the Chaitra and Sharad Navratris. According to the Free Press Journal, Kanjak or Kanya Puja is kept mainly on Ashtami and Navami. It says the meal is usually puri, kala chana and halwa.\n\nIn Bengal and eastern India the rite is called Kumari Puja. It is held mainly on Maha Ashtami, and sometimes on Navami. At Belur Math, near Kolkata, Swami Vivekananda is reported to have started the ritual in 1901. It was part of the Durga Puja he began there. The monastery still performs it on Ashtami.\n\nNo early text, temple record or inscription was found that tells when halwa, puri and kala chana became the usual meal. Present-day writers give symbolic meanings for the three foods. But these are explanations, not dated evidence.",
+  "temples": [
+   {
+    "name": "Jhandewalan Temple",
+    "place": "Jhandewalan Road, Central Delhi",
+    "note": "A priest quoted by Slurrp says the temple offers halwa, chana, coconut and poori to the goddess on Navami during Navratri. He says devotees can donate or pay for bhog such as halwa-chana. This is the temple's Navami bhog. It is not described as a Kanya Pujan meal."
+   },
+   {
+    "name": "Chhatarpur Temple (Shri Adhya Katyayani Shakti Peeth Mandir)",
+    "place": "Chhatarpur, South Delhi",
+    "note": "A sewadar quoted by Slurrp says a large langar during Navratri serves halwa, puri, aloo sabzi and pumpkin sabzi. The food is offered first to the goddess and then given out. The temple's own site describes free food and prasad (langar) during the Navratras. Chana is not mentioned, and the langar is not described as Kanya Pujan."
+   }
+  ],
+  "sources": [
+   "https://slurrp.com/article/navratri-2024-a-glimpse-of-the-unique-bhog-offerings-at-delhis-iconic-temples-1727686338233",
+   "https://chhattarpurmandir.org/religious.asp",
+   "https://en.wikipedia.org/wiki/Chhatarpur_Temple",
+   "https://www.freepressjournal.in/lifestyle/kanya-puja-during-navratri-meaning-significance-and-traditions-explained",
+   "https://www.hindu-blog.com/2026/03/the-sacred-tradition-of-kumari-puja.html",
+   "https://www.lokmattimes.com/national/year-after-year-appeal-of-belur-maths-kumari-puja-remains-the-same",
+   "https://www.thestatesman.com/bengal/puja-at-belur-math-enters-125th-year-1503488337.html",
+   "https://tribuneindia.com/news/devotees-flock-to-temples-as-navratri-begins"
+  ]
+ },
+ "variants": {
+  "up-delhi": {
+   "nutrition": {
+    "portion": "1 guest plate: 2 puri, 1 small bowl of sooji halwa and 1 small bowl of chana (one-tenth of the halwa and chana batches)",
+    "kcal": 591,
+    "carbs_g": 65.7,
+    "protein_g": 11.3,
+    "fat_g": 32.1,
+    "sugar_g": 17.7
+   },
+   "allergens": [
+    "Milk",
+    "Gluten (wheat)",
+    "Tree nuts (almonds)"
+   ],
+   "fasting": "This is not suitable for a Navratri fast. The puri use wheat, the halwa uses sooji and the chana is a pulse. This is the meal served after the fast is broken. Chana has no true vrat substitute. So households keeping a strict vrat usually switch to kuttu or singhara puri with a potato curry.",
+   "jain": "Leave out the fresh ginger (a root); hing, cumin and amchur still give the chana its savoury note.",
+   "diabetic": "This plate is a heavy, mixed meal at nearly 600 kcal, with ghee and sugar in the halwa the main load. A smaller portion of halwa, one puri instead of two, and eating the chana first slow the glucose rise."
+  },
+  "punjab-himachal": {
+   "nutrition": {
+    "portion": "1 guest plate: 2 puri, 1 small bowl of atta halwa and 1 small bowl of chana (one-tenth of the halwa and chana batches)",
+    "kcal": 579,
+    "carbs_g": 60.5,
+    "protein_g": 10.5,
+    "fat_g": 33.5,
+    "sugar_g": 17.6
+   },
+   "allergens": [
+    "Milk",
+    "Gluten (wheat)",
+    "Tree nuts (almonds)"
+   ],
+   "fasting": "This is not suitable for a Navratri fast. The puri and halwa are wheat, and the chana is a pulse. It is served to break the fast after the Ashtami puja. For a strict vrat, the usual swaps are halwa and puri made with kuttu or singhara atta. Skip the kala namak in the chana if your household avoids it.",
+   "jain": "Leave out the fresh ginger; use extra amchur and anardana for tang.",
+   "diabetic": "The ghee-rich karah halwa and puri bring the plate to nearly 600 kcal. Taking a smaller bowl of halwa, one puri, and the chana first, and using less sugar, lowers the glycaemic hit."
+  }
+ }
+}

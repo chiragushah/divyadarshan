@@ -1,14 +1,16 @@
 'use client'
 import { useEffect, useState } from 'react'
+import { useT } from '@/lib/i18n/client'
 
 const DEFAULT_STATS = [
   { value: '294', label: 'Sacred Temples' },
   { value: '45', label: 'Prasad Recipes' },
   { value: '12', label: 'Pilgrimage Circuits' },
-  { value: '28', label: 'States Covered' },
+  { value: '28', label: 'States & UTs' },
 ]
 
 export default function StatsBar() {
+  const t = useT()
   const [templeCount, setTempleCount] = useState('294')
 
   useEffect(() => {
@@ -22,7 +24,7 @@ export default function StatsBar() {
     { value: templeCount, label: 'Sacred Temples' },
     { value: '45', label: 'Prasad Recipes' },
     { value: '12', label: 'Pilgrimage Circuits' },
-    { value: '28', label: 'States Covered' },
+    { value: '28', label: 'States & UTs' },
   ]
 
   return (
@@ -31,7 +33,7 @@ export default function StatsBar() {
         {stats.map(s => (
           <div key={s.label} className="text-center">
             <div className="font-serif text-2xl font-medium" style={{ color: 'var(--crimson)', lineHeight: 1 }}>{s.value}</div>
-            <div className="text-xs mt-0.5 uppercase tracking-wider" style={{ color: 'var(--muted2)', letterSpacing: '.08em' }}>{s.label}</div>
+            <div className="text-xs mt-0.5 uppercase tracking-wider" style={{ color: 'var(--muted2)', letterSpacing: '.08em' }}>{t(s.label)}</div>
           </div>
         ))}
       </div>

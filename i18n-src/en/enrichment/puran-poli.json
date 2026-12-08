@@ -1,0 +1,82 @@
+{
+ "info": {
+  "origin": "The earliest mentions found are from medieval times. The Sanskrit encyclopedia Manasollasa was completed in 1129 CE under the Western Chalukya king Someshvara III (r. 1127-1138). A popular history article on its food chapter lists a bread called polika. The article says polika is the same as puran poli. K. T. Achaya's The Story of Our Food (2003, p. 85), as cited on Wikipedia, also says the text mentions the dish.\n\nThe same Achaya reference speaks of the Telugu encyclopaedic work Manucharitra, attributed to Allasani Peddana. It says this work gives the recipe under the name bakshyam. This fits the Telugu names bakshalu and bobbatlu, which are still in use. So the dish has different names in different languages.\n\nFor festivals, The Better India lists puran poli among the foods made at Holi, Gudhi Padwa and Ugadi. Lokmat Times reports that in Maharashtra it is offered as naivedya to Holika before Holika Dahan. These are press reports, not temple or museum records.",
+  "sources": [
+   "https://livehistoryindia.com/story/snapshort-histories/what-indians-ate-in-the-12th-century",
+   "https://en.wikipedia.org/wiki/Puran_poli",
+   "https://en.wikipedia.org/wiki/Manasollasa",
+   "https://peppertrail.com/recipes-frommanasollasa/",
+   "https://thebetterindia.com/culture/traditional-spring-dishes-holi-besakhi-gudhi-padwa-india-11187560",
+   "https://www.outlooktraveller.com/amp/story/explore-maharashtra/sweet-stories-you-never-knew-about-traditional-maharashtrian-desserts-and-their-ancient-origins",
+   "https://www.lokmattimes.com/lifestyle/holi-2025-know-why-do-we-offer-puran-poli-as-naivedya-for-holika-dahan-and-story-behind-it-a510"
+  ]
+ },
+ "variants": {
+  "maharashtra": {
+   "nutrition": {
+    "portion": "1 poli (about 100 g)",
+    "kcal": 342,
+    "carbs_g": 56.5,
+    "protein_g": 8,
+    "fat_g": 9.4,
+    "sugar_g": 22.1
+   },
+   "allergens": [
+    "Milk",
+    "Gluten (wheat)"
+   ],
+   "fasting": "This is not suitable for a vrat or Ekadashi fast. Both the filling (chana dal) and the dough (maida and wheat) are grains and pulses. It is a festival food for Holi, Gudi Padwa and similar days, not a fasting dish.",
+   "diabetic": "Each poli carries roughly 22 g of sugar from jaggery, plus refined flour. So a half poli is a sensible portion. Eating it with a meal rich in protein or vegetables, not alone, may soften the rise in blood sugar. Jaggery is not a lower-sugar choice than sugar."
+  },
+  "karnataka-holige": {
+   "nutrition": {
+    "portion": "1 holige (about 90 g)",
+    "kcal": 343,
+    "carbs_g": 50.3,
+    "protein_g": 7.2,
+    "fat_g": 12.8,
+    "sugar_g": 18
+   },
+   "allergens": [
+    "Gluten (wheat)",
+    "Milk",
+    "Sesame"
+   ],
+   "fasting": "Not suitable for a fast: it uses chana dal, maida and rava (semolina), all grains or pulses. It belongs to Yugadi and Varamahalakshmi feasting rather than vrat days.",
+   "diabetic": "One holige gives about 18 g of sugar from jaggery plus refined flour, so half a holige is a more modest portion. Serving it with a protein-rich meal and skipping extra ghee or sugar on top keeps the load lower."
+  },
+  "andhra-bobbatlu": {
+   "nutrition": {
+    "portion": "1 bobbattu (about 90 g)",
+    "kcal": 334,
+    "carbs_g": 47,
+    "protein_g": 6.5,
+    "fat_g": 13.4,
+    "sugar_g": 17.7
+   },
+   "allergens": [
+    "Gluten (wheat)",
+    "Milk",
+    "Sesame"
+   ],
+   "fasting": "Not suitable for a fast: chana dal, maida and rava are all grains or pulses. Ugadi and Varalakshmi Vratam are feast days, so it is usually offered as naivedyam and eaten afterwards, not during a strict fast.",
+   "diabetic": "Each bobbattu has about 18 g of sugar from jaggery. It also has a good amount of oil and ghee, so it is high in calories for its size. A half portion with a savoury meal is more reasonable than eating it on its own."
+  },
+  "gujarat-vedmi": {
+   "nutrition": {
+    "portion": "1 vedmi (about 110 g)",
+    "kcal": 397,
+    "carbs_g": 62.3,
+    "protein_g": 9.4,
+    "fat_g": 12.8,
+    "sugar_g": 22
+   },
+   "allergens": [
+    "Gluten (wheat)",
+    "Milk"
+   ],
+   "fasting": "Not suitable for a fast: toor dal, wheat and maida are used. It is a festive offering rather than a vrat dish.",
+   "diabetic": "Each vedmi has about 22 g of sugar and a fair amount of ghee, so a half portion is sensible. Using jaggery in place of sugar does not reduce the sugar load. Eating it with plain dal or vegetables, not alone, helps soften the rise in blood sugar."
+  }
+ }
+}

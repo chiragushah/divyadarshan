@@ -1,0 +1,71 @@
+{
+ "info": {
+  "origin": "Pitha is the old family of rice-flour cakes of eastern India. Bengal's writers noticed them early. A 15th-century poet, Bipradas Pipilai, mentions pithe. Mukundaram Chakrabarti's Chandimangal speaks of sweet rice-flour cakes cooked in milk. In Bengal they are made for Poush Parbon, the Makar Sankranti harvest festival.\n\nIn Assam pitha is at the heart of Bihu. Til pitha, made with sesame and jaggery, belongs to Bhogali Bihu. In Odisha pithas are part of the food offered to the deities at the Jagannath temple in Puri. There arisa and kakara are listed among the Dolayatra offerings. The exact age of each regional pitha is not recorded.",
+  "temples": [
+   {
+    "name": "Shri Jagannath Temple",
+    "place": "Puri, Odisha",
+    "note": "According to the Orissa Review article on bhoga offerings, the temple's bhoga offerings include arisa and kakara at Dolayatra (February-March). They also include other pithas such as suara pitha and poda pitha."
+   }
+  ],
+  "sources": [
+   "https://magazines.odisha.gov.in/Orissareview/june2006/engpdf/14-15.pdf",
+   "https://scroll.in/magazine/858633/",
+   "https://deccanherald.com/specials/celebrating-the-flavours-of-festivity-with-pitha-1083076.html",
+   "https://thefederal.com/amp/category/the-eighth-column/why-bihu-celebration-in-assam-is-incomplete-without-pitha-and-laru-166559",
+   "https://etvbharat.com/en/!lifestyle/food-makar-sankranti-sweets-recipes-india-enn25011402059",
+   "https://en.wikipedia.org/wiki/Pitha"
+  ]
+ },
+ "variants": {
+  "bengal-patishapta": {
+   "nutrition": {
+    "portion": "1 patishapta (about 60 g, crêpe with coconut-jaggery filling)",
+    "kcal": 192,
+    "carbs_g": 30.3,
+    "protein_g": 2.6,
+    "fat_g": 7.2,
+    "sugar_g": 16.1
+   },
+   "allergens": [
+    "Milk",
+    "Gluten (wheat)"
+   ],
+   "fasting": "Not suitable for a fast: it uses rice flour, semolina and maida, which are grains and refined wheat. A vrat version would need a different dish.",
+   "jain": "Nothing needs changing: no root vegetables, onion, garlic or honey. Check that the jaggery and khoya are clean.",
+   "diabetic": "Jaggery and sugar make it very sweet, so keep to one small piece. Eat it with protein or a salad, not as a snack alone. Fresh coconut and the milk slow the sugar rise only slightly."
+  },
+  "assam-til-pitha": {
+   "nutrition": {
+    "portion": "One-tenth of the recipe: 1 til pitha with about one-tenth of the narikol laru (about 70 g)",
+    "kcal": 250,
+    "carbs_g": 34.8,
+    "protein_g": 3.2,
+    "fat_g": 11.9,
+    "sugar_g": 15.2
+   },
+   "allergens": [
+    "Sesame",
+    "Milk"
+   ],
+   "fasting": "Not suitable for most grain-free fasts since the pitha is made from rice or rice flour. It may suit fasts that allow rice, but not Ekadashi, where grains are avoided.",
+   "diabetic": "A single pitha already holds roughly 15 g of sugar from jaggery. Take one piece and skip the second laru. Have it with plain tea or a handful of nuts. Sesame and coconut add fibre and fat, which slow digestion a little."
+  },
+  "odisha-arisa": {
+   "nutrition": {
+    "portion": "1 arisa pitha (about 50 g)",
+    "kcal": 245,
+    "carbs_g": 36.7,
+    "protein_g": 1.8,
+    "fat_g": 10.2,
+    "sugar_g": 14.2
+   },
+   "allergens": [
+    "Sesame",
+    "Milk"
+   ],
+   "fasting": "This is not suitable for a grain fast. It is made from rice flour and deep fried. It is eaten at harvest festivals, not Ekadashi or Navratri vrat.",
+   "diabetic": "Each piece combines refined rice flour, jaggery and fried oil, so it raises sugar quickly and is energy-dense. A half piece with plain food is a more modest choice; it is not a low-sugar sweet."
+  }
+ }
+}

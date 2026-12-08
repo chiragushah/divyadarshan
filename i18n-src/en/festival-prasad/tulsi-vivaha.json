@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "Tulsi charanamrit."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "For the abhishek of Shaligram."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "Wedding sweet."
+  },
+  {
+   "kind": "offering",
+   "title": "Sugarcane and amla",
+   "note": "Build the mandap with sugarcane stalks and offer amla and other season fruit."
+  }
+ ]
+}

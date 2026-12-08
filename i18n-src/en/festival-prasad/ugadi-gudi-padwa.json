@@ -1,0 +1,51 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "ugadi-pachadi",
+   "variant": "andhra-telangana",
+   "note": "Offered first to the deity in Andhra and Telangana."
+  },
+  {
+   "kind": "recipe",
+   "dish": "ugadi-pachadi",
+   "variant": "karnataka",
+   "note": "Bevu-bella in Karnataka."
+  },
+  {
+   "kind": "recipe",
+   "dish": "ugadi-pachadi",
+   "variant": "maharashtra-gudi-padwa",
+   "note": "Neem-and-jaggery on Gudi Padwa."
+  },
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "maharashtra",
+   "note": "Gudi Padwa naivedya."
+  },
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "karnataka-holige",
+   "note": "Yugadi holige."
+  },
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "andhra-bobbatlu",
+   "note": "Ugadi bobbatlu."
+  },
+  {
+   "kind": "recipe",
+   "dish": "puliyodarai",
+   "variant": "andhra-pulihora",
+   "note": "Part of the Ugadi meal."
+  },
+  {
+   "kind": "offering",
+   "title": "New mango and seasonal produce",
+   "note": "Offer the first raw mango, neem flowers and fresh produce of the season."
+  }
+ ]
+}

@@ -1,7 +1,8 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import { MapPin } from 'lucide-react'
-export const metadata: Metadata = { title: 'Our Team | DivyaDarshanam' }
+import { getT } from '@/lib/i18n/server'
+export function generateMetadata(): Metadata { const t = getT(); return { title: t('Our Team | DivyaDarshanam') } }
 
 const TEAM = [
   { name: 'Chirag Shah', role: 'Founder & CEO', desc: 'Visionary behind DivyaDarshanam. Passionate about Indian culture, spirituality and technology.', loc: 'Pune, Maharashtra', initial: 'C' },
@@ -9,6 +10,7 @@ const TEAM = [
 ]
 
 export default function TeamPage() {
+  const t = getT()
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: `
@@ -32,30 +34,30 @@ export default function TeamPage() {
         .avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#8B1A1A,#C0570A);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:22px;flex-shrink:0}
       ` }} />
       <div className="page">
-        <Link href="/" className="back">← Back to Home</Link>
-        <div className="label">The People</div>
-        <h1>Our Team</h1>
-        <p className="sub">Meet the passionate team behind DivyaDarshanam — building the digital companion every pilgrim deserves.</p>
+        <Link href="/" className="back">← {t('Back to Home')}</Link>
+        <div className="label">{t('The People')}</div>
+        <h1>{t('Our Team')}</h1>
+        <p className="sub">{t('Meet the passionate team behind DivyaDarshanam — building the digital companion every pilgrim deserves.')}</p>
 
         <div style={{display:'flex',flexDirection:'column',gap:16,marginBottom:48}}>
-          {TEAM.map(t => (
-            <div key={t.name} className="team-card">
-              <div className="avatar">{t.initial}</div>
+          {TEAM.map(m => (
+            <div key={m.name} className="team-card">
+              <div className="avatar">{m.initial}</div>
               <div>
-                <h3 style={{fontFamily:"'Playfair Display',serif",fontSize:'1.2rem',fontWeight:700,color:'#1A0A00',marginBottom:4}}>{t.name}</h3>
-                <p style={{fontSize:12,fontWeight:700,color:'#C0570A',marginBottom:8,textTransform:'uppercase',letterSpacing:'.08em'}}>{t.role}</p>
-                <p style={{fontSize:14,color:'#6B5B4E',lineHeight:1.7,marginBottom:6}}>{t.desc}</p>
-                <p style={{fontSize:12,color:'#A89B8C',display:'flex',alignItems:'center',gap:5}}><MapPin size={13}/> {t.loc}</p>
+                <h3 style={{fontFamily:"'Playfair Display',serif",fontSize:'1.2rem',fontWeight:700,color:'#1A0A00',marginBottom:4}}>{t(m.name)}</h3>
+                <p style={{fontSize:12,fontWeight:700,color:'#C0570A',marginBottom:8,textTransform:'uppercase',letterSpacing:'.08em'}}>{t(m.role)}</p>
+                <p style={{fontSize:14,color:'#6B5B4E',lineHeight:1.7,marginBottom:6}}>{t(m.desc)}</p>
+                <p style={{fontSize:12,color:'#A89B8C',display:'flex',alignItems:'center',gap:5}}><MapPin size={13}/> {t(m.loc)}</p>
               </div>
             </div>
           ))}
         </div>
 
         <div style={{background:'#FFF5F0',border:'1.5px solid #FFD4B8',borderRadius:16,padding:28,textAlign:'center'}}>
-          <h3 style={{fontFamily:"'Playfair Display',serif",fontSize:'1.3rem',color:'#8B1A1A',marginBottom:8}}>Want to join our mission?</h3>
-          <p style={{color:'#6B5B4E',marginBottom:16}}>We are always looking for passionate people who love Indian culture and technology.</p>
+          <h3 style={{fontFamily:"'Playfair Display',serif",fontSize:'1.3rem',color:'#8B1A1A',marginBottom:8}}>{t('Want to join our mission?')}</h3>
+          <p style={{color:'#6B5B4E',marginBottom:16}}>{t('We are always looking for passionate people who love Indian culture and technology.')}</p>
           <Link href="/volunteer" style={{display:'inline-flex',alignItems:'center',gap:8,padding:'12px 28px',borderRadius:100,background:'#8B1A1A',color:'white',textDecoration:'none',fontWeight:700,fontSize:14}}>
-            Be a Volunteer →
+            {t('Be a Volunteer →')}
           </Link>
         </div>
       </div>

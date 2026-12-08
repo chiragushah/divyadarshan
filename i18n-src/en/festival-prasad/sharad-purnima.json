@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "Kept under the moon overnight."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheel-batasha",
+   "variant": "north-india-lakshmi",
+   "note": "White sweets for Lakshmi."
+  },
+  {
+   "kind": "offering",
+   "title": "Tulsi and lotus",
+   "note": "Offer tulsi to Krishna and a lotus to Lakshmi."
+  }
+ ]
+}

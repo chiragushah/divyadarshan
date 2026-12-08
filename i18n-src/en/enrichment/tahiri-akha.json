@@ -1,0 +1,55 @@
+{
+ "info": {
+  "origin": "Tahiri is a festival food of Cheti Chand, the Sindhi new year. The day is kept as the birthday of Jhulelal (Uderolal). Sindhi tradition places his birth in Vikram Samvat 1007 (Deccan Herald). NPR's 2017 account describes sweet tahri, also written tairi. It is served at the shared langar that ends a Cheti Chand celebration. The Sindhi culture site jhulelal.com recalls big pots of taahri (sweet rice) shared on Janmashtami, Ram Navami and Shivratri. The site spells the related offering Akho. It says Akho is made on Cheti Chand with rice, milk and flour. No early text or temple record naming tahiri as an offering was found.\n\nWriters on Sindhi food link the sweet version with Sindh's place on the Silk Road. They point to Persian, Arab and Central Asian influences. They also point to costly Mughal-era foods such as saffron and pistachios (NPR). In 1947 many Sindhi Hindus left newly formed Pakistan for India and other places. They carried their food traditions with them.",
+  "temples": [
+   {
+    "name": "Ved Mandir",
+    "place": "Milltown, New Jersey, USA",
+    "note": "A 2017 NPR account describes a family's yearly Cheti Chand celebration at Ved Mandir, a temple in central New Jersey. It says sweet tahri is served at the closing langar."
+   }
+  ],
+  "sources": [
+   "https://www.npr.org/sections/thesalt/2017/03/29/521257751/the-tahri-that-binds-how-a-sweet-rice-dish-connects-a-woman-to-her-history",
+   "https://en.wikipedia.org/wiki/Cheti_Chand",
+   "https://www.deccanherald.com/amp/story/opinion%2Fthe-unifying-force-behind-the-sindhi-new-year-3464351",
+   "https://www.jhulelal.com/impdays.html",
+   "https://www.jhulelal.com/bhairanasahib.html",
+   "https://www.wisdomlib.org/history/essay/lord-jhulelal-an-analytical-study/d/doc1239088.html",
+   "https://vedmandir.squarespace.com/about-us",
+   "https://en.wikipedia.org/wiki/Sindhi_cuisine",
+   "https://www.dawn.com/news/1192336"
+  ]
+ },
+ "variants": {
+  "sindhi": {
+   "nutrition": {
+    "portion": "1 serving of sweet tahiri, one-seventh of the sweet recipe (a small bowl)",
+    "kcal": 306,
+    "carbs_g": 48.1,
+    "protein_g": 3.2,
+    "fat_g": 11.7,
+    "sugar_g": 23.6
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (almonds, cashews)"
+   ],
+   "fasting": "This uses basmati rice and regular salt. So as written, it does not suit grain-free fasts. Rock salt can replace the pinch of salt, but the rice remains. I could not verify a samak-rice version of tahiri.",
+   "jain": "The sweet tahiri fits as written. The savoury tahiri uses potato, carrot, ginger and (optionally) tomato. So a Jain household should swap the potato and carrot for above-ground vegetables. They should also leave out the ginger.",
+   "diabetic": "Sweet tahiri combines white rice and added sugar, about 24 g of sugar per serving; a small portion is best. Using less sugar than the recipe suggests and adding more nuts relative to rice can soften the load."
+  },
+  "kashmiri-pandit-tahar": {
+   "nutrition": {
+    "portion": "1 serving (about 250 g cooked rice), one-fourth of the recipe",
+    "kcal": 329,
+    "carbs_g": 58.5,
+    "protein_g": 5.2,
+    "fat_g": 7.9,
+    "sugar_g": 0
+   },
+   "fasting": "Rice is a grain; not for grain-free fasts.",
+   "diabetic": "Plain rice with turmeric; the carbohydrate load is that of rice, so keep to a normal bowl.",
+   "jain": "Turmeric is a rhizome, so this is not suitable for Jain households as written."
+  }
+ }
+}

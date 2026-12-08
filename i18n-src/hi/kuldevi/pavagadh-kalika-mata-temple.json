@@ -1,0 +1,57 @@
+{
+ "slug": "pavagadh-kalika-mata-temple",
+ "temple_slug": "pavagadh-kalika-mata-temple",
+ "name": "कालिका माता (महाकाली) मंदिर, पावागढ़",
+ "kind": "Kuldevi",
+ "place": "पावागढ़ पहाड़ी (हालोल के पास)",
+ "district": "पंचमहाल",
+ "state": "गुजरात",
+ "communities": [],
+ "summary": "यह मंदिर पावागढ़ पहाड़ी की चोटी पर, चांपानेर-पावागढ़ पुरातत्व उद्यान (यूनेस्को विश्व धरोहर स्थल) के भीतर है। यह कालिका / महाकाली को समर्पित है, जिनकी पूजा दुर्गा या चंडी के रूप में होती है। विकिपीडिया के अनुसार इसे 51 शक्तिपीठों में से एक माना जाता है, और कभी यह एक जैन स्थल था। पढ़े गए स्रोतों में किसी परिवार के उन्हें कुलदेवी मानने का ज़िक्र नहीं है।",
+ "facts": [
+  {
+   "label": "देवी",
+   "value": "कालिका माता / महाकाली (दुर्गा या चंडी के रूप में)"
+  },
+  {
+   "label": "स्थान",
+   "value": "पावागढ़ पहाड़ी की चोटी, पंचमहाल ज़िला, हालोल के पास, गुजरात"
+  },
+  {
+   "label": "परंपरा",
+   "value": "शक्तिपीठ माना जाता है; कहा जाता है कि सबसे पहले यहाँ भील और कोली लोग पूजा करते थे"
+  },
+  {
+   "label": "इतिहास",
+   "value": "विकिपीडिया मंदिर को 10वीं-11वीं सदी का बताता है; 1113 ई. से अचलगच्छ जैन परंपरा से जुड़ाव; 2022 में मंदिर का पुनर्विकास हुआ"
+  },
+  {
+   "label": "मुख्य उत्सव",
+   "value": "नवरात्रि; चैत्र अष्टमी का मेला (चैत्र सुद 8)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Kalika Mata Temple, Pavagadh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Kalika_Mata_Temple,_Pavagadh"
+  },
+  {
+   "title": "Pavagadh (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Pavagadh"
+  },
+  {
+   "title": "Kalika Mata Temple, Pavagarh: Restoring the lost Glory of Shakti Peeth (Organiser, 2023)",
+   "url": "https://organiser.org/2023/08/17/190392/bharat/kalika-mata-temple-restoring-the-lost-glory-2/"
+  },
+  {
+   "title": "Pavagadh Hill (CPREEC EcoHeritage)",
+   "url": "https://ecoheritage.cpreec.org/?p=6688"
+  },
+  {
+   "title": "Kuladevata (Wikipedia, via Wikiwand)",
+   "url": "https://www.wikiwand.com/en/articles/Kuladevata"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "स्थान, देवी, समय और उत्सवों की जानकारी विकिपीडिया, ऑर्गनाइज़र और CPREEC से मिलाकर जाँची गई है। कोई परिवार या समुदाय उन्हें कुलदेवी मानता है, इसका इन स्रोतों में कोई आधार नहीं मिला। इसलिए समुदाय वाला हिस्सा खाली छोड़ा गया है। परिवार अपने बड़ों से ज़रूर पक्का करें।"
+}

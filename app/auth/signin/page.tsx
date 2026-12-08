@@ -1,7 +1,9 @@
 import { Suspense } from 'react'
 import SignInForm from './SignInForm'
+import { getT } from '@/lib/i18n/server'
 
 export default function SignInPage() {
+  const t = getT()
   return (
     <>
       <Suspense fallback={
@@ -16,7 +18,7 @@ export default function SignInPage() {
         fontSize: '14px',
         letterSpacing: '.05em'
       }}>
-        Loading…
+        {t('Loading…')}
       </div>
     }>
       <SignInForm />

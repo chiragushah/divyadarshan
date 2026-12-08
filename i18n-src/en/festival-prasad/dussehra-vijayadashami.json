@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "Kheer is a common naivedya to Rama and Durga on Vijayadashami."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "For the abhishek of the household deities."
+  },
+  {
+   "kind": "offering",
+   "title": "Shami / Apta leaves",
+   "note": "Exchanged as “gold” (sone) in Maharashtra and Karnataka. Offer them to the deity first, then give them to elders with a bow."
+  },
+  {
+   "kind": "offering",
+   "title": "Vehicles and tools",
+   "note": "Garland your vehicles and work tools, apply kumkum, tie lemons, and offer a sweet before using them again."
+  }
+ ]
+}

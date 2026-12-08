@@ -1,0 +1,57 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panakam",
+   "variant": "telangana-andhra",
+   "note": "Distributed at Bhadrachalam’s Sita Rama Kalyanam."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panakam",
+   "variant": "karnataka",
+   "note": "Karnataka’s lemon–ginger panaka."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panakam",
+   "variant": "maharashtra-kairi-panha",
+   "note": "Raw-mango panha in Maharashtra."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kosambari",
+   "variant": "karnataka-kosambari",
+   "note": "Served with panaka."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kosambari",
+   "variant": "andhra-vadapappu",
+   "note": "Served with panakam in Andhra."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panjiri",
+   "variant": "braj-dhaniya",
+   "note": "North Indian offering to infant Rama."
+  },
+  {
+   "kind": "recipe",
+   "dish": "sunthavda",
+   "variant": "maharashtra",
+   "note": "Distributed after the noon birth aarti in Maharashtra."
+  },
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "Tulsi charanamrit."
+  },
+  {
+   "kind": "offering",
+   "title": "Tulsi and fruit",
+   "note": "Offer tulsi leaves, bananas and the season’s fruit."
+  }
+ ]
+}

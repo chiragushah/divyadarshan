@@ -1,0 +1,62 @@
+{
+ "info": {
+  "origin": "Tilgul is eaten through the winter. It is made specially for Makar Sankranti in mid-January. Amar Chitra Katha says it is very popular in Maharashtra, where it is made into small laddoos or chikki. It says families give it to each other with the greeting \"tilgul kha, goad goad bola\" (have tilgul, speak sweet words). A folklore archive at USC records the same custom and ties it to Surya. It gives a practical reason too: sesame and jaggery keep the body warm in the cold months.\n\nOn why sesame matters, Scroll quotes a book on Hinduism. The book says that til comes out of Vishnu's body. Amar Chitra Katha reports a belief that sesame formed from drops of Vishnu's sweat. In Karnataka, Scroll says ellu-bella mixes sesame, jaggery, dried coconut, roasted peanuts and fried chana dal. It is sometimes shared with sugar figures (sakkare achchu) and sugarcane. These are traditions. No early text or temple record naming these exact sweets was found.",
+  "sources": [
+   "https://www.amarchitrakatha.com/history_details/why-is-tilgul-given-on-makar-sankranti/",
+   "https://folklore.usc.edu/?p=50089",
+   "https://scroll.in/magazine/864777/scroll_in",
+   "https://en.wikipedia.org/wiki/Tilgul"
+  ]
+ },
+ "variants": {
+  "maharashtra-ladoo": {
+   "nutrition": {
+    "portion": "1 ladoo (about 25 g)",
+    "kcal": 118,
+    "carbs_g": 14.5,
+    "protein_g": 2.2,
+    "fat_g": 6.3,
+    "sugar_g": 10.5
+   },
+   "allergens": [
+    "Sesame",
+    "Peanuts",
+    "Milk"
+   ],
+   "fasting": "It contains no grains, pulses or salt, so it is commonly eaten on fasting days. Groundnuts are accepted in many fasts, but check your family's custom.",
+   "diabetic": "Jaggery is the main carbohydrate, so each ladoo carries roughly 10 g of sugar despite the sesame and peanuts. One small ladoo eaten after a meal, not on its own, is a more measured way to enjoy it."
+  },
+  "gujarat-chikki": {
+   "nutrition": {
+    "portion": "1 piece (about 15 g)",
+    "kcal": 74,
+    "carbs_g": 9.1,
+    "protein_g": 1.4,
+    "fat_g": 4,
+    "sugar_g": 6.4
+   },
+   "allergens": [
+    "Sesame",
+    "Milk"
+   ],
+   "fasting": "It has no grains, pulses or salt, only sesame and jaggery. So it suits most fasts. Check that your household accepts jaggery on the day.",
+   "diabetic": "Almost half of each piece is sugar from jaggery, and chikki is easy to eat several pieces of at once. Keep to one piece and have it with a meal rather than alone."
+  },
+  "karnataka-ellu-bella": {
+   "nutrition": {
+    "portion": "1 serving, about 1/4 cup (about 35 g)",
+    "kcal": 174,
+    "carbs_g": 17.4,
+    "protein_g": 4.6,
+    "fat_g": 10.6,
+    "sugar_g": 9.4
+   },
+   "allergens": [
+    "Sesame",
+    "Peanuts"
+   ],
+   "fasting": "Fried gram is a pulse, so this is not suitable for a fast that avoids pulses. For such a day, leave it out and use more peanuts and coconut.",
+   "diabetic": "The dry jaggery cubes are the sugar source, about 9 g per serving. The nuts, sesame and fried gram add fat and fibre that slow absorption somewhat. Eat the jaggery cubes in small numbers and skip the sugar-candy figurines."
+  }
+ }
+}

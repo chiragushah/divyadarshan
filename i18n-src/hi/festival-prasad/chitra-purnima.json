@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "tamil-paal-payasam",
+   "note": "चित्रगुप्त के लिए चावल और पायसम।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "अभिषेक के लिए।"
+  },
+  {
+   "kind": "offering",
+   "title": "पान और नारियल",
+   "note": "पान के पत्ते और नारियल चढ़ाएँ।"
+  }
+ ]
+}

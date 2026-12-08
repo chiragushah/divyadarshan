@@ -1,0 +1,50 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "bengal-bhoger-khichuri",
+   "note": "The anna-bhog served from the Durga pandal."
+  },
+  {
+   "kind": "recipe",
+   "dish": "labra",
+   "variant": "bengal",
+   "note": "Served beside khichuri at the pandal."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "bengal-payesh",
+   "note": "Payesh closes the Bengal bhog."
+  },
+  {
+   "kind": "recipe",
+   "dish": "sundal",
+   "variant": "tamil-nadu",
+   "note": "Nine pulses over nine days at the Golu."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kanya-pujan",
+   "variant": "up-delhi",
+   "note": "Offered to the nine girls on Ashtami / Navami."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kanya-pujan",
+   "variant": "punjab-himachal",
+   "note": "The Punjabi–Pahari version with atta halwa."
+  },
+  {
+   "kind": "offering",
+   "title": "Nine-day bhog by form of the Goddess",
+   "note": "A commonly followed sequence: Day 1 pure ghee; 2 sugar; 3 milk or kheer; 4 malpua; 5 bananas; 6 honey; 7 jaggery; 8 coconut; 9 sesame. Families vary."
+  },
+  {
+   "kind": "offering",
+   "title": "Kumkum, bangles and red chunri",
+   "note": "Offer red chunri, bangles, kumkum and mehendi as shringar; they are given to married women afterwards."
+  }
+ ]
+}

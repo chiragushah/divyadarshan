@@ -1,6 +1,8 @@
 'use client'
 import { useEffect, useState } from 'react'
 import { Radio, Tv, Bell, Clock } from 'lucide-react'
+import { useT, useLang } from '@/lib/i18n/client'
+import type { Lang, TFn } from '@/lib/i18n'
 
 interface LiveSlot {
   day: string
@@ -53,10 +55,15 @@ function toMin(t: string) {
   return (h||0)*60+(m||0)
 }
 
-function fmt(t: string) {
+function fmt(t: string, lang: Lang = 'en') {
   const [h, m] = t.split(':').map(Number)
+  const hm = `${h%12||12}:${String(m||0).padStart(2,'0')}`
+  if (lang === 'hi') {
+    const part = h >= 4 && h < 12 ? 'सुबह' : h >= 12 && h < 16 ? 'दोपहर' : h >= 16 && h < 20 ? 'शाम' : 'रात'
+    return `${part} ${hm} बजे`
+  }
   const ampm = h >= 12 ? 'PM' : 'AM'
-  return `${h%12||12}:${String(m).padStart(2,'0')} ${ampm}`
+  return `${hm} ${ampm}`
 }
 
 function nowMin(d: Date) { return d.getHours()*60+d.getMinutes() }
@@ -84,7 +91,7 @@ function getStatus(slots: LiveSlot[], now: Date) {
 }
 
 // Countdown timer
-function useCountdown(targetMin: number|null) {
+function useCountdown(targetMin: number|null, t: TFn) {
   const [remaining, setRemaining] = useState('')
   useEffect(() => {
     if (targetMin===null) return
@@ -95,16 +102,18 @@ function useCountdown(targetMin: number|null) {
       if (diff < 0) diff += 24*60
       const h = Math.floor(diff/60)
       const m = diff%60
-      setRemaining(h>0 ? `${h}h ${m}m` : `${m} min`)
+      setRemaining(h>0 ? t('{h}h {m}m', { h, m }) : t('{m} min', { m }))
     }
     tick()
     const id = setInterval(tick, 30000)
     return () => clearInterval(id)
-  }, [targetMin])
+  }, [targetMin, t])
   return remaining
 }
 
 export default function LiveDarshanStatus({ liveUrl, liveSchedule, templeName, deity }: Props) {
+  const t = useT()
+  const lang = useLang()
   const slots = liveSchedule?.length ? liveSchedule : DEFAULT_SLOTS
   const [status, setStatus] = useState<ReturnType<typeof getStatus>|null>(null)
   const [showSchedule, setShowSchedule] = useState(false)
@@ -118,7 +127,7 @@ export default function LiveDarshanStatus({ liveUrl, liveSchedule, templeName, d
     return () => clearInterval(id)
   }, [])
 
-  const countdown = useCountdown(status?.nextSlot ? toMin(status.nextSlot.time) : null)
+  const countdown = useCountdown(status?.nextSlot ? toMin(status.nextSlot.time) : null, t)
 
   if (!status) return null
 
@@ -157,16 +166,16 @@ export default function LiveDarshanStatus({ liveUrl, liveSchedule, templeName, d
                   background: '#22c55e', color: 'white',
                   fontSize: 9, fontWeight: 800, letterSpacing: '.12em',
                   padding: '2px 7px', borderRadius: 100, textTransform: 'uppercase',
-                }}>LIVE NOW</span>
+                }}>{t('LIVE NOW')}</span>
                 <span style={{ fontSize: 11, color: 'rgba(255,255,255,0.5)' }}>
-                  {status.slot?.label || 'Darshan in progress'}
+                  {status.slot?.label ? t(status.slot.label) : t('Darshan in progress')}
                 </span>
               </div>
               <div style={{ fontSize: 15, fontWeight: 700, color: 'white' }}>
-                Live Darshan is streaming right now
+                {t('Live Darshan is streaming right now')}
               </div>
               <div style={{ fontSize: 12, color: 'rgba(255,255,255,0.55)', marginTop: 2 }}>
-                Stream active for the next {LIVE_WINDOW-(nowMin(new Date())-toMin(status.slot?.time||'00:00'))} min approx.
+                {t('Stream active for the next {n} min approx.', { n: LIVE_WINDOW-(nowMin(new Date())-toMin(status.slot?.time||'00:00')) })}
               </div>
             </div>
             <a href={liveHref} target="_blank" rel="noopener noreferrer" style={{
@@ -176,7 +185,7 @@ export default function LiveDarshanStatus({ liveUrl, liveSchedule, templeName, d
               fontSize: 13, fontWeight: 700, textDecoration: 'none',
               display: 'flex', alignItems: 'center', gap: 6,
             }}>
-              ▶ Watch Live
+              ▶ {t('Watch Live')}
             </a>
           </div>
 
@@ -194,10 +203,10 @@ export default function LiveDarshanStatus({ liveUrl, liveSchedule, templeName, d
                   border: `1px solid ${isNow ? 'rgba(34,197,94,0.4)' : 'rgba(255,255,255,0.08)'}`,
                 }}>
                   <div style={{ fontSize: 10, color: isNow ? '#22c55e' : 'rgba(255,255,255,0.4)', fontWeight: 700 }}>
-                    {isNow ? '● LIVE' : fmt(s.time)}
+                    {isNow ? `● ${t('LIVE')}` : fmt(s.time, lang)}
                   </div>
                   <div style={{ fontSize: 11, color: isNow ? 'white' : 'rgba(255,255,255,0.6)', fontWeight: 500, marginTop: 1 }}>
-                    {s.label}
+                    {s.label ? t(s.label) : ''}
                   </div>
                 </div>
               )
@@ -225,14 +234,14 @@ export default function LiveDarshanStatus({ liveUrl, liveSchedule, templeName, d
             </div>
             <div style={{ flex: 1 }}>
               <div style={{ fontSize: 14, fontWeight: 700, color: '#1A0A00', marginBottom: 3 }}>
-                Live Darshan not streaming now
+                {t('Live Darshan not streaming now')}
               </div>
               {status.nextSlot && (
                 <div style={{ fontSize: 13, color: '#6B5B4E' }}>
-                  Next: <strong style={{ color: '#8B1A1A' }}>
-                    {status.nextDay} {fmt(status.nextSlot.time)}
+                  {t('Next:')} <strong style={{ color: '#8B1A1A' }}>
+                    {t(status.nextDay)} {fmt(status.nextSlot.time, lang)}
                   </strong>
-                  <span style={{ color: '#A89B8C' }}> — {status.nextSlot.label}</span>
+                  {status.nextSlot.label && <span style={{ color: '#A89B8C' }}> — {t(status.nextSlot.label)}</span>}
                   {countdown && (
                     <span style={{
                       marginLeft: 8,
@@ -240,7 +249,7 @@ export default function LiveDarshanStatus({ liveUrl, liveSchedule, templeName, d
                       fontSize: 11, fontWeight: 700,
                       padding: '2px 8px', borderRadius: 100, border: '1px solid #FFD4B8',
                     }}>
-                      in {countdown}
+                      {t('in {time}', { time: countdown })}
                     </span>
                   )}
                 </div>
@@ -253,7 +262,7 @@ export default function LiveDarshanStatus({ liveUrl, liveSchedule, templeName, d
               fontSize: 12, fontWeight: 700, textDecoration: 'none',
               display: 'inline-flex', alignItems: 'center', gap: 6,
             }}>
-              <Bell size={13} /> Find Live Darshan
+              <Bell size={13} /> {t('Find Live Darshan')}
             </a>
           </div>
 
@@ -266,9 +275,9 @@ export default function LiveDarshanStatus({ liveUrl, liveSchedule, templeName, d
                 display: 'flex', alignItems: 'center', justifyContent: 'space-between',
               }}>
               <span style={{ fontSize: 12, fontWeight: 600, color: '#6B5B4E', display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-                <Clock size={13} /> Today's Darshan Schedule
+                <Clock size={13} /> {t("Today's Darshan Schedule")}
               </span>
-              <span style={{ fontSize: 12, color: '#A89B8C' }}>{showSchedule ? '▲ Hide' : '▼ View all'}</span>
+              <span style={{ fontSize: 12, color: '#A89B8C' }}>{showSchedule ? `▲ ${t('Hide')}` : `▼ ${t('View all')}`}</span>
             </button>
 
             {showSchedule && (
@@ -285,11 +294,11 @@ export default function LiveDarshanStatus({ liveUrl, liveSchedule, templeName, d
                       border: `1px solid ${isNext ? '#FFD4B8' : '#F0EDE8'}`,
                     }}>
                       <div style={{ fontSize: 13, fontWeight: 700, color: isNext ? '#C0570A' : isPast ? '#C0B4A8' : '#1A0A00' }}>
-                        {fmt(s.time)}
-                        {isNext && <span style={{ marginLeft: 6, fontSize: 9, background: '#C0570A', color: 'white', padding: '1px 6px', borderRadius: 100 }}>NEXT</span>}
-                        {isPast && <span style={{ marginLeft: 6, fontSize: 9, color: '#C0B4A8' }}>Done</span>}
+                        {fmt(s.time, lang)}
+                        {isNext && <span style={{ marginLeft: 6, fontSize: 9, background: '#C0570A', color: 'white', padding: '1px 6px', borderRadius: 100 }}>{t('NEXT')}</span>}
+                        {isPast && <span style={{ marginLeft: 6, fontSize: 9, color: '#C0B4A8' }}>{t('Done')}</span>}
                       </div>
-                      <div style={{ fontSize: 11, color: isNext ? '#C0570A' : '#A89B8C', marginTop: 2 }}>{s.label}</div>
+                      <div style={{ fontSize: 11, color: isNext ? '#C0570A' : '#A89B8C', marginTop: 2 }}>{s.label ? t(s.label) : ''}</div>
                     </div>
                   )
                 })}

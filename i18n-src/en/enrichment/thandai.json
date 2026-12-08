@@ -1,0 +1,46 @@
+{
+ "info": {
+  "origin": "The origin of thandai is not firmly recorded. Popular belief links it to Shiva. It says Parvati gave him a cooling drink after he swallowed the poison from the churning of the ocean. But writers present this as legend, not history. The name comes from thanda, 'cool'.\n\nOne account traces thandai to sardai, a milk-and-nut drink of the Nihang Sikh community, sometimes made with bhang. It also mentions a thandai mix served at the Patiala court in winter. These claims come from chefs and a nutritionist quoted in Deccan Herald, not from written records. A Hindustan Times feature dates the original recipe to the early 20th century. Newspapers report that bhang is offered as prasad to Baba Vishwanath in Varanasi at Mahashivaratri. They also report that thandai is sold across the city. But we found no temple record naming plain thandai as an offering. This page gives the form without bhang.",
+  "sources": [
+   "https://www.deccanherald.com/features/thandai-the-godly-good-ambrosia-1089960.html",
+   "https://pressreader.com/india/ht-cafe/20200309/281938839972622",
+   "https://zeenews.india.com/culture/did-you-know-bhang-is-served-as-prasad-in-varanasi-on-maha-shivratri-2264972.html",
+   "https://www.dtnext.in/lifestyletopnews/2017/02/26/the-legacy-of-varanasi",
+   "https://www.oneindia.com/2006/02/26/city-of-shiva-varanasi-plunges-into-bhang-on-shivratri-1140968470.html"
+  ]
+ },
+ "variants": {
+  "braj-up": {
+   "nutrition": {
+    "portion": "1 glass (about 165 ml), one-seventh of the batch",
+    "kcal": 188,
+    "carbs_g": 23.4,
+    "protein_g": 6.5,
+    "fat_g": 8.3,
+    "sugar_g": 22
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (almonds)"
+   ],
+   "fasting": "Thandai has no grains, pulses or regular salt. So it is commonly taken in Mahashivaratri and other fasts that allow milk, nuts and sugar. Check that your family's vrat rules accept poppy seeds, fennel and pepper. Use plain milk, not bhang.",
+   "diabetic": "About 22 g of sugar per glass. Much of it is the 100 g added sugar, plus the lactose in milk. To lower the load, take a half glass or use less sugar (the nut paste is already sweet). Or take a small amount of an unsweetened version. The nuts and milk fat slow absorption somewhat."
+  },
+  "rajasthan": {
+   "nutrition": {
+    "portion": "1 glass (about 190 ml), one-seventh of the batch",
+    "kcal": 259,
+    "carbs_g": 33.3,
+    "protein_g": 8.4,
+    "fat_g": 11.3,
+    "sugar_g": 31.2
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (almonds, pistachios, cashews)"
+   ],
+   "fasting": "It has no grains, pulses or regular salt. So it is commonly taken in Mahashivaratri and similar fasts that allow milk, nuts and sugar. Check that your family's vrat rules accept poppy seeds and pepper.",
+   "diabetic": "About 31 g of sugar per glass because the recipe is deliberately sweet and calorie-rich. A half glass, reducing the added sugar to about half, and taking it with food keeps the load lower."
+  }
+ }
+}

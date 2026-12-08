@@ -1,0 +1,45 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "modak",
+   "variant": "maharashtra",
+   "note": "Twenty-one ukadiche modak."
+  },
+  {
+   "kind": "recipe",
+   "dish": "modak",
+   "variant": "tamil-karnataka",
+   "note": "Pooranam kozhukattai (kadubu)."
+  },
+  {
+   "kind": "recipe",
+   "dish": "modak",
+   "variant": "goa-konkan",
+   "note": "Patoli and nevri in Goa and Konkan."
+  },
+  {
+   "kind": "recipe",
+   "dish": "sundal",
+   "variant": "tamil-nadu",
+   "note": "Chana sundal."
+  },
+  {
+   "kind": "recipe",
+   "dish": "sundal",
+   "variant": "andhra-guggillu",
+   "note": "Guggillu in Andhra."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "Abhishek of the idol."
+  },
+  {
+   "kind": "offering",
+   "title": "Durva grass and red hibiscus",
+   "note": "Offer 21 blades of durva grass tied in threes, and red hibiscus."
+  }
+ ]
+}

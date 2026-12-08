@@ -4,6 +4,7 @@ The site is read by ordinary families across India: grandparents, homemakers, yo
 
 ## Voice
 - Simple, warm, respectful. Address the reader as **आप**. Use **करें / देखें / जानें**, not "कीजिए" chains or "किया जाना चाहिए".
+- Never assume the reader's gender: use neutral आप forms (बनाएँ, चलाते रहें / चलाएँ), not feminine forms like "बना रही हैं".
 - Short sentences. One idea per sentence. If the English is long, split it.
 - Translate the meaning, not word by word. It must read as if written in Hindi first.
 - Keep the English text's facts exactly: every number, time, date, quantity, name and condition. Do not add or drop information. Do not add praise or devotion the English does not have.

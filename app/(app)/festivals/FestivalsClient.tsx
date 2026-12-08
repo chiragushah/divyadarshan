@@ -4,10 +4,12 @@ import Link from 'next/link'
 import { Search } from 'lucide-react'
 import type { Festival } from '@/lib/data/festivals'
 import { DEITY_GROUPS, SEASONS } from '@/lib/data/festivals'
+import { useT } from '@/lib/i18n/client'
 
-type FestivalWithImage = Festival & { heroImage?: string }
+type FestivalWithImage = Festival & { heroImage?: string; searchText?: string }
 
 export default function FestivalsClient({ festivals }: { festivals: FestivalWithImage[] }) {
+  const t = useT()
   const [q, setQ] = useState('')
   const [deity, setDeity] = useState('')
   const [season, setSeason] = useState('')
@@ -18,7 +20,7 @@ export default function FestivalsClient({ festivals }: { festivals: FestivalWith
       if (deity && f.deityGroup !== deity) return false
       if (season && f.season !== season) return false
       if (query) {
-        const hay = `${f.name} ${f.alsoKnown || ''} ${f.deity} ${f.significance} ${f.regionText}`.toLowerCase()
+        const hay = (f.searchText || `${f.name} ${f.alsoKnown || ''} ${f.deity} ${f.significance} ${f.regionText}`).toLowerCase()
         if (!hay.includes(query)) return false
       }
       return true
@@ -34,24 +36,23 @@ export default function FestivalsClient({ festivals }: { festivals: FestivalWith
       }}>
         <div className="max-w-6xl mx-auto">
           <div style={{ fontSize: 13, fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', opacity: 0.85, marginBottom: 10 }}>
-            Festivals of India
+            {t('Festivals of India')}
           </div>
           <h1 className="font-serif" style={{ fontSize: 'clamp(30px, 5vw, 46px)', fontWeight: 600, lineHeight: 1.1, marginBottom: 14, color: 'white' }}>
-            The living festivals of Bharat
+            {t('The living festivals of Bharat')}
           </h1>
           <p style={{ fontSize: 16, maxWidth: 680, lineHeight: 1.7, color: 'rgba(255,255,255,0.92)' }}>
-            For every great festival — what it means, how it is traditionally observed, how it is actually celebrated
-            across regions, the food and prasad, the dances, the deity worshipped, and exactly which temples to visit.
+            {t('For every great festival — what it means, how it is traditionally observed, how it is actually celebrated across regions, the food and prasad, the dances, the deity worshipped, and exactly which temples to visit.')}
           </p>
           <div style={{ marginTop: 18, display: 'flex', gap: 18, flexWrap: 'wrap', fontSize: 14, color: 'rgba(255,255,255,0.85)' }}>
-            <span>{festivals.length} major festivals</span>
+            <span>{t('{n} major festivals', { n: festivals.length })}</span>
             <span>·</span>
-            <span>Linked to temples you can visit</span>
+            <span>{t('Linked to temples you can visit')}</span>
             <span>·</span>
-            <span>Food, prasad &amp; dance for each</span>
+            <span>{t('Food, prasad & dance for each')}</span>
           </div>
           <Link href="/festivals/prasad" style={{ display: 'inline-block', marginTop: 18, padding: '9px 18px', borderRadius: 100, background: 'rgba(255,255,255,0.18)', border: '1px solid rgba(255,255,255,0.35)', color: 'white', textDecoration: 'none', fontSize: 14, fontWeight: 600 }}>
-            Prasad recipe book — state by state
+            {t('Prasad recipe book — state by state')}
           </Link>
         </div>
       </div>
@@ -63,7 +64,8 @@ export default function FestivalsClient({ festivals }: { festivals: FestivalWith
           <input
             value={q}
             onChange={e => setQ(e.target.value)}
-            placeholder="Search a festival, deity or region — Diwali, Shiva, Kerala…"
+            placeholder={t('Search a festival, deity or region — Diwali, Shiva, Kerala…')}
+            aria-label={t('Search festivals')}
             className="input"
             style={{ border: 'none', flex: 1, padding: '4px 0' }}
           />
@@ -71,24 +73,24 @@ export default function FestivalsClient({ festivals }: { festivals: FestivalWith
 
         {/* Filters */}
         <div style={{ marginBottom: 8 }}>
-          <div className="section-title" style={{ marginBottom: 8 }}>Deity worshipped</div>
+          <div className="section-title" style={{ marginBottom: 8 }}>{t('Deity worshipped')}</div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 16 }}>
-            <Chip active={deity === ''} onClick={() => setDeity('')}>All</Chip>
+            <Chip active={deity === ''} onClick={() => setDeity('')}>{t('All')}</Chip>
             {DEITY_GROUPS.map(d => (
-              <Chip key={d} active={deity === d} onClick={() => setDeity(deity === d ? '' : d)}>{d}</Chip>
+              <Chip key={d} active={deity === d} onClick={() => setDeity(deity === d ? '' : d)}>{t(d)}</Chip>
             ))}
           </div>
-          <div className="section-title" style={{ marginBottom: 8 }}>Season</div>
+          <div className="section-title" style={{ marginBottom: 8 }}>{t('Season')}</div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 18 }}>
-            <Chip active={season === ''} onClick={() => setSeason('')}>All year</Chip>
+            <Chip active={season === ''} onClick={() => setSeason('')}>{t('All year')}</Chip>
             {SEASONS.map(s => (
-              <Chip key={s} active={season === s} onClick={() => setSeason(season === s ? '' : s)}>{s}</Chip>
+              <Chip key={s} active={season === s} onClick={() => setSeason(season === s ? '' : s)}>{t(s)}</Chip>
             ))}
           </div>
         </div>
 
         <p style={{ fontSize: 13, color: 'var(--muted2)', marginBottom: 16 }}>
-          Showing {filtered.length} of {festivals.length} festivals
+          {t('Showing {n} of {total} festivals', { n: filtered.length, total: festivals.length })}
         </p>
 
         {/* Grid */}
@@ -108,7 +110,7 @@ export default function FestivalsClient({ festivals }: { festivals: FestivalWith
                 <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.1) 60%, rgba(0,0,0,0.25) 100%)' }} />
                 <div style={{ position: 'absolute', left: 0, right: 0, bottom: 0, padding: '14px 18px', color: 'white' }}>
                   <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', opacity: 0.92 }}>
-                    {f.dates2026 ? `2026 · ${f.dates2026.split('(')[0].split(';')[0].trim()}` : `${f.season} · ${f.whenText.split('(')[0].trim()}`}
+                    {f.dates2026 ? `2026 · ${f.dates2026.split('(')[0].split(';')[0].trim()}` : `${t(f.season)} · ${f.whenText.split('(')[0].trim()}`}
                   </div>
                   <div className="font-serif" style={{ fontSize: 22, fontWeight: 600, marginTop: 4, color: 'white', lineHeight: 1.15, textShadow: '0 1px 8px rgba(0,0,0,0.4)' }}>{f.name}</div>
                 </div>
@@ -123,7 +125,7 @@ export default function FestivalsClient({ festivals }: { festivals: FestivalWith
                 </p>
                 <div style={{ marginTop: 'auto', paddingTop: 12, display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
                   <span className="badge-gold" style={{ fontSize: 10 }}>{f.deity.split(/[;(]/)[0].trim()}</span>
-                  <span style={{ fontSize: 12, color: 'var(--crimson)', fontWeight: 600, marginLeft: 'auto' }}>Read full guide →</span>
+                  <span style={{ fontSize: 12, color: 'var(--crimson)', fontWeight: 600, marginLeft: 'auto' }}>{t('Read full guide →')}</span>
                 </div>
               </div>
             </Link>
@@ -132,7 +134,7 @@ export default function FestivalsClient({ festivals }: { festivals: FestivalWith
 
         {filtered.length === 0 && (
           <div className="card card-p" style={{ textAlign: 'center', marginTop: 20 }}>
-            <p style={{ color: 'var(--muted)' }}>No festivals match your filters. Try clearing them.</p>
+            <p style={{ color: 'var(--muted)' }}>{t('No festivals match your filters. Try clearing them.')}</p>
           </div>
         )}
       </div>

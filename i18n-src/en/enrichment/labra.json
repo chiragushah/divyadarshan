@@ -1,0 +1,48 @@
+{
+ "info": {
+  "origin": "No dated or scholarly mention of labra was found, so its age is not claimed. One food article gives a 16th-century origin. But its editor's note calls this a household story, and the article cites nothing. So it is not repeated here.\n\nWhat is recorded is its place at the bhog. Outlook Traveller's account of the Durga Puja bhog names labra among the dishes served with khichuri. It describes labra as mixed vegetables flavoured with panch phoron. The Federal describes khichuri at neighbourhood (sarbojanin) pujas. There, very big pots feed hundreds or thousands of people. The khichuri is served with labra or torkari. Onion and garlic are kept out as part of sattvik cooking. The Cuisine India Society says labra is often offered as bhog at Durga Puja. The Hans India says it is a must at Saraswati Puja. The Daily Star (Dhaka) also lists labra as a mixed vegetable dish cooked all through the year. So it is not only a puja dish.",
+  "sources": [
+   "https://outlooktraveller.com/explore/food-and-drink/what-goes-into-the-durga-pujo-bhog",
+   "https://thefederal.com/category/features/how-simple-plate-khichuri-symbol-of-bengal-durga-puja-259941",
+   "https://www.cuisineindiasociety.in/?p=1140",
+   "https://www.thehansindia.com/life-style/six-traditional-bengali-bhog-recipes-to-prepare-at-home-on-saraswati-puja-1041471",
+   "https://www.thedailystar.net/lifestyle/deshi-mix/news/menu-puja-festivities-1980841",
+   "https://slurrp.com/article/truly-labrajawab-an-ode-to-a-durga-puja-staple-1728295685572"
+  ]
+ },
+ "variants": {
+  "bengal": {
+   "nutrition": {
+    "portion": "1 serving, one-seventh of the recipe (about 165 g)",
+    "kcal": 121,
+    "carbs_g": 15.2,
+    "protein_g": 2.1,
+    "fat_g": 6.6,
+    "sugar_g": 5.7
+   },
+   "allergens": [
+    "Mustard",
+    "Milk"
+   ],
+   "fasting": "As written, this is not suitable for a fast. The panch phoron includes mustard, fenugreek and other seeds. The recipe also uses cauliflower, radish and brinjal, which many Ekadashi and Navratri fasts avoid. A simpler dish of pumpkin, raw banana and potato with rock salt would suit a fast better.",
+   "jain": "Leave out the potato and radish (root vegetables). Replace the fresh ginger paste with dry ginger powder. Use more pumpkin, beans and raw banana. Use ghee instead of mustard oil if you prefer.",
+   "diabetic": "The recipe has about 6 g of sugar per serving. It is mostly non-starchy vegetables, though the potato and raw banana add starch. Use less potato and no added sugar. Eat it with a small portion of khichuri or rice. This lowers the load."
+  },
+  "bangladesh": {
+   "nutrition": {
+    "portion": "1 serving (about 250 g), one-eighth of the recipe",
+    "kcal": 139,
+    "carbs_g": 16.1,
+    "protein_g": 2.8,
+    "fat_g": 7.9,
+    "sugar_g": 7.2
+   },
+   "fasting": "Contains root vegetables and mixed vegetables; not for fasts that avoid them.",
+   "diabetic": "A vegetable dish with little sugar; the ghee adds most of the calories.",
+   "allergens": [
+    "Mustard (panch phoron)"
+   ],
+   "jain": "Radish, carrot, sweet potato, ginger and other roots are used; Jain households would need to skip those."
+  }
+ }
+}

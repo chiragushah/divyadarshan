@@ -1,0 +1,71 @@
+{
+ "info": {
+  "origin": "Many temples offer laddu-type sweets, but the best recorded case is Tirumala. Temple officials say the laddu offering at the Venkateswara temple began on 2 August 1715 (The Quint, 2015). The temple's own news site gives a different account. It points to inscriptions that mention a laddu-like offering called manoharam in 1480. It says loose boondi prasadam was known from about 1803. It says the present ball shape came in 1940. Almonds, cashews and raisins were added in later days.\n\nThe Vaikhanasa sect of Brahmins still makes the laddus by hand in the temple's potu (kitchen). The boondi is made in large amounts in frying units outside the temple. TTD has said, as reported by The Hans India in 2022, that its laddus weigh 160 to 180 grams. The Tirupati laddu holds a registered Geographical Indication. TTD applied for it in 2009. The boondi laddu of North Indian Hanuman temples is a separate tradition. No dated source was found for it.",
+  "temples": [
+   {
+    "name": "Sri Venkateswara Swamy Temple (Tirumala Tirupati Devasthanams)",
+    "place": "Tirumala, Andhra Pradesh",
+    "note": "The laddu is the temple's prasadam. Vaikhanasa Brahmins make it by hand in the potu. TTD states a weight of 160 to 180 grams for the standard laddu. Its own specification also lists a larger 700 g laddu."
+   }
+  ],
+  "sources": [
+   "https://news.tirumala.org/divine-fragrance-of-tiarupati-laddu/",
+   "https://www.thequint.com/news/india/tirupati-temple-laddu-turns-300-heres-a-little-history",
+   "https://www.thehansindia.com/news/cities/tirupathi/ttd-refutes-criticism-over-weight-of-srivari-laddus-768686",
+   "https://www.newstap.in/andhra-pradesh/tirumala-laddu-size-quality-not-reduced-ttd-1447559",
+   "https://www.thenewsminute.com/article/devotee-s-video-complaining-about-tirupati-laddu-weight-goes-viral-ttd-responds-169836",
+   "https://en.wikipedia.org/wiki/Tirupati_laddu"
+  ]
+ },
+ "variants": {
+  "north-boondi": {
+   "nutrition": {
+    "portion": "1 laddu, one-seventeenth of the recipe (about 20 g from the ingredient weights)",
+    "kcal": 91,
+    "carbs_g": 13.2,
+    "protein_g": 1.6,
+    "fat_g": 3.7,
+    "sugar_g": 9.9
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "Besan is a ground pulse. So it is not suitable on Ekadashi or Navratri fasts where grains and pulses are avoided. It is prasad for Tuesdays and Saturdays. Vrat laddus are a different recipe, made from rajgira or sabudana.",
+   "diabetic": "Sugar syrup and fried besan make this high in calories. Each laddu at this size has around 10 g of sugar. Eat one laddu, not two, and eat it after a meal. A pulse flour base slows absorption a little. But it does not make it a low-sugar sweet."
+  },
+  "tirupati": {
+   "nutrition": {
+    "portion": "1 laddu, one-eleventh of the recipe (about 35 g from the ingredient weights)",
+    "kcal": 169,
+    "carbs_g": 24.1,
+    "protein_g": 2.6,
+    "fat_g": 7.3,
+    "sugar_g": 18.6
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "Besan makes this unsuitable on fasts that exclude grains and pulses, and no substitution reproduces the temple laddu. At Tirumala it is taken as prasad rather than as fasting food.",
+   "diabetic": "A laddu at this size has about 19 g of sugar and a lot of ghee, so it is best shared. Take a small piece and avoid eating it on an empty stomach."
+  },
+  "gujarat-churma": {
+   "nutrition": {
+    "portion": "1 laddu (about 60 g), one-twelfth of the batch",
+    "kcal": 314,
+    "carbs_g": 36.8,
+    "protein_g": 4.1,
+    "fat_g": 17.3,
+    "sugar_g": 15.2
+   },
+   "fasting": "Made with whole wheat, so not for grain-free fasts.",
+   "diabetic": "Jaggery and ghee make it dense: about 15 g sugar and 310 kcal a laddu. Half a laddu is a sensible share.",
+   "allergens": [
+    "Gluten (wheat)",
+    "Milk",
+    "Tree nuts (almond, cashew)"
+   ]
+  }
+ }
+}

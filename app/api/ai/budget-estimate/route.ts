@@ -1,14 +1,17 @@
 import { NextRequest, NextResponse } from 'next/server'
 import Anthropic from '@anthropic-ai/sdk'
+import { getT, getLang } from '@/lib/i18n/server'
 export const dynamic = 'force-dynamic'
 
 const client = new Anthropic()
 
 export async function POST(req: NextRequest) {
   const { destination, origin, transport, days, pilgrims } = await req.json()
+  const lang = getLang()
+  const t = getT()
 
   if (!destination) {
-    return NextResponse.json({ error: 'Destination required' }, { status: 400 })
+    return NextResponse.json({ error: t('Destination required') }, { status: 400 })
   }
 
   const prompt = `You are a travel cost expert for India pilgrimages in 2025.
@@ -43,7 +46,9 @@ Return ONLY a valid JSON object with NO explanation, NO markdown, NO preamble. J
   "notes": "<1-2 sentence tip about this specific destination's costs or what to watch out for>",
   "season": "<current season advice: best/avoid/okay>",
   "last_updated": "${new Date().toISOString()}"
-}`
+}${lang === 'hi' ? `
+
+LANGUAGE: Write the "notes" text in simple, everyday Hindi (Devanagari script). Keep the JSON keys, the numbers and the "season" value exactly as described above.` : ''}`
 
   try {
     // Use web_search tool so Claude fetches real current prices
@@ -71,8 +76,8 @@ Return ONLY a valid JSON object with NO explanation, NO markdown, NO preamble. J
     // Return fallback base costs so UI doesn't break
     return NextResponse.json({
       success: false,
-      error: 'Could not fetch live prices. Using base estimates.',
-      costs: getFallback(destination),
+      error: t('Could not fetch live prices. Using base estimates.'),
+      costs: { ...getFallback(destination), notes: t('Using base estimates. Enter your destination and click "Get Live Prices" for current rates.') },
     })
   }
 }

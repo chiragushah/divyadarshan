@@ -1,0 +1,51 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "tilgul",
+   "variant": "maharashtra-ladoo",
+   "note": "“तिळगूळ घ्या, गोड गोड बोला” कहकर आपस में बाँटा जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "tilgul",
+   "variant": "gujarat-chikki",
+   "note": "गुजरात में उत्तरायण की चिक्की।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "tilgul",
+   "variant": "karnataka-ellu-bella",
+   "note": "कर्नाटक में एळ्ळु-बेल्ला।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "sweet-pongal",
+   "variant": "tamil-sakkarai",
+   "note": "सूर्य को चढ़ाया जाने वाला सक्करई पोंगल।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "pitha",
+   "variant": "bengal-patishapta",
+   "note": "पौष संक्रांति पर बंगाल का पाटिशाप्टा।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "pitha",
+   "variant": "assam-til-pitha",
+   "note": "असम का तिल पीठा।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "maharashtra-datta",
+   "note": "उत्तर भारत के कई घरों में खिचड़ी संक्रांति का व्यंजन है।"
+  },
+  {
+   "kind": "offering",
+   "title": "गन्ना और सर्दियों की उपज",
+   "note": "गन्ना, शकरकंद, मूँगफली और सर्दियों की दूसरी उपज चढ़ाएँ।"
+  }
+ ]
+}

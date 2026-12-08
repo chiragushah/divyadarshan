@@ -4,6 +4,7 @@ import { authOptions } from '@/lib/auth/options'
 import { routeAI, SYSTEM_PROMPTS } from '@/lib/ai/router'
 import connectDB from '@/lib/mongodb/connect'
 import { AIUsageLog } from '@/models'
+import { getT, getLang } from '@/lib/i18n/server'
 
 export const dynamic = 'force-dynamic'
 
@@ -12,6 +13,8 @@ export async function POST(req: NextRequest) {
   const session = await getServerSession(authOptions)
   const body = await req.json()
   const { destination, days, mode, season, pilgrim_type, special_needs } = body
+  const lang = getLang()
+  const t = getT()
 
   const userMessage = `Generate a packing checklist for:
 Destination: ${destination}
@@ -32,7 +35,9 @@ Return as JSON with this exact structure:
     }
   ],
   "destination_tips": ["tip1", "tip2", "tip3"]
-}`
+}${lang === 'hi' ? `
+
+LANGUAGE: Write all the text values (category names, item names, notes and destination_tips) in simple, everyday Hindi (Devanagari script). Keep the JSON keys and structure exactly as shown, and keep "priority" as "must" or "recommended" in English.` : ''}`
 
   try {
     const result = await routeAI('checklist', SYSTEM_PROMPTS.checklist, userMessage, { maxTokens: 2000 })
@@ -60,6 +65,6 @@ Return as JSON with this exact structure:
 
     return NextResponse.json({ checklist, provider: result.provider })
   } catch (err: any) {
-    return NextResponse.json({ error: err.message }, { status: 500 })
+    return NextResponse.json({ error: lang === 'hi' ? t('Could not create the checklist right now. Please try again.') : err.message }, { status: 500 })
   }
 }

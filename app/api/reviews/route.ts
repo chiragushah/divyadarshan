@@ -5,6 +5,7 @@ import { authOptions } from '@/lib/auth/options'
 import connectDB from '@/lib/mongodb/connect'
 import { Review, Temple } from '@/models'
 import { awardKarma } from '@/lib/karmaServer'
+import { getT } from '@/lib/i18n/server'
 
 export async function GET(req: NextRequest) {
   await connectDB()
@@ -36,13 +37,13 @@ export async function POST(req: NextRequest) {
   const rl = rateLimit(ip, 'reviews', { limit: 5, windowMs: 3600000 })
   if (!rl.allowed) return rateLimitResponse(rl.resetIn)
   const session = await getServerSession(authOptions)
-  if (!session?.user?.id) return NextResponse.json({ error: 'Auth required' }, { status: 401 })
+  if (!session?.user?.id) return NextResponse.json({ error: getT()('Please sign in first.') }, { status: 401 })
 
   await connectDB()
   const { temple_id, rating, body, pilgrim_tips, visit_month } = await req.json()
 
   if (!temple_id || !rating || !body) {
-    return NextResponse.json({ error: 'Missing required fields' }, { status: 400 })
+    return NextResponse.json({ error: getT()('Please give a rating and write about your experience.') }, { status: 400 })
   }
 
   // Upsert — one review per user per temple
@@ -59,13 +60,13 @@ export async function POST(req: NextRequest) {
 export async function PATCH(req: NextRequest) {
   // Mark review as helpful
   const session = await getServerSession(authOptions)
-  if (!session?.user?.id) return NextResponse.json({ error: 'Auth required' }, { status: 401 })
+  if (!session?.user?.id) return NextResponse.json({ error: getT()('Please sign in first.') }, { status: 401 })
 
   await connectDB()
   const { review_id } = await req.json()
 
   const review = await Review.findById(review_id)
-  if (!review) return NextResponse.json({ error: 'Review not found' }, { status: 404 })
+  if (!review) return NextResponse.json({ error: getT()('Review not found.') }, { status: 404 })
 
   const alreadyVoted = review.helpful_by.some(id => id.toString() === session.user!.id)
   if (alreadyVoted) {

@@ -1,0 +1,63 @@
+{
+ "info": {
+  "origin": "Gujiya belongs to a wide family of stuffed, fried dumplings found across India. Wikipedia says gujhia is very popular in Uttar Pradesh, Rajasthan, Gujarat and the Bihar-Bhojpuri region. There it is made for Chhath, Holi and Diwali. Related forms have local names. They are gughra in Gujarat and karanji in Maharashtra. They are kajjikayalu in Andhra Pradesh and garijalu in Telangana. They are karjikayi or kadubu in Karnataka, and neureo in Goa.\n\nBihar makes two kinds of pedakiya. One has khoa. The other has roasted semolina (suji) with sugar, nuts and cardamom. The dry versions are eaten most during Chhath.\n\nA popular claim says the earliest gujiya is from the 13th century. It is said to have been a jaggery-and-honey filling in wheat flour, dried in the sun. Wikipedia marks this claim with a verification warning. The other accounts cite no source. So it is not repeated as fact here.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Gujhia",
+   "https://www.outlooktraveller.com/explore/food-and-drink/story-behind-gujiya",
+   "https://thebetterindia.com/312049/how-gujiya-came-to-india-turkish-connection-history-holi-sweet-dumplings-gujia-recipe/"
+  ]
+ },
+ "variants": {
+  "braj-up": {
+   "nutrition": {
+    "portion": "1 gujiya (about 50 g)",
+    "kcal": 227,
+    "carbs_g": 20.7,
+    "protein_g": 4.2,
+    "fat_g": 14.3,
+    "sugar_g": 7.7
+   },
+   "allergens": [
+    "Milk",
+    "Gluten (wheat)",
+    "Tree nuts (almonds, cashews)"
+   ],
+   "fasting": "Not suitable for a vrat: the shell is maida and the dish is a fried flour sweet. It is a festive sweet for Holi, not a fasting food.",
+   "diabetic": "Each piece carries refined flour, khoya and added sugar. It also soaks up ghee during frying. So it is high in calories for its size. Keep to a single small piece, and eat it after a meal, not alone. A walk or some plain protein with it can soften the rise in blood sugar. You can also reduce the sugar in the filling."
+  },
+  "bihar-pedakiya": {
+   "nutrition": {
+    "portion": "1 pedakiya (about 45 g)",
+    "kcal": 202,
+    "carbs_g": 20.3,
+    "protein_g": 3.8,
+    "fat_g": 11.9,
+    "sugar_g": 6.4
+   },
+   "allergens": [
+    "Milk",
+    "Gluten (wheat)",
+    "Tree nuts (almonds, cashews)"
+   ],
+   "fasting": "Not suitable for a fast, since both the shell and the filling use wheat (maida and suji). It is an offering and festival sweet, not vrat food.",
+   "diabetic": "Maida and semolina digest quickly and the filling adds sugar, so portion size matters most; one piece is a sensible limit. Reducing the powdered sugar and eating it alongside a meal with vegetables or protein can lower the glycaemic hit."
+  },
+  "maharashtra-karanji": {
+   "nutrition": {
+    "portion": "1 karanji (about 45 g)",
+    "kcal": 187,
+    "carbs_g": 22.4,
+    "protein_g": 2.6,
+    "fat_g": 10.1,
+    "sugar_g": 9.1
+   },
+   "allergens": [
+    "Gluten (wheat)",
+    "Tree nuts (almonds, cashews)",
+    "Milk"
+   ],
+   "fasting": "Not suitable for a fast: rava and maida form the shell. It is a Diwali faral and Ganesh Chaturthi sweet, not vrat food.",
+   "diabetic": "Fresh coconut adds fibre and fat, which slows absorption a little. But the sugar or jaggery filling and the refined-flour shell still add up. Jaggery is not meaningfully lower in sugar. To limit the load, eat one small piece, use less sweetener in the filling and eat it with a meal. Milk appears only in the optional dough liquid; use water for a dairy-free shell."
+  }
+ }
+}

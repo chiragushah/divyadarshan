@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "For the abhishek of Shiva."
+  },
+  {
+   "kind": "offering",
+   "title": "Vibhuti and tirtha",
+   "note": "Take vibhuti and tirtha."
+  },
+  {
+   "kind": "offering",
+   "title": "Bilva and fruit",
+   "note": "Offer bilva leaves and fruit."
+  }
+ ]
+}

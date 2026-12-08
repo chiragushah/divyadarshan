@@ -1,0 +1,33 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "maharashtra-gujarat-sheera",
+   "note": "पारंपरिक शीरा।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "andhra-annavaram",
+   "note": "अन्नावरम शैली का गोधुमा रवा।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panjiri",
+   "variant": "punjab-atta",
+   "note": "उत्तर भारत की पंजीरी या सिन्नी।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "देवता के अभिषेक के लिए।"
+  },
+  {
+   "kind": "offering",
+   "title": "तुलसी और फल",
+   "note": "तुलसी, केले और मौसम के फल चढ़ाएँ।"
+  }
+ ]
+}

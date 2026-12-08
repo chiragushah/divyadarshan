@@ -1,8 +1,10 @@
 'use client'
 import { useEffect, useState } from 'react'
 import { X } from 'lucide-react'
+import { useT } from '@/lib/i18n/client'
 
 export default function AnnouncementBanner() {
+  const t = useT()
   const [ann, setAnn] = useState<any>(null)
   const [dismissed, setDismissed] = useState(false)
 
@@ -34,7 +36,7 @@ export default function AnnouncementBanner() {
       <p style={{ fontSize: 13, color, fontWeight: 500, flex: 1, textAlign: 'center' }}>
         {ann.message}
       </p>
-      <button onClick={() => setDismissed(true)} style={{ background: 'none', border: 'none', cursor: 'pointer', color, opacity: .6, flexShrink: 0 }}>
+      <button onClick={() => setDismissed(true)} aria-label={t('Dismiss')} title={t('Dismiss')} style={{ background: 'none', border: 'none', cursor: 'pointer', color, opacity: .6, flexShrink: 0 }}>
         <X size={15} />
       </button>
     </div>

@@ -1,0 +1,79 @@
+{
+ "info": {
+  "origin": "Karah prasad is the sacred food shared at the end of Sikh services. The Sikh Encyclopedia says the custom of offering it in the gurdwara is traced back to Guru Arjan. It gives no date. Ghee, wheat flour and sugar are weighed in equal amounts. The word karah comes from a Sanskrit word for a large boiling pan. Wikipedia quotes one scholar's view, that of W. H. McLeod. He says the Sikh practice was presumably taken from the Hindu custom of offering prasad in temples.\n\nAt Harmandir Sahib, cooks told The Tribune they use one kilogram each of ghee, atta and sugar with six litres of water. They make it fresh. At Annavaram, the idol was consecrated (installed with rites) on 6 August 1891. The Hans India describes the prasad there as wheat flour cooked with sugar, ghee and cardamom and packed in leaves. It reports ISO certification in 2019 and FSSAI certification later. A recipe site says Maharashtrian puja sheera is traditionally made in savva (1¼) proportion but gives no reason.",
+  "temples": [
+   {
+    "name": "Sri Harmandir Sahib (Golden Temple)",
+    "place": "Amritsar, Punjab",
+    "note": "According to The Tribune, karah prasad is made of atta, ghee and sugar. It is cooked in a hall attached to a kitchen along the parikrama. It is sold by coupon."
+   },
+   {
+    "name": "Sri Veera Venkata Satyanarayana Swamy Temple",
+    "place": "Annavaram, Andhra Pradesh",
+    "note": "The Hans India describes the temple's prasad as a wheat-flour sweet made with sugar, ghee and cardamom. It is packed hot in addaku (wild) leaves and is certified by FSSAI. The grain is reported as wheat flour, not rava."
+   }
+  ],
+  "sources": [
+   "https://www.thesikhencyclopedia.com/karah-prasad",
+   "https://en.wikipedia.org/wiki/Karah_Parshad",
+   "https://www.tribuneindia.com/news/amritsar/devotion-tradition-define-prashad-prep-at-golden-temple/",
+   "https://assets.thehansindia.com/andhra-pradesh/fssai-certification-for-annavaram-prasadam-903881",
+   "https://en.wikipedia.org/wiki/Satyanarayana_Temple,_Annavaram",
+   "https://madhurasrecipe.com/savva-kilo-prasadacha-sheera/",
+   "https://temple.dinamalar.com/en/new_en.php?id=1571",
+   "https://www.slurrp.com/recipes/annavaram-prasadam-1612539393",
+   "https://eastgodavari.ap.gov.in/lord-sri-veera-venkata-satya-narayana-swamy-vari-devasthanam-annavaram/"
+  ]
+ },
+ "variants": {
+  "sikh-kada-prasad": {
+   "nutrition": {
+    "portion": "1 handful of prasad (about 50 g), one-fifteenth of the recipe",
+    "kcal": 132,
+    "carbs_g": 13.6,
+    "protein_g": 0.8,
+    "fat_g": 8.1,
+    "sugar_g": 8
+   },
+   "allergens": [
+    "Gluten (wheat)"
+   ],
+   "fasting": "Wheat is a grain, so kada prasad is not suitable for Ekadashi or Navratri fasts that avoid grains. In a gurdwara it is simply received as sacrament and is not tied to a vrat.",
+   "diabetic": "One 50 g handful carries about 8 g of sugar and a lot of ghee. So a small handful is the practical portion. Eat it after a meal, not on an empty stomach. This slows the sugar rise."
+  },
+  "maharashtra-gujarat-sheera": {
+   "nutrition": {
+    "portion": "1 serving, one-ninth of the recipe (about 2/3 cup)",
+    "kcal": 514,
+    "carbs_g": 51.1,
+    "protein_g": 4.1,
+    "fat_g": 33,
+    "sugar_g": 32.4
+   },
+   "allergens": [
+    "Milk",
+    "Gluten (wheat)",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "Semolina is wheat, so this sheera is not suitable for Ekadashi or Navratri. A vrat sheera is usually made with rajgira or singhara flour instead, which is a different recipe.",
+   "diabetic": "The sava measure makes this rich, with about 32 g of sugar per serving. A smaller portion lowers the load. So do the lighter ghee and sugar amounts that the recipe itself allows. A ripe banana already adds sweetness."
+  },
+  "andhra-annavaram": {
+   "nutrition": {
+    "portion": "1 serving, one-eighth of the recipe (about 1/2 cup)",
+    "kcal": 299,
+    "carbs_g": 36.7,
+    "protein_g": 3.5,
+    "fat_g": 16,
+    "sugar_g": 20.4
+   },
+   "allergens": [
+    "Milk",
+    "Gluten (wheat)",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "Cracked wheat is a grain. So this prasadam is not suitable for Ekadashi or Navratri fasts that avoid grains.",
+   "diabetic": "Broken wheat keeps more fibre than fine semolina. But it has about 20 g of sugar per serving, so a small portion is still sensible. Using jaggery does not meaningfully reduce the sugar load."
+  }
+ }
+}

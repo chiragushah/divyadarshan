@@ -1,0 +1,45 @@
+{
+ "info": {
+  "origin": "These are two different sweets with different histories. Narkel naru is a ball of coconut and jaggery. It is prepared for Lakshmi Puja in Bengal. One writer says the puja \"feels incomplete without narkel naru\". The writer says there is no clear reason for it in the scriptures, and the custom rests on what elders handed down. The writer also says the word naru comes from laddu. Bong Eats links it to Bijoya Dashami. It says chhana sandesh is much newer than coconut-and-jaggery sweets.\n\nSandesh is a medieval Bengali word. Wikipedia says it appears in Krittibas's Ramayana, most likely as solidified kheer. Scroll reports that Chitrita Banerji reads the sandesh in the Chaitanyacharitamrita as sweetened pellets (small balls) of khoya kheer. Banerji says the name commonly meant the chhana sweet only by the second half of the 19th century. Scroll presents a Portuguese origin for chhana in the 16th century as the theory that has lasted longest, not as settled fact. Nolen gur versions use the first sap of the date palm in winter.",
+  "sources": [
+   "https://www.hindu-blog.com/2024/01/narkel-naru-dish-lakshmi-puja-bengal.html",
+   "https://bongeats.com/recipe/naru",
+   "https://en.wikipedia.org/wiki/Sandesh_",
+   "https://scroll.in/magazine/858633/",
+   "https://www.outlookindia.com/traveller/cuisine/a-sweet-winter-treat-from-bengal-nolen-gurer-sandesh/"
+  ]
+ },
+ "variants": {
+  "bengal": {
+   "nutrition": {
+    "portion": "1 narkel naru (about 28 g) plus 1 sandesh (about 19 g), about 47 g together",
+    "kcal": 150,
+    "carbs_g": 17.4,
+    "protein_g": 2.8,
+    "fat_g": 8.3,
+    "sugar_g": 14.3
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (pistachio)"
+   ],
+   "fasting": "Neither sweet contains grains, pulses or salt. Naru is coconut and jaggery. Sandesh is milk, sugar and pistachio. Milk sweets are accepted in most fasts. Check that your household accepts jaggery and sugar on the day.",
+   "diabetic": "The sugar load comes mostly from the jaggery in the naru (about 12 g sugar). The sandesh is lighter in sugar if made with little added sweetener. One naru or one sandesh, not both, is a more measured portion."
+  },
+  "assam-narikol-laru": {
+   "nutrition": {
+    "portion": "1 laru (about 20 g), one-fifteenth of the batch",
+    "kcal": 76,
+    "carbs_g": 8.7,
+    "protein_g": 0.4,
+    "fat_g": 4.7,
+    "sugar_g": 7.5
+   },
+   "fasting": "Coconut and sugar only, so it suits fasts that allow sugar and coconut. Leave out the ghee if you avoid dairy.",
+   "diabetic": "Small and mostly sugar and coconut; one laru is about 7 g of sugar.",
+   "allergens": [
+    "Milk"
+   ]
+  }
+ }
+}

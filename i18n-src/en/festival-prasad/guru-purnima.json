@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "From the guru’s worship."
+  },
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "maharashtra-gujarat-sheera",
+   "note": "A sweet offered at the guru’s feet."
+  },
+  {
+   "kind": "offering",
+   "title": "Flowers at the guru’s feet",
+   "note": "Offer flowers and fruit at the guru’s feet."
+  }
+ ]
+}

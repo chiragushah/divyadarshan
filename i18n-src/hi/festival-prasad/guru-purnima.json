@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "गुरु की पूजा से।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "maharashtra-gujarat-sheera",
+   "note": "गुरु के चरणों में चढ़ाई जाने वाली मिठाई।"
+  },
+  {
+   "kind": "offering",
+   "title": "गुरु के चरणों में फूल",
+   "note": "गुरु के चरणों में फूल और फल चढ़ाएँ।"
+  }
+ ]
+}

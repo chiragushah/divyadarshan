@@ -1,0 +1,52 @@
+{
+ "info": {
+  "origin": "The word panchamrita is Sanskrit for the \"five amritas\". Apte's dictionary (1965), cited on Wikipedia, defines it as a set of five sweet things used in the worship of deities. The same page describes the abhisheka. It starts with ghee poured on the idol's head. Milk, curd, honey and sugar follow. No dated Vedic, Puranic or Agamic reference was found in the sources opened. So no early date is claimed.\n\nPalani's panchamirtham is a separate temple tradition. The News Minute calls it an abhisheka prasadam of the Arulmigu Dhandayuthapani Swamy Temple. The temple's Joint Commissioner applied for a Geographical Indication in June 2016. In August 2019 the Press Information Bureau announced the GI tag. It said this was the first time a temple prasadam from Tamil Nadu had received one. The PIB lists banana, jaggery, cow ghee, honey and cardamom in a fixed proportion. Dates and sugar candy are added. It was first made on the hill. In 2008 a production centre opened at the foothills, under the guidance of CFTRI Mysuru.",
+  "temples": [
+   {
+    "name": "Arulmigu Dhandayuthapani Swamy Temple",
+    "place": "Palani, Tamil Nadu",
+    "note": "Palani Panchamirtham is the temple's abhisheka prasadam for devotees. It is made from banana, jaggery, cow ghee, honey and cardamom. The PIB reported it as the first Tamil Nadu temple prasadam to receive a GI tag (2019)."
+   }
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Panchamrita",
+   "https://pib.gov.in/PressReleasePage.aspx?PRID=1582173",
+   "https://www.thenewsminute.com/article/tamil-nadu-s-palani-panchamirtham-prasadam-given-gi-tag-107226"
+  ]
+ },
+ "variants": {
+  "north-maharashtra": {
+   "nutrition": {
+    "portion": "1 prasad spoonful, one-eleventh of the recipe (about 40 g)",
+    "kcal": 49,
+    "carbs_g": 6.2,
+    "protein_g": 1.2,
+    "fat_g": 2.3,
+    "sugar_g": 5.9
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (almonds, optional)"
+   ],
+   "fasting": "It has no grain, pulse or salt. So it suits most vrats, such as Ekadashi, Mondays and Janmashtami. If your household's fast restricts nuts, use makhana instead. Keep the tulsi for Vishnu or Krishna offerings.",
+   "jain": "Honey is not used by many Jain households; leave it out and add a little extra mishri if needed. Milk, curd and ghee are fine.",
+   "diabetic": "A spoonful has around 6 g of sugar, mostly from honey, mishri and milk. So the portion size is what matters. Use only a few spoonfuls and leave out the extra raisins to keep it modest. Honey does not lower the effect on blood sugar compared with sugar."
+  },
+  "palani-tamil": {
+   "nutrition": {
+    "portion": "1 small cup, one-seventh of the recipe (about 85 g)",
+    "kcal": 202,
+    "carbs_g": 41.8,
+    "protein_g": 0.9,
+    "fat_g": 4.7,
+    "sugar_g": 34.4
+   },
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "It suits most fasts, because it has no grain, pulse or salt. Palani's own panchamirtham is a fruit-and-sugar preparation. Skip the optional dry ginger if your fast restricts it.",
+   "jain": "Honey is avoided by many Jain households; leave it out and use a little extra jaggery or date. The rest fits as written.",
+   "diabetic": "A small cup holds about 34 g of sugar from banana, dates, jaggery and honey. So it is a very concentrated sweet. A teaspoon or two as prasad is more practical than a full cup. Mash in less jaggery, and use bananas that are ripe but not overripe. This lowers the sugar a little."
+  }
+ }
+}

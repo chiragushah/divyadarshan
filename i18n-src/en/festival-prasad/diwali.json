@@ -1,0 +1,51 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheel-batasha",
+   "variant": "north-india-lakshmi",
+   "note": "The core Lakshmi Puja offering across North and West India."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheel-batasha",
+   "variant": "bengal-muri-moa",
+   "note": "Bengal and Odisha offer puffed rice bound with jaggery."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "Used to bathe the Lakshmi–Ganesha idols."
+  },
+  {
+   "kind": "recipe",
+   "dish": "diwali-faral",
+   "variant": "maharashtra",
+   "note": "The Maharashtrian faral plate, offered before it is eaten."
+  },
+  {
+   "kind": "recipe",
+   "dish": "gujiya",
+   "variant": "maharashtra-karanji",
+   "note": "Karanji is the centrepiece of the Maharashtra faral."
+  },
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "maharashtra-gujarat-sheera",
+   "note": "Gujarati and Marwari homes offer sheera at the Chopda Pujan."
+  },
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "bengal-bhoger-khichuri",
+   "note": "Bengal’s Kali Puja bhog."
+  },
+  {
+   "kind": "offering",
+   "title": "Coconut and lotus for Lakshmi",
+   "note": "Place a whole coconut with its tuft (shrifal) on the kalash and offer a lotus or marigold at Lakshmi’s feet."
+  }
+ ]
+}

@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { useRouter, useSearchParams, usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
+import { useT, useLang } from '@/lib/i18n/client'
 
 const FILTER_GROUPS = [
   {
@@ -42,6 +43,8 @@ const FILTER_GROUPS = [
 ]
 
 export default function FilterBar() {
+  const t = useT()
+  const lang = useLang()
   const router = useRouter()
   const pathname = usePathname()
   const searchParams = useSearchParams()
@@ -73,7 +76,7 @@ export default function FilterBar() {
             !activeCategory ? 'border-crimson-800 font-semibold' : 'border-transparent hover:text-gray-900',
           )}
           style={{ color: !activeCategory ? 'var(--crimson)' : 'var(--muted)', fontFamily: 'var(--font-sans)' }}>
-          All
+          {t('All')}
         </button>
 
         {FILTER_GROUPS.map(group => {
@@ -89,7 +92,9 @@ export default function FilterBar() {
                 color: isGroupActive ? 'var(--crimson)' : 'var(--muted)',
                 fontFamily: 'var(--font-sans)',
               }}>
-                {isGroupActive ? activeCategory.split(' ').slice(-1)[0] : group.label}
+                {isGroupActive
+                  ? (lang === 'en' ? activeCategory.split(' ').slice(-1)[0] : t(group.options.find(o => o.cat === activeCategory)?.label ?? activeCategory))
+                  : t(group.label)}
                 <span className="text-[8px] opacity-50">▾</span>
               </button>
 
@@ -101,7 +106,7 @@ export default function FilterBar() {
                       className="flex items-center gap-2.5 w-full px-4 py-2.5 text-left hover:bg-ivory-100 transition-colors text-sm"
                       style={{ color: opt.cat === activeCategory ? 'var(--crimson)' : 'var(--ink)', fontWeight: opt.cat === activeCategory ? '600' : '400', fontFamily: 'var(--font-sans)' }}>
                       <span className={cn('w-1.5 h-1.5 rounded-full flex-shrink-0', opt.cat === activeCategory ? 'bg-crimson-800' : 'bg-stone-300')} />
-                      {opt.label}
+                      {t(opt.label)}
                     </button>
                   ))}
                 </div>

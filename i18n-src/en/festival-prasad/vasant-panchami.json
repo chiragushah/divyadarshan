@@ -1,0 +1,32 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "maharashtra-gujarat-sheera",
+   "note": "Make it yellow with saffron or turmeric — the colour of the day (kesari sheera)."
+  },
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "bengal-bhoger-khichuri",
+   "note": "Bengali Saraswati Puja bhog."
+  },
+  {
+   "kind": "recipe",
+   "dish": "labra",
+   "variant": "bengal",
+   "note": "Served with the khichuri."
+  },
+  {
+   "kind": "offering",
+   "title": "Yellow flowers and boroi",
+   "note": "Offer marigold and mustard flowers; Bengal offers boroi (plum) only after the puja."
+  },
+  {
+   "kind": "offering",
+   "title": "Books, pen and ink",
+   "note": "Keep books, instruments and pens at the Goddess’s feet and do not study on the day."
+  }
+ ]
+}

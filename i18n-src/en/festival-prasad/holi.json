@@ -1,0 +1,39 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "gujiya",
+   "variant": "braj-up",
+   "note": "Offered first to Krishna and Radha in Braj."
+  },
+  {
+   "kind": "recipe",
+   "dish": "thandai",
+   "variant": "braj-up",
+   "note": "The Holi drink of Mathura and Varanasi."
+  },
+  {
+   "kind": "recipe",
+   "dish": "makhan-mishri",
+   "variant": "braj",
+   "note": "Krishna’s signature offering."
+  },
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "maharashtra",
+   "note": "Thrown into the Holika Dahan fire as naivedya."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "For the abhishek of Krishna."
+  },
+  {
+   "kind": "offering",
+   "title": "Petals and gulal",
+   "note": "Offer flower petals (Phoolon ki Holi) and natural herbal gulal to the deity before playing with colour."
+  }
+ ]
+}

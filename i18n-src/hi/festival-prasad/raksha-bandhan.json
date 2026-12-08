@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "narali-bhat",
+   "variant": "maharashtra-konkan",
+   "note": "नारियल पूर्णिमा का मीठा नारियल भात।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "ghewar",
+   "variant": "rajasthan",
+   "note": "राजस्थान की रक्षा बंधन की मिठाई।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "खीर एक आम मिठाई है।"
+  },
+  {
+   "kind": "offering",
+   "title": "तिलक के लिए चावल और हल्दी",
+   "note": "तिलक के लिए चावल, हल्दी और कुमकुम मिलाएँ।"
+  }
+ ]
+}

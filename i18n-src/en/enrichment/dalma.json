@@ -1,0 +1,58 @@
+{
+ "info": {
+  "origin": "Dalma is Odisha's lentil-and-vegetable dish. The name Dalama appears in the Orissa Review's list of the Jagannath temple's daily bhogas. The list of the temple's 56 items on shreekhetra.com describes it as a typical Odia dish. It mixes several dals with vegetables such as eggplant, pumpkin, sweet potato and coconut. Wikipedia's Mahaprasad page lists dali (lentils) among the cooked items offered in earthen pots. No dated early reference to dalma was found, so its age is not claimed.\n\nTemple and home versions differ. Sources on the Puri kitchen say onion, garlic, potato and tomato are not used. Several sources also leave out chillies. The site shreekhetra.com lists green and red chilli among the items not allowed for Mahaprasad. Outlook Traveller says no chillies or spices and no papaya. Free Press Journal says the only spices used are cumin, black pepper, cardamom, clove and cinnamon. Home dalma is described more freely. The Pioneer lists raw banana, pumpkin, papaya, brinjal, yam or drumstick. It says roasted cumin and ghee are often added at the end. Slurrp says home versions change from family to family.",
+  "temples": [
+   {
+    "name": "Shri Jagannath Temple",
+    "place": "Puri, Odisha",
+    "note": "The Orissa Review names Dalama among the daily bhogas. The site shreekhetra.com describes it as dal with vegetables such as brinjal, pumpkin, sweet potato and coconut. In the sources opened, the lists of ingredients the temple kitchen does not use include chillies."
+   }
+  ],
+  "sources": [
+   "https://magazines.odisha.gov.in/Orissareview/june2006/engpdf/14-15.pdf",
+   "https://shreekhetra.com/chappan-bhoga-jagannath.html",
+   "https://shreekhetra.com/srikitchen.html",
+   "https://outlooktraveller.com/amp/story/explore/food-and-drink/puri-divine-feast",
+   "https://www.hinduismtoday.com/hpi/?p=12489",
+   "https://www.freepressjournal.in/amp/weekend/step-inside-puris-rosha-ghara-the-sacred-kitchen-feeding-thousands-daily",
+   "https://bhubaneswarbuzz.com/?p=7232",
+   "https://dailypioneer.com/sunday-edition/the-cuisine-of-mahaprasad-memory-and-devotion",
+   "https://www.slurrp.com/article/dalma-odishas-lentil-dish-beloved-by-lord-jagannath-and-his-devotees-alike-1687163768159",
+   "https://en.wikipedia.org/wiki/Mahaprasad_"
+  ]
+ },
+ "variants": {
+  "odisha": {
+   "nutrition": {
+    "portion": "1 serving, one-sixth of the recipe (about 175 g)",
+    "kcal": 217,
+    "carbs_g": 34,
+    "protein_g": 8.6,
+    "fat_g": 6.2,
+    "sugar_g": 6.5
+   },
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "This is not suitable for a fast. It is built on toor and moong dal and uses ordinary salt. Dal is not allowed on grain-free fasts. A vrat vegetable dish would be a different recipe, such as raw banana and pumpkin with rock salt.",
+   "jain": "Jain households avoid root vegetables. So replace the elephant-foot yam or sweet potato with more pumpkin, raw banana or papaya. Use dry ginger powder instead of fresh ginger. Check that the hing is plain and from a source your household accepts.",
+   "diabetic": "Dalma is made of lentils and many vegetables, with about 6 g of sugar per serving. So it is on the gentler end of this group. Go easy on the pinch of sugar or jaggery. Eat it with a vegetable side, not a large amount of rice. This keeps the load lower."
+  },
+  "odisha-habisa-kartika": {
+   "nutrition": {
+    "portion": "1 serving (about 350 g), one-fifth of the recipe",
+    "kcal": 275,
+    "carbs_g": 36.1,
+    "protein_g": 8.5,
+    "fat_g": 11.5,
+    "sugar_g": 2
+   },
+   "fasting": "It contains moong dal and vegetables. The Habisa month is its own vegetarian practice, not a grain-free vrat.",
+   "diabetic": "Low in sugar. Dal and tubers raise blood sugar slowly; keep the rice portion beside it small.",
+   "allergens": [
+    "Milk"
+   ],
+   "jain": "Uses taro, yam, raw banana and ginger (roots and tubers); not suitable as written for Jain households."
+  }
+ }
+}

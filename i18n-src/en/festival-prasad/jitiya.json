@@ -1,0 +1,16 @@
+{
+ "intro": "The paran (fast-breaking) meal at Jitiya varies by family and region. Ask the elders at home for the traditional menu.",
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "A sweet offering is common."
+  },
+  {
+   "kind": "offering",
+   "title": "Offerings to Jimutavahana",
+   "note": "Offer fruit and flowers to Jimutavahana."
+  }
+ ]
+}

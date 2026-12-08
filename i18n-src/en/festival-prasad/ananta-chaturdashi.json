@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "modak",
+   "variant": "maharashtra",
+   "note": "The offering to Ganesha at the visarjan."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "For the abhishek of Vishnu."
+  },
+  {
+   "kind": "offering",
+   "title": "The anant sacred thread",
+   "note": "The 14-knotted thread is tied on the wrist after the puja and worn for 14 days."
+  },
+  {
+   "kind": "offering",
+   "title": "Fourteen-fold offerings",
+   "note": "Offer 14 pieces each of puri or sweet items, one for each loka."
+  }
+ ]
+}

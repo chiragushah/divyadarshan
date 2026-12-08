@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kanya-pujan",
+   "variant": "up-delhi",
+   "note": "अष्टमी / नवमी पर नौ कन्याओं को भोग।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kanya-pujan",
+   "variant": "punjab-himachal",
+   "note": "आटे के हलवे वाला पंजाबी–पहाड़ी रूप।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "देवी के अभिषेक के लिए।"
+  },
+  {
+   "kind": "offering",
+   "title": "घटस्थापना के जौ के अंकुर (जवारे)",
+   "note": "पहले दिन मिट्टी की थाली में जौ बोएँ, रोज़ पानी दें और आख़िरी दिन हरे अंकुर देवी को चढ़ाएँ।"
+  }
+ ]
+}

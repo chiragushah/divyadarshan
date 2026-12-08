@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "kerala-ada-pradhaman",
+   "note": "The classic Kerala temple payasam."
+  },
+  {
+   "kind": "recipe",
+   "dish": "appam",
+   "variant": "kerala-unniyappam",
+   "note": "Kerala temple offering for Bhagavathy."
+  },
+  {
+   "kind": "offering",
+   "title": "Vadakkunnathan and Bhagavathy offerings",
+   "note": "Offer ghee, flowers and coconut at the shrines in the traditional temple order."
+  }
+ ]
+}

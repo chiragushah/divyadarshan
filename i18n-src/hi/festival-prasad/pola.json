@@ -1,0 +1,15 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "maharashtra",
+   "note": "सजे हुए बैलों को खिलाया जाता है।"
+  },
+  {
+   "kind": "offering",
+   "title": "अनाज और गुड़",
+   "note": "पूजा के बाद बैलों को गुड़ और अनाज खिलाएँ।"
+  }
+ ]
+}

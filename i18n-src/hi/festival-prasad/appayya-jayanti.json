@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "शिव के अभिषेक के लिए।"
+  },
+  {
+   "kind": "offering",
+   "title": "विभूति और तीर्थ",
+   "note": "विभूति और तीर्थ ग्रहण करें।"
+  },
+  {
+   "kind": "offering",
+   "title": "बेलपत्र और फल",
+   "note": "बेलपत्र और फल चढ़ाएँ।"
+  }
+ ]
+}

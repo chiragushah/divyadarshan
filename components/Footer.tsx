@@ -1,7 +1,9 @@
 import Link from 'next/link'
 import Logo from '@/components/Logo'
+import { getT } from '@/lib/i18n/server'
 
 export default function Footer() {
+  const t = getT()
   return (
     <footer style={{
       background: '#FFFFFF',
@@ -19,18 +21,18 @@ export default function Footer() {
               marginTop: 16, fontSize: 14, color: '#888888', lineHeight: 1.7, maxWidth: 280,
               fontFamily: "'Inter', sans-serif",
             }}>
-              India's most complete temple discovery platform. Explore 356+ sacred temples, plan pilgrimages and track your yatra journey.
+              {t("India's most complete temple discovery platform. Explore 356+ sacred temples, plan pilgrimages and track your yatra journey.")}
             </p>
             {/* Tagline */}
             <p style={{ marginTop: 12, fontSize: 12, color: '#C0570A', fontFamily: "'Inter', sans-serif", letterSpacing: '0.05em' }}>
-              Jai Shree Ram
+              {t('Jai Shree Ram')}
             </p>
           </div>
 
           {/* Explore */}
           <div>
             <p style={{ fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em', color: '#AAAAAA', marginBottom: 16, fontFamily: "'Inter', sans-serif" }}>
-              Explore
+              {t('Explore')}
             </p>
             {[
               { href: '/explore', label: 'Temple Directory' },
@@ -38,7 +40,7 @@ export default function Footer() {
               { href: '/calendar', label: 'Festival Calendar' },
             ].map(link => (
               <Link key={link.href} href={link.href} style={{ display: 'block', fontSize: 14, color: '#555555', textDecoration: 'none', marginBottom: 10, fontFamily: "'Inter', sans-serif", transition: 'color 0.15s' }}>
-                {link.label}
+                {t(link.label)}
               </Link>
             ))}
           </div>
@@ -46,7 +48,7 @@ export default function Footer() {
           {/* Plan */}
           <div>
             <p style={{ fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em', color: '#AAAAAA', marginBottom: 16, fontFamily: "'Inter', sans-serif" }}>
-              Plan
+              {t('Plan')}
             </p>
             {[
               { href: '/plan', label: 'AI Yatra Planner' },
@@ -55,7 +57,7 @@ export default function Footer() {
               { href: '/yatra/group', label: 'Group Yatras' },
             ].map(link => (
               <Link key={link.href} href={link.href} style={{ display: 'block', fontSize: 14, color: '#555555', textDecoration: 'none', marginBottom: 10, fontFamily: "'Inter', sans-serif" }}>
-                {link.label}
+                {t(link.label)}
               </Link>
             ))}
           </div>
@@ -63,7 +65,7 @@ export default function Footer() {
           {/* My Yatra */}
           <div>
             <p style={{ fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.1em', color: '#AAAAAA', marginBottom: 16, fontFamily: "'Inter', sans-serif" }}>
-              My Yatra
+              {t('My Yatra')}
             </p>
             {[
               { href: '/profile', label: 'My Profile' },
@@ -72,7 +74,7 @@ export default function Footer() {
               { href: '/yatra/split', label: 'Group Split' },
             ].map(link => (
               <Link key={link.href} href={link.href} style={{ display: 'block', fontSize: 14, color: '#555555', textDecoration: 'none', marginBottom: 10, fontFamily: "'Inter', sans-serif" }}>
-                {link.label}
+                {t(link.label)}
               </Link>
             ))}
           </div>
@@ -83,12 +85,12 @@ export default function Footer() {
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
             <Logo variant="mark" size="sm" />
             <p style={{ fontSize: 13, color: '#AAAAAA', fontFamily: "'Inter', sans-serif" }}>
-              © {new Date().getFullYear()} DivyaDarshanam. Crafted with devotion by Dynaimers Consulting.
+              © {new Date().getFullYear()} DivyaDarshanam. {t('Crafted with devotion by Dynaimers Consulting.')}
             </p>
           </div>
           <div style={{ display: 'flex', gap: 20 }}>
             {['Privacy', 'Terms', 'Contact'].map(l => (
-              <Link key={l} href="#" style={{ fontSize: 13, color: '#AAAAAA', textDecoration: 'none', fontFamily: "'Inter', sans-serif" }}>{l}</Link>
+              <Link key={l} href="#" style={{ fontSize: 13, color: '#AAAAAA', textDecoration: 'none', fontFamily: "'Inter', sans-serif" }}>{t(l)}</Link>
             ))}
           </div>
         </div>

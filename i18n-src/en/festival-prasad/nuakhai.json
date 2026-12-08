@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "odisha-khiri",
+   "note": "Cooked from the new rice and offered to Samaleswari."
+  },
+  {
+   "kind": "recipe",
+   "dish": "pitha",
+   "variant": "odisha-arisa",
+   "note": "Arisa pitha — the Odia festival cake."
+  },
+  {
+   "kind": "offering",
+   "title": "Nua anna (new rice)",
+   "note": "The first rice of the harvest is cooked, offered to the deity at the auspicious hour (nua), and then eaten by the family together."
+  }
+ ]
+}

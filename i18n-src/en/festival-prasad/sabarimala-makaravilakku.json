@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "aravana-payasam",
+   "variant": "kerala",
+   "note": "The famous Sabarimala aravana."
+  },
+  {
+   "kind": "recipe",
+   "dish": "appam",
+   "variant": "kerala-unniyappam",
+   "note": "Sabarimala’s second prasad."
+  },
+  {
+   "kind": "offering",
+   "title": "Neyyabhishekam ghee",
+   "note": "Pilgrims carry ghee in a coconut shell (neythenga) in their irumudi; the ghee is poured on Ayyappa and a share of it returns as prasad."
+  },
+  {
+   "kind": "offering",
+   "title": "Vibhuti and tulsi",
+   "note": "Receive vibhuti and tulsi at the sannidhanam."
+  }
+ ]
+}

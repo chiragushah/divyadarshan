@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "Abhishek at dusk."
+  },
+  {
+   "kind": "offering",
+   "title": "Bilva leaves and vibhuti",
+   "note": "Offer bilva and smear vibhuti on the linga."
+  },
+  {
+   "kind": "offering",
+   "title": "Fruit",
+   "note": "Offer fruits after the abhishek."
+  }
+ ]
+}

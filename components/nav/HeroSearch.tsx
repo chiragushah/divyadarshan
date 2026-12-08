@@ -2,8 +2,10 @@
 import { useState, useCallback } from 'react'
 import { useRouter } from 'next/navigation'
 import { Search, Loader2 } from 'lucide-react'
+import { useT } from '@/lib/i18n/client'
 
 export default function HeroSearch() {
+  const t = useT()
   const [query, setQuery] = useState('')
   const [results, setResults] = useState<any[]>([])
   const [loading, setLoading] = useState(false)
@@ -63,14 +65,15 @@ export default function HeroSearch() {
             value={query}
             onChange={handleChange}
             onFocus={() => results.length > 0 && setShowDropdown(true)}
-            placeholder="Search temples, deities, states, circuits…"
+            placeholder={t('Search temples, deities, states, circuits…')}
+            aria-label={t('Search temples, deities, states, circuits…')}
             className="flex-1 px-4 py-4 text-sm bg-transparent outline-none"
             style={{ color: 'var(--ink)', fontFamily: 'var(--font-sans)' }}
           />
           <button type="submit"
             className="m-1.5 px-6 py-2.5 rounded-xl text-sm font-semibold"
             style={{ background: 'var(--crimson)', color: '#FAF7F2', fontFamily: 'var(--font-sans)' }}>
-            Search
+            {t('Search')}
           </button>
         </div>
       </form>
@@ -95,14 +98,14 @@ export default function HeroSearch() {
               </div>
               {r.has_live && (
                 <span className="ml-auto text-xs font-semibold px-2 py-0.5 rounded"
-                  style={{ background: '#FFEBEE', color: 'var(--live)' }}>Live</span>
+                  style={{ background: '#FFEBEE', color: 'var(--live)' }}>{t('Live')}</span>
               )}
             </button>
           ))}
           <button className="w-full text-left px-4 py-2.5 text-xs font-medium"
             style={{ color: 'var(--crimson)', borderTop: '1px solid var(--border)' }}
             onClick={() => { router.push(`/explore?q=${encodeURIComponent(query)}`); setShowDropdown(false) }}>
-            See all results for "{query}" →
+            {t('See all results for "{q}"', { q: query })} →
           </button>
         </div>
       )}

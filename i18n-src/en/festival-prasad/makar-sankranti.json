@@ -1,0 +1,51 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "tilgul",
+   "variant": "maharashtra-ladoo",
+   "note": "Exchanged with “til-gul ghya, god god bola”."
+  },
+  {
+   "kind": "recipe",
+   "dish": "tilgul",
+   "variant": "gujarat-chikki",
+   "note": "Uttarayan chikki in Gujarat."
+  },
+  {
+   "kind": "recipe",
+   "dish": "tilgul",
+   "variant": "karnataka-ellu-bella",
+   "note": "Ellu-bella in Karnataka."
+  },
+  {
+   "kind": "recipe",
+   "dish": "sweet-pongal",
+   "variant": "tamil-sakkarai",
+   "note": "Sakkarai pongal offered to Surya."
+  },
+  {
+   "kind": "recipe",
+   "dish": "pitha",
+   "variant": "bengal-patishapta",
+   "note": "Bengal’s patishapta at Poush Sankranti."
+  },
+  {
+   "kind": "recipe",
+   "dish": "pitha",
+   "variant": "assam-til-pitha",
+   "note": "Assam’s til pitha."
+  },
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "maharashtra-datta",
+   "note": "Khichdi is the Sankranti dish in many North Indian homes."
+  },
+  {
+   "kind": "offering",
+   "title": "Sugarcane and winter produce",
+   "note": "Offer sugarcane, sweet potato, peanuts and other winter produce."
+  }
+ ]
+}

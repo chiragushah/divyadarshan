@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "Offered after the havan."
+  },
+  {
+   "kind": "offering",
+   "title": "Havan prasad",
+   "note": "Offer ghee, sesame and herbs in the havan and distribute the ash (vibhuti) afterwards."
+  },
+  {
+   "kind": "offering",
+   "title": "Fruit, jaggery, tulsi and flowers",
+   "note": "Offer simple fruit and jaggery, with tulsi and five types of flowers, at Gayatri’s image."
+  }
+ ]
+}

@@ -3,6 +3,7 @@ import { getServerSession } from 'next-auth'
 import { authOptions } from '@/lib/auth/options'
 import connectDB from '@/lib/mongodb/connect'
 import { TripPlanRequest } from '@/models/TripPlanRequest'
+import { getT } from '@/lib/i18n/server'
 
 export const dynamic = 'force-dynamic'
 
@@ -18,7 +19,7 @@ export async function POST(req: NextRequest) {
   } = body
 
   if (!name || !email || !from || !to) {
-    return NextResponse.json({ error: 'Name, email, from and to are required' }, { status: 400 })
+    return NextResponse.json({ error: getT()('Name, email, from and to are required') }, { status: 400 })
   }
 
   await connectDB()

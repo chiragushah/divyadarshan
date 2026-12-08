@@ -1,0 +1,34 @@
+{
+ "info": {
+  "origin": "Aravana is the payasam of the Sabarimala Ayyappa temple. Onmanorama reports that Sabarimala's aravana is the most popular of the temple payasams. It uses almost the same ingredients as the others. But it is prepared differently, and this gives it its own taste. A 2025 Onmanorama feature says it is cooked for the noon Uchha Pooja. Devotees can get it in cans to take home. No dated early mention of aravana was found in the sources opened. So its beginnings are not stated here.\n\nThe name became a legal question in 2018. The Travancore Devaswom Board's commissioner, N. Vasu, said aravana is not a brand. He said it is the blessing given to the Ayyappa devotee. This came after reports that a company had applied for a trademark in 2007. The Board had said then that it would file its own application. The report says it never did. The same report says sales of aravana and appam in the two-month season are over Rs 100 crore.",
+  "temples": [
+   {
+    "name": "Sabarimala Sree Dharma Sastha (Ayyappa) Temple",
+    "place": "Sabarimala, Pathanamthitta district, Kerala",
+    "note": "Onmanorama (2025) says aravana is cooked for the noon Uchha Pooja. Devotees can get it in cans to take home."
+   }
+  ],
+  "sources": [
+   "https://www.onmanorama.com/news/kerala/2018/11/08/sabarimala-aravana-patent.html",
+   "https://www.onmanorama.com/food/features/2025/12/11/sabarimala-prasadam-significance.html"
+  ]
+ },
+ "variants": {
+  "kerala": {
+   "nutrition": {
+    "portion": "1 serving, one-eighth of the recipe (a small bowl)",
+    "kcal": 359,
+    "carbs_g": 59.6,
+    "protein_g": 1.8,
+    "fat_g": 13,
+    "sugar_g": 43.1
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "It is built on cooked rice and a very large amount of jaggery. So it is not suitable for grain-free fasts. Pilgrims keeping the 41-day vratham eat it as prasad. But I have not verified a fasting-day version.",
+   "diabetic": "About 43 g of sugar per serving, mostly jaggery; this is a dense sweet meant to be eaten in very small amounts. A spoonful or two is the realistic portion, and not on its own."
+  }
+ }
+}

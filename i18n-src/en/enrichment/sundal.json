@@ -1,0 +1,62 @@
+{
+ "info": {
+  "origin": "Sundal is a salad of pulses or grains. It is offered as naivedyam during Navaratri and Golu. DT Next says a different kind is offered on each day of the festival. It links the nine kinds to the nine planets, and says they are offered to please the planets. A food article on Slurrp says the snack is of Tamil origin. It says the earliest known use was as an offering to the main deities in temples, before it was given to devotees. The article gives no source for this claim.\n\nAccording to BiblioAsia, the golu display itself is traced to the royal Navaratri celebrations of the Vijayanagara kingdom in the 14th century. It was very popular at the courts of Thanjavur and Pudukkottai. Guests leave with a thamboolam tray of kumkum, turmeric and betel leaves. Prasadam is served to visitors. No dated early reference to sundal itself was found.",
+  "temples": [
+   {
+    "name": "Varadaraja Perumal Temple",
+    "place": "Kanchipuram, Tamil Nadu",
+    "note": "A temple-prasadam guide on hindutone.com says the temple provides sundal and payasam on Vaikuntha Ekadashi (single source)."
+   },
+   {
+    "name": "Rajagopalaswamy Temple",
+    "place": "Mannargudi, Tamil Nadu",
+    "note": "The same guide lists panchamirtham and sundal among the offerings highlighted on Vaikuntha Ekadashi (single source)."
+   }
+  ],
+  "sources": [
+   "https://www.dtnext.in/lifestyletopnews/2016/10/02/nine-days-of-fasting-and-feasting",
+   "https://www.slurrp.com/article/sundal-for-golu-origins-and-history-of-the-south-indian-navratri-staple-1728465724531",
+   "https://biblioasia.nlb.gov.sg/vol-15/issue-3/oct-dec-2019/navaratri-golu/",
+   "https://hindutone.com/temples/temple-prasadams-offered-on-vaikuntha-ekadashi-across-india/",
+   "https://newstodaynet.com/2025/09/22/navarathri-sundals-a-chennai-tradition-of-devotion-and-flavour/",
+   "https://www.subbuskitchen.com/navratri-recipes-sundal-recipes",
+   "https://en.wikipedia.org/wiki/Golu_"
+  ]
+ },
+ "variants": {
+  "tamil-nadu": {
+   "nutrition": {
+    "portion": "1 small cup, one-seventh of the recipe (about 75 g cooked)",
+    "kcal": 159,
+    "carbs_g": 19.3,
+    "protein_g": 6.3,
+    "fat_g": 6.7,
+    "sugar_g": 3.4
+   },
+   "allergens": [
+    "Mustard",
+    "Sesame"
+   ],
+   "fasting": "Chickpeas are a pulse, so this is not suitable for a fast that avoids pulses, such as Ekadashi. It is typically made as the Navratri golu offering shared with guests rather than as fasting food.",
+   "diabetic": "It has no added sugar. The protein and fibre in chickpeas make it one of the gentler festival snacks. But the carbohydrate from chickpeas still counts. Keep to the small cup and go easy on the coconut and oil."
+  },
+  "andhra-guggillu": {
+   "nutrition": {
+    "portion": "1 small cup, one-seventh of the recipe (about 75 g cooked)",
+    "kcal": 160,
+    "carbs_g": 19.9,
+    "protein_g": 6.4,
+    "fat_g": 6.6,
+    "sugar_g": 3.4
+   },
+   "allergens": [
+    "Mustard",
+    "Peanuts",
+    "Milk"
+   ],
+   "fasting": "Chickpeas are a pulse, so this is not suitable for a fast that avoids pulses or grains. It is usually made as an offering to be shared, not as fasting food.",
+   "jain": "Fresh ginger is a root; omit it or use a pinch of dry ginger powder for a Jain household.",
+   "diabetic": "There is no added sugar, and the chickpeas supply protein and fibre, but they are still starchy. A small cup is a reasonable portion, with oil and coconut kept modest."
+  }
+ }
+}

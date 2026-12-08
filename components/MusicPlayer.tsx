@@ -1,7 +1,9 @@
 'use client'
 import { useEffect, useRef, useState } from 'react'
+import { useT } from '@/lib/i18n/client'
 
 export default function MusicPlayer() {
+  const t = useT()
   const audioRef = useRef<HTMLAudioElement>(null)
   const [muted, setMuted] = useState(true)
   const [showBanner, setShowBanner] = useState(true)
@@ -49,10 +51,10 @@ export default function MusicPlayer() {
             <span style={{fontSize:24}}>&#x1F3B5;</span>
             <div>
               <div style={{fontSize:14,fontWeight:700,color:'white'}}>
-                Sacred music is playing silently
+                {t('Sacred music is playing silently')}
               </div>
               <div style={{fontSize:12,color:'rgba(255,255,255,0.75)'}}>
-                River Prayer &bull; Looping in background
+                {t('River Prayer • Looping in background')}
               </div>
             </div>
           </div>
@@ -63,7 +65,7 @@ export default function MusicPlayer() {
             cursor:'pointer', display:'flex', alignItems:'center', gap:8,
             boxShadow:'0 4px 12px rgba(0,0,0,0.2)',
           }}>
-            &#x1F50A; Tap to Hear the Music
+            &#x1F50A; {t('Tap to Hear the Music')}
           </button>
           <button onClick={() => setShowBanner(false)} style={{
             background:'rgba(255,255,255,0.15)', color:'white',
@@ -71,13 +73,13 @@ export default function MusicPlayer() {
             padding:'10px 20px', fontSize:13, fontWeight:600,
             cursor:'pointer',
           }}>
-            Dismiss
+            {t('Dismiss')}
           </button>
         </div>
       )}
 
       {/* Floating mute toggle - always visible */}
-      <button onClick={toggleMute} style={{
+      <button onClick={toggleMute} title={muted ? t('Unmute') : t('Mute')} aria-label={muted ? t('Unmute') : t('Mute')} style={{
         position:'fixed', bottom: showBanner ? 80 : 24, right:24,
         zIndex:999,
         width:48, height:48, borderRadius:'50%',

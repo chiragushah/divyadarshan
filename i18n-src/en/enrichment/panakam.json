@@ -1,0 +1,62 @@
+{
+ "info": {
+  "origin": "Panakam is jaggery water. Different regions flavour it with ginger, pepper, cardamom or lemon. Its best-recorded temple home is the Panakala Lakshmi Narasimha Swamy temple at Mangalagiri in Andhra Pradesh. There the deity is named after the offering. The Guntur district tourism page and a travel guide say devotees' jaggery water is poured into the deity's mouth. They say about half is believed to be returned, and this is given back as prasad.\n\nPanakam is also reported as a traditional Rama Navami drink, commonly taken with kosambari at that festival. It is reported too as a drink served in temples and homes. We found no dated early text or inscription for panakam, so its age is not stated here. Temple accounts of legends around the Mangalagiri hill are belief, not recorded history.",
+  "temples": [
+   {
+    "name": "Sri Panakala Lakshmi Narasimha Swamy Temple",
+    "place": "Mangalagiri, Guntur district, Andhra Pradesh",
+    "note": "Devotees' jaggery water (panakam) is poured into the mouth of the deity. About half is believed to be returned and given back as prasad (Guntur district tourism page and MapsOfIndia)."
+   }
+  ],
+  "sources": [
+   "https://guntur.ap.gov.in/religious-tourism/",
+   "https://www.mapsofindia.com/vijayawada/travel-attractions/mangalgiri-temple.html",
+   "https://hindupad.com/panakala-narasimha-swamy-god-who-is-offered-panakam-as-naivedyam/",
+   "https://www.slurrp.com/article/ram-navami-special-traditional-bhog-recipes-from-across-india-1774428328682",
+   "https://www.boldsky.com/yoga-spirituality/ram-navami-2023-panakam-and-kosambari-the-traditional-naivedyams-for-navami-145284.html",
+   "https://en.wikipedia.org/wiki/Panakam"
+  ]
+ },
+ "variants": {
+  "telangana-andhra": {
+   "nutrition": {
+    "portion": "1 glass (about 150 ml, one-seventh of the recipe)",
+    "kcal": 111,
+    "carbs_g": 28.4,
+    "protein_g": 0.2,
+    "fat_g": 0.1,
+    "sugar_g": 27.7
+   },
+   "fasting": "It contains no grain, pulse or regular salt. So it suits Ekadashi, Navratri or Rama Navami fasts as written. Tulsi and lemon are fine. No swap is needed.",
+   "diabetic": "This is mostly jaggery sugar (roughly 28 g per glass), which is absorbed quickly as a drink. A half glass, made with less jaggery and a little more water, sipped with a meal rather than alone, lowers the load."
+  },
+  "karnataka": {
+   "nutrition": {
+    "portion": "1 glass (about 150 ml, one-seventh of the recipe)",
+    "kcal": 86,
+    "carbs_g": 21.9,
+    "protein_g": 0.2,
+    "fat_g": 0.1,
+    "sugar_g": 20.9
+   },
+   "fasting": "No grain, pulse or salt, so it fits Ekadashi and Navratri fasts. Edible camphor, if used, should be the labelled edible kind.",
+   "jain": "Fresh ginger is a root. So Jain households usually leave out the ginger juice. Or they use a little dry ginger, if their practice allows it.",
+   "diabetic": "About 21 g of sugar per glass, all from jaggery and taken as a liquid. A smaller glass, extra water and extra lemon reduce the sugar per sip; it is best not taken on an empty stomach."
+  },
+  "maharashtra-kairi-panha": {
+   "nutrition": {
+    "portion": "1 glass (about 200 ml, one of roughly 4.5 glasses)",
+    "kcal": 168,
+    "carbs_g": 42.8,
+    "protein_g": 0.7,
+    "fat_g": 0.3,
+    "sugar_g": 41.5
+   },
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "It contains no grain or pulse. For a fast, use rock salt (sendha namak) for the pinch of salt. If milk is not taken, soak the saffron in water instead of milk. These are the only changes.",
+   "diabetic": "This is the sweetest of the three panakam versions, about 40 g of sugar per glass from jaggery plus mango. Serve in half-glass cups and dilute further; the mango's sourness hides how sweet it is."
+  }
+ }
+}

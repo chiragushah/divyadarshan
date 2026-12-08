@@ -4,6 +4,7 @@ import { LIVE_DARSHAN } from '@/lib/featureFlags'
 import { useState } from 'react'
 import { Landmark, Star } from 'lucide-react'
 import type { Temple } from '@/types'
+import { useT } from '@/lib/i18n/client'
 
 interface Props {
   temple: Partial<Temple>
@@ -44,6 +45,7 @@ function TempleImage({
   ratingLabel?: number
   height?: string
 }) {
+  const t = useT()
   const [imgFailed, setImgFailed] = useState(false)
   const proxied = proxyUrl(url)
   const showFallback = !proxied || imgFailed
@@ -91,7 +93,7 @@ function TempleImage({
       {/* Live badge */}
       {LIVE_DARSHAN && liveLabel && (
         <span className="absolute top-3 left-3 badge-live" style={{ zIndex: 2 }}>
-          <span className="live-dot" /> Live
+          <span className="live-dot" /> {t('Live')}
         </span>
       )}
 
@@ -107,23 +109,28 @@ function TempleImage({
 }
 
 export default function TempleCard({ temple, compact }: Props) {
+  const t = useT()
+  // Temple text arrives already in the reader's language (the explore page and /api/temples apply templeL on the
+  // server, which keeps the Hindi content out of the browser bundle). The colour fallback needs the English deity.
+  const tl = temple
+  const deityEn = (temple as any)._en?.deity ?? temple.deity
   if (compact) {
     return (
       <Link href={`/temple/${temple.slug}`}
         className="card group overflow-hidden hover:-translate-y-0.5 transition-all duration-200 block">
         <TempleImage
           url={temple.blob_image_url || proxyUrl(temple.image_url)}
-          name={temple.name}
-          deity={temple.deity}
+          name={tl.name}
+          deity={deityEn}
           liveLabel={temple.has_live}
           height="h-32"
         />
         <div className="p-3">
           <h3 className="font-serif text-sm font-medium leading-tight truncate" style={{ color: 'var(--ink)' }}>
-            {temple.name}
+            {tl.name}
           </h3>
           <p className="text-xs mt-0.5 truncate" style={{ color: 'var(--muted2)' }}>
-            {temple.city}, {temple.state}
+            {tl.city}, {tl.state}
           </p>
         </div>
       </Link>
@@ -135,8 +142,8 @@ export default function TempleCard({ temple, compact }: Props) {
       className="card group overflow-hidden hover:-translate-y-1 transition-all duration-200 flex flex-col block">
       <TempleImage
         url={temple.blob_image_url || temple.image_url}
-        name={temple.name}
-        deity={temple.deity}
+        name={tl.name}
+        deity={deityEn}
         liveLabel={temple.has_live}
         ratingLabel={temple.rating_avg}
       />
@@ -145,28 +152,28 @@ export default function TempleCard({ temple, compact }: Props) {
         {temple.categories && temple.categories.length > 0 && (
           <div className="flex flex-wrap gap-1 mb-2">
             {temple.categories.slice(0, 2).map(cat => (
-              <span key={cat} className="badge-gold text-[9px]">{cat}</span>
+              <span key={cat} className="badge-gold text-[9px]">{t(cat)}</span>
             ))}
           </div>
         )}
         <h3 className="font-serif text-lg font-medium leading-tight mb-0.5" style={{ color: 'var(--ink)' }}>
-          {temple.name}
+          {tl.name}
         </h3>
         <p className="text-xs mb-3" style={{ color: 'var(--muted2)' }}>
-          {temple.deity} · {temple.city}, {temple.state}
+          {tl.deity} · {tl.city}, {tl.state}
         </p>
-        {temple.description && (
+        {tl.description && (
           <p className="text-xs leading-relaxed flex-1 line-clamp-3" style={{ color: 'var(--muted)' }}>
-            {temple.description}
+            {tl.description}
           </p>
         )}
         <div className="mt-3 pt-3 border-t flex items-center justify-between"
           style={{ borderColor: 'var(--border)' }}>
           <span className="text-xs" style={{ color: 'var(--muted2)' }}>
-            Best: {temple.best_time || 'Oct–Mar'}
+            {t('Best: {time}', { time: tl.best_time || t('Oct–Mar') })}
           </span>
           <span className="text-xs font-semibold" style={{ color: 'var(--crimson)' }}>
-            View temple →
+            {t('View temple →')}
           </span>
         </div>
       </div>

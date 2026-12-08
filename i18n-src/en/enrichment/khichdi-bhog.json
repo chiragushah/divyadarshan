@@ -1,0 +1,71 @@
+{
+ "info": {
+  "origin": "Rice and lentils cooked together is an everyday meal. So its place in worship comes from many regional customs, not from one single origin. In Puri, the Orissa Review (2006) writes about Pahili Bhoga. This is the first food offered early in the morning in the month of Pausa. The review says it is a khechedi dish. One account links it to Yashoda cooking it for her son. A 2009 Orissa Review article lists kanika khechudi, with dal and vegetable curries, in the temple's morning meal. It says the daily ritual system is believed to date from the 13th century, in the reign of Anangabhima Dev.\n\nIn Bengal, The Federal says bhoger khichuri is served on Ashtami of Durga Puja. It is offered to the goddess first. At community pujas it is cooked in large amounts. Slurrp reports that the author Rinku Ghosh traces sarbojonin (public) Durga Puja bhog to the 1943 famine. At that time a Howrah family began to give bhog to the public. No source that was found names khichdi as a fixed Datta offering.",
+  "temples": [
+   {
+    "name": "Shree Jagannath Temple",
+    "place": "Puri, Odisha",
+    "note": "The Orissa Review lists khechedi as the Pahili Bhoga offered in Pausa (December). It lists kanika khechudi in the morning meal (Sakal Dhupa)."
+   }
+  ],
+  "sources": [
+   "https://magazines.odisha.gov.in/Orissareview/june2006/engpdf/14-15.pdf",
+   "https://magazines.odisha.gov.in/Orissareview/2009/June/engpdf/84-87.pdf",
+   "https://thefederal.com/category/features/how-simple-plate-khichuri-symbol-of-bengal-durga-puja-259941",
+   "https://slurrp.com/article/kiara-advani-and-rani-mukerji-bond-over-durga-puja-khichdi-heres-why-the-dish-is-a-puja-staple-1697962831370",
+   "https://shreekhetra.com/mahaprasad.html",
+   "https://www.hindu-blog.com/2024/01/sri-kshetra-ganagapur-dattatreya-temple-festivals-history.html",
+   "https://www.incredibleindia.gov.in/en/festivals-and-events/maharashtra/shree-datta-jayanti"
+  ]
+ },
+ "variants": {
+  "bengal-bhoger-khichuri": {
+   "nutrition": {
+    "portion": "1 serving, one-seventh of the recipe (about 280 g cooked)",
+    "kcal": 282,
+    "carbs_g": 39.7,
+    "protein_g": 7.2,
+    "fat_g": 11,
+    "sugar_g": 2.5
+   },
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "Rice and moong dal are the base. So this is not suitable for a fast that avoids grains and pulses, such as Ekadashi or Navratri fasts. Swapping in samak rice or sabudana would make a different dish, not this khichdi.",
+   "jain": "Potato and fresh ginger paste are root vegetables. Many Jain households also avoid cauliflower. Leave out the potato and ginger (dry ginger powder is a common substitute). Use gourds or beans instead.",
+   "diabetic": "Rice makes this a mostly starchy dish with little added sugar. So the main things to control are portion size and what it is served with. Keep to a smaller serving and add more vegetables. Eat it with curd or a vegetable side. This can soften the rise in blood sugar. The recipe has only about 1 tsp of sugar in total. So the carbohydrate is almost all from rice and dal."
+  },
+  "odisha-khechudi": {
+   "nutrition": {
+    "portion": "1 serving, one-sixth of the recipe (about 225 g cooked)",
+    "kcal": 233,
+    "carbs_g": 36.8,
+    "protein_g": 6.4,
+    "fat_g": 6.8,
+    "sugar_g": 0.7
+   },
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "Rice and moong dal are the base. So this is not suitable for a fast that avoids grains and pulses, such as Ekadashi or Navratri fasts. Swapping in samak rice or sabudana would make a different dish, not this khichdi.",
+   "jain": "Fresh ginger is a root. For a Jain household, use a little dry ginger powder or leave it out.",
+   "diabetic": "Rice makes this a mostly starchy dish with little added sugar. So the main things to control are portion size and what it is served with. Keep to a smaller serving and add more vegetables. Eat it with curd or a vegetable side. This can soften the rise in blood sugar. This is the plainest of the three versions, with almost no added sugar."
+  },
+  "maharashtra-datta": {
+   "nutrition": {
+    "portion": "1 serving, one-fifth of the recipe (about 240 g cooked)",
+    "kcal": 278,
+    "carbs_g": 44,
+    "protein_g": 7.6,
+    "fat_g": 8.1,
+    "sugar_g": 0.7
+   },
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "Rice and moong dal are the base. So this is not suitable for a fast that avoids grains and pulses, such as Ekadashi or Navratri fasts. Swapping in samak rice or sabudana would make a different dish, not this khichdi.",
+   "jain": "The optional grated ginger is a root. Replace it with a pinch of dry ginger powder or leave it out. Otherwise the recipe fits as written.",
+   "diabetic": "Rice makes this a mostly starchy dish with little added sugar. So the main things to control are portion size and what it is served with. Keep to a smaller serving and add more vegetables. Eat it with curd or a vegetable side. This can soften the rise in blood sugar. This version serves only five, so each portion is larger than in the other versions. A smaller helping is worth considering."
+  }
+ }
+}

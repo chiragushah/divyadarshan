@@ -19,23 +19,30 @@ import KnowBeforeYouGo from '@/components/temple/KnowBeforeYouGo'
 import NearbyCircuit from '@/components/temple/NearbyCircuit'
 import TemplePrasad from '@/components/prasad/TemplePrasad'
 import { buildCircuit, circuitMapsUrl } from '@/lib/nearbyCircuit'
+import { getT, getLang } from '@/lib/i18n/server'
+import { templeL } from '@/lib/i18n/content'
+import { fmtDate } from '@/lib/i18n'
+import { TEMPLE_TEXT_FIELDS } from '@/lib/i18n/templeFields'
 import { Accessibility, Backpack, Banknote, Bath, BookOpen, Bus, Candy, Car, Clock, Droplets, Flame, Flower2, Globe, HeartPulse, Hotel, Info, Landmark, Lightbulb, Map, MapPin, Navigation, ParkingSquare, Phone, Plane, ShoppingBag, Star, Ticket, TrainFront, Trees, Utensils, Wallet } from 'lucide-react'
 
 interface Props { params: { slug: string } }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const tr = getT()
   await connectDB()
-  const temple = await Temple.findOne({ slug: params.slug }).select('name state city deity description is_basic').lean() as any
-  if (!temple) return { title: 'Temple Not Found' }
+  // All text fields are selected so templeL can check the Hindi version still matches this English text.
+  const temple = await Temple.findOne({ slug: params.slug }).select(['slug', 'is_basic', ...TEMPLE_TEXT_FIELDS].join(' ')).lean() as any
+  if (!temple) return { title: tr('Temple Not Found') }
+  const tl = templeL(temple, getLang())
   if (temple.is_basic) return {
-    title: `${temple.name} — ${temple.city}, ${temple.state} | DivyaDarshanam`,
-    description: temple.description?.slice(0, 160),
+    title: `${tl.name} — ${tl.city}, ${tl.state} | DivyaDarshanam`,
+    description: tl.description?.slice(0, 160),
     robots: { index: false, follow: true },   // thin listing: keep out of search results until it is enriched
   }
   return {
-    title: `${temple.name} — ${temple.city}, ${temple.state} | DivyaDarshanam`,
-    description: `${temple.name} in ${temple.city}, ${temple.state}. Dedicated to ${temple.deity}. ${temple.description?.slice(0, 140)}...`,
-    openGraph: { title: `${temple.name} | DivyaDarshanam`, description: temple.description?.slice(0, 160) },
+    title: `${tl.name} — ${tl.city}, ${tl.state} | DivyaDarshanam`,
+    description: tr('{name} in {city}, {state}. Dedicated to {deity}.', { name: tl.name, city: tl.city, state: tl.state, deity: tl.deity }) + ` ${tl.description?.slice(0, 140) || ''}...`,
+    openGraph: { title: `${tl.name} | DivyaDarshanam`, description: tl.description?.slice(0, 160) },
   }
 }
 
@@ -72,6 +79,12 @@ function typeIcon(type: string) {
   return m[type] || <MapPin size={16} />
 }
 
+/** Put a link (or any node) where `{source}` sits in a translated sentence, so word order can follow the language. */
+function withNode(text: string, node: React.ReactNode) {
+  const [before, after = ''] = text.split('{source}')
+  return <>{before}{node}{after}</>
+}
+
 export default async function TemplePage({ params }: Props) {
   // A duplicate entry that was merged: send old links to the temple that was kept.
   if (TEMPLE_MERGES[params.slug]) permanentRedirect(`/temple/${TEMPLE_MERGES[params.slug]}`)
@@ -96,8 +109,13 @@ export default async function TemplePage({ params }: Props) {
   // Hidden until each is confirmed from an official source. Set to true to show them again.
   const SHOW_UNVERIFIED_DETAILS = true
   if (!SHOW_UNVERIFIED_DETAILS) { t.timing = undefined; t.facilities = {}; t.how_to_reach = undefined; t.poojas = [] }
-  const facilities = t.facilities || {}
-  const nearby = t.nearby_places || []
+  // Reader's language: tl for everything shown; t (English) for links, coordinates, logic and search URLs.
+  const lang = getLang()
+  const tr = getT()
+  const tl: any = templeL(t, lang)
+  const facilities = tl.facilities || {}
+  const nearby = tl.nearby_places || []
+  const relatedL = related.map(r => templeL(r, lang))
 
   // Auto Circuit — temples within 200 km, sequenced nearest-first (pure geometry).
   let circuit = null as ReturnType<typeof buildCircuit> | null
@@ -142,10 +160,10 @@ export default async function TemplePage({ params }: Props) {
       <div className="max-w-5xl mx-auto px-6 py-10">
         {/* Breadcrumb */}
         <nav className="text-xs mb-6 flex items-center gap-1.5" style={{ color:'var(--muted2)' }}>
-          <Link href="/">Home</Link> /
-          <Link href="/explore">Temples</Link> /
-          <Link href={`/explore?state=${t.state}`}>{t.state}</Link> /
-          <span style={{ color:'var(--ink)' }}>{t.name}</span>
+          <Link href="/">{tr('Home')}</Link> /
+          <Link href="/explore">{tr('Temples')}</Link> /
+          <Link href={`/explore?state=${encodeURIComponent(t.state || '')}`}>{tl.state}</Link> /
+          <span style={{ color:'var(--ink)' }}>{tl.name}</span>
         </nav>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
@@ -155,8 +173,8 @@ export default async function TemplePage({ params }: Props) {
             <div className="rounded-2xl overflow-hidden mb-6 aspect-video flex items-center justify-center relative"
               style={{ background:'linear-gradient(135deg, var(--crimson), var(--crim-lt))' }}>
               {t.image_url
-                ? <img src={t.image_url.includes('wikimedia') ? `/api/image-proxy?url=${encodeURIComponent(t.image_url)}` : t.image_url} alt={t.name} className="w-full h-full object-cover" />
-                : <span className="text-8xl font-serif font-bold" style={{ color:'rgba(255,255,255,.15)' }}>{t.name.charAt(0)}</span>}
+                ? <img src={t.image_url.includes('wikimedia') ? `/api/image-proxy?url=${encodeURIComponent(t.image_url)}` : t.image_url} alt={tl.name} className="w-full h-full object-cover" />
+                : <span className="text-8xl font-serif font-bold" style={{ color:'rgba(255,255,255,.15)' }}>{tl.name.charAt(0)}</span>}
               {t.image_credit && t.image_url && (
                 <a href={t.image_credit_url} target="_blank" rel="noopener noreferrer" className="absolute bottom-2 right-2"
                   style={{ fontSize:10, color:'#fff', background:'rgba(0,0,0,.55)', padding:'2px 8px', borderRadius:6, maxWidth:'80%', textDecoration:'none' }}>
@@ -166,7 +184,7 @@ export default async function TemplePage({ params }: Props) {
               {LIVE_DARSHAN && liveTier(t) === 'verified' && (
                 <div className="absolute top-4 left-4">
                   <span className="badge-live px-3 py-1.5 text-xs font-semibold rounded-lg">
-                    <span className="live-dot" /> Live Darshan Available
+                    <span className="live-dot" /> {tr('Live Darshan Available')}
                   </span>
                 </div>
               )}
@@ -176,12 +194,12 @@ export default async function TemplePage({ params }: Props) {
             {(t.categories?.length ?? 0) > 0 && (
               <div className="flex flex-wrap gap-2 mb-4">
                 {t.categories.map((cat: string) => (
-                  <Link key={cat} href={`/explore?category=${encodeURIComponent(cat)}`} className="badge-gold">{cat}</Link>
+                  <Link key={cat} href={`/explore?category=${encodeURIComponent(cat)}`} className="badge-gold">{tr(cat)}</Link>
                 ))}
               </div>
             )}
 
-            <h1 className="font-serif text-4xl font-medium mb-2">{t.name}</h1>
+            <h1 className="font-serif text-4xl font-medium mb-2">{tl.name}</h1>
             {(t.is_seasonal || t.open_months?.length > 0) && (
               <div className="mb-3">
                 <TempleStatusBadge
@@ -194,15 +212,17 @@ export default async function TemplePage({ params }: Props) {
             )}
             {t.is_basic && (
               <div role="note" className="mb-4 rounded-xl p-4" style={{ background:'#FFF8E7', border:'1px solid #F0DDA8', color:'#6B5200', fontSize:13, lineHeight:1.6 }}>
-                <strong>Basic listing.</strong> This entry comes from open data
-                {t.data_source ? ` (${t.data_source}, ${t.licence || 'open licence'})` : ''}. We have not yet verified its timings, rituals, facilities or travel details,
-                so please check with the temple before you travel.
-                {t.description_source && <> The description below is from <a href={t.description_source_url} target="_blank" rel="noopener noreferrer" style={{ textDecoration:'underline' }}>{t.description_source}</a>.</>}
-                {t.deity_source === 'Inferred from name' && ' The deity shown is inferred from the temple\u2019s name.'}
-                {t.native_name || t.name_hindi ? <div style={{ marginTop:4 }}>Local name: {[t.native_name, t.name_hindi].filter(Boolean).join(' · ')}</div> : null}
+                <strong>{tr('Basic listing.')}</strong>{' '}
+                {t.data_source
+                  ? tr('This entry comes from open data ({source}, {licence}).', { source: t.data_source, licence: t.licence || tr('open licence') })
+                  : tr('This entry comes from open data.')}{' '}
+                {tr('We have not yet verified its timings, rituals, facilities or travel details, so please check with the temple before you travel.')}
+                {t.description_source && <>{' '}{withNode(tr('The description below is from {source}.'), <a href={t.description_source_url} target="_blank" rel="noopener noreferrer" style={{ textDecoration:'underline' }}>{t.description_source}</a>)}</>}
+                {t.deity_source === 'Inferred from name' && <>{' '}{tr('The deity shown is inferred from the temple\u2019s name.')}</>}
+                {t.native_name || t.name_hindi ? <div style={{ marginTop:4 }}>{tr('Local name: {names}', { names: [t.native_name, t.name_hindi].filter(Boolean).join(' · ') })}</div> : null}
                 {t.wikipedia_url || t.source_url ? (
                   <div style={{ marginTop:4 }}>
-                    Source:{' '}
+                    {tr('Source:')}{' '}
                     {t.source_url && <a href={t.source_url} target="_blank" rel="noopener noreferrer" style={{ textDecoration:'underline' }}>Wikidata</a>}
                     {t.wikipedia_url && <> · <a href={t.wikipedia_url} target="_blank" rel="noopener noreferrer" style={{ textDecoration:'underline' }}>Wikipedia</a></>}
                   </div>
@@ -210,31 +230,31 @@ export default async function TemplePage({ params }: Props) {
               </div>
             )}
             <div className="flex items-center justify-between mb-4">
-              <p className="text-sm" style={{ color:'var(--muted2)' }}>{t.is_basic && t.deity === 'To be confirmed' ? 'Deity to be confirmed' : t.deity} · {t.type} · {t.city}, {t.state}</p>
-              <MarkVisited templeSlug={t.slug} templeName={t.name} />
+              <p className="text-sm" style={{ color:'var(--muted2)' }}>{t.is_basic && t.deity === 'To be confirmed' ? tr('Deity to be confirmed') : tl.deity} · {tr(tl.type)} · {tl.city}, {tl.state}</p>
+              <MarkVisited templeSlug={t.slug} templeName={t.name} templeNameL={tl.name} />
               <DataConfidenceBadge />
             </div>
 
             {/* Description */}
             <p className="text-base leading-relaxed mb-4" style={{ color:'var(--muted)' }}>
-              {t.description_batch ? t.description : (t.extended_description || t.description)}
+              {t.description_batch ? tl.description : (tl.extended_description || tl.description)}
             </p>
             {SHOW_UNVERIFIED_DETAILS ? (
-              <p className="text-xs mb-4" style={{ color:'var(--muted2)' }}>The description above has been checked against published sources. Timings, facilities, pooja details and travel tips below are indicative and are still being verified against each temple's official source. Please confirm with the temple before you travel.</p>
+              <p className="text-xs mb-4" style={{ color:'var(--muted2)' }}>{tr("The description above has been checked against published sources. Timings, facilities, pooja details and travel tips below are indicative and are still being verified against each temple's official source. Please confirm with the temple before you travel.")}</p>
             ) : (
-              <p className="text-xs mb-4" style={{ color:'var(--muted2)' }}>Timings, facilities, pooja details and travel tips are being checked against each temple's official source and will appear here once confirmed. Please check with the temple before you travel.</p>
+              <p className="text-xs mb-4" style={{ color:'var(--muted2)' }}>{tr("Timings, facilities, pooja details and travel tips are being checked against each temple's official source and will appear here once confirmed. Please check with the temple before you travel.")}</p>
             )}
             {t.description_sources?.length > 0 && (
               <p className="text-xs mb-4" style={{ color:'var(--muted2)' }}>
-                Sources:{' '}
+                {tr('Sources:')}{' '}
                 {t.description_sources.map((u: string, i: number) => { let h = u; try { h = new URL(u).hostname.replace(/^www\./, '') } catch {} ; return <span key={u}>{i > 0 && ' · '}<a href={u} target="_blank" rel="noopener noreferrer" style={{ textDecoration:'underline' }}>{h}</a></span> })}
               </p>
             )}
 
             <div className="flex items-center justify-between mb-6">
-              <ReportButton templeSlug={t.slug} templeName={t.name} />
+              <ReportButton templeSlug={t.slug} templeName={t.name} templeNameL={tl.name} />
               <span className="text-xs px-2 py-1 rounded" style={{ background:'var(--sandstone)', color:'var(--muted2)' }}>
-                Last updated: {new Date(t.updatedAt || t.createdAt || Date.now()).toLocaleDateString('en-IN', { month:'short', year:'numeric' })}
+                {tr('Last updated: {date}', { date: fmtDate(new Date(t.updatedAt || t.createdAt || Date.now()), lang, { month:'short', year:'numeric' }) })}
               </span>
             </div>
 
@@ -243,9 +263,10 @@ export default async function TemplePage({ params }: Props) {
               status={t.live_status || (t.has_live ? 'unverified' : 'none')}
               slug={t.slug}
               templeName={t.name}
+              templeNameL={tl.name}
               liveUrl={t.live_url}
               liveSchedule={t.live_schedule}
-              timing={t.timing}
+              timing={tl.timing}
               website={t.official_website}
               bookingUrl={(t.poojas || []).find((p: any) => p.booking_url)?.booking_url}
               verifiedAt={t.live_verified_at ? new Date(t.live_verified_at).toISOString() : null}
@@ -258,18 +279,18 @@ export default async function TemplePage({ params }: Props) {
               timing: t.timing, best_time: t.best_time, festivals: t.festivals,
               open_months: t.open_months, closed_months: t.closed_months,
               seasonal_note: t.seasonal_note, is_seasonal: t.is_seasonal,
-            }} />
+            }} display={{ timing: tl.timing, best_time: tl.best_time }} />
 
             {/* —— KNOW BEFORE YOU GO ——————————————— */}
             <KnowBeforeYouGo temple={{
               slug: t.slug, name: t.name, deity: t.deity, type: t.type,
-              state: t.state, dress_code: t.dress_code,
+              state: t.state, dress_code: tl.dress_code,
             }} />
 
             {/* —— AUTO CIRCUIT (200 km) ————————————— */}
-            {circuit && <NearbyCircuit circuit={circuit} mapsUrl={circuitMaps} anchorName={t.name} />}
+            {circuit && <NearbyCircuit circuit={circuit} mapsUrl={circuitMaps} anchorName={tl.name} />}
 
-            <TemplePrasad slug={t.slug} templeName={t.name} state={t.state} />
+            <TemplePrasad slug={t.slug} templeName={tl.name} state={t.state} />
 
             {/* —— FACILITIES ——————————————————————— */}
             {Object.keys(facilities).length > 0 && (
@@ -282,21 +303,21 @@ export default async function TemplePage({ params }: Props) {
                       target="_blank" rel="noopener noreferrer"
                       style={{ display:'inline-flex', alignItems:'center', gap:8, background:'#fff', border:'1.5px solid var(--border)', borderRadius:10, padding:'10px 18px', textDecoration:'none', fontSize:13, fontWeight:600, color:'var(--ink)' }}
                     >
-                      <MapPin size={14} style={{verticalAlign:'-2px',marginRight:4}} />View on Google Maps
+                      <MapPin size={14} style={{verticalAlign:'-2px',marginRight:4}} />{tr('View on Google Maps')}
                     </a>
                     <a
                       href={`https://www.google.com/maps/dir/?api=1&destination=${t.lat},${t.lng}`}
                       target="_blank" rel="noopener noreferrer"
                       style={{ display:'inline-flex', alignItems:'center', gap:8, background:'#fff', border:'1.5px solid var(--border)', borderRadius:10, padding:'10px 18px', textDecoration:'none', fontSize:13, fontWeight:600, color:'var(--ink)' }}
                     >
-                      <Navigation size={14} style={{verticalAlign:'-2px',marginRight:4}} />Get Directions
+                      <Navigation size={14} style={{verticalAlign:'-2px',marginRight:4}} />{tr('Get Directions')}
                     </a>
                   </div>
                 )}
 
-                <h2 className="font-serif text-2xl font-medium mb-1">Facilities & Amenities</h2>
+                <h2 className="font-serif text-2xl font-medium mb-1">{tr('Facilities & Amenities')}</h2>
                 <p className="text-sm mb-4" style={{ color:'var(--muted2)' }}>
-                  What to expect when you visit
+                  {tr('What to expect when you visit')}
                 </p>
 
                 {facilities.toilets && (
@@ -304,7 +325,7 @@ export default async function TemplePage({ params }: Props) {
                     <div className="flex items-start gap-3">
                       <Bath size={24} style={{ verticalAlign:'middle' }} />
                       <div>
-                        <div style={{ fontWeight:700, fontSize:13, marginBottom:4, color:'#166534' }}>Toilet Facilities</div>
+                        <div style={{ fontWeight:700, fontSize:13, marginBottom:4, color:'#166534' }}>{tr('Toilet Facilities')}</div>
                         <div style={{ fontSize:13, color:'var(--muted)', lineHeight:1.6 }}>{facilities.toilets}</div>
                       </div>
                     </div>
@@ -321,7 +342,7 @@ export default async function TemplePage({ params }: Props) {
                         <div key={key} className={`fac-item ${isYes?'yes':isNo?'no':'partial'}`}>
                           <div className="fac-header">
                             <span className="fac-icon">{facIcon(key)}</span>
-                            <span className="fac-label">{FACILITY_LABELS[key] || key}</span>
+                            <span className="fac-label">{tr(FACILITY_LABELS[key] || key)}</span>
                           </div>
                           <div className="fac-value">{String(val).replace(/^[\u2705\u274C\u26A0\uFE0F\u2796\u2795]\s*/u,'')}</div>
                         </div>
@@ -334,9 +355,9 @@ export default async function TemplePage({ params }: Props) {
             {/* —— NEARBY PLACES ———————————————————— */}
             {nearby.length > 0 && (
               <div className="mb-8">
-                <h2 className="font-serif text-2xl font-medium mb-1">Places Nearby</h2>
+                <h2 className="font-serif text-2xl font-medium mb-1">{tr('Places Nearby')}</h2>
                 <p className="text-sm mb-4" style={{ color:'var(--muted2)' }}>
-                  Extend your visit — temples, heritage, nature and more
+                  {tr('Extend your visit — temples, heritage, nature and more')}
                 </p>
                 <style dangerouslySetInnerHTML={{ __html: `
                   .nearby-type-temple   { background:rgba(192,87,10,.1);  color:#7a3a08; }
@@ -379,7 +400,7 @@ export default async function TemplePage({ params }: Props) {
                               width="100%" height="260"
                               style={{ border:'none', display:'block' }}
                               allowFullScreen loading="lazy"
-                              title={`Map of ${t.name}`}
+                              title={tr('Map of {name}', { name: tl.name })}
                             />
                           </div>
                         )}
@@ -388,7 +409,7 @@ export default async function TemplePage({ params }: Props) {
                         <div style={{ padding:'12px 16px', borderBottom:'1px solid var(--border)', display:'flex', flexWrap:'wrap', gap:6 }}>
                           {Object.keys(grouped).map(type => (
                             <span key={type} className={`nearby-type-badge nearby-type-${type}`}>
-                              {typeIcon(type)} {TYPE_LABELS[type] || type} ({grouped[type].length})
+                              {typeIcon(type)} {tr(TYPE_LABELS[type] || type)} ({grouped[type].length})
                             </span>
                           ))}
                         </div>
@@ -440,11 +461,11 @@ export default async function TemplePage({ params }: Props) {
             )}
 
             {/* —— HOW TO REACH ————————————————————— */}
-            {t.how_to_reach && Object.keys(t.how_to_reach).length > 0 && (
+            {tl.how_to_reach && Object.keys(tl.how_to_reach).length > 0 && (
               <div className="mb-8">
-                <h2 className="font-serif text-2xl font-medium mb-1">How to Reach</h2>
+                <h2 className="font-serif text-2xl font-medium mb-1">{tr('How to Reach')}</h2>
                 <p className="text-sm mb-4" style={{ color:'var(--muted2)' }}>
-                  Airport, trains, buses, taxi costs — everything you need
+                  {tr('Airport, trains, buses, taxi costs — everything you need')}
                 </p>
                 <div className="card card-p" style={{ padding:0, overflow:'hidden' }}>
                   {[
@@ -453,7 +474,7 @@ export default async function TemplePage({ params }: Props) {
                     { key:'by_bus',     label:'By Bus',         icon:<Bus size={20} /> },
                     { key:'by_taxi',    label:'By Taxi / Auto', icon:<Car size={20} /> },
                     { key:'local_tips', label:'Local Tips',     icon:<Lightbulb size={20} /> },
-                  ].filter(item => t.how_to_reach[item.key]).map((item, idx, arr) => (
+                  ].filter(item => tl.how_to_reach[item.key]).map((item, idx, arr) => (
                     <div key={item.key} style={{
                       padding:'14px 18px',
                       borderBottom: idx < arr.length-1 ? '1px solid var(--border)' : 'none',
@@ -465,10 +486,10 @@ export default async function TemplePage({ params }: Props) {
                       <span style={{ marginTop:1, color:'var(--saffron)', display:'flex' }}>{item.icon}</span>
                       <div>
                         <div style={{ fontWeight:700, fontSize:12, textTransform:'uppercase', letterSpacing:'.06em', color:'var(--muted2)', marginBottom:4 }}>
-                          {item.label}
+                          {tr(item.label)}
                         </div>
                         <div style={{ fontSize:13, lineHeight:1.65, color:'var(--ink)' }}>
-                          {t.how_to_reach[item.key]}
+                          {tl.how_to_reach[item.key]}
                         </div>
                       </div>
                     </div>
@@ -478,11 +499,11 @@ export default async function TemplePage({ params }: Props) {
             )}
 
             {/* —— RECOMMENDED POOJAS ——————————————— */}
-            {t.poojas && t.poojas.length > 0 && (
+            {tl.poojas && tl.poojas.length > 0 && (
               <div className="mb-8">
-                <h2 className="font-serif text-2xl font-medium mb-1">Recommended Poojas</h2>
+                <h2 className="font-serif text-2xl font-medium mb-1">{tr('Recommended Poojas')}</h2>
                 <p className="text-sm mb-4" style={{ color:'var(--muted2)' }}>
-                  Sacred rituals this temple is known for
+                  {tr('Sacred rituals this temple is known for')}
                 </p>
                 <style dangerouslySetInnerHTML={{ __html: `
                   .pooja-card { border:1.5px solid var(--border); border-radius:12px; padding:14px 16px; background:#fff; margin-bottom:10px; }
@@ -494,13 +515,13 @@ export default async function TemplePage({ params }: Props) {
                   .pooja-meta-item { display:flex; align-items:center; gap:4px; font-size:11px; color:var(--muted2); }
                 ` }} />
                 <div>
-                  {t.poojas.map((pooja: any, i: number) => (
+                  {tl.poojas.map((pooja: any, i: number) => (
                     <div key={i} className={`pooja-card${pooja.is_famous ? ' famous' : ''}`}>
                       <div className="flex items-start justify-between gap-3">
                         <div className="flex-1">
                           <div>
                             <span className={`pooja-badge ${pooja.is_famous ? 'famous' : 'regular'}`}>
-                              {pooja.is_famous ? (<span style={{display:'inline-flex',alignItems:'center',gap:4}}><Star size={12}/> Most Famous</span>) : (<span style={{display:'inline-flex',alignItems:'center',gap:4}}><Flame size={12}/> Recommended</span>)}
+                              {pooja.is_famous ? (<span style={{display:'inline-flex',alignItems:'center',gap:4}}><Star size={12}/> {tr('Most Famous')}</span>) : (<span style={{display:'inline-flex',alignItems:'center',gap:4}}><Flame size={12}/> {tr('Recommended')}</span>)}
                             </span>
                           </div>
                           <div style={{ fontWeight:700, fontSize:15, color:'var(--ink)', marginBottom:4 }}>
@@ -511,7 +532,7 @@ export default async function TemplePage({ params }: Props) {
                           </div>
                           {pooja.best_for && (
                             <div style={{ fontSize:11, marginTop:6, color:'var(--muted2)' }}>
-                              <Info size={14} style={{verticalAlign:'-2px',marginRight:4}} />Best for: <strong style={{ color:'var(--ink)' }}>{pooja.best_for}</strong>
+                              <Info size={14} style={{verticalAlign:'-2px',marginRight:4}} />{tr('Best for:')} <strong style={{ color:'var(--ink)' }}>{pooja.best_for}</strong>
                             </div>
                           )}
                           <div className="pooja-meta">
@@ -535,7 +556,7 @@ export default async function TemplePage({ params }: Props) {
                               borderRadius:8, fontSize:12, fontWeight:600,
                               textDecoration:'none', whiteSpace:'nowrap',
                             }}>
-                            Book →
+                            {tr('Book →')}
                           </a>
                         )}
                       </div>
@@ -547,8 +568,8 @@ export default async function TemplePage({ params }: Props) {
 
             {/* —— BOOK & AFFILIATE ———————————————— */}
             <div className="mb-8">
-              <h2 className="font-serif text-2xl font-medium mb-1">Plan & Book</h2>
-              <p className="text-sm mb-4" style={{ color:'var(--muted2)' }}>Hotels, trains, buses — everything for your yatra</p>
+              <h2 className="font-serif text-2xl font-medium mb-1">{tr('Plan & Book')}</h2>
+              <p className="text-sm mb-4" style={{ color:'var(--muted2)' }}>{tr('Hotels, trains, buses — everything for your yatra')}</p>
 
               {/* Darshan booking for major temples — hidden for now (ticketing feature paused) */}
               {false && t.official_website && (t.slug === 'tirumala-venkateswara-temple' || t.slug === 'vaishno-devi-shrine' || t.slug === 'shirdi-sai-baba-samadhi' || t.slug === 'kedarnath-temple') && (
@@ -562,8 +583,8 @@ export default async function TemplePage({ params }: Props) {
                   style={{ background:'rgba(192,87,10,.08)', border:'1.5px solid rgba(192,87,10,.2)', color:'var(--saffron)', textDecoration:'none' }}>
                   <Ticket size={18} style={{ verticalAlign:'middle' }} />
                   <div>
-                    <div style={{ fontWeight:700 }}>Book Official Darshan Slot</div>
-                    <div style={{ fontSize:11, opacity:.7 }}>Skip the queue — book online in advance</div>
+                    <div style={{ fontWeight:700 }}>{tr('Book Official Darshan Slot')}</div>
+                    <div style={{ fontSize:11, opacity:.7 }}>{tr('Skip the queue — book online in advance')}</div>
                   </div>
                   <span className="ml-auto">→</span>
                 </a>
@@ -575,8 +596,8 @@ export default async function TemplePage({ params }: Props) {
                   <a href={t.booking_links.hotels} target="_blank" rel="noopener" className="book-btn">
                     <Hotel size={20} style={{ verticalAlign:'middle' }} />
                     <div>
-                      <div style={{ fontSize:12, fontWeight:700, color:'var(--ink)' }}>Hotels Nearby</div>
-                      <div style={{ fontSize:10, color:'var(--muted2)' }}>via MakeMyTrip</div>
+                      <div style={{ fontSize:12, fontWeight:700, color:'var(--ink)' }}>{tr('Hotels Nearby')}</div>
+                      <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('via {name}', { name: 'MakeMyTrip' })}</div>
                     </div>
                   </a>
                 )}
@@ -584,8 +605,8 @@ export default async function TemplePage({ params }: Props) {
                   <a href={t.booking_links.trains} target="_blank" rel="noopener" className="book-btn">
                     <TrainFront size={20} style={{ verticalAlign:'middle' }} />
                     <div>
-                      <div style={{ fontSize:12, fontWeight:700, color:'var(--ink)' }}>Train Tickets</div>
-                      <div style={{ fontSize:10, color:'var(--muted2)' }}>via IRCTC</div>
+                      <div style={{ fontSize:12, fontWeight:700, color:'var(--ink)' }}>{tr('Train Tickets')}</div>
+                      <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('via {name}', { name: 'IRCTC' })}</div>
                     </div>
                   </a>
                 )}
@@ -598,8 +619,8 @@ export default async function TemplePage({ params }: Props) {
                 style={{ background:'rgba(192,87,10,.08)', border:'1.5px solid rgba(192,87,10,.2)', color:'var(--saffron)', textDecoration:'none' }}>
                 <Map size={18} style={{ verticalAlign:'middle' }} />
                 <div>
-                  <div style={{ fontWeight:700 }}>Plan your full journey</div>
-                  <div style={{ fontSize:11, opacity:.7 }}>Get trains, buses & flights based on your starting city</div>
+                  <div style={{ fontWeight:700 }}>{tr('Plan your full journey')}</div>
+                  <div style={{ fontSize:11, opacity:.7 }}>{tr('Get trains, buses & flights based on your starting city')}</div>
                 </div>
                 <span className="ml-auto">→</span>
               </Link>
@@ -609,13 +630,13 @@ export default async function TemplePage({ params }: Props) {
               <div className="mt-3 p-3 rounded-xl" style={{ background:'linear-gradient(135deg, var(--crimson), #4a0a0a)', color:'white' }}>
                 <div className="flex items-center justify-between">
                   <div>
-                    <div style={{ fontWeight:700, fontSize:13, display:'flex', alignItems:'center', gap:6 }}><Wallet size={15} /> Save for this Yatra</div>
-                    <div style={{ fontSize:11, opacity:.75, marginTop:2 }}>Open a dedicated yatra savings fund on FinVerse. Earn interest while you save.</div>
+                    <div style={{ fontWeight:700, fontSize:13, display:'flex', alignItems:'center', gap:6 }}><Wallet size={15} /> {tr('Save for this Yatra')}</div>
+                    <div style={{ fontSize:11, opacity:.75, marginTop:2 }}>{tr('Open a dedicated yatra savings fund on FinVerse. Earn interest while you save.')}</div>
                   </div>
                   <a href={`https://finverse.app?utm_source=divyadarshanam&utm_temple=${t.slug}`}
                     target="_blank" rel="noopener"
                     style={{ flexShrink:0, marginLeft:12, padding:'6px 12px', background:'rgba(255,255,255,.15)', borderRadius:8, fontSize:11, fontWeight:600, color:'white', textDecoration:'none', border:'1px solid rgba(255,255,255,.2)' }}>
-                    Open Fund →
+                    {tr('Open Fund →')}
                   </a>
                 </div>
               </div>
@@ -624,28 +645,28 @@ export default async function TemplePage({ params }: Props) {
 
             
 {/* ── DEEP DIVE TAB ─────────────────────────────── */}
-<DeepDiveSection name={t.name} deity={t.deity} city={t.city} state={t.state} />
+<DeepDiveSection name={t.name} deity={t.deity} city={t.city} state={t.state} nameL={tl.name} deityL={tl.deity} />
 
-            <ReviewsSection templeId={t.id} templeName={t.name} />
+            <ReviewsSection templeId={t.id} templeName={tl.name} />
           </div>
 
           {/* —— SIDEBAR ————————————————————————————— */}
           <div className="space-y-4">
             <div className="card card-p">
-              <h3 className="font-serif text-xl font-medium mb-4">Temple Information</h3>
+              <h3 className="font-serif text-xl font-medium mb-4">{tr('Temple Information')}</h3>
               {[
-                { label:'Timing',    value:t.timing },
-                { label:'Best Time', value:t.best_time },
-                { label:'Deity',     value:t.deity },
-                { label:'Type',      value:t.type },
-                { label:'Dress Code',value:t.dress_code },
-                { label:'Entry Fee', value:t.entry_fee },
+                { label:'Timing',    value:tl.timing },
+                { label:'Best Time', value:tl.best_time },
+                { label:'Deity',     value:tl.deity },
+                { label:'Type',      value:tl.type && tr(tl.type) },
+                { label:'Dress Code',value:tl.dress_code },
+                { label:'Entry Fee', value:t.entry_fee && tr(t.entry_fee) },
                 { label:'Governed By', value:t.governance },
               ].filter(i => i.value).map(info => (
                 <div key={info.label} className="py-2.5 border-b flex justify-between gap-3"
                   style={{ borderColor:'var(--border)' }}>
                   <span className="text-xs font-semibold uppercase tracking-wider"
-                    style={{ color:'var(--muted2)' }}>{info.label}</span>
+                    style={{ color:'var(--muted2)' }}>{tr(info.label)}</span>
                   <span className="text-sm text-right" style={{ color:'var(--ink)' }}>{info.value}</span>
                 </div>
               ))}
@@ -654,7 +675,7 @@ export default async function TemplePage({ params }: Props) {
             {/* Quick facilities summary in sidebar */}
             {Object.keys(facilities).length > 0 && (
               <div className="card card-p">
-                <h3 className="font-serif text-lg font-medium mb-3">Quick Facilities Check</h3>
+                <h3 className="font-serif text-lg font-medium mb-3">{tr('Quick Facilities Check')}</h3>
                 <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:8 }}>
                   {Object.entries(facilities).map(([key, val]: [string, any]) => {
                     const isYes = String(val).startsWith('✅')
@@ -663,7 +684,7 @@ export default async function TemplePage({ params }: Props) {
                       <div key={key} style={{ display:'flex', alignItems:'center', gap:6, fontSize:11 }}>
                         <span style={{ fontSize:14 }}>{facIcon(key)}</span>
                         <span style={{ color: isYes ? '#166534' : isNo ? '#991B1B' : '#92400E', fontWeight:500 }}>
-                          {FACILITY_LABELS[key] || key}
+                          {tr(FACILITY_LABELS[key] || key)}
                         </span>
                       </div>
                     )
@@ -672,10 +693,10 @@ export default async function TemplePage({ params }: Props) {
               </div>
             )}
 
-            {t.festivals && (
+            {tl.festivals && (
               <div className="card card-p">
-                <h3 className="font-serif text-lg font-medium mb-3">Festivals</h3>
-                <p className="text-sm leading-relaxed" style={{ color:'var(--muted)' }}>{t.festivals}</p>
+                <h3 className="font-serif text-lg font-medium mb-3">{tr('Festivals')}</h3>
+                <p className="text-sm leading-relaxed" style={{ color:'var(--muted)' }}>{tl.festivals}</p>
               </div>
             )}
 
@@ -683,7 +704,7 @@ export default async function TemplePage({ params }: Props) {
             {/* Contact & Visit */}
             {(t.website || t.official_website || t.phone || t.wikipedia_url) && (
               <div className="card card-p">
-                <h3 className="font-serif text-lg font-medium mb-3">Contact & Visit</h3>
+                <h3 className="font-serif text-lg font-medium mb-3">{tr('Contact & Visit')}</h3>
                 <div className="space-y-2">
                   {(t.website || t.official_website) && (
                     <a href={t.website || t.official_website} target="_blank" rel="noopener"
@@ -691,7 +712,7 @@ export default async function TemplePage({ params }: Props) {
                       style={{ background:'rgba(192,87,10,0.06)', border:'1px solid rgba(192,87,10,0.15)', textDecoration:'none' }}>
                       <Globe size={18} style={{ verticalAlign:'middle' }} />
                       <div className="flex-1 min-w-0">
-                        <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>Official Website</div>
+                        <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>{tr('Official Website')}</div>
                         <div style={{ fontSize:10, color:'var(--muted2)', overflow:'hidden', textOverflow:'ellipsis', whiteSpace:'nowrap' }}>
                           {(t.website || t.official_website || '').replace('https://','').replace('http://','')}
                         </div>
@@ -705,7 +726,7 @@ export default async function TemplePage({ params }: Props) {
                       style={{ background:'rgba(22,163,74,0.06)', border:'1px solid rgba(22,163,74,0.15)', textDecoration:'none' }}>
                       <Phone size={18} style={{ verticalAlign:'middle' }} />
                       <div>
-                        <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>Phone</div>
+                        <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>{tr('Phone')}</div>
                         <div style={{ fontSize:11, color:'var(--muted2)' }}>{t.phone}</div>
                       </div>
                     </a>
@@ -717,7 +738,7 @@ export default async function TemplePage({ params }: Props) {
                       <BookOpen size={18} style={{ verticalAlign:'middle' }} />
                       <div className="flex-1">
                         <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>Wikipedia</div>
-                        <div style={{ fontSize:10, color:'var(--muted2)' }}>Full history & details</div>
+                        <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('Full history & details')}</div>
                       </div>
                       <span style={{ color:'#3b82f6', fontSize:12, marginLeft:'auto' }}>→</span>
                     </a>
@@ -728,7 +749,7 @@ export default async function TemplePage({ params }: Props) {
 
             {/* Find & Book Online */}
             <div className="card card-p">
-              <h3 className="font-serif text-lg font-medium mb-3">Find & Book Online</h3>
+              <h3 className="font-serif text-lg font-medium mb-3">{tr('Find & Book Online')}</h3>
               <div className="space-y-2">
 
                 {/* TripAdvisor */}
@@ -739,7 +760,7 @@ export default async function TemplePage({ params }: Props) {
                   <Star size={18} style={{ verticalAlign:'middle' }} />
                   <div className="flex-1">
                     <div style={{ fontWeight:700, fontSize:12, color:'white' }}>Google Reviews</div>
-                    <div style={{ fontSize:10, color:'rgba(255,255,255,0.8)' }}>Read traveller reviews & tips</div>
+                    <div style={{ fontSize:10, color:'rgba(255,255,255,0.8)' }}>{tr('Read traveller reviews & tips')}</div>
                   </div>
                   <span style={{ color:'white', fontSize:12 }}>→</span>
                 </a>
@@ -752,7 +773,7 @@ export default async function TemplePage({ params }: Props) {
                   <Map size={18} style={{ verticalAlign:'middle' }} />
                   <div className="flex-1">
                     <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>Google Maps</div>
-                    <div style={{ fontSize:10, color:'var(--muted2)' }}>Directions & street view</div>
+                    <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('Directions & street view')}</div>
                   </div>
                   <span style={{ color:'#4285F4', fontSize:12 }}>→</span>
                 </a>
@@ -768,7 +789,7 @@ export default async function TemplePage({ params }: Props) {
                   <Hotel size={18} style={{ verticalAlign:'middle' }} />
                   <div className="flex-1">
                     <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>Google Hotels</div>
-                    <div style={{ fontSize:10, color:'var(--muted2)' }}>Compare prices near {t.city}</div>
+                    <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('Compare prices near {city}', { city: tl.city })}</div>
                   </div>
                   <span style={{ color:'#34A853', fontSize:12 }}>→</span>
                 </a>
@@ -780,8 +801,8 @@ export default async function TemplePage({ params }: Props) {
                   style={{ background:'rgba(0,100,0,0.06)', border:'1px solid rgba(0,100,0,0.15)', textDecoration:'none' }}>
                   <TrainFront size={18} style={{ verticalAlign:'middle' }} />
                   <div className="flex-1">
-                    <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>Trains to {t.city}</div>
-                    <div style={{ fontSize:10, color:'var(--muted2)' }}>via IRCTC</div>
+                    <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>{tr('Trains to {city}', { city: tl.city })}</div>
+                    <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('via {name}', { name: 'IRCTC' })}</div>
                   </div>
                   <span style={{ color:'#006400', fontSize:12 }}>→</span>
                 </a>
@@ -793,8 +814,8 @@ export default async function TemplePage({ params }: Props) {
                   style={{ background:'rgba(210,43,43,0.06)', border:'1px solid rgba(210,43,43,0.15)', textDecoration:'none' }}>
                   <Bus size={18} style={{ verticalAlign:'middle' }} />
                   <div className="flex-1">
-                    <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>Bus to {t.city}</div>
-                    <div style={{ fontSize:10, color:'var(--muted2)' }}>via RedBus</div>
+                    <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>{tr('Bus to {city}', { city: tl.city })}</div>
+                    <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('via {name}', { name: 'RedBus' })}</div>
                   </div>
                   <span style={{ color:'#D22B2B', fontSize:12 }}>→</span>
                 </a>
@@ -806,8 +827,8 @@ export default async function TemplePage({ params }: Props) {
                   style={{ background:'rgba(251,188,4,0.08)', border:'1px solid rgba(251,188,4,0.25)', textDecoration:'none' }}>
                   <Plane size={18} style={{ verticalAlign:'middle' }} />
                   <div className="flex-1">
-                    <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>Flights to {t.state}</div>
-                    <div style={{ fontSize:10, color:'var(--muted2)' }}>via Google Flights</div>
+                    <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>{tr('Flights to {state}', { state: tl.state })}</div>
+                    <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('via {name}', { name: 'Google Flights' })}</div>
                   </div>
                   <span style={{ color:'#FBBC04', fontSize:12 }}>→</span>
                 </a>
@@ -819,8 +840,8 @@ export default async function TemplePage({ params }: Props) {
                   style={{ background:'rgba(0,0,0,0.04)', border:'1px solid rgba(0,0,0,0.1)', textDecoration:'none' }}>
                   <Car size={18} style={{ verticalAlign:'middle' }} />
                   <div className="flex-1">
-                    <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>Book a Cab</div>
-                    <div style={{ fontSize:10, color:'var(--muted2)' }}>via Ola</div>
+                    <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>{tr('Book a Cab')}</div>
+                    <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('via {name}', { name: 'Ola' })}</div>
                   </div>
                   <span style={{ color:'var(--muted)', fontSize:12 }}>→</span>
                 </a>
@@ -829,19 +850,19 @@ export default async function TemplePage({ params }: Props) {
             </div>
 
             <div className="card card-p" style={{ background:'var(--crimson)' }}>
-              <h3 className="font-serif text-lg font-medium mb-2 text-white">Plan Your Yatra</h3>
+              <h3 className="font-serif text-lg font-medium mb-2 text-white">{tr('Plan Your Yatra')}</h3>
               <p className="text-xs mb-4" style={{ color:'rgba(237,224,196,.7)' }}>
-                Get a complete AI-planned itinerary to {t.name}.
+                {tr('Get a complete AI-planned itinerary to {name}.', { name: tl.name })}
               </p>
               <Link href={`/plan?destination=${encodeURIComponent(t.name)}&city=${encodeURIComponent(t.city || '')}&state=${encodeURIComponent(t.state || '')}&deity=${encodeURIComponent(t.deity || '')}`}
                 className="btn w-full justify-center text-sm"
                 style={{ background:'var(--gold-lt)', color:'var(--crimson)' }}>
-                Generate Itinerary →
+                {tr('Generate Itinerary →')}
               </Link>
               <Link href={`/yatra/goals?yatra=${encodeURIComponent(t.name)}`}
                 className="btn btn-ghost w-full justify-center text-xs mt-2"
                 style={{ color:'rgba(237,224,196,.6)' }}>
-                + Set Savings Goal
+                + {tr('Set Savings Goal')}
               </Link>
             </div>
 
@@ -849,7 +870,7 @@ export default async function TemplePage({ params }: Props) {
               <div className="card card-p text-center">
                 <div className="font-serif text-4xl font-medium" style={{ color:'var(--crimson)' }}>{t.rating_avg}</div>
                 <div className="stars text-lg my-1">{'★'.repeat(Math.round(t.rating_avg))}{'☆'.repeat(5-Math.round(t.rating_avg))}</div>
-                <div className="text-xs" style={{ color:'var(--muted2)' }}>{t.rating_count} reviews</div>
+                <div className="text-xs" style={{ color:'var(--muted2)' }}>{t.rating_count === 1 ? tr('1 review') : tr('{n} reviews', { n: t.rating_count })}</div>
               </div>
             )}
 
@@ -859,7 +880,7 @@ export default async function TemplePage({ params }: Props) {
                 style={{ textDecoration:'none' }}>
                 <Globe size={22} style={{ verticalAlign:'middle' }} />
                 <div>
-                  <div style={{ fontWeight:600, fontSize:13, color:'var(--ink)' }}>Official Website</div>
+                  <div style={{ fontWeight:600, fontSize:13, color:'var(--ink)' }}>{tr('Official Website')}</div>
                   <div style={{ fontSize:11, color:'var(--muted2)', wordBreak:'break-all' }}>{t.official_website.replace('https://','')}</div>
                 </div>
               </a>
@@ -872,8 +893,8 @@ export default async function TemplePage({ params }: Props) {
                 style={{ textDecoration:'none' }}>
                 <MapPin size={24} style={{ verticalAlign:'middle' }} />
                 <div>
-                  <div style={{ fontWeight:600, fontSize:13, color:'var(--ink)' }}>Get Directions</div>
-                  <div style={{ fontSize:11, color:'var(--muted2)' }}>{t.city}, {t.state}</div>
+                  <div style={{ fontWeight:600, fontSize:13, color:'var(--ink)' }}>{tr('Get Directions')}</div>
+                  <div style={{ fontSize:11, color:'var(--muted2)' }}>{tl.city}, {tl.state}</div>
                 </div>
               </a>
             )}
@@ -883,9 +904,9 @@ export default async function TemplePage({ params }: Props) {
         {/* Related */}
         {related.length > 0 && (
           <div className="mt-12">
-            <div className="section-title">You may also like</div>
+            <div className="section-title">{tr('You may also like')}</div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-3">
-              {related.map((r: any) => (
+              {relatedL.map((r: any) => (
                 <Link key={r._id.toString()} href={`/temple/${r.slug}`}
                   className="card group overflow-hidden hover:-translate-y-1 transition-all block">
                   <div className="h-28 flex items-center justify-center text-3xl font-serif font-bold relative"
@@ -895,7 +916,7 @@ export default async function TemplePage({ params }: Props) {
                       : <span style={{ color:'rgba(255,255,255,.2)' }}>{r.name.charAt(0)}</span>}
                     {LIVE_DARSHAN && r.has_live && (
                       <span className="absolute top-1.5 left-1.5 badge-live text-[9px]">
-                        <span className="live-dot w-1.5 h-1.5" /> Live
+                        <span className="live-dot w-1.5 h-1.5" /> {tr('Live')}
                       </span>
                     )}
                   </div>

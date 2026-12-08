@@ -1,0 +1,50 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "tamil-paal-payasam",
+   "note": "Paal payasam for Varalakshmi."
+  },
+  {
+   "kind": "recipe",
+   "dish": "sweet-pongal",
+   "variant": "tamil-sakkarai",
+   "note": "Sakkarai pongal is the other classic offering."
+  },
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "andhra-bobbatlu",
+   "note": "Bobbatlu is offered in Telugu homes."
+  },
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "karnataka-holige",
+   "note": "Holige is made in Karnataka."
+  },
+  {
+   "kind": "recipe",
+   "dish": "puliyodarai",
+   "variant": "andhra-pulihora",
+   "note": "Pulihora is part of the thali."
+  },
+  {
+   "kind": "recipe",
+   "dish": "sundal",
+   "variant": "tamil-nadu",
+   "note": "Served with tamboolam to the visiting women."
+  },
+  {
+   "kind": "offering",
+   "title": "Turmeric, kumkum and the yellow thread",
+   "note": "Tie the sacred yellow thread (nonbu saradu) on the right wrist after the puja."
+  },
+  {
+   "kind": "offering",
+   "title": "Coconut, fruit and tamboolam",
+   "note": "Offer a coconut, fruit, betel leaf and nuts, and give tamboolam to the women who visit."
+  }
+ ]
+}

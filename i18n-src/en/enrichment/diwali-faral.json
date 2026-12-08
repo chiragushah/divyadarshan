@@ -1,0 +1,64 @@
+{
+ "info": {
+  "origin": "DNA India describes faral as the festival sweets and savoury snacks of Diwali. Its report on the Maharashtrian platter names chivda, chakli and karanji among the usual items. It names anarsa, kadboli and chiroti as dishes that are now made less often. Earlier every item was made at home. Now busy families often buy them from home chefs or local sweet shops. The report says anarsa takes 10-12 days to prepare.\n\nNo early text, inscription or temple record of faral was found. Nothing was found either on the date when poha chivda became a regular Diwali food. So no age is claimed here. A Pune chivda maker speaks of the time when faral tins were sent by post or bus. The maker says chivda stayed crisp the longest. This is a business's own account, and it gives no source or date. But it fits the reason why dry, fried foods suit this festival. People prepare for it many days in advance.",
+  "sources": [
+   "https://www.dnaindia.com/just-before-monday/report-the-lesser-known-faral-2682346",
+   "https://babuslaxminarayanchiwda.com/how-patal-poha-chiwda-became-a-diwali-staple",
+   "https://www.slurrp.com/article/did-these-diwali-treats-have-medicinal-origins-1700602379034"
+  ]
+ },
+ "variants": {
+  "maharashtra": {
+   "nutrition": {
+    "portion": "1 faral plate, one-eleventh of the recipe: about 1 besan ladoo (45 g), a handful of chivda and 2-3 chakli (about 100 g in all)",
+    "kcal": 518,
+    "carbs_g": 48.8,
+    "protein_g": 10.4,
+    "fat_g": 32.2,
+    "sugar_g": 11.9
+   },
+   "allergens": [
+    "Peanuts",
+    "Sesame",
+    "Mustard",
+    "Milk",
+    "Gluten (wheat)",
+    "Tree nuts (almonds, cashews)"
+   ],
+   "fasting": "This is not suitable for a fast. Poha is rice, and besan and chana dal are pulses. Bhajani flour is multi-grain. The chivda and chakli carry regular salt, mustard and hing.",
+   "diabetic": "A full plate is about 500 kcal. Most of it comes from the fried chakli, the chivda oil and the ladoo ghee. Take one small ladoo or a few pieces of chivda, not the whole plate. Avoid extra sugar. This is the realistic way to lower the rise in blood sugar."
+  },
+  "goa-godshe-fov": {
+   "nutrition": {
+    "portion": "1 small bowl of the dry (kalayle) fov, one-fifth of the batch (about 50 g)",
+    "kcal": 126,
+    "carbs_g": 23.2,
+    "protein_g": 1.5,
+    "fat_g": 3.1,
+    "sugar_g": 9
+   },
+   "fasting": "Made with flattened rice (a grain), so not for grain-free fasts.",
+   "diabetic": "Jaggery-sweet; the dry version is lighter than the coconut-milk-style one. A small bowl is the portion.",
+   "allergens": [
+    "Tree nuts (coconut)"
+   ]
+  },
+  "goa-tikshe-fov": {
+   "nutrition": {
+    "portion": "1/4 cup (about 45 g), one-fourteenth of the batch",
+    "kcal": 224,
+    "carbs_g": 24.8,
+    "protein_g": 3.3,
+    "fat_g": 13,
+    "sugar_g": 15.7
+   },
+   "fasting": "Contains flattened rice, chana dal and peanuts, so not for grain-free fasts.",
+   "diabetic": "A fried snack with a hot-jaggery coating; a quarter cup is the realistic portion.",
+   "allergens": [
+    "Peanuts",
+    "Sesame",
+    "Tree nuts (coconut)"
+   ]
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "info": {
+  "origin": "We found no dated text or temple record for kosambari or vadapappu, so no history is claimed. What the sources do show is present-day practice. Kosambari is a salad of soaked moong dal with cucumber and coconut. It is described as a Karnataka dish served as naivedyam. It is given as prasad in temples at Rama Navami, often as the pair of panakam. A Karnataka newspaper reports an age-old custom of giving out paanaka and kosambari at public stalls on Rama Navami. Vadapappu is the Andhra form of the dish. But no reliable source for its festival role was found.",
+  "sources": [
+   "https://www.cuisineindiasociety.in/recipes/kosambari/",
+   "https://www.boldsky.com/yoga-spirituality/ram-navami-2023-panakam-and-kosambari-the-traditional-naivedyams-for-navami-145284.html",
+   "https://udayavani.com/?p=1451752",
+   "https://www.dailypioneer.com/2025/sunday-edition/karnataka--a-celebration-of-history---gustatory-experiences-.html",
+   "https://www.slurrp.com/article/ram-navami-special-traditional-bhog-recipes-from-across-india-1774428328682",
+   "https://en.wikipedia.org/wiki/Kosambari",
+   "https://telanganatoday.com/sri-rama-navami-celebrated-in-grand-traditional-manner-at-bhadrachalam",
+   "https://www.thehansindia.com/news/cities/khammam/bhadrachalam-a-grand-celebration-of-spirituality-and-tradition-872826",
+   "https://utsav.gov.in/view-event/sreerama-navami"
+  ]
+ },
+ "variants": {
+  "karnataka-kosambari": {
+   "nutrition": {
+    "portion": "1 serving, one-quarter of the recipe (about 90 g)",
+    "kcal": 125,
+    "carbs_g": 18.2,
+    "protein_g": 6.4,
+    "fat_g": 3.5,
+    "sugar_g": 2.8
+   },
+   "allergens": [
+    "Mustard"
+   ],
+   "fasting": "It uses split moong, a pulse, so it is unsuitable for fasts that avoid pulses. It is traditionally eaten to break the Rama Navami fast, not during it. For a strict vrat, the dal would need to be left out, which changes the dish.",
+   "jain": "Carrot is a root vegetable, so leave it out and add more cucumber. Hing is optional; use it only if it is from a source the household accepts.",
+   "diabetic": "Moong dal gives protein and fibre, with little sugar (about 3 g per serving), so it is a relatively gentle dish. Keep the coconut and tempering oil modest and count it as a small serving."
+  },
+  "andhra-vadapappu": {
+   "nutrition": {
+    "portion": "1 serving, one-quarter of the recipe (about 70 g)",
+    "kcal": 106,
+    "carbs_g": 16.7,
+    "protein_g": 6.2,
+    "fat_g": 2,
+    "sugar_g": 2
+   },
+   "fasting": "It uses split moong, a pulse, so it is unsuitable for fasts that avoid pulses. It is eaten after the Rama Navami offering. Salt would need to be rock salt in any fast.",
+   "jain": "Fresh ginger is a root, so Jain households usually leave it out or use dry ginger only if accepted.",
+   "diabetic": "Low in sugar (about 2 g per serving) with some protein from the dal. Keep the portion to what is offered, and be aware that it is eaten alongside sweet panakam."
+  }
+ }
+}

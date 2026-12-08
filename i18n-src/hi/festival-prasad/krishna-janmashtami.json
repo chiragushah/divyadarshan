@@ -1,0 +1,58 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "makhan-mishri",
+   "variant": "braj",
+   "note": "आधी रात को जन्म की आरती पर चढ़ाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panjiri",
+   "variant": "braj-dhaniya",
+   "note": "आधी रात का ख़ास प्रसाद।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "अभिषेक के बाद तुलसी से भरा चरणामृत।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "आधी रात को कृष्ण के अभिषेक के लिए।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "gopalkala",
+   "variant": "maharashtra",
+   "note": "दही हांडी के बाद परोसा जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "krishna-snacks",
+   "variant": "tamil-seedai",
+   "note": "तमिलनाडु में सीडै, मुरुक्कु और अवल।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "krishna-snacks",
+   "variant": "karnataka-chakli",
+   "note": "उडुपी की चकली और सिही अवलक्की।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "chhappan-bhog",
+   "variant": "braj-pushtimarg",
+   "note": "56 व्यंजनों का भोग।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "chhappan-bhog",
+   "variant": "south-indian",
+   "note": "दक्षिण भारतीय कृष्ण भोग।"
+  }
+ ]
+}

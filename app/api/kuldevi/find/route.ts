@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import connectDB from '@/lib/mongodb/connect'
 import { KuldeviSubmission, KuldeviLink } from '@/models/Kuldevi'
 import { norm, splitList, sameCommunity, tierFromFamilies } from '@/lib/kuldeviTrust'
+import { getT } from '@/lib/i18n/server'
 
 export const dynamic = 'force-dynamic'
 
@@ -12,7 +13,7 @@ export async function GET(req: NextRequest) {
   const community = (sp.get('community') || '').slice(0, 80)
   const gotra = norm((sp.get('gotra') || '').slice(0, 60))
   const surname = norm((sp.get('surname') || '').slice(0, 60))
-  if (gotra.length < 2 && surname.length < 2) return NextResponse.json({ error: 'Enter a gotra or a surname (at least 2 letters).' }, { status: 400 })
+  if (gotra.length < 2 && surname.length < 2) return NextResponse.json({ error: getT()('Enter a gotra or a surname (at least 2 letters).') }, { status: 400 })
 
   await connectDB()
   const [links, subs] = await Promise.all([

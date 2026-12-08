@@ -1,0 +1,50 @@
+{
+ "info": {
+  "origin": "Pinda is a ball of cooked rice offered to ancestors who have passed away. It belongs to the shraddha rites of the Dharmashastra and Puranic texts. Wikipedia's article, citing P. V. Kane's History of Dharmasastra, names the Garuda and Matsya Puranas and the Vishnu Smriti. It also notes that the Tamil anthology Purananuru mentions a rice ball called pindam. I could check these only through that article, not in the original texts.\n\nThe ingredients described are cooked rice with black sesame seeds and ghee. Some accounts add barley flour. Ghee or honey holds the ball together. The details differ from family to family, so families follow the guidance of their own priest.\n\nGaya, in Bihar, is a major place for pind daan. Bihar Tourism says Queen Ahilyabai built the Vishnupad Temple in 1787, on the bank of the Phalgu River. It adds that Rama is said to have performed pind daan at Gaya for his father Dasharatha.",
+  "temples": [
+   {
+    "name": "Vishnupad Temple",
+    "place": "Gaya, Bihar",
+    "note": "Bihar Tourism calls it a major place for pind daan, on the bank of the Phalgu River. It is known for a sacred footprint of Vishnu set into rock. Bihar Tourism says Queen Ahilyabai built the temple in 1787."
+   }
+  ],
+  "sources": [
+   "https://tourism.bihar.gov.in/en/destinations/gaya/vishnupad-temple",
+   "https://en.wikipedia.org/wiki/Pinda_"
+  ]
+ },
+ "variants": {
+  "north-gaya": {
+   "nutrition": {
+    "portion": "1 pinda (about 40 g); the rite uses it as an offering",
+    "kcal": 94,
+    "carbs_g": 12,
+    "protein_g": 1.2,
+    "fat_g": 4.8,
+    "sugar_g": 4.5
+   },
+   "allergens": [
+    "Milk",
+    "Sesame"
+   ],
+   "fasting": "A pinda is a ritual offering, not food for a fast, so vrat substitutions do not apply. Whether the person performing the rite fasts first varies by family and priest.",
+   "diabetic": "Pindas are normally offered, not eaten; if the rice is later shared, one small ball has modest carbohydrate with some honey. Leaving out the honey or sharing the portion are simple ways to cut sugar."
+  },
+  "south-tamil": {
+   "nutrition": {
+    "portion": "1 pinda (about 40 g, excluding the shraddha meal)",
+    "kcal": 101,
+    "carbs_g": 10.1,
+    "protein_g": 1.4,
+    "fat_g": 6.2,
+    "sugar_g": 0
+   },
+   "allergens": [
+    "Milk",
+    "Sesame"
+   ],
+   "fasting": "A pinda is a ritual offering. The shraddha meal is eaten after the rite. So this is not a vrat dish, and fasting swaps do not apply.",
+   "diabetic": "The pinda itself has no added sugar and little carbohydrate per ball. The load lies in the rest of the shraddha meal (rice, vada, jaggery payasam). Smaller helpings of rice and payasam help. Extra vegetable sides also help."
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "info": {
+  "origin": "Charanamrit (charanamrita) means \"nectar of the feet\". It is the water in which the feet of a guru or the image of a deity have been bathed. The devotee drinks it as a sign of humility and to receive grace. The word can also be used for any liquid that stands for the deity's grace.\n\nThe practice differs from tradition to tradition. Sri Vaishnava teachers describe a theertham of water with tulsi, cloves and cardamom. It is taken three times, at the temple or at home. Another description of the Vishnu-temple version adds saffron and edible camphor (pachai karpooram). Pushtimarg writings describe a charanamrit of the soil of Vraj, Yamuna soil and the bath water of Shrinathji. Other writers describe milk, curd, honey, ghee, tulsi and Ganga water. No dated origin is recorded.",
+  "sources": [
+   "https://vishvasa.github.io/AgamaH/AryaH/hinduism/sAmya-vaiShamye/articles/lochtefeld_hinduism-encyclopedia/entries/C/Charanamrta",
+   "https://chinnajeeyar.org/?p=59299",
+   "https://hindupad.com/thulasi-theertham/",
+   "https://archive.org/download/Pushtimarg/Charanamrutenglish.pdf",
+   "https://www.rudraksha-ratna.com/articles/charanamrita",
+   "https://wikiwand.com/en/Theertham"
+  ]
+ },
+ "variants": {
+  "north-braj": {
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "Suitable for most fasts as written: no grain, pulse or salt. Use fresh tulsi plucked the day before for Ekadashi and Sunday, as the recipe says.",
+   "jain": "Honey is not used in many Jain households; replace it with a little extra mishri.",
+   "diabetic": "Sweetener is only about 3 g sugar per portion, so the load is small; the usual serving is three sips. Honey and milk still count toward sugar, so keep it to the ritual amount."
+  },
+  "sri-vaishnava-south": {
+   "fasting": "It is suitable for fasts. It has only water, spices, tulsi and optional edible camphor and saffron. It has no grain, pulse or salt.",
+   "jain": "Fits as written: no root vegetables, honey or dairy. Source hing-free and use edible-grade camphor only.",
+   "diabetic": "Negligible sugar and energy, so the ritual sip is unlikely to matter for sugar. Use only edible-grade camphor in a tiny amount."
+  }
+ }
+}

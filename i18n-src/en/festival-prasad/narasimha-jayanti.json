@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panakam",
+   "variant": "telangana-andhra",
+   "note": "The cooling offering to the fierce deity."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panakam",
+   "variant": "karnataka",
+   "note": "Panaka with lemon and ginger."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kosambari",
+   "variant": "andhra-vadapappu",
+   "note": "Soaked moong dal alongside."
+  },
+  {
+   "kind": "offering",
+   "title": "Sandal paste (chandanam)",
+   "note": "Apply sandal paste to the deity to cool the fierce form."
+  }
+ ]
+}

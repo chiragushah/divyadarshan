@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "tahiri-akha",
+   "variant": "sindhi",
+   "note": "The Sindhi akha and tahiri."
+  },
+  {
+   "kind": "offering",
+   "title": "Baharana Sahib",
+   "note": "A lamp, water, coconut and sweets are floated or carried to the water."
+  },
+  {
+   "kind": "offering",
+   "title": "Floated lamps",
+   "note": "Float lamps on a river, lake or sea."
+  }
+ ]
+}

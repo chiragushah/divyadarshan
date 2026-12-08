@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from 'next/server'
 import { honestLive } from '@/lib/liveStatus'
 import connectDB from '@/lib/mongodb/connect'
 import { Temple } from '@/models'
+import { getLang, getT } from '@/lib/i18n/server'
+import { templeL } from '@/lib/i18n/content'
 
 export const dynamic = 'force-dynamic'
 
@@ -17,12 +19,13 @@ function haversine(lat1: number, lon1: number, lat2: number, lon2: number) {
 
 export async function GET(req: NextRequest) {
   const { searchParams } = new URL(req.url)
+  const lang = getLang()
   const lat = parseFloat(searchParams.get('lat') || '0')
   const lon = parseFloat(searchParams.get('lon') || '0')
   const km  = parseInt(searchParams.get('radius') || '150')
 
   if (!lat || !lon) {
-    return NextResponse.json({ places: [], error: 'Missing coordinates' }, { status: 400 })
+    return NextResponse.json({ places: [], error: getT()('Missing coordinates') }, { status: 400 })
   }
 
   try {
@@ -35,6 +38,7 @@ export async function GET(req: NextRequest) {
     const places = (allTemples as any[])
       .filter((t: any) => t.lat && t.lng) // coordinates may come from lib/data/templeDataFixes.ts
       .map(honestLive)
+      .map((t: any) => templeL(t, lang)) // display fields in the reader's language; slug, ids and coordinates unchanged
       .map((t: any) => {
         const distance = haversine(lat, lon, t.lat, t.lng)
         return {

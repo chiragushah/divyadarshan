@@ -1,0 +1,40 @@
+{
+ "info": {
+  "origin": "Kheel (puffed rice) and batasha (sugar drops) are offered at Diwali. Food writers link the pair to the autumn harvest, when rice and sugarcane are freshly cut. One writer remembers them as the offerings made to rows of lit lamps at her family's Lakshmi puja. She says she cannot tell how old the practice is. Rice Today, from the International Rice Research Institute, describes kheel batasha as puffed rice and sugar. It says they are often served at religious occasions such as Diwali and mostly offered to Hindu deities.\n\nWe found no dated text, inscription or temple record for kheel and batasha, so no early history is claimed. Moa, the puffed-rice ball held together with jaggery, is a separate regional preparation. Its offering at Lakshmi Puja or Poush Sankranti was not confirmed from a reliable source. So it is not described here.",
+  "sources": [
+   "https://scroll.in/magazine/854531/scroll_in",
+   "https://ricetoday.irri.org/rice-on-twitter-kheel-batasha",
+   "https://www.thedailystar.net/lifestyle/poush-sankranti-1342648",
+   "https://www.hindu-blog.com/2024/01/indispensable-items-kojagari-lakshmi-puja.html"
+  ]
+ },
+ "variants": {
+  "north-india-lakshmi": {
+   "nutrition": {
+    "portion": "1 prasad serving: 2 batasha (about 24 g) with about 10 g kheel",
+    "kcal": 131,
+    "carbs_g": 32.5,
+    "protein_g": 0.6,
+    "fat_g": 0.1,
+    "sugar_g": 23.5
+   },
+   "fasting": "Puffed rice is a grain product, so it does not suit fasts that exclude grains. It is offered at Diwali, not during a fast. Sugar batasha alone is permitted in some vrats. But that is a different item from this offering plate.",
+   "diabetic": "Essentially all carbohydrate is sugar (about 24 g in this portion, around 6 tsp). Take one batasha rather than two, or share the plate, since there is no fibre or protein to slow it."
+  },
+  "bengal-muri-moa": {
+   "nutrition": {
+    "portion": "1 moa (about 24 g), one-twelfth of the recipe",
+    "kcal": 92,
+    "carbs_g": 20.6,
+    "protein_g": 0.4,
+    "fat_g": 0.9,
+    "sugar_g": 14.2
+   },
+   "allergens": [
+    "Milk"
+   ],
+   "fasting": "Muri is puffed rice, a grain. So moa is not suitable for fasts that exclude grains, such as Ekadashi or Navratri. There is no real vrat substitute for muri here.",
+   "diabetic": "About 14 g of sugar per moa, almost entirely from jaggery. Jaggery raises blood sugar much as sugar does. One small moa is a reasonable portion. To lower the load, eat it after a meal, not alone, and use a little less jaggery."
+  }
+ }
+}

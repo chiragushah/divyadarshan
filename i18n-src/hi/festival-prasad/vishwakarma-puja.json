@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "bengal-bhoger-khichuri",
+   "note": "खिचुड़ी भोग।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "labra",
+   "variant": "bengal",
+   "note": "खिचुड़ी के साथ परोसा जाता है।"
+  },
+  {
+   "kind": "offering",
+   "title": "औज़ार और मशीनें",
+   "note": "भोग औज़ारों और मशीनों पर रखें।"
+  }
+ ]
+}

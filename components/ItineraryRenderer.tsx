@@ -1,5 +1,6 @@
 'use client'
 import { Footprints, Hotel, Landmark, Lightbulb, MapPin, Moon, Sun, Sunrise, Sunset, TrainFront, UtensilsCrossed, Wallet } from 'lucide-react'
+import { useT } from '@/lib/i18n/client'
 
 interface Props { text: string }
 
@@ -17,28 +18,28 @@ function parseItinerary(text: string): Block[] {
   for (const raw of lines) {
     const line = raw.trim().replace(/^\*+/, "").replace(/\*+$/, "")
 
-    // Day heading
-    const dayMatch = line.match(/^(day\s*(\d+))[:\-–—]?\s*(.*)?$/i)
+    // Day heading ("Day 1: …" or, for Hindi answers, "दिन 1: …")
+    const dayMatch = line.match(/^((?:day|दिन)\s*(\d+))[:\-–—]?\s*(.*)?$/i)
     if (dayMatch) {
       if (current) blocks.push(current)
       current = {
         type: 'day',
         num: parseInt(dayMatch[2]),
-        title: dayMatch[3]?.trim() || `Day ${dayMatch[2]}`,
+        title: dayMatch[3]?.trim().replace(/\*+$/, '').trim() || '',
         items: [],
       }
       continue
     }
 
     // Tips / Notes / Important section
-    if (/^(tips|important|notes|things to|do note|remember|before you)/i.test(line)) {
+    if (/^(tips|important|notes|things to|do note|remember|before you|सुझाव|ज़रूरी|जरूरी|ध्यान दें|टिप्स|नोट)/i.test(line)) {
       if (current) blocks.push(current)
       current = { type: 'tips', items: [] }
       continue
     }
 
     // Cost / Budget section
-    if (/^(cost|budget|expense|estimated|total cost)/i.test(line)) {
+    if (/^(cost|budget|expense|estimated|total cost|ख़र्च|खर्च|कुल ख़र्च|कुल खर्च|बजट|अनुमानित)/i.test(line)) {
       if (current) blocks.push(current)
       current = { type: 'cost', items: [] }
       continue
@@ -71,16 +72,16 @@ function renderLine(line: string) {
 
 function getTimeIcon(item: string) {
   const l = item.toLowerCase()
-  if (l.includes('morning') || l.includes('am') || l.includes('dawn') || l.includes('sunrise')) return <Sunrise size={16}/>
-  if (l.includes('afternoon') || l.includes('noon') || l.includes('lunch')) return <Sun size={16}/>
-  if (l.includes('evening') || l.includes('sunset') || l.includes('aarti')) return <Sunset size={16}/>
-  if (l.includes('night') || l.includes('dinner') || l.includes('pm')) return <Moon size={16}/>
-  if (l.includes('temple') || l.includes('darshan') || l.includes('puja')) return <Landmark size={16}/>
-  if (l.includes('hotel') || l.includes('stay') || l.includes('check')) return <Hotel size={16}/>
-  if (l.includes('train') || l.includes('flight') || l.includes('bus') || l.includes('travel')) return <TrainFront size={16}/>
-  if (l.includes('food') || l.includes('eat') || l.includes('prasad') || l.includes('breakfast')) return <UtensilsCrossed size={16}/>
-  if (l.includes('trek') || l.includes('walk') || l.includes('hike')) return <Footprints size={16}/>
-  if (l.includes('₹') || l.includes('cost') || l.includes('budget')) return <Wallet size={16}/>
+  if (l.includes('morning') || l.includes('am') || l.includes('dawn') || l.includes('sunrise') || l.startsWith('सुबह')) return <Sunrise size={16}/>
+  if (l.includes('afternoon') || l.includes('noon') || l.includes('lunch') || l.startsWith('दोपहर')) return <Sun size={16}/>
+  if (l.includes('evening') || l.includes('sunset') || l.includes('aarti') || l.startsWith('शाम')) return <Sunset size={16}/>
+  if (l.includes('night') || l.includes('dinner') || l.includes('pm') || l.startsWith('रात')) return <Moon size={16}/>
+  if (l.includes('temple') || l.includes('darshan') || l.includes('puja') || l.includes('मंदिर') || l.includes('दर्शन')) return <Landmark size={16}/>
+  if (l.includes('hotel') || l.includes('stay') || l.includes('check') || l.includes('होटल') || l.startsWith('ठहर') || l.startsWith('रुक')) return <Hotel size={16}/>
+  if (l.includes('train') || l.includes('flight') || l.includes('bus') || l.includes('travel') || l.includes('ट्रेन') || l.includes('बस')) return <TrainFront size={16}/>
+  if (l.includes('food') || l.includes('eat') || l.includes('prasad') || l.includes('breakfast') || l.includes('भोजन') || l.includes('नाश्त')) return <UtensilsCrossed size={16}/>
+  if (l.includes('trek') || l.includes('walk') || l.includes('hike') || l.includes('पैदल')) return <Footprints size={16}/>
+  if (l.includes('₹') || l.includes('cost') || l.includes('budget') || l.includes('ख़र्च') || l.includes('बजट')) return <Wallet size={16}/>
   return <MapPin size={16}/>
 }
 
@@ -95,6 +96,7 @@ const DAY_COLORS = [
 ]
 
 export default function ItineraryRenderer({ text }: Props) {
+  const t = useT()
   const blocks = parseItinerary(text)
   if (!blocks.length) return null
 
@@ -145,10 +147,10 @@ export default function ItineraryRenderer({ text }: Props) {
                   </div>
                   <div>
                     <div style={{ fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: col.accent, opacity: 0.7 }}>
-                      Day {day.num}
+                      {t('Day {n}', { n: day.num })}
                     </div>
                     <div style={{ fontFamily: 'var(--font-serif)', fontSize: 17, fontWeight: 600, color: '#111', lineHeight: 1.2 }}>
-                      {day.title || `Day ${day.num}`}
+                      {day.title || t('Day {n}', { n: day.num })}
                     </div>
                   </div>
                 </div>
@@ -185,7 +187,7 @@ export default function ItineraryRenderer({ text }: Props) {
           marginBottom: 16,
         }}>
           <div style={{ fontSize: 12, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#92400E', marginBottom: 10, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-            <Lightbulb size={14}/> Tips & Notes
+            <Lightbulb size={14}/> {t('Tips & Notes')}
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             {block.items.map((item, j) => {
@@ -212,7 +214,7 @@ export default function ItineraryRenderer({ text }: Props) {
           marginBottom: 16,
         }}>
           <div style={{ fontSize: 12, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#166534', marginBottom: 10, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-            <Wallet size={14}/> Budget Estimate
+            <Wallet size={14}/> {t('Budget Estimate')}
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             {block.items.map((item, j) => {

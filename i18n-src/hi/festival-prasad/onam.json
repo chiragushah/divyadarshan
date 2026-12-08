@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "kerala-ada-pradhaman",
+   "note": "ओणम सद्या का आख़िरी व्यंजन।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "appam",
+   "variant": "kerala-unniyappam",
+   "note": "सद्या के साथ चढ़ाया जाता है।"
+  },
+  {
+   "kind": "offering",
+   "title": "ओणत्तप्पन और ताज़े फूल",
+   "note": "दरवाज़े पर मिट्टी का ओणत्तप्पन (पिरामिड) रखें, उसे फूलों से सजाएँ और चावल के आटे का लेप और एक फल चढ़ाएँ।"
+  }
+ ]
+}

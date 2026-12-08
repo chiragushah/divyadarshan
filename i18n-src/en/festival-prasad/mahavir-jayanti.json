@@ -1,0 +1,21 @@
+{
+ "intro": "Jain temples offer simple, pure naivedya — rice (akshat), fruit, dry fruits and plain sweets — without root vegetables.",
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "laddu",
+   "variant": "north-boondi",
+   "note": "A simple sweet naivedya (no root vegetables)."
+  },
+  {
+   "kind": "offering",
+   "title": "Janma Kalyanak abhishek",
+   "note": "The abhishek uses water, milk and sandalwood."
+  },
+  {
+   "kind": "offering",
+   "title": "Fruit and dry fruit",
+   "note": "Offer fruit and dry fruits in simple trays."
+  }
+ ]
+}

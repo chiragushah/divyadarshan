@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "kerala-ada-pradhaman",
+   "note": "केरल के मंदिरों का पारंपरिक पायसम।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "appam",
+   "variant": "kerala-unniyappam",
+   "note": "भगवती के लिए केरल के मंदिर का भोग।"
+  },
+  {
+   "kind": "offering",
+   "title": "वडक्कुन्नाथन और भगवती को भेंट",
+   "note": "पारंपरिक मंदिर क्रम में मंदिरों पर घी, फूल और नारियल चढ़ाएँ।"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "lohri-til-rewari",
+   "variant": "punjab",
+   "note": "अलाव में डाला जाता है और सबमें बाँटा जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "tilgul",
+   "variant": "gujarat-chikki",
+   "note": "तिल की चिक्की।"
+  }
+ ]
+}

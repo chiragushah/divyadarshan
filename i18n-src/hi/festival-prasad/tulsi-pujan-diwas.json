@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "तुलसी जल।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "तुलसी पूजा के लिए।"
+  },
+  {
+   "kind": "offering",
+   "title": "तुलसी के पत्ते और मिठाई",
+   "note": "तुलसी की माला और कोई भी शुद्ध शाकाहारी मिठाई चढ़ाएँ।"
+  }
+ ]
+}

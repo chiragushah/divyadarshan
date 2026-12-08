@@ -1,0 +1,28 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panjiri",
+   "variant": "braj-dhaniya",
+   "note": "राधा को चढ़ाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "makhan-mishri",
+   "variant": "braj",
+   "note": "राधा–कृष्ण को चढ़ाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "तुलसी से भरा चरणामृत।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "chhappan-bhog",
+   "variant": "braj-pushtimarg",
+   "note": "बरसाना और वृंदावन में चढ़ाया जाता है।"
+  }
+ ]
+}

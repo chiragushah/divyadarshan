@@ -1,0 +1,15 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "sikh-kada-prasad",
+   "note": "कड़ा प्रसाद।"
+  },
+  {
+   "kind": "offering",
+   "title": "लंगर",
+   "note": "पूरे त्योहार में सामुदायिक रसोई चलती है।"
+  }
+ ]
+}

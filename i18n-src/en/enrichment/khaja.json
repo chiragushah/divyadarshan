@@ -1,0 +1,74 @@
+{
+ "info": {
+  "origin": "Khaja is part of the Jagannath temple's food offerings at Puri. The Orissa Review lists Khaja and Gaja among the daily bhogas. A list of the temple's 56 items on shreekhetra.com describes khaja as layered maida fritters soaked in sugar syrup. It lists gaja separately, as a fried wheat sweet in syrup. A Wikipedia summary adds that gaja is one of the dry Mahaprasad items sent out as takeaways. It also says Mahaprasad is sold at the temple's Ananda Bazaar.\n\nKhaja is also a sweet of Silao in Nalanda district, Bihar. Incredible India calls Silao khaja a special traditional food of Nalanda with the Geographical Indication tag. It is made of twelve to sixteen very thin sheets of dough. The site also notes the popular belief that the people of Silao served it to the Buddha. Popular articles say khaja is much older. But they do not quote any text, so these claims are not repeated here. No dated record of when khaja entered the Puri kitchens was found.",
+  "temples": [
+   {
+    "name": "Shri Jagannath Temple",
+    "place": "Puri, Odisha",
+    "note": "The Orissa Review lists Khaja and Gaja among the daily bhogas offered to the deities. Gaja is described as a dry Mahaprasad item given as takeaway."
+   }
+  ],
+  "sources": [
+   "https://magazines.odisha.gov.in/Orissareview/june2006/engpdf/14-15.pdf",
+   "https://shreekhetra.com/chappan-bhoga-jagannath.html",
+   "https://en.wikipedia.org/wiki/Mahaprasad_",
+   "https://prod.incredibleindia.gov.in/content/incredible-india-v2/en/destinations/nalanda/food-and-cuisine/silao.html",
+   "https://en.wikipedia.org/wiki/Khaja",
+   "https://thebetterindia.com/262824/bihar-gi-tag-silao-khaja-nalanda-buddha-jagannath-puri-food-history",
+   "https://oteats.outlooktraveller.com/features/silao-khaja-a-gi-tagged-flaky-delight-with-roots-in-320-bce",
+   "https://slurrp.com/article/from-nalanda-to-kalinga--know-how-odia-khaja-travelled-all-the-way-to-become-one-of-shree-jagannath-s-56-bhogs-1629200064538",
+   "https://en.wikipedia.org/wiki/Manasollasa",
+   "https://peppertrail.com/recipes-frommanasollasa/"
+  ]
+ },
+ "variants": {
+  "odisha-puri": {
+   "nutrition": {
+    "portion": "1 piece, one-twelfth of the recipe",
+    "kcal": 265,
+    "carbs_g": 34.5,
+    "protein_g": 2.3,
+    "fat_g": 13.5,
+    "sugar_g": 17.5
+   },
+   "allergens": [
+    "Gluten (wheat)",
+    "Milk"
+   ],
+   "fasting": "Made from maida (refined wheat), so it is not suitable for fasts that exclude grains. It is a temple sweet and Mahaprasad, not a vrat food.",
+   "diabetic": "This is refined flour fried in ghee and soaked in sugar syrup. It has about 17 g of sugar a piece. One small piece is the practical limit. It is not a slow-release sweet, so do not combine it with other sweets."
+  },
+  "bihar-silao": {
+   "nutrition": {
+    "portion": "1 piece (about 40 g), one-twentieth of the batch",
+    "kcal": 179,
+    "carbs_g": 26.7,
+    "protein_g": 2.1,
+    "fat_g": 7.2,
+    "sugar_g": 12.6
+   },
+   "fasting": "Wheat flour, so not suitable for Ekadashi or Navratri fasts that avoid grains.",
+   "diabetic": "A syrup-soaked, deep-fried sweet; one piece is a full portion. Have it after a meal, not on its own.",
+   "allergens": [
+    "Gluten (wheat)",
+    "Milk"
+   ]
+  },
+  "andhra-madatha-kaja": {
+   "nutrition": {
+    "portion": "1 piece (about 20 g), one-twentieth of the batch",
+    "kcal": 91,
+    "carbs_g": 13.3,
+    "protein_g": 1.1,
+    "fat_g": 3.9,
+    "sugar_g": 6
+   },
+   "fasting": "Wheat flour, so not suitable for grain-free fasts.",
+   "diabetic": "Syrup-coated and fried: keep to one small piece, with a meal.",
+   "allergens": [
+    "Gluten (wheat)",
+    "Milk"
+   ]
+  }
+ }
+}

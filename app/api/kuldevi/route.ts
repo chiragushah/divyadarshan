@@ -3,6 +3,7 @@ import { getServerSession } from 'next-auth'
 import { authOptions } from '@/lib/auth/options'
 import connectDB from '@/lib/mongodb/connect'
 import { KuldeviSubmission } from '@/models/Kuldevi'
+import { getT } from '@/lib/i18n/server'
 
 export const dynamic = 'force-dynamic'
 
@@ -28,9 +29,10 @@ export async function GET(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
+  const t = getT()
   const s = await getServerSession(authOptions)
   const email = s?.user?.email?.toLowerCase()
-  if (!email) return NextResponse.json({ error: 'Please sign in to add your family’s kuldevi.' }, { status: 401 })
+  if (!email) return NextResponse.json({ error: t('Please sign in to add your family’s kuldevi.') }, { status: 401 })
   const b = await req.json().catch(() => ({}))
 
   const d = {
@@ -45,23 +47,23 @@ export async function POST(req: NextRequest) {
   const confidence = ['sure', 'fairly', 'unsure'].includes(b.confidence) ? b.confidence : 'fairly'
 
   const errors: Record<string, string> = {}
-  if (d.deity_name.length < 3) errors.deity_name = 'Enter the deity’s name as your family says it.'
-  if (d.village.length < 2) errors.village = 'Enter the village or town.'
-  if (d.district.length < 2) errors.district = 'Enter the district.'
-  if (d.state.length < 2) errors.state = 'Enter the state.'
-  if (d.how_to_reach.length < 20) errors.how_to_reach = 'Say how to reach it (20+ characters): nearest town, road or landmark.'
-  if (d.community.length < 3) errors.community = 'Enter your community.'
-  if (d.customs.length < 30) errors.customs = 'Describe the family’s customs (30+ characters).'
-  if (d.source_basis.length < 3) errors.source_basis = 'Tell us how you know this.'
-  if (!b.consent) errors.consent = 'Please confirm before sending.'
-  for (const [k, v] of Object.entries(d)) if (v && hasLink(v)) errors[k] = 'Please remove web links and email addresses.'
-  if (Object.keys(errors).length) return NextResponse.json({ error: 'Please fix the highlighted fields.', errors }, { status: 422 })
+  if (d.deity_name.length < 3) errors.deity_name = t('Enter the deity’s name as your family says it.')
+  if (d.village.length < 2) errors.village = t('Enter the village or town.')
+  if (d.district.length < 2) errors.district = t('Enter the district.')
+  if (d.state.length < 2) errors.state = t('Enter the state.')
+  if (d.how_to_reach.length < 20) errors.how_to_reach = t('Say how to reach it (20+ characters): nearest town, road or landmark.')
+  if (d.community.length < 3) errors.community = t('Enter your community.')
+  if (d.customs.length < 30) errors.customs = t('Describe the family’s customs (30+ characters).')
+  if (d.source_basis.length < 3) errors.source_basis = t('Tell us how you know this.')
+  if (!b.consent) errors.consent = t('Please confirm before sending.')
+  for (const [k, v] of Object.entries(d)) if (v && hasLink(v)) errors[k] = t('Please remove web links and email addresses.')
+  if (Object.keys(errors).length) return NextResponse.json({ error: t('Please fix the highlighted fields.'), errors }, { status: 422 })
 
   await connectDB()
   if ((await KuldeviSubmission.countDocuments({ user_email: email, status: 'pending' })) >= 5)
-    return NextResponse.json({ error: 'You already have 5 entries waiting for review. Please wait for those first.' }, { status: 429 })
+    return NextResponse.json({ error: t('You already have 5 entries waiting for review. Please wait for those first.') }, { status: 429 })
   if (await KuldeviSubmission.findOne({ user_email: email, deity_name: d.deity_name, village: d.village }))
-    return NextResponse.json({ error: 'You have already sent this deity and village.' }, { status: 409 })
+    return NextResponse.json({ error: t('You have already sent this deity and village.') }, { status: 409 })
 
   const first = (s?.user?.name || '').trim().split(/\s+/)[0]
   const doc = await KuldeviSubmission.create({

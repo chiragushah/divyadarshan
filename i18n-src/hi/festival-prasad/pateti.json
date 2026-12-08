@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "sev-ravo",
+   "variant": "parsi-sev",
+   "note": "नवरोज़ के नाश्ते में मीठी सेव।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "sev-ravo",
+   "variant": "parsi-ravo",
+   "note": "सूजी का हलवा।"
+  },
+  {
+   "kind": "offering",
+   "title": "पवित्र अग्नि के लिए चंदन",
+   "note": "अग्नि मंदिर में अग्नि को चंदन अर्पित करें।"
+  }
+ ]
+}

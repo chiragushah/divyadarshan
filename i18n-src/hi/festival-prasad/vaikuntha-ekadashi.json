@@ -1,0 +1,33 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "puliyodarai",
+   "variant": "tamil-nadu",
+   "note": "श्रीवैष्णव मंदिर का प्रसादम।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "ven-pongal",
+   "variant": "tamil-nadu-temple",
+   "note": "मंदिर का पोंगल।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "laddu",
+   "variant": "tirupati",
+   "note": "तिरुमला शैली का लड्डू।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "sri-vaishnava-south",
+   "note": "पेरुमाळ का तीर्थम।"
+  },
+  {
+   "kind": "offering",
+   "title": "तुलसी",
+   "note": "तुलसी के पत्ते चढ़ाएँ, पर एकादशी को उन्हें न तोड़ें; पिछले दिन तोड़े गए पत्ते इस्तेमाल करें।"
+  }
+ ]
+}

@@ -6,6 +6,9 @@ import { useSession, signOut } from 'next-auth/react'
 import Link from 'next/link'
 import { Loader2, MapPin, Star, BookOpen, Target, LogOut, Camera, TrendingUp, Bot, CalendarDays, Flame, HandHeart, Landmark, Map, Medal, PartyPopper, Sparkles, Wallet } from 'lucide-react'
 import { finverseLink } from '@/lib/utils'
+import { useT, useLang } from '@/lib/i18n/client'
+import { fmtDate } from '@/lib/i18n'
+import { templeL } from '@/lib/i18n/content'
 
 interface VisitedTemple {
   temple_slug: string
@@ -35,6 +38,8 @@ interface SavingsGoal {
 }
 
 export default function ProfilePage() {
+  const t = useT()
+  const lang = useLang()
   const { data: session, status } = useSession()
   const [visits, setVisits]           = useState<VisitedTemple[]>([])
   const [visitedTemples, setVisitedTemples] = useState<Temple[]>([])
@@ -100,11 +105,11 @@ export default function ProfilePage() {
     return (
       <div className="max-w-lg mx-auto px-6 py-20 text-center">
         <div className="flex justify-center mb-4"><HandHeart size={48} style={{ color: 'var(--crimson)' }} /></div>
-        <h1 className="font-serif text-3xl font-medium mb-3">Your Yatra Profile</h1>
+        <h1 className="font-serif text-3xl font-medium mb-3">{t('Your Yatra Profile')}</h1>
         <p className="text-sm mb-6" style={{ color: 'var(--muted)' }}>
-          Sign in to track your temple visits, save goals and get personalised recommendations.
+          {t('Sign in to track your temple visits, save goals and get personalised recommendations.')}
         </p>
-        <Link href="/auth/signin" className="btn btn-primary">Sign in</Link>
+        <Link href="/auth/signin" className="btn btn-primary">{t('Sign in')}</Link>
       </div>
     )
   }
@@ -120,9 +125,9 @@ export default function ProfilePage() {
   const initials = user?.name?.split(' ').map(n => n[0]).join('').slice(0,2).toUpperCase() || 'YA'
 
   const TABS = [
-    { id: 'visited',         icon: <Landmark size={16} />, label: 'Temples Visited', count: visits.length },
-    { id: 'recommendations', icon: <Sparkles size={16} />, label: 'For You',          count: recommendations.length },
-    { id: 'goals',           icon: <Wallet size={16} />,   label: 'Savings Goals',   count: goals.length },
+    { id: 'visited',         icon: <Landmark size={16} />, label: t('Temples Visited'), count: visits.length },
+    { id: 'recommendations', icon: <Sparkles size={16} />, label: t('For You'),          count: recommendations.length },
+    { id: 'goals',           icon: <Wallet size={16} />,   label: t('Savings Goals'),   count: goals.length },
   ] as const
 
   return (
@@ -165,13 +170,13 @@ export default function ProfilePage() {
           <div className="flex items-start justify-between gap-4">
             <div>
               <h1 className="font-serif text-2xl font-medium text-white mb-0.5">
-                {user?.name || 'Yatra Explorer'}
+                {user?.name || t('Yatra Explorer')}
               </h1>
               <p style={{ fontSize: 13, color: 'rgba(237,224,196,.5)' }}>{user?.email}</p>
               {visits.length > 0 && (
                 <div className="mt-2 flex items-center gap-1.5">
                   <span style={{ fontSize: 12, color: 'var(--gold-lt)', fontWeight: 600, display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                    <Medal size={13} /> {visits.length >= 50 ? 'Yatra Master' : visits.length >= 20 ? 'Seasoned Pilgrim' : visits.length >= 10 ? 'Devoted Pilgrim' : visits.length >= 5 ? 'Temple Seeker' : 'Yatra Beginner'}
+                    <Medal size={13} /> {t(visits.length >= 50 ? 'Yatra Master' : visits.length >= 20 ? 'Seasoned Pilgrim' : visits.length >= 10 ? 'Devoted Pilgrim' : visits.length >= 5 ? 'Temple Seeker' : 'Yatra Beginner')}
                   </span>
                 </div>
               )}
@@ -179,7 +184,7 @@ export default function ProfilePage() {
             <button onClick={() => signOut({ callbackUrl: '/' })}
               className="flex items-center gap-2 text-xs px-3 py-2 rounded-lg"
               style={{ background: 'rgba(255,255,255,.08)', color: 'rgba(237,224,196,.6)', border: '1px solid rgba(255,255,255,.1)' }}>
-              <LogOut size={12} /> Sign Out
+              <LogOut size={12} /> {t('Sign Out')}
             </button>
           </div>
 
@@ -198,7 +203,7 @@ export default function ProfilePage() {
                   {stat.value}
                 </div>
                 <div style={{ fontSize: 10, color: 'rgba(237,224,196,.4)', textTransform: 'uppercase', letterSpacing: '.07em' }}>
-                  {stat.label}
+                  {t(stat.label)}
                 </div>
               </div>
             ))}
@@ -208,8 +213,8 @@ export default function ProfilePage() {
           {totalTarget > 0 && (
             <div className="mt-4 p-3 rounded-xl" style={{ background: 'rgba(255,255,255,.05)', border: '1px solid rgba(255,255,255,.08)' }}>
               <div className="flex justify-between text-xs mb-2" style={{ color: 'rgba(237,224,196,.6)' }}>
-                <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}><Wallet size={13} /> Total Yatra Savings</span>
-                <span>{savingsPct}% of ₹{totalTarget.toLocaleString('en-IN')}</span>
+                <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}><Wallet size={13} /> {t('Total Yatra Savings')}</span>
+                <span>{t('{pct}% of ₹{amount}', { pct: savingsPct, amount: totalTarget.toLocaleString('en-IN') })}</span>
               </div>
               <div className="h-1.5 rounded-full overflow-hidden" style={{ background: 'rgba(255,255,255,.1)' }}>
                 <div className="h-full rounded-full" style={{ width: savingsPct + '%', background: 'var(--gold-lt)', transition: 'width .7s ease' }} />
@@ -225,13 +230,13 @@ export default function ProfilePage() {
           <MapPin size={20} style={{ color: 'var(--crimson)', flexShrink: 0 }} />
           <div>
             <div className="text-xs font-semibold mb-1" style={{ color: 'var(--muted2)', textTransform: 'uppercase', letterSpacing: '.06em' }}>
-              States Explored
+              {t('States Explored')}
             </div>
             <div className="flex flex-wrap gap-1.5">
               {statesVisited.map(s => (
                 <span key={s} className="text-xs px-2 py-0.5 rounded-full"
                   style={{ background: 'rgba(192,87,10,.1)', color: 'var(--saffron)', border: '1px solid rgba(192,87,10,.2)' }}>
-                  {s}
+                  {t(s)}
                 </span>
               ))}
             </div>
@@ -272,42 +277,43 @@ export default function ProfilePage() {
               {visits.length === 0 ? (
                 <div className="text-center py-16">
                   <div className="flex justify-center mb-4"><Landmark size={48} style={{ color: 'var(--crimson)' }} /></div>
-                  <h3 className="font-serif text-2xl font-medium mb-2">No temples visited yet</h3>
+                  <h3 className="font-serif text-2xl font-medium mb-2">{t('No temples visited yet')}</h3>
                   <p className="text-sm mb-6" style={{ color: 'var(--muted)' }}>
-                    Mark temples as visited from their detail pages to track your yatra journey.
+                    {t('Mark temples as visited from their detail pages to track your yatra journey.')}
                   </p>
-                  <Link href="/explore" className="btn btn-primary">Explore Temples</Link>
+                  <Link href="/explore" className="btn btn-primary">{t('Explore Temples')}</Link>
                 </div>
               ) : (
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {visitedTemples.map(temple => {
                     const visit = visits.find(v => v.temple_slug === temple.slug)
+                    const tl = templeL(temple, lang)
                     return (
                       <Link key={temple.slug} href={'/temple/' + temple.slug}
                         className="card overflow-hidden flex gap-0 hover:-translate-y-0.5 transition-all block">
                         {/* Image */}
                         <div style={{ width: 90, flexShrink: 0, background: 'linear-gradient(135deg, var(--crimson), var(--crim-lt))', position: 'relative' }}>
                           {temple.image_url ? (
-                            <img src={(temple.image_url.includes('wikimedia') || temple.image_url.includes('wikipedia')) ? `/api/image-proxy?url=${encodeURIComponent(temple.image_url)}` : temple.image_url} alt={temple.name}
+                            <img src={(temple.image_url.includes('wikimedia') || temple.image_url.includes('wikipedia')) ? `/api/image-proxy?url=${encodeURIComponent(temple.image_url)}` : temple.image_url} alt={tl.name}
                               style={{ width: '100%', height: '100%', objectFit: 'cover', position: 'absolute', inset: 0 }} />
                           ) : (
                             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: '100%' }}><Landmark size={28} color="rgba(255,255,255,0.85)" /></div>
                           )}
                           <div style={{ position: 'absolute', top: 6, left: 6, background: 'rgba(22,163,74,.9)', borderRadius: 20, padding: '2px 6px', fontSize: 9, fontWeight: 700, color: 'white' }}>
-                            ✓ Visited
+                            {t('✓ Visited')}
                           </div>
                         </div>
                         {/* Info */}
                         <div className="p-3 flex-1">
                           <h3 className="font-serif text-sm font-medium leading-tight mb-0.5" style={{ color: 'var(--ink)' }}>
-                            {temple.name}
+                            {tl.name}
                           </h3>
                           <p className="text-xs mb-1.5" style={{ color: 'var(--muted2)' }}>
-                            {temple.deity} · {temple.city}, {temple.state}
+                            {tl.deity} · {tl.city}, {tl.state}
                           </p>
                           {visit?.visited_at && (
                             <p className="text-xs" style={{ color: 'var(--muted2)', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
-                              <CalendarDays size={11} /> {new Date(visit.visited_at).toLocaleDateString('en-IN', { month: 'short', year: 'numeric' })}
+                              <CalendarDays size={11} /> {fmtDate(new Date(visit.visited_at), lang, { month: 'short', year: 'numeric' })}
                             </p>
                           )}
                           {temple.rating_avg && temple.rating_avg > 0 ? (
@@ -326,7 +332,7 @@ export default function ProfilePage() {
               {visits.length > 0 && (
                 <div className="mt-6 text-center">
                   <Link href="/explore" className="btn btn-secondary">
-                    Explore More Temples →
+                    {t('Explore More Temples →')}
                   </Link>
                 </div>
               )}
@@ -338,17 +344,17 @@ export default function ProfilePage() {
             <div>
               <p className="text-sm mb-5" style={{ color: 'var(--muted)' }}>
                 {visits.length > 0
-                  ? 'Based on temples you\'ve visited — you may love these too'
-                  : 'Top-rated temples to begin your yatra journey'}
+                  ? t("Based on temples you've visited — you may love these too")
+                  : t('Top-rated temples to begin your yatra journey')}
               </p>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-                {recommendations.map(temple => (
+                {recommendations.map(temple => { const tl = templeL(temple, lang); return (
                   <Link key={temple.slug} href={'/temple/' + temple.slug}
                     className="card overflow-hidden hover:-translate-y-1 transition-all block">
                     <div className="h-28 relative flex items-center justify-center"
                       style={{ background: 'linear-gradient(135deg, var(--crimson), var(--crim-lt))' }}>
                       {temple.image_url ? (
-                        <img src={(temple.image_url.includes('wikimedia') || temple.image_url.includes('wikipedia')) ? `/api/image-proxy?url=${encodeURIComponent(temple.image_url)}` : temple.image_url} alt={temple.name}
+                        <img src={(temple.image_url.includes('wikimedia') || temple.image_url.includes('wikipedia')) ? `/api/image-proxy?url=${encodeURIComponent(temple.image_url)}` : temple.image_url} alt={tl.name}
                           style={{ width: '100%', height: '100%', objectFit: 'cover', position: 'absolute', inset: 0 }} />
                       ) : (
                         <Landmark size={30} color="#fff" style={{ opacity: .3 }} />
@@ -362,39 +368,39 @@ export default function ProfilePage() {
                     </div>
                     <div className="p-3">
                       <h3 className="font-serif text-sm font-medium truncate" style={{ color: 'var(--ink)' }}>
-                        {temple.name}
+                        {tl.name}
                       </h3>
                       <p className="text-xs truncate" style={{ color: 'var(--muted2)' }}>
-                        {temple.city}, {temple.state}
+                        {tl.city}, {tl.state}
                       </p>
                       <p className="text-xs mt-1" style={{ color: 'var(--saffron)' }}>
-                        {temple.deity}
+                        {tl.deity}
                       </p>
                     </div>
                   </Link>
-                ))}
+                )})}
               </div>
 
               <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="card card-p" style={{ background: 'linear-gradient(135deg, var(--crimson), #4a0a0a)', color: 'white' }}>
                   <div style={{ marginBottom: 8 }}><Bot size={24} color="#fff" /></div>
-                  <h3 className="font-serif text-lg font-medium mb-1">Plan a New Yatra</h3>
+                  <h3 className="font-serif text-lg font-medium mb-1">{t('Plan a New Yatra')}</h3>
                   <p style={{ fontSize: 12, opacity: .7, marginBottom: 12 }}>
-                    Get a personalised AI itinerary for your next pilgrimage
+                    {t('Get a personalised AI itinerary for your next pilgrimage')}
                   </p>
                   <Link href="/plan" className="btn btn-sm"
                     style={{ background: 'var(--gold-lt)', color: 'var(--crimson)' }}>
-                    Start Planning →
+                    {t('Start Planning →')}
                   </Link>
                 </div>
                 <div className="card card-p">
                   <div style={{ marginBottom: 8 }}><Wallet size={24} style={{ color: 'var(--crimson)' }} /></div>
-                  <h3 className="font-serif text-lg font-medium mb-1">Start Saving</h3>
+                  <h3 className="font-serif text-lg font-medium mb-1">{t('Start Saving')}</h3>
                   <p className="text-sm mb-3" style={{ color: 'var(--muted)' }}>
-                    Set a savings goal for your next yatra and track monthly progress
+                    {t('Set a savings goal for your next yatra and track monthly progress')}
                   </p>
                   <Link href="/yatra/goals" className="btn btn-primary btn-sm">
-                    Set Goal →
+                    {t('Set Goal →')}
                   </Link>
                 </div>
               </div>
@@ -407,11 +413,11 @@ export default function ProfilePage() {
               {goals.length === 0 ? (
                 <div className="text-center py-16">
                   <div className="flex justify-center mb-4"><Wallet size={48} style={{ color: 'var(--crimson)' }} /></div>
-                  <h3 className="font-serif text-2xl font-medium mb-2">No savings goals yet</h3>
+                  <h3 className="font-serif text-2xl font-medium mb-2">{t('No savings goals yet')}</h3>
                   <p className="text-sm mb-6" style={{ color: 'var(--muted)' }}>
-                    Set a monthly savings goal for your next pilgrimage.
+                    {t('Set a monthly savings goal for your next pilgrimage.')}
                   </p>
-                  <Link href="/yatra/goals" className="btn btn-primary">Create Goal</Link>
+                  <Link href="/yatra/goals" className="btn btn-primary">{t('Create Goal')}</Link>
                 </div>
               ) : (
                 <div className="space-y-4">
@@ -424,10 +430,10 @@ export default function ProfilePage() {
                           <div>
                             <h3 className="font-serif text-lg font-medium">{goal.yatra_name}</h3>
                             <p className="text-xs" style={{ color: 'var(--muted2)' }}>
-                              ₹{goal.current_amount.toLocaleString('en-IN')} saved of ₹{goal.target_amount.toLocaleString('en-IN')}
+                              {t('₹{saved} saved of ₹{target}', { saved: goal.current_amount.toLocaleString('en-IN'), target: goal.target_amount.toLocaleString('en-IN') })}
                             </p>
                           </div>
-                          {pct >= 100 && <span className="badge-gold text-[10px]" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><PartyPopper size={11} /> Ready!</span>}
+                          {pct >= 100 && <span className="badge-gold text-[10px]" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><PartyPopper size={11} /> {t('Ready!')}</span>}
                         </div>
                         <div className="h-2 rounded-full overflow-hidden mb-2" style={{ background: 'var(--ivory3)' }}>
                           <div className="h-full rounded-full transition-all duration-700"
@@ -435,11 +441,11 @@ export default function ProfilePage() {
                         </div>
                         <div className="flex items-center justify-between">
                           <span className="text-xs" style={{ color: 'var(--muted2)' }}>
-                            {pct}% · ₹{remaining.toLocaleString('en-IN')} remaining
+                            {t('{pct}% · ₹{amount} remaining', { pct, amount: remaining.toLocaleString('en-IN') })}
                           </span>
                           <div className="flex gap-2">
                             <Link href={'/yatra/goals'} className="btn btn-secondary btn-sm">
-                              Manage →
+                              {t('Manage →')}
                             </Link>
                             {/* FinVerse option hidden for now */}
                             {false && (
@@ -455,7 +461,7 @@ export default function ProfilePage() {
                     )
                   })}
                   <div className="text-center pt-2">
-                    <Link href="/yatra/goals" className="btn btn-primary">+ New Goal</Link>
+                    <Link href="/yatra/goals" className="btn btn-primary">{t('+ New Goal')}</Link>
                   </div>
                 </div>
               )}

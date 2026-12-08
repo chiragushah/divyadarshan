@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "kerala-ada-pradhaman",
+   "note": "विषु सद्या का पायसम।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "appam",
+   "variant": "kerala-unniyappam",
+   "note": "साथ में चढ़ाया जाता है।"
+  },
+  {
+   "kind": "offering",
+   "title": "विषुक्कणि",
+   "note": "काँसे की उरुळि में चावल, फल, कोन्ना के फूल, दर्पण, सोना, एक सिक्का और दीपक सजाएँ और सुबह सबसे पहले इसके दर्शन करें।"
+  }
+ ]
+}

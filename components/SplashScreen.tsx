@@ -3,8 +3,10 @@ import { useEffect, useRef, useState } from 'react'
 import { Bot, CalendarDays, ChefHat, HandHeart, Landmark, Tv } from 'lucide-react'
 import { LIVE_DARSHAN } from '@/lib/featureFlags'
 import LiveToday from '@/components/home/LiveToday'
+import { useT } from '@/lib/i18n/client'
 
 export default function SplashScreen() {
+  const t = useT()
   const audioRef = useRef<HTMLAudioElement>(null)
   const [visible, setVisible] = useState(true)
   const [muted, setMuted] = useState(false)
@@ -38,7 +40,7 @@ export default function SplashScreen() {
       <audio ref={audioRef} src="/bg-music.mp3" loop preload="auto" />
 
       {!visible && (
-        <button onClick={toggleMute} title={muted ? 'Unmute' : 'Mute'} style={{
+        <button onClick={toggleMute} title={muted ? t('Unmute') : t('Mute')} aria-label={muted ? t('Unmute') : t('Mute')} style={{
           position:'fixed',bottom:24,right:24,zIndex:999,
           width:48,height:48,borderRadius:'50%',
           background:muted?'rgba(255,255,255,0.95)':'linear-gradient(135deg,#8B1A1A,#C0570A)',
@@ -102,7 +104,7 @@ export default function SplashScreen() {
 
           {/* Tagline English */}
           <p style={{fontSize:14,color:'#A89B8C',marginBottom:22,letterSpacing:'.08em',textTransform:'uppercase',fontWeight:600}}>
-            India&apos;s Complete Temple &amp; Pilgrimage Companion
+            {t("India's Complete Temple & Pilgrimage Companion")}
           </p>
 
           {/* CTA Button */}
@@ -115,7 +117,7 @@ export default function SplashScreen() {
             animation:'pulse 2s ease-in-out infinite',
             display:'flex',alignItems:'center',gap:10,marginBottom:12,
           }}>
-            <HandHeart size={18}/> Begin My Sacred Journey
+            <HandHeart size={18}/> {t('Begin My Sacred Journey')}
           </div>
 
           <p style={{fontSize:13,color:'#A89B8C',display:'flex',alignItems:'center',gap:6}}>
@@ -123,7 +125,7 @@ export default function SplashScreen() {
               <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
               <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
             </svg>
-            Sacred music will play &bull; Click anywhere to enter
+            {t('Sacred music will play • Click anywhere to enter')}
           </p>
 
 
@@ -138,8 +140,8 @@ export default function SplashScreen() {
               fontStyle:'italic',color:'#3D2B1F',
               lineHeight:1.8,marginBottom:12,
             }}>
-              &ldquo;When your Sankalp is pure and your heart is true,<br />
-              the universe conspires to make it happen.&rdquo;
+              &ldquo;{t('When your Sankalp is pure and your heart is true,')}<br />
+              {t('the universe conspires to make it happen.')}&rdquo;
             </p>
             <p style={{fontSize:13,color:'#C0570A',fontWeight:600,letterSpacing:'.06em'}}>
               संकल्प लो • श्रद्धा से चलो • दर्शन पाओ
@@ -158,7 +160,7 @@ export default function SplashScreen() {
             ].map(p => (
               <div key={p.label} style={{textAlign:'center'}}>
                 <div style={{marginBottom:4,display:'flex',justifyContent:'center',color:'#C0570A'}}>{p.icon}</div>
-                <div style={{fontSize:11,fontWeight:700,color:'#8B1A1A',letterSpacing:'.08em',textTransform:'uppercase'}}>{p.label}</div>
+                <div style={{fontSize:11,fontWeight:700,color:'#8B1A1A',letterSpacing:'.08em',textTransform:'uppercase'}}>{t(p.label)}</div>
               </div>
             ))}
           </div>

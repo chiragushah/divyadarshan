@@ -1,0 +1,112 @@
+{
+ "gita926": {
+  "id": "gita926",
+  "title": "पत्र, पुष्प, फल और जल का अर्पण",
+  "when": "हाथ जोड़कर, भोजन को देवता के सामने रखते समय।",
+  "devanagari": "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।\nतदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥",
+  "iast": "patraṃ puṣpaṃ phalaṃ toyaṃ yo me bhaktyā prayacchati |\ntad ahaṃ bhaktyupahṛtam aśnāmi prayatātmanaḥ ||",
+  "meaning": "जो कोई मुझे भक्ति से एक पत्ता, एक फूल, एक फल या जल अर्पित करता है — शुद्ध मन वाले उस भक्त की भक्ति से दी गई भेंट को मैं स्वीकार करता हूँ।",
+  "source": "भगवद्गीता 9.26",
+  "listen": "patram pushpam phalam toyam Bhagavad Gita 9.26 chanting"
+ },
+ "brahmarpanam": {
+  "id": "brahmarpanam",
+  "title": "ब्रह्मार्पणम् — भोजन स्वयं एक अर्पण है",
+  "when": "भोग लगाने के बाद, प्रसाद खाने से पहले।",
+  "devanagari": "ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम् ।\nब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना ॥",
+  "iast": "brahmārpaṇaṃ brahma havir brahmāgnau brahmaṇā hutam |\nbrahmaiva tena gantavyaṃ brahmakarmasamādhinā ||",
+  "meaning": "अर्पण करने की क्रिया ब्रह्म है, अर्पित वस्तु ब्रह्म है, और ब्रह्म ही उसे ब्रह्म रूपी अग्नि में अर्पित करता है। जो हर कर्म में ब्रह्म को देखता है, वह ब्रह्म को पाता है।",
+  "source": "भगवद्गीता 4.24",
+  "listen": "Brahmarpanam Brahma Havir Gita 4.24 chanting"
+ },
+ "tvadiyam": {
+  "id": "tvadiyam",
+  "title": "त्वदीयं वस्तु — “जो आपका है, वह आपको ही लौटाता हूँ”",
+  "when": "थाली या कटोरी देवता के सामने रखते समय, ख़ासकर वैष्णव घरों में।",
+  "devanagari": "त्वदीयं वस्तु गोविन्द तुभ्यमेव समर्पये ।\nगृहाण सम्मुखो भूत्वा प्रसीद परमेश्वर ॥",
+  "iast": "tvadīyaṃ vastu govinda tubhyam eva samarpaye |\ngṛhāṇa sammukho bhūtvā prasīda parameśvara ||",
+  "meaning": "हे गोविंद, यह वस्तु आपकी है; मैं इसे आपको ही अर्पित करता हूँ। कृपया मेरी ओर देखें, इसे स्वीकार करें और प्रसन्न हों, हे परमेश्वर।",
+  "source": "पारंपरिक वैष्णव अर्पण श्लोक",
+  "listen": "Tvadiyam vastu Govinda tubhyameva samarpaye"
+ },
+ "pranahuti": {
+  "id": "pranahuti",
+  "title": "प्राणाहुति — पाँच प्राण",
+  "when": "पहला कौर खाने से पहले (स्मार्त परंपरा); पहले पत्तल के चारों ओर थोड़ा जल छिड़का जाता है।",
+  "devanagari": "ॐ प्राणाय स्वाहा । ॐ अपानाय स्वाहा । ॐ व्यानाय स्वाहा ।\nॐ उदानाय स्वाहा । ॐ समानाय स्वाहा । ॐ ब्रह्मणे स्वाहा ।",
+  "iast": "oṃ prāṇāya svāhā | oṃ apānāya svāhā | oṃ vyānāya svāhā |\noṃ udānāya svāhā | oṃ samānāya svāhā | oṃ brahmaṇe svāhā |",
+  "meaning": "पाँच प्राणों — प्राण, अपान, व्यान, उदान, समान — और ब्रह्म को अर्पित। हर मंत्र के साथ भोजन का थोड़ा-सा हिस्सा लिया जाता है।",
+  "source": "तैत्तिरीय परंपरा; स्मार्त घरों की रीति",
+  "listen": "Pranahuti mantra Om pranaya swaha apanaya swaha"
+ },
+ "ganesha": {
+  "id": "ganesha",
+  "title": "गणेश जी के लिए",
+  "when": "मूर्ति के सामने मोदक या लड्डू रखने के बाद।",
+  "devanagari": "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥\nॐ गं गणपतये नमः । नैवेद्यं समर्पयामि ।",
+  "iast": "vakratuṇḍa mahākāya sūryakoṭisamaprabha |\nnirvighnaṃ kuru me deva sarvakāryeṣu sarvadā ||\noṃ gaṃ gaṇapataye namaḥ | naivedyaṃ samarpayāmi |",
+  "meaning": "हे घुमावदार सूँड़ और विशाल शरीर वाले, करोड़ों सूर्यों जैसे तेजस्वी देव — मेरे सभी कामों को हमेशा बिना बाधा के पूरा करें। ॐ, गणपति को नमस्कार; मैं यह भोजन अर्पित करता हूँ।",
+  "source": "पारंपरिक गणपति प्रार्थना; उपचार मंत्र",
+  "listen": "Vakratunda Mahakaya Ganesh shloka"
+ },
+ "shiva": {
+  "id": "shiva",
+  "title": "शिव के लिए",
+  "when": "अभिषेकम के बाद, जब भोजन लिंग के सामने रखा जाए।",
+  "devanagari": "ॐ नमः शिवाय ।\nइदं नैवेद्यं निवेदयामि ।",
+  "iast": "oṃ namaḥ śivāya |\nidaṃ naivedyaṃ nivedayāmi |",
+  "meaning": "ॐ, शिव को नमस्कार। मैं यह भोजन अर्पित करता हूँ।",
+  "source": "पंचाक्षर मंत्र, उपचार मंत्र के साथ",
+  "listen": "Om Namah Shivaya chanting"
+ },
+ "devi": {
+  "id": "devi",
+  "title": "देवी के लिए",
+  "when": "देवी का श्रृंगार हो जाने और उनके सामने भोजन रखने के बाद।",
+  "devanagari": "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके ।\nशरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते ॥\nइदं नैवेद्यं समर्पयामि ।",
+  "iast": "sarvamaṅgalamāṅgalye śive sarvārthasādhike |\nśaraṇye tryambake gauri nārāyaṇi namo 'stu te ||\nidaṃ naivedyaṃ samarpayāmi |",
+  "meaning": "हे सभी मंगलों में मंगल, शिवे, हर इच्छा पूरी करने वाली, शरण देने वाली, तीन नेत्रों वाली गौरी, नारायणी — आपको नमस्कार। मैं यह भोजन अर्पित करता हूँ।",
+  "source": "देवी माहात्म्य (दुर्गा सप्तशती) 11.10; उपचार मंत्र",
+  "listen": "Sarva Mangala Mangalye Shive Sarvartha Sadhike"
+ },
+ "vishnu": {
+  "id": "vishnu",
+  "title": "विष्णु के लिए",
+  "when": "अर्पण श्लोक के बाद, जब भोजन देवता के सामने रखा हो।",
+  "devanagari": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं\nविश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम् ।\nलक्ष्मीकान्तं कमलनयनं योगिहृद्ध्यानगम्यं\nवन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम् ॥",
+  "iast": "śāntākāraṃ bhujagaśayanaṃ padmanābhaṃ sureśaṃ\nviśvādhāraṃ gaganasadṛśaṃ meghavarṇaṃ śubhāṅgam |\nlakṣmīkāntaṃ kamalanayanaṃ yogihṛddhyānagamyaṃ\nvande viṣṇuṃ bhavabhayaharaṃ sarvalokaikanātham ||",
+  "meaning": "मैं विष्णु को प्रणाम करता हूँ — जिनका रूप शांत है, जो शेषनाग पर लेटे हैं, जिनकी नाभि में कमल है, जो देवताओं के स्वामी हैं, संसार के आधार हैं, आकाश जैसे विशाल हैं, बादलों के रंग के हैं, सुंदर अंगों वाले हैं, लक्ष्मी के प्रिय हैं, कमल जैसे नेत्रों वाले हैं, योगी ध्यान में जिन्हें पाते हैं, जो जन्म-मरण का भय हरते हैं और सभी लोकों के एकमात्र स्वामी हैं।",
+  "source": "पारंपरिक विष्णु ध्यान श्लोक",
+  "listen": "Shantakaram Bhujagashayanam Padmanabham Suresham"
+ },
+ "hanuman": {
+  "id": "hanuman",
+  "title": "हनुमान जी के लिए",
+  "when": "बूंदी, लड्डू या चूरमे का भोग रखने के बाद।",
+  "devanagari": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम् ।\nवातात्मजं वानरयूथमुख्यं श्रीरामदूतं शिरसा नमामि ॥",
+  "iast": "manojavaṃ mārutatulyavegaṃ jitendriyaṃ buddhimatāṃ variṣṭham |\nvātātmajaṃ vānarayūthamukhyaṃ śrīrāmadūtaṃ śirasā namāmi ||",
+  "meaning": "जो मन जितने तेज़ और पवन जितने वेगवान हैं, जिन्होंने इंद्रियों को जीत लिया है, जो बुद्धिमानों में सबसे श्रेष्ठ हैं, पवनपुत्र हैं, वानर सेना के प्रमुख हैं और श्रीराम के दूत हैं — उन्हें मैं सिर झुकाकर प्रणाम करता हूँ।",
+  "source": "पारंपरिक हनुमान स्तुति",
+  "listen": "Manojavam Marutatulyavegam Hanuman shloka"
+ },
+ "surya": {
+  "id": "surya",
+  "title": "सूर्य देव के लिए",
+  "when": "सूर्य की ओर मुँह करके, पोंगल या खीर का भोग लगाते समय।",
+  "devanagari": "जपाकुसुमसङ्काशं काश्यपेयं महाद्युतिम् ।\nतमोऽरिं सर्वपापघ्नं प्रणतोऽस्मि दिवाकरम् ॥",
+  "iast": "japākusumasaṅkāśaṃ kāśyapeyaṃ mahādyutim |\ntamo'riṃ sarvapāpaghnaṃ praṇato'smi divākaram ||",
+  "meaning": "जो गुड़हल के फूल जैसे लाल हैं, कश्यप के पुत्र हैं, महान तेज वाले हैं, अंधकार के शत्रु हैं और सभी पापों का नाश करते हैं — उन दिवाकर (सूर्य) को मैं प्रणाम करता हूँ।",
+  "source": "नवग्रह स्तोत्र (सूर्य)",
+  "listen": "Japakusuma Sankasam Kashyapeyam Surya shloka"
+ },
+ "murugan": {
+  "id": "murugan",
+  "title": "मुरुगन (कार्तिकेय) के लिए",
+  "when": "पंचामृत या पानकम अर्पित करते समय।",
+  "devanagari": "ॐ शरवणभवाय नमः ।\nइदं नैवेद्यं समर्पयामि ।",
+  "iast": "oṃ śaravaṇabhavāya namaḥ |\nidaṃ naivedyaṃ samarpayāmi |",
+  "meaning": "ॐ, सरकंडों के वन में जन्मे (शरवणभव) को नमस्कार। मैं यह भोजन अर्पित करता हूँ।",
+  "source": "षडक्षर मंत्र, उपचार मंत्र के साथ",
+  "listen": "Om Saravanabhava Namaha chanting"
+ }
+}

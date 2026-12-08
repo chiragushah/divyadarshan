@@ -1,0 +1,550 @@
+[
+ {
+  "key": "chhena",
+  "english": "Fresh milk curd (unpressed paneer)",
+  "names": [
+   [
+    "West Bengal, Bangladesh",
+    "chhana"
+   ],
+   [
+    "Odisha",
+    "chhena"
+   ],
+   [
+    "Assam",
+    "sana"
+   ],
+   [
+    "Hindi belt",
+    "chhena"
+   ]
+  ]
+ },
+ {
+  "key": "jaggery",
+  "english": "Jaggery",
+  "names": [
+   [
+    "Hindi, Punjabi",
+    "gur or gud"
+   ],
+   [
+    "Bengali, Assamese",
+    "gur"
+   ],
+   [
+    "Marathi",
+    "gul"
+   ],
+   [
+    "Gujarati",
+    "gol"
+   ],
+   [
+    "Konkani",
+    "godd"
+   ],
+   [
+    "Odia",
+    "guda"
+   ],
+   [
+    "Tamil",
+    "vellam"
+   ],
+   [
+    "Telugu",
+    "bellam"
+   ],
+   [
+    "Kannada",
+    "bella"
+   ],
+   [
+    "Malayalam",
+    "sharkkara"
+   ]
+  ]
+ },
+ {
+  "key": "ghee",
+  "english": "Ghee (clarified butter)",
+  "names": [
+   [
+    "Hindi, Gujarati",
+    "ghee"
+   ],
+   [
+    "Punjabi",
+    "gheo"
+   ],
+   [
+    "Bengali",
+    "ghi"
+   ],
+   [
+    "Marathi, Konkani",
+    "tup"
+   ],
+   [
+    "Odia",
+    "ghia"
+   ],
+   [
+    "Assamese",
+    "ghiu"
+   ],
+   [
+    "Tamil",
+    "nei"
+   ],
+   [
+    "Telugu",
+    "neyyi"
+   ],
+   [
+    "Kannada",
+    "tuppa"
+   ],
+   [
+    "Malayalam",
+    "neyyu"
+   ]
+  ]
+ },
+ {
+  "key": "coconut",
+  "english": "Coconut",
+  "names": [
+   [
+    "Hindi",
+    "nariyal"
+   ],
+   [
+    "Bengali",
+    "narkel"
+   ],
+   [
+    "Assamese",
+    "narikol"
+   ],
+   [
+    "Marathi",
+    "naral"
+   ],
+   [
+    "Konkani",
+    "narl"
+   ],
+   [
+    "Gujarati",
+    "nariyel or naliyer"
+   ],
+   [
+    "Odia",
+    "nadia"
+   ],
+   [
+    "Tamil",
+    "thengai"
+   ],
+   [
+    "Telugu",
+    "kobbari"
+   ],
+   [
+    "Kannada",
+    "tengina kayi"
+   ],
+   [
+    "Malayalam",
+    "thenga"
+   ]
+  ]
+ },
+ {
+  "key": "khoa",
+  "english": "Milk solids (reduced milk)",
+  "names": [
+   [
+    "Hindi",
+    "khoya or mawa"
+   ],
+   [
+    "Punjabi",
+    "khoa"
+   ],
+   [
+    "Bengali",
+    "khoa, or kheer (reduced milk, not rice pudding)"
+   ],
+   [
+    "Marathi",
+    "khava"
+   ],
+   [
+    "Gujarati",
+    "mavo"
+   ],
+   [
+    "Odia",
+    "khua"
+   ],
+   [
+    "Tamil",
+    "kova"
+   ],
+   [
+    "Telugu",
+    "kova"
+   ],
+   [
+    "Kannada",
+    "khova"
+   ]
+  ]
+ },
+ {
+  "key": "curd",
+  "english": "Curd (yoghurt)",
+  "names": [
+   [
+    "Hindi, Marathi, Gujarati, Odia",
+    "dahi"
+   ],
+   [
+    "Punjabi",
+    "dahin"
+   ],
+   [
+    "Bengali, Assamese",
+    "doi"
+   ],
+   [
+    "Konkani",
+    "dhai"
+   ],
+   [
+    "Tamil",
+    "thayir"
+   ],
+   [
+    "Telugu",
+    "perugu"
+   ],
+   [
+    "Kannada",
+    "mosaru"
+   ],
+   [
+    "Malayalam",
+    "thairu"
+   ]
+  ]
+ },
+ {
+  "key": "poha",
+  "english": "Flattened (beaten) rice",
+  "names": [
+   [
+    "Hindi",
+    "poha, chura or chiwda"
+   ],
+   [
+    "Marathi",
+    "pohe"
+   ],
+   [
+    "Gujarati",
+    "pauva"
+   ],
+   [
+    "Bengali",
+    "chire"
+   ],
+   [
+    "Assamese",
+    "sira"
+   ],
+   [
+    "Odia",
+    "chuda"
+   ],
+   [
+    "Konkani",
+    "fov"
+   ],
+   [
+    "Tamil, Malayalam",
+    "aval"
+   ],
+   [
+    "Telugu",
+    "atukulu"
+   ],
+   [
+    "Kannada",
+    "avalakki"
+   ]
+  ]
+ },
+ {
+  "key": "sesame",
+  "english": "Sesame seeds",
+  "names": [
+   [
+    "Hindi, Punjabi, Marathi, Bengali, Assamese",
+    "til"
+   ],
+   [
+    "Gujarati",
+    "tal"
+   ],
+   [
+    "Odia",
+    "rasi"
+   ],
+   [
+    "Tamil, Malayalam, Kannada",
+    "ellu"
+   ],
+   [
+    "Telugu",
+    "nuvvulu"
+   ]
+  ]
+ },
+ {
+  "key": "semolina",
+  "english": "Semolina",
+  "names": [
+   [
+    "Hindi, Bengali, Odia",
+    "suji"
+   ],
+   [
+    "Marathi, Malayalam",
+    "rava"
+   ],
+   [
+    "Gujarati",
+    "ravo"
+   ],
+   [
+    "Konkani",
+    "rovo"
+   ],
+   [
+    "Tamil",
+    "ravai"
+   ],
+   [
+    "Telugu",
+    "ravva"
+   ],
+   [
+    "Kannada",
+    "rave"
+   ]
+  ]
+ },
+ {
+  "key": "besan",
+  "english": "Gram flour",
+  "names": [
+   [
+    "Hindi, Marathi, Bengali",
+    "besan"
+   ],
+   [
+    "Punjabi",
+    "vesan"
+   ],
+   [
+    "Gujarati",
+    "chana no lot"
+   ],
+   [
+    "Tamil",
+    "kadalai maavu"
+   ],
+   [
+    "Telugu",
+    "senaga pindi"
+   ],
+   [
+    "Kannada",
+    "kadale hittu"
+   ],
+   [
+    "Malayalam",
+    "kadalamaavu"
+   ]
+  ]
+ },
+ {
+  "key": "moong",
+  "english": "Split green gram (moong dal)",
+  "names": [
+   [
+    "Hindi",
+    "dhuli moong dal"
+   ],
+   [
+    "Bengali, Marathi",
+    "mug dal"
+   ],
+   [
+    "Gujarati",
+    "mag ni dal"
+   ],
+   [
+    "Odia",
+    "muga dali"
+   ],
+   [
+    "Tamil",
+    "pasi paruppu"
+   ],
+   [
+    "Telugu",
+    "pesara pappu"
+   ],
+   [
+    "Kannada",
+    "hesaru bele"
+   ],
+   [
+    "Malayalam",
+    "cherupayar parippu"
+   ]
+  ]
+ },
+ {
+  "key": "chana",
+  "english": "Split Bengal gram (chana dal)",
+  "names": [
+   [
+    "Hindi, Gujarati",
+    "chana dal"
+   ],
+   [
+    "Bengali",
+    "chholar dal"
+   ],
+   [
+    "Odia",
+    "buta dali"
+   ],
+   [
+    "Marathi",
+    "harbhara dal"
+   ],
+   [
+    "Tamil",
+    "kadalai paruppu"
+   ],
+   [
+    "Telugu",
+    "senaga pappu"
+   ],
+   [
+    "Kannada",
+    "kadale bele"
+   ]
+  ]
+ },
+ {
+  "key": "cardamom",
+  "english": "Green cardamom",
+  "names": [
+   [
+    "Hindi",
+    "chhoti elaichi"
+   ],
+   [
+    "Gujarati",
+    "elchi"
+   ],
+   [
+    "Bengali",
+    "elach"
+   ],
+   [
+    "Marathi",
+    "velchi"
+   ],
+   [
+    "Odia",
+    "aleicha"
+   ],
+   [
+    "Tamil",
+    "elakkai"
+   ],
+   [
+    "Telugu",
+    "yalakulu"
+   ],
+   [
+    "Kannada",
+    "yelakki"
+   ],
+   [
+    "Malayalam",
+    "elakka"
+   ]
+  ]
+ },
+ {
+  "key": "rice",
+  "english": "Rice",
+  "names": [
+   [
+    "Hindi",
+    "chawal"
+   ],
+   [
+    "Punjabi",
+    "chaul"
+   ],
+   [
+    "Bengali",
+    "chal"
+   ],
+   [
+    "Assamese",
+    "saul"
+   ],
+   [
+    "Marathi",
+    "tandul"
+   ],
+   [
+    "Gujarati",
+    "chokha"
+   ],
+   [
+    "Odia",
+    "chaula"
+   ],
+   [
+    "Tamil",
+    "arisi"
+   ],
+   [
+    "Telugu",
+    "biyyam"
+   ],
+   [
+    "Kannada",
+    "akki"
+   ],
+   [
+    "Malayalam",
+    "ari"
+   ]
+  ]
+ }
+]

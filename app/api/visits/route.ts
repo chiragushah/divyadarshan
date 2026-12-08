@@ -3,12 +3,13 @@ import { getToken } from 'next-auth/jwt'
 import connectDB from '@/lib/mongodb/connect'
 import { VerifiedVisit } from '@/models'
 import { awardKarma } from '@/lib/karmaServer'
+import { getT } from '@/lib/i18n/server'
 export const dynamic = 'force-dynamic'
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json()
     const token = await getToken({ req, secret: process.env.NEXTAUTH_SECRET })
-    if (!token?.email) return NextResponse.json({ error: 'Login required' }, { status: 401 })
+    if (!token?.email) return NextResponse.json({ error: getT()('Please sign in first.') }, { status: 401 })
     await connectDB()
     const visit = await VerifiedVisit.findOneAndUpdate(
       { user_email: token.email, temple_slug: body.temple_slug },
@@ -18,7 +19,8 @@ export async function POST(req: NextRequest) {
     const karma = await awardKarma(token.email, 'temple_visit', body.temple_slug)
     return NextResponse.json({ success: true, visit, karma })
   } catch(err: any) {
-    return NextResponse.json({ error: err.message }, { status: 500 })
+    console.error('Visit save failed:', err)
+    return NextResponse.json({ error: getT()('Something went wrong. Please try again.') }, { status: 500 })
   }
 }
 export async function GET(req: NextRequest) {

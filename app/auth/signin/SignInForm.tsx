@@ -1,6 +1,7 @@
 'use client'
 import { useEffect, useState } from 'react'
 import VerifyNotice from '@/components/auth/VerifyNotice'
+import { useT } from '@/lib/i18n/client'
 import { signIn } from 'next-auth/react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import Link from 'next/link'
@@ -28,6 +29,7 @@ const FEATURES = [
 ]
 
 export default function SignInForm() {
+  const t = useT()
   const router = useRouter()
   const searchParams = useSearchParams()
   const callbackUrl = searchParams.get('callbackUrl') || '/explore'
@@ -52,20 +54,20 @@ export default function SignInForm() {
     if (!form.email || !form.password) return
     setLoading(true); setError('')
     if (mode === 'signup') {
-      if (form.name.trim().length < 2) { setError('Please enter your full name.'); setLoading(false); return }
+      if (form.name.trim().length < 2) { setError(t('Please enter your full name.')); setLoading(false); return }
       try {
         const r = await fetch('/api/auth/register', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name: form.name, email: form.email, password: form.password, website: honey, ts: t0 }) })
         const d = await r.json().catch(() => ({}))
-        if (!r.ok) setError(d.error || 'Could not create your account. Please try again.')
+        if (!r.ok) setError(d.error || t('Could not create your account. Please try again.'))
         else setPending({ email: d.email || form.email.trim().toLowerCase(), wait: d.wait || 60 })
-      } catch { setError('Network problem. Please try again.') }
+      } catch { setError(t('Network problem. Please try again.')) }
       setLoading(false)
       return
     }
     const res = await signIn('credentials', { email: form.email, password: form.password, mode: 'signin', redirect: false })
     if (res?.error) {
       if (res.error.includes('EMAIL_NOT_VERIFIED')) setPending({ email: form.email.trim().toLowerCase(), wait: 0 })
-      else setError('Invalid email or password.')
+      else setError(t('Invalid email or password.'))
       setLoading(false)
     } else {
       router.push(callbackUrl)
@@ -186,16 +188,16 @@ export default function SignInForm() {
             </Link>
 
             <div className="hero">
-              <div className="eyebrow"><span className="ldot" /> 445 Temples · Daily Panchang · Festival Guide</div>
-              <h1>Every sacred temple.<br /><em>One companion.</em></h1>
-              <p className="hero-body">India has over 2 million temples. Planning a pilgrimage means dozens of scattered tabs, outdated blogs, and guesswork on auspicious dates. DivyaDarshanam brings AI-powered planning, savings tools, and a pilgrim community — into one platform.</p>
+              <div className="eyebrow"><span className="ldot" /> {t('445 Temples · Daily Panchang · Festival Guide')}</div>
+              <h1>{t('Every sacred temple.')}<br /><em>{t('One companion.')}</em></h1>
+              <p className="hero-body">{t('India has over 2 million temples. Planning a pilgrimage means dozens of scattered tabs, outdated blogs, and guesswork on auspicious dates. DivyaDarshanam brings AI-powered planning, savings tools, and a pilgrim community — into one platform.')}</p>
             </div>
 
             <div className="divider-line" />
 
             <div className="feat-head">
-              <div className="feat-head-title">Everything inside DivyaDarshanam</div>
-              <div className="feat-head-note"><BookOpen size={14} /> Please take a moment to read what you get — before you sign in.</div>
+              <div className="feat-head-title">{t('Everything inside DivyaDarshanam')}</div>
+              <div className="feat-head-note"><BookOpen size={14} /> {t('Please take a moment to read what you get — before you sign in.')}</div>
             </div>
 
             <div className="features">
@@ -203,9 +205,9 @@ export default function SignInForm() {
                 <div key={f.label} className="fc">
                   <div className="fc-top">
                     <span className="fc-ico" aria-hidden="true">{f.icon}</span>
-                    <span className="fc-name">{f.label}</span>
+                    <span className="fc-name">{t(f.label)}</span>
                   </div>
-                  <p className="fc-body">{f.desc}</p>
+                  <p className="fc-body">{t(f.desc)}</p>
                 </div>
               ))}
             </div>
@@ -213,33 +215,33 @@ export default function SignInForm() {
             <div className="trivia">
               <div className="trivia-hd">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4m0-4h.01"/></svg>
-                <span className="trivia-label">Did You Know?</span>
-                <span className="trivia-source">Brihadeeswarar Temple, Thanjavur · 1010 CE</span>
+                <span className="trivia-label">{t('Did You Know?')}</span>
+                <span className="trivia-source">{t('Brihadeeswarar Temple, Thanjavur · 1010 CE')}</span>
               </div>
-              <p className="trivia-text">"The 216-foot vimana of Brihadeeswarar Temple is so precisely oriented that at noon, its shadow completely disappears — built over 1,000 years ago without any modern engineering tools."</p>
+              <p className="trivia-text">"{t('The 216-foot vimana of Brihadeeswarar Temple is so precisely oriented that at noon, its shadow completely disappears — built over 1,000 years ago without any modern engineering tools.')}"</p>
             </div>
 
             <div className="left-foot">
               <img src="/dynaimers-logo.jpg" alt="Dynaimers Consulting" className="dyn-logo" />
-              <div className="dyn-credit">Conceptualized &amp; Designed by<br /><strong>Dynaimers Consulting Private Limited</strong></div>
+              <div className="dyn-credit">{t('Conceptualized & Designed by')}<br /><strong>Dynaimers Consulting Private Limited</strong></div>
             </div>
           </div>
 
           {/* RIGHT */}
           <div className="right">
-            <Link href="/" className="back">← Back to home</Link>
+            <Link href="/" className="back">← {t('Back to home')}</Link>
             <div className="form-box">
               <div className="dyn-top">
                 <img src="/dd-logo-clean.png" alt="DivyaDarshanam" />
               </div>
               {pending ? <VerifyNotice email={pending.email} initialWait={pending.wait} onBack={() => { setPending(null); setMode('signup') }} /> : (<>
-              <h2 className="form-title">{mode === 'signup' ? 'Begin your yatra' : 'Welcome back'}</h2>
-              {confirmed && <div style={{ background: '#F0FDF4', border: '1px solid #86EFAC', color: '#166534', fontSize: 13, fontWeight: 600, padding: '10px 12px', borderRadius: 10, marginBottom: 12 }}>Email confirmed — please sign in.</div>}
-              <p className="form-sub">{mode === 'signup' ? 'Free forever. No credit card. Do read everything you get — listed on the left — before you begin.' : 'Sign in to access your temples, plans, journal and savings goals.'}</p>
+              <h2 className="form-title">{mode === 'signup' ? t('Begin your yatra') : t('Welcome back')}</h2>
+              {confirmed && <div style={{ background: '#F0FDF4', border: '1px solid #86EFAC', color: '#166534', fontSize: 13, fontWeight: 600, padding: '10px 12px', borderRadius: 10, marginBottom: 12 }}>{t('Email confirmed — please sign in.')}</div>}
+              <p className="form-sub">{mode === 'signup' ? t('Free forever. No credit card. Do read everything you get — listed on the left — before you begin.') : t('Sign in to access your temples, plans, journal and savings goals.')}</p>
 
               <div className="tabs">
-                <button className={`tab ${mode === 'signup' ? 'on' : ''}`} onClick={() => { setMode('signup'); setError('') }}>Create Account</button>
-                <button className={`tab ${mode === 'signin' ? 'on' : ''}`} onClick={() => { setMode('signin'); setError('') }}>Sign In</button>
+                <button className={`tab ${mode === 'signup' ? 'on' : ''}`} onClick={() => { setMode('signup'); setError('') }}>{t('Create Account')}</button>
+                <button className={`tab ${mode === 'signin' ? 'on' : ''}`} onClick={() => { setMode('signin'); setError('') }}>{t('Sign In')}</button>
               </div>
 
               {error && <div className="err">{error}</div>}
@@ -252,33 +254,33 @@ export default function SignInForm() {
                     <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
                     <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
                   </svg>}
-                Continue with Google
+                {t('Continue with Google')}
               </button>
 
-              <div className="or"><div className="or-line" /><span className="or-txt">or sign in with email</span><div className="or-line" /></div>
+              <div className="or"><div className="or-line" /><span className="or-txt">{t('or sign in with email')}</span><div className="or-line" /></div>
 
               <form onSubmit={handleEmail}>
                 <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" value={honey} onChange={e => setHoney(e.target.value)} style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }} />
                 {mode === 'signup' && (
-                  <div className="field"><label>Full Name</label><input placeholder="e.g. Ramesh Sharma" value={form.name} onChange={e => setForm(f => ({ ...f, name: e.target.value }))} /></div>
+                  <div className="field"><label>{t('Full Name')}</label><input placeholder={t('e.g. Ramesh Sharma')} value={form.name} onChange={e => setForm(f => ({ ...f, name: e.target.value }))} /></div>
                 )}
-                <div className="field"><label>Email Address</label><input type="email" placeholder="you@example.com" required value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))} /></div>
-                <div className="field"><label>Password</label><input type="password" placeholder="Minimum 8 characters" required minLength={8} value={form.password} onChange={e => setForm(f => ({ ...f, password: e.target.value }))} /></div>
+                <div className="field"><label>{t('Email Address')}</label><input type="email" placeholder="you@example.com" required value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))} /></div>
+                <div className="field"><label>{t('Password')}</label><input type="password" placeholder={t('Minimum 8 characters')} required minLength={8} value={form.password} onChange={e => setForm(f => ({ ...f, password: e.target.value }))} /></div>
                 <button type="submit" className="btn-sub" disabled={loading}>
-                  {loading ? <><Loader2 size={15} className="animate-spin" /> Please wait…</> : mode === 'signup' ? 'Create Free Account →' : 'Sign In →'}
+                  {loading ? <><Loader2 size={15} className="animate-spin" /> {t('Please wait…')}</> : mode === 'signup' ? t('Create Free Account →') : t('Sign In →')}
                 </button>
               </form>
 
               <div className="trust">
-                <div className="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Secure &amp; Private</div>
-                <div className="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="20 6 9 17 4 12"/></svg>Free Forever</div>
-                <div className="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>No Credit Card</div>
+                <div className="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>{t('Secure & Private')}</div>
+                <div className="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><polyline points="20 6 9 17 4 12"/></svg>{t('Free Forever')}</div>
+                <div className="trust-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>{t('No Credit Card')}</div>
               </div>
 
-              <p className="terms">By continuing you agree to our <Link href="/terms">Terms</Link> &amp; <Link href="/privacy">Privacy Policy</Link></p>
+              <p className="terms">{t('By continuing you agree to our {terms} & {privacy}').split(/(\{terms\}|\{privacy\})/).map((p, i) => p === '{terms}' ? <Link key={i} href="/terms">{t('Terms')}</Link> : p === '{privacy}' ? <Link key={i} href="/privacy">{t('Privacy Policy')}</Link> : p)}</p>
               </>)}
             </div>
-            <div className="right-foot">Conceptualized &amp; Designed by Dynaimers Consulting Private Limited</div>
+            <div className="right-foot">{t('Conceptualized & Designed by Dynaimers Consulting Private Limited')}</div>
           </div>
         </div>
         <div className="bottom-bar" />

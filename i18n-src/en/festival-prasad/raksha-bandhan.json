@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "narali-bhat",
+   "variant": "maharashtra-konkan",
+   "note": "Nariyal Purnima sweet coconut rice."
+  },
+  {
+   "kind": "recipe",
+   "dish": "ghewar",
+   "variant": "rajasthan",
+   "note": "The Rajasthani Raksha Bandhan sweet."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "Kheer is a common sweet."
+  },
+  {
+   "kind": "offering",
+   "title": "Rice and turmeric for the tilak",
+   "note": "Mix rice, turmeric and kumkum for the tilak."
+  }
+ ]
+}

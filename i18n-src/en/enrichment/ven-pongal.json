@@ -1,0 +1,56 @@
+{
+ "info": {
+  "origin": "Ven pongal is a regular dish of Tamil temple kitchens. The Tamil Nadu tourism site lists \"Venn Pongal\" among common temple dishes. Open magazine describes temple pongal as a khichdi of rice, moong dal and spices. No dated origin for the plain white version is recorded.\n\nThe best-told story is from Thirukkannapuram in Nagapattinam district. There, a butter pongal is part of the Sowriraja Perumal temple's last offering of the day at 10 pm. It is made of rice, green gram and freshly melted butter. Local tradition tells of Muniyodaran, a tax official of the Chola period. It says he gave tax collections to the temple to feed people during a famine, and this angered the king. It says that after his release he offered this pongal to the deity. In Karnataka the savoury version is called khara pongal. It is made with rice, moong dal, pepper, cumin, ginger and curry leaves, and it is served with coconut chutney.",
+  "temples": [
+   {
+    "name": "Sowriraja Perumal Temple",
+    "place": "Thirukkannapuram, Tamil Nadu",
+    "note": "According to Open magazine, a butter pongal is offered in the nightly ritual at about 10 pm. It is made of rice, green gram and melted butter. This is a butter pongal. It is related to the ven pongal here, but it is not the same."
+   }
+  ],
+  "sources": [
+   "https://openthemagazine.com/special/a-divine-treat/",
+   "https://www.tamilnadutourism.tn.gov.in/food/temple-cuisine",
+   "https://karnatakatourism.org/experiences/pongal-khara-sakkarai-pongal",
+   "https://www.ramanuja.org/sri/Srirangam/BriefHistory",
+   "https://tamilculture.com/the-history-of-pongal-did-you-know-that-there-is-no-reference-to-pongal-in-ancient-tamil-text",
+   "https://temple.dinamalar.com/en/new_en.php?id=464"
+  ]
+ },
+ "variants": {
+  "tamil-nadu-temple": {
+   "nutrition": {
+    "portion": "1 serving, one-quarter of the recipe (about 1 cup, 200-250 g)",
+    "kcal": 242,
+    "carbs_g": 28.9,
+    "protein_g": 5.5,
+    "fat_g": 11.8,
+    "sugar_g": 0.5
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashew)"
+   ],
+   "fasting": "This is not suitable for strict grain fasts, as it uses rice and moong dal. It is commonly eaten at Vaikuntha Ekadashi in temples that serve it. But on a grain-free vrat, use a samak or sabudana preparation instead.",
+   "jain": "Fits as written when hing is skipped. Ginger and curry leaves are fine; no root vegetables or onion used.",
+   "diabetic": "Rice and ghee give a moderate carbohydrate load with little sugar. A smaller portion with sambar or vegetables, and moong dal for protein, helps; the ghee makes it calorie-dense."
+  },
+  "karnataka-huggi": {
+   "nutrition": {
+    "portion": "1 serving, one-quarter of the recipe (about 1 cup, 180-220 g)",
+    "kcal": 252,
+    "carbs_g": 29.3,
+    "protein_g": 5.6,
+    "fat_g": 12.8,
+    "sugar_g": 0.7
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashew)"
+   ],
+   "fasting": "Not suitable for strict grain fasts as it uses rice and moong dal. For a vrat, a samak or kuttu preparation is the usual alternative.",
+   "jain": "Fits as written; leave out hing if not used. No onion, garlic or root vegetables.",
+   "diabetic": "Starch from rice with little added sugar; ghee and coconut make it energy-dense. A smaller portion with vegetables or sambar is a modest way to eat it."
+  }
+ }
+}

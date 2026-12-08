@@ -1,0 +1,51 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheel-batasha",
+   "variant": "north-india-lakshmi",
+   "note": "उत्तर और पश्चिम भारत में लक्ष्मी पूजा का मुख्य भोग।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheel-batasha",
+   "variant": "bengal-muri-moa",
+   "note": "बंगाल और ओडिशा में गुड़ में बँधे मुरमुरे चढ़ाए जाते हैं।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "लक्ष्मी–गणेश की मूर्तियों को स्नान कराने के लिए।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "diwali-faral",
+   "variant": "maharashtra",
+   "note": "महाराष्ट्र की फराल की थाली, जिसे खाने से पहले भोग लगाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "gujiya",
+   "variant": "maharashtra-karanji",
+   "note": "महाराष्ट्र के फराल में करंजी सबसे ख़ास है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "maharashtra-gujarat-sheera",
+   "note": "गुजराती और मारवाड़ी घरों में चोपड़ा पूजन पर शीरा चढ़ाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "bengal-bhoger-khichuri",
+   "note": "बंगाल की काली पूजा का भोग।"
+  },
+  {
+   "kind": "offering",
+   "title": "लक्ष्मी के लिए नारियल और कमल",
+   "note": "कलश पर जटा वाला साबुत नारियल (श्रीफल) रखें और लक्ष्मी के चरणों में कमल या गेंदे का फूल चढ़ाएँ।"
+  }
+ ]
+}

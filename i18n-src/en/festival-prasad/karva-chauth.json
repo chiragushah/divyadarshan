@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "Sweet to break the fast."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kanya-pujan",
+   "variant": "punjab-himachal",
+   "note": "Atta halwa and puri are common in Punjabi homes."
+  },
+  {
+   "kind": "offering",
+   "title": "Arghya to the moon",
+   "note": "Offer water through a sieve to the moon, then look at your husband through the sieve."
+  },
+  {
+   "kind": "offering",
+   "title": "Sweets and fruit from the karva",
+   "note": "Fill the karva (clay pot) with sweets and fruit and give it to an elder woman."
+  }
+ ]
+}

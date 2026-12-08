@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "Kheer is offered to Shiva and Vishnu."
+  },
+  {
+   "kind": "offering",
+   "title": "Floating diya and Ganga-jal",
+   "note": "Light and float diyas on the river; offer a few drops of Ganga-jal."
+  },
+  {
+   "kind": "offering",
+   "title": "Charity food",
+   "note": "Feed the hungry and give grain and blankets."
+  }
+ ]
+}

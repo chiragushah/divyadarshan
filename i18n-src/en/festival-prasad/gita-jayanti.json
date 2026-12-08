@@ -1,0 +1,27 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "Offered to Krishna."
+  },
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "Tulsi charanamrit."
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "Makhana or plain milk kheer."
+  },
+  {
+   "kind": "offering",
+   "title": "Fruit and makhana",
+   "note": "Offer fruit and plain roasted makhana."
+  }
+ ]
+}

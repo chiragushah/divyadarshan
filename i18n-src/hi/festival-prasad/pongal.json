@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "sweet-pongal",
+   "variant": "tamil-sakkarai",
+   "note": "बाहर खुले में पकाया जाता है; पहला हिस्सा सूर्य को जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "ven-pongal",
+   "variant": "tamil-nadu-temple",
+   "note": "साथ में नमकीन पोंगल परोसा जाता है।"
+  },
+  {
+   "kind": "offering",
+   "title": "गन्ना और हल्दी",
+   "note": "घड़े पर हल्दी का ताज़ा पौधा बाँधें और पास में गन्ना रखें।"
+  }
+ ]
+}

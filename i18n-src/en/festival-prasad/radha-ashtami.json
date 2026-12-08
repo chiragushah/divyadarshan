@@ -1,0 +1,28 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panjiri",
+   "variant": "braj-dhaniya",
+   "note": "Offered to Radha."
+  },
+  {
+   "kind": "recipe",
+   "dish": "makhan-mishri",
+   "variant": "braj",
+   "note": "Offered to Radha–Krishna."
+  },
+  {
+   "kind": "recipe",
+   "dish": "charanamrit",
+   "variant": "north-braj",
+   "note": "Tulsi-laden charanamrit."
+  },
+  {
+   "kind": "recipe",
+   "dish": "chhappan-bhog",
+   "variant": "braj-pushtimarg",
+   "note": "Offered at Barsana and Vrindavan."
+  }
+ ]
+}

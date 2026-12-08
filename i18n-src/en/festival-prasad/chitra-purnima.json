@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "tamil-paal-payasam",
+   "note": "Rice and payasam for Chitragupta."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "For the abhishek."
+  },
+  {
+   "kind": "offering",
+   "title": "Betel and coconut",
+   "note": "Offer betel leaves and coconut."
+  }
+ ]
+}

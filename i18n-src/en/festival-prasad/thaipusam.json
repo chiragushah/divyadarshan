@@ -1,0 +1,20 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "palani-tamil",
+   "note": "Palani’s banana-based panchamirtham."
+  },
+  {
+   "kind": "offering",
+   "title": "Milk pots (paal kudam)",
+   "note": "Devotees carry pots of milk to the temple, to be poured over Murugan’s image at the abhishekam."
+  },
+  {
+   "kind": "offering",
+   "title": "Vibhuti and vel",
+   "note": "Smear vibhuti and apply sandal paste to the vel (spear) and the image."
+  }
+ ]
+}

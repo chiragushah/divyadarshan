@@ -4,6 +4,7 @@ import { authOptions } from '@/lib/auth/options'
 import connectDB from '@/lib/mongodb/connect'
 import { FestivalReminder } from '@/models/FestivalReminder'
 import { getFestival } from '@/lib/data/festivals'
+import { getT } from '@/lib/i18n/server'
 
 export const dynamic = 'force-dynamic'
 
@@ -24,13 +25,14 @@ export async function GET() {
 
 // Set or change a reminder: { slug, days }
 export async function POST(req: NextRequest) {
+  const t = getT()
   const u = await who()
-  if (!u) return NextResponse.json({ error: 'Please sign in' }, { status: 401 })
+  if (!u) return NextResponse.json({ error: t('Please sign in') }, { status: 401 })
   const b = await req.json().catch(() => ({}))
   const slug = String(b.slug || '')
-  if (!getFestival(slug)) return NextResponse.json({ error: 'Unknown festival' }, { status: 400 })
+  if (!getFestival(slug)) return NextResponse.json({ error: t('Unknown festival') }, { status: 400 })
   const days = Math.round(Number(b.days))
-  if (![0, 1, 3, 7, 14].includes(days)) return NextResponse.json({ error: 'Choose the day itself, or 1, 3, 7 or 14 days before' }, { status: 400 })
+  if (![0, 1, 3, 7, 14].includes(days)) return NextResponse.json({ error: t('Choose the day itself, or 1, 3, 7 or 14 days before') }, { status: 400 })
   await connectDB()
   await (FestivalReminder as any).findOneAndUpdate(
     { user_email: u.email, festival_slug: slug },
@@ -41,8 +43,9 @@ export async function POST(req: NextRequest) {
 }
 
 export async function DELETE(req: NextRequest) {
+  const t = getT()
   const u = await who()
-  if (!u) return NextResponse.json({ error: 'Please sign in' }, { status: 401 })
+  if (!u) return NextResponse.json({ error: t('Please sign in') }, { status: 401 })
   const b = await req.json().catch(() => ({}))
   await connectDB()
   await (FestivalReminder as any).deleteOne({ user_email: u.email, festival_slug: String(b.slug || '') })

@@ -1,0 +1,15 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "sikh-kada-prasad",
+   "note": "कड़ा प्रसाद।"
+  },
+  {
+   "kind": "offering",
+   "title": "लंगर",
+   "note": "सबके साथ बराबरी से लंगर का भोजन करें।"
+  }
+ ]
+}

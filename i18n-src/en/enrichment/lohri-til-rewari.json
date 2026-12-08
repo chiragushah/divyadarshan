@@ -1,0 +1,29 @@
+{
+ "info": {
+  "origin": "Lohri celebrates the longer days after the winter solstice (the shortest day of the year). It is also linked to the harvest of the rabi (winter) crop. It is celebrated mainly in Punjab, and also in Jammu, Haryana, Himachal Pradesh and Delhi. Sindhis call it Lal Loi. After sunset people walk around a bonfire. They pour in offerings such as sesame, jaggery, sugar candy, popcorn, rewaries and gajjak. People believe this carries prayers to the Sun for a good harvest and the end of winter.\n\nThe earliest dated records found are accounts by European visitors to Maharaja Ranjit Singh's court at Lahore. One tells of a visit in 1832. Another notes gift-giving on Lohri day in 1836. A third tells of a large night bonfire at court in 1844. The folk stories are about Dulla Bhatti. He is a Punjabi hero who is said to have rescued girls in Akbar's reign. Lohri songs are built around him. But this is legend, not history.\n\nNo early text describing rewari or gajak specifically as offerings was found.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Lohri",
+   "https://ic.nvli.in/cuisine/lohri-honouring-harvest",
+   "https://indianculture.gov.in/food-and-culture/celebration-on-a-plate"
+  ]
+ },
+ "variants": {
+  "punjab": {
+   "nutrition": {
+    "portion": "1 share, one-twentieth of the whole recipe: roughly 1 rewari, 1 piece of gajak and a small handful of popcorn, peanut and makhana mix (about 35 g in all)",
+    "kcal": 178,
+    "carbs_g": 20.1,
+    "protein_g": 3.9,
+    "fat_g": 10.1,
+    "sugar_g": 14.2
+   },
+   "allergens": [
+    "Sesame",
+    "Peanuts",
+    "Milk"
+   ],
+   "fasting": "Lohri is not a fast. As written, the rewari and gajak have no grains, pulses or salt, so they suit most fasts that allow sesame and jaggery. The popcorn is maize, so it is left out of strict grain-free fasts. Makhana and peanuts are accepted in many but not all households.",
+   "diabetic": "These are almost entirely sugar, jaggery and oily sesame, with about 14 g sugars per share. One small piece of gajak is enough. The fat and fibre in sesame slow absorption a little. But it is still a concentrated sweet."
+  }
+ }
+}

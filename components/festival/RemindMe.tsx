@@ -2,11 +2,11 @@
 import { useEffect, useState } from 'react'
 import { Bell, BellRing, X } from 'lucide-react'
 import toast from 'react-hot-toast'
+import { useT } from '@/lib/i18n/client'
 
 const OPTIONS = [
   { d: 0, l: 'On the day' }, { d: 1, l: '1 day before' }, { d: 3, l: '3 days before' }, { d: 7, l: '1 week before' }, { d: 14, l: '2 weeks before' },
 ]
-const label = (d: number) => OPTIONS.find(o => o.d === d)?.l.toLowerCase() || `${d} days before`
 
 // Shared across every RemindMe on a page, so a list of festivals makes one request.
 let cache: Promise<Record<string, number>> | null = null
@@ -16,6 +16,11 @@ function mine() {
 }
 
 export default function RemindMe({ slug, name, compact }: { slug: string; name: string; compact?: boolean }) {
+  const t = useT()
+  const when = (d: number) => {
+    const o = OPTIONS.find(x => x.d === d)
+    return o ? t(o.l).toLowerCase() : t('{n} days before', { n: d })
+  }
   const [days, setDays] = useState<number | null>(null)
   const [open, setOpen] = useState(false)
   const [busy, setBusy] = useState(false)
@@ -25,9 +30,11 @@ export default function RemindMe({ slug, name, compact }: { slug: string; name: 
     setBusy(true)
     const r = await fetch('/api/festival-reminders', { method: d == null ? 'DELETE' : 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ slug, days: d }) })
     setBusy(false); setOpen(false)
-    if (!r.ok) { toast.error((await r.json().catch(() => ({}))).error || 'Could not save the reminder'); return }
+    if (!r.ok) { toast.error((await r.json().catch(() => ({}))).error || t('Could not save the reminder')); return }
     setDays(d); cache = null
-    toast.success(d == null ? `Reminder for ${name} removed` : `We will email you ${label(d)} ${name}`)
+    toast.success(d == null ? t('Reminder for {name} removed', { name })
+      : d === 0 ? t('We will email you on the day of {name}', { name })
+        : t('We will email you {when} {name}', { when: when(d), name }))
   }
 
   const btn: React.CSSProperties = {
@@ -38,14 +45,14 @@ export default function RemindMe({ slug, name, compact }: { slug: string; name: 
   return (
     <span style={{ position: 'relative', display: 'inline-block' }}>
       <button style={btn} onClick={() => setOpen(o => !o)} disabled={busy} aria-expanded={open}>
-        {days != null ? <><BellRing size={14} /> Email {label(days)}</> : <><Bell size={14} /> Email me a reminder</>}
+        {days != null ? <><BellRing size={14} /> {t('Email {when}', { when: when(days) })}</> : <><Bell size={14} /> {t('Email me a reminder')}</>}
       </button>
       {open && (
         <span role="menu" style={{ position: 'absolute', zIndex: 30, top: '110%', right: 0, background: 'white', border: '1px solid var(--ivory3)', borderRadius: 10, boxShadow: '0 8px 24px rgba(0,0,0,.12)', padding: 6, minWidth: 180, display: 'flex', flexDirection: 'column' }}>
           {OPTIONS.map(o => (
-            <button key={o.d} role="menuitem" onClick={() => save(o.d)} style={{ textAlign: 'left', padding: '8px 10px', border: 'none', borderRadius: 6, cursor: 'pointer', fontSize: 13, background: days === o.d ? 'var(--sandstone)' : 'transparent', color: 'var(--ink)', fontWeight: days === o.d ? 700 : 500 }}>{o.l}</button>
+            <button key={o.d} role="menuitem" onClick={() => save(o.d)} style={{ textAlign: 'left', padding: '8px 10px', border: 'none', borderRadius: 6, cursor: 'pointer', fontSize: 13, background: days === o.d ? 'var(--sandstone)' : 'transparent', color: 'var(--ink)', fontWeight: days === o.d ? 700 : 500 }}>{t(o.l)}</button>
           ))}
-          {days != null && <button role="menuitem" onClick={() => save(null)} style={{ textAlign: 'left', padding: '8px 10px', border: 'none', borderTop: '1px solid var(--ivory3)', cursor: 'pointer', fontSize: 13, background: 'transparent', color: 'var(--muted)', display: 'flex', alignItems: 'center', gap: 6 }}><X size={13} /> Remove reminder</button>}
+          {days != null && <button role="menuitem" onClick={() => save(null)} style={{ textAlign: 'left', padding: '8px 10px', border: 'none', borderTop: '1px solid var(--ivory3)', cursor: 'pointer', fontSize: 13, background: 'transparent', color: 'var(--muted)', display: 'flex', alignItems: 'center', gap: 6 }}><X size={13} /> {t('Remove reminder')}</button>}
         </span>
       )}
     </span>

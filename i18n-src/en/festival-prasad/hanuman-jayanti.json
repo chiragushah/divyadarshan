@@ -1,0 +1,25 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "laddu",
+   "variant": "north-boondi",
+   "note": "Boondi laddu is Hanuman’s favourite."
+  },
+  {
+   "kind": "offering",
+   "title": "Sindoor and chameli oil",
+   "note": "Mix sindoor with chameli oil and apply to the image."
+  },
+  {
+   "kind": "offering",
+   "title": "Betel-leaf garland and bananas",
+   "note": "Offer a garland of betel leaves and bananas."
+  },
+  {
+   "kind": "offering",
+   "title": "Vada mala",
+   "note": "In the South, a garland of urad dal vadas is placed on Hanuman."
+  }
+ ]
+}

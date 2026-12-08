@@ -1,0 +1,77 @@
+{
+ "info": {
+  "origin": "Britannica describes Pongal as a harvest festival in which rice is boiled in milk. It usually comes around 14 January, when the Sun enters Makara. The Tamil Nadu tourism site says the name comes from the Tamil word for boiling over. One article on tamilculture.com notes that early Tamil literature does not mention Pongal directly. It points to Purananooru 22, which mentions a dish called pulukal. Scholars compare pulukal to pongal. The article says the word itself first appears in the 9th-century Civaka Cintamani. These are one writer's claims. It is best to treat them as leads to check.\n\nAs a temple offering, akkaravadisal is prepared as prasadam for Andal. It is a sweet of milk, rice, moong dal and jaggery, and it is like sakkarai pongal. A heritage article places it in Margazhi at Srivilliputhur. The Auroville Society says it marks the end of the Margazhi vow on the first day of Thai. It is also offered at Kallazhagar temple near Madurai on the 27th day of Margazhi. No early record of the Andhra or Karnataka forms was found.",
+  "temples": [
+   {
+    "name": "Andal Temple (Srivilliputhur Divya Desam)",
+    "place": "Srivilliputhur, Tamil Nadu",
+    "note": "Akkaravadisal (akkara adisil) is prepared as prasadam for Andal. It is a sweet of milk, rice, moong dal and jaggery, like sakkarai pongal. Sources differ on the time. It is either Margazhi (heritage article) or the first day of Thai (Auroville Society article). The temple is a Divya Desam and the birthplace of Andal (Incredible India)."
+   },
+   {
+    "name": "Kallazhagar Temple (Alagar Koil)",
+    "place": "Madurai, Tamil Nadu",
+    "note": "According to a temple-offerings blog (single source), akkaravadisal is offered on the 27th day of Margazhi. It is made with rice, moong dal, milk, jaggery and ghee. The offering is linked to Andal's vow in Nachiyar Thirumozhi 9.6."
+   }
+  ],
+  "sources": [
+   "https://britannica.com/topic/Pongal",
+   "https://www.tamilnadutourism.tn.gov.in/events/pongal-festival",
+   "https://tamilculture.com/the-history-of-pongal-did-you-know-that-there-is-no-reference-to-pongal-in-ancient-tamil-text",
+   "https://cultureandheritage.org/2024/02/akkaravadisal-the-divine-delicacy-of-andal-temple-srivilliputhur-tamil-nadu.html",
+   "https://renaissance.aurosociety.org/devotee-as-the-deity-srivilliputhur-andal-temple/",
+   "https://www.incredibleindia.gov.in/en/tamil-nadu/madurai/srivilliputtur-andal-temple",
+   "https://www.hindu-blog.com/2022/12/story-of-offering-akkaravadisal-in-margazhi-month-kallazhagar-temple.html",
+   "https://hindupad.com/koodaravalli-2014-koodaravalli-festival-margazhi-month"
+  ]
+ },
+ "variants": {
+  "tamil-sakkarai": {
+   "nutrition": {
+    "portion": "1 serving, one-seventh of the recipe (about 3/4 cup)",
+    "kcal": 291,
+    "carbs_g": 41.1,
+    "protein_g": 6.2,
+    "fat_g": 11.8,
+    "sugar_g": 24.3
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "Rice is a grain and moong dal is a pulse. So this is not suitable for Ekadashi or Navratri fasts that avoid both. It belongs to the Thai Pongal feast, not a fast.",
+   "diabetic": "About 24 g of sugar per serving, mostly from jaggery, which acts much like sugar in the body. A small portion, with the moong dal and milk already slowing digestion a little, is the practical approach."
+  },
+  "andhra-chakkera": {
+   "nutrition": {
+    "portion": "1 serving, one-seventh of the recipe (about 3/4 cup)",
+    "kcal": 309,
+    "carbs_g": 47.7,
+    "protein_g": 4.7,
+    "fat_g": 11.4,
+    "sugar_g": 28
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "It uses rice and moong dal. So it is not suitable for Ekadashi or Navratri fasts that avoid grains and pulses.",
+   "diabetic": "With about 28 g of sugar per serving, this is the sweetest of the three. A small portion helps. So does the recipe’s own option of 3/4 cup jaggery."
+  },
+  "karnataka-sihi": {
+   "nutrition": {
+    "portion": "1 serving, one-sixth of the recipe (about 3/4 cup)",
+    "kcal": 309,
+    "carbs_g": 51.5,
+    "protein_g": 5.1,
+    "fat_g": 9.4,
+    "sugar_g": 23.6
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (cashews)"
+   ],
+   "fasting": "Rice and moong dal make it unsuitable for Ekadashi or Navratri fasts that avoid grains and pulses.",
+   "diabetic": "It is the highest in carbohydrate of the three (about 52 g per serving) because of the larger rice share. Keep the portion small and pair it with a protein-rich meal rather than eating it alone."
+  }
+ }
+}

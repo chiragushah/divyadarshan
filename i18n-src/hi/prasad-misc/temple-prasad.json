@@ -1,0 +1,120 @@
+{
+ "tirumala-venkateswara-temple": [
+  {
+   "dish": "laddu",
+   "variant": "tirupati",
+   "note": "तिरुपति लड्डू भारत का सबसे जाना-माना मंदिर प्रसाद है। यह घर पर बनाने वाला रूप है — मंदिर की असली विधि सार्वजनिक नहीं है।"
+  },
+  {
+   "dish": "puliyodarai",
+   "variant": "andhra-pulihora",
+   "note": "इमली वाले चावल (पुलिहोरा) रोज़ का भोग हैं और मंदिर में प्रसाद के रूप में भी दिए जाते हैं।"
+  }
+ ],
+ "jagannath-temple-puri": [
+  {
+   "dish": "puri-mahaprasad",
+   "variant": "odisha-puri",
+   "note": "महाप्रसाद मंदिर की रसोई में मिट्टी के बर्तनों में पकाया जाता है और अबढ़ा के रूप में चढ़ाया जाता है। यहाँ इन व्यंजनों को घर पर कम मात्रा में बनाने का तरीका है।"
+  },
+  {
+   "dish": "khaja",
+   "variant": "odisha-puri",
+   "note": "खाजा पुरी की परतों वाली मिठाई है। यह मंदिर के पास बिकती है और प्रसाद के रूप में चढ़ाई जाती है।"
+  }
+ ],
+ "palani-murugan-temple": [
+  {
+   "dish": "panchamrit",
+   "variant": "palani-tamil",
+   "note": "पलनी पंचामृतम पहाड़ी पर बने इस मंदिर का प्रसिद्ध प्रसाद है।"
+  }
+ ],
+ "sabarimala-ayyappa-temple": [
+  {
+   "dish": "aravana-payasam",
+   "variant": "kerala",
+   "note": "अरवणा पायसम सबरीमला का सबसे ख़ास प्रसाद है।"
+  },
+  {
+   "dish": "appam",
+   "variant": "kerala-unniyappam",
+   "note": "अरवणा के साथ अप्पम (उण्णियप्पम) भी चढ़ाया जाता है।"
+  }
+ ],
+ "guruvayur-krishna-temple": [
+  {
+   "dish": "kheer-payasam",
+   "variant": "kerala-ada-pradhaman",
+   "note": "गुरुवायूर के भोग में पायसम सबसे अहम है; कृष्ण के लिए पालपायसम और अड़ा प्रथमन दोनों बनाए जाते हैं।"
+  }
+ ],
+ "siddhivinayak-temple": [
+  {
+   "dish": "modak",
+   "variant": "maharashtra",
+   "note": "मोदक गणेश जी का अपना भोग है और सिद्धिविनायक के लिए ज़्यादातर यही बनाया जाता है; लड्डू भी आम हैं।"
+  }
+ ],
+ "ashtavinayak-siddhatek-temple": [
+  {
+   "dish": "modak",
+   "variant": "maharashtra",
+   "note": "अष्टविनायक मंदिरों में गणेश जी को पारंपरिक रूप से मोदक चढ़ाया जाता है।"
+  }
+ ],
+ "ashtavinayak-morgaon-temple": [
+  {
+   "dish": "modak",
+   "variant": "maharashtra",
+   "note": "अष्टविनायक मंदिरों में गणेश जी को पारंपरिक रूप से मोदक चढ़ाया जाता है।"
+  }
+ ],
+ "golden-temple-amritsar": [
+  {
+   "dish": "halwa-sheera",
+   "variant": "sikh-kada-prasad",
+   "note": "कड़ाह प्रसाद हर गुरुद्वारे में दिया जाने वाला पवित्र हलवा है, जिसमें आटा, घी और चीनी बराबर मात्रा में होते हैं।"
+  }
+ ],
+ "sankat-mochan-hanuman-temple": [
+  {
+   "dish": "laddu",
+   "variant": "north-boondi",
+   "note": "वाराणसी का संकट मोचन मंदिर बेसन के लड्डुओं के भोग के लिए जाना जाता है।"
+  }
+ ],
+ "hanuman-garhi-temple": [
+  {
+   "dish": "laddu",
+   "variant": "north-boondi",
+   "note": "अयोध्या में हनुमान जी को आम तौर पर लड्डू चढ़ाए जाते हैं।"
+  }
+ ],
+ "krishna-janmabhoomi-temple": [
+  {
+   "dish": "makhan-mishri",
+   "variant": "braj",
+   "note": "माखन-मिश्री ब्रज में कृष्ण का पारंपरिक भोग है, ख़ासकर जन्माष्टमी पर।"
+  },
+  {
+   "dish": "panjiri",
+   "variant": "braj-dhaniya",
+   "note": "धनिया पंजीरी मथुरा और वृंदावन का जन्माष्टमी प्रसाद है।"
+  }
+ ],
+ "banke-bihari-temple": [
+  {
+   "dish": "makhan-mishri",
+   "variant": "braj",
+   "note": "माखन-मिश्री बाल कृष्ण के लिए ब्रज का पारंपरिक भोग है।"
+  }
+ ],
+ "dakshineswar-kali-temple": [
+  {
+   "dish": "khichdi-bhog",
+   "variant": "bengal-bhoger-khichuri",
+   "note": "भोगेर खिचुड़ी बंगाल के मंदिरों का भोग है; इस मंदिर का अपना भोग दिन के हिसाब से बदलता है।"
+  }
+ ]
+}

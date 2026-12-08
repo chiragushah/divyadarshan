@@ -1,15 +1,17 @@
 'use client'
 import { useEffect, useState } from 'react'
+import { useT, useLang } from '@/lib/i18n/client'
 
 interface Today { city: string; date: string; month: string; paksha: string; tithi: string; nakshatra: string; sunrise: string; sunset: string; abhijit: string | null; rahu: string; best: string | null; flags: string[] }
 
 export function useToday(city = 'Mumbai') {
   const [t, setT] = useState<Today | null>(null)
+  const lang = useLang()
   useEffect(() => {
     let off = false
-    fetch(`/api/panchang/today?city=${encodeURIComponent(city)}`).then(r => (r.ok ? r.json() : null)).then(j => { if (!off && j && !j.error) setT(j) }).catch(() => {})
+    fetch(`/api/panchang/today?city=${encodeURIComponent(city)}&l=${lang}`).then(r => (r.ok ? r.json() : null)).then(j => { if (!off && j && !j.error) setT(j) }).catch(() => {})
     return () => { off = true }
-  }, [city])
+  }, [city, lang])
   return t
 }
 
@@ -22,6 +24,7 @@ const Cell = ({ label, value, tone }: { label: string; value: string; tone?: str
 
 /** Compact live card used on the splash and the home page. Renders nothing until data arrives (no layout jump on failure). */
 export default function LiveToday({ variant = 'home' }: { variant?: 'splash' | 'home' }) {
+  const tr = useT()
   const t = useToday()
   if (!t) return null
   const compact = variant === 'splash'
@@ -30,17 +33,17 @@ export default function LiveToday({ variant = 'home' }: { variant?: 'splash' | '
       <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between', gap: '4px 16px', marginBottom: 12 }}>
         <div>
           <div style={{ fontFamily: "'Playfair Display',Georgia,serif", fontSize: compact ? 19 : 24, fontWeight: 700, color: '#8B1A1A' }}>{t.date}</div>
-          <div style={{ fontSize: 13, color: '#C0570A', fontWeight: 600 }}>{t.month} · {t.paksha} paksha{t.flags.length ? ` · ${t.flags.join(' · ')}` : ''}</div>
+          <div style={{ fontSize: 13, color: '#C0570A', fontWeight: 600 }}>{(() => { const k = 'month:' + t.month.replace(/^Adhik /, ''); const v = tr(k); const m = v === k ? tr(t.month) : v; return t.month.startsWith('Adhik ') && v !== k ? tr('Adhik {m}', { m }) : m })()} · {tr('{p} paksha', { p: tr(t.paksha) })}{t.flags.length ? ` · ${t.flags.map(f => tr(f)).join(' · ')}` : ''}</div>
         </div>
-        <div style={{ fontSize: 12, color: '#A89B8C' }}>Today in {t.city}</div>
+        <div style={{ fontSize: 12, color: '#A89B8C' }}>{tr('Today in {city}', { city: tr(t.city) })}</div>
       </div>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(150px,1fr))', gap: '12px 18px' }}>
-        <Cell label="Tithi" value={t.tithi} />
-        <Cell label="Nakshatra" value={t.nakshatra} />
-        <Cell label={t.abhijit ? 'Abhijit Muhurat' : 'Sunrise'} value={t.abhijit ?? t.sunrise} tone="#166534" />
-        <Cell label="Rahu Kaal (avoid)" value={t.rahu} tone="#8B1A1A" />
-        {!compact && t.best && <Cell label="Best hour" value={t.best} tone="#166534" />}
-        {!compact && <Cell label="Sunrise · Sunset" value={`${t.sunrise} · ${t.sunset}`} />}
+        <Cell label={tr('Tithi')} value={t.tithi} />
+        <Cell label={tr('Nakshatra')} value={t.nakshatra} />
+        <Cell label={t.abhijit ? tr('Abhijit Muhurat') : tr('Sunrise')} value={t.abhijit ?? t.sunrise} tone="#166534" />
+        <Cell label={tr('Rahu Kaal (avoid)')} value={t.rahu} tone="#8B1A1A" />
+        {!compact && t.best && <Cell label={tr('Best hour')} value={t.best} tone="#166534" />}
+        {!compact && <Cell label={tr('Sunrise · Sunset')} value={`${t.sunrise} · ${t.sunset}`} />}
       </div>
     </div>
   )

@@ -1,0 +1,26 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "halwa-sheera",
+   "variant": "sikh-kada-prasad",
+   "note": "गुरुद्वारे का कड़ा प्रसाद।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "ugadi-pachadi",
+   "variant": "tamil-nadu-puthandu",
+   "note": "पुथांडु पर माँगा पचड़ी।"
+  },
+  {
+   "kind": "offering",
+   "title": "विषुक्कणि",
+   "note": "केरल में चावल, फल और कोन्ना के फूल सजाएँ।"
+  },
+  {
+   "kind": "offering",
+   "title": "लंगर",
+   "note": "सबके साथ मिलकर लंगर का भोजन करें।"
+  }
+ ]
+}

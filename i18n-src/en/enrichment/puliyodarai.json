@@ -1,0 +1,85 @@
+{
+ "info": {
+  "origin": "Tamarind rice is an old temple offering in the Tamil, Telugu and Kannada country. But there are few dated records for this dish. A DT Next feature reports that Tirumala has one of the fullest sets of inscriptions about food. It lists puliyodharai among the offerings. It adds that inscriptions with recipes are rare. There are perhaps no more than ten across all temples, and they date from the Chola and Nayaka periods. But it does not give a date for the Tirumala records themselves. I could not confirm this from an original inscription.\n\nTamarind rice is served through the day at the Ranganathaswamy temple in Srirangam. Much of it is sold there at a prasadam stall. It is also a daily offering at the Appakkudathan Perumal temple at Koviladi. At Melukote it is described as the best-known dish of the temple town's Iyengar community.",
+  "temples": [
+   {
+    "name": "Sri Ranganathaswamy Temple",
+    "place": "Srirangam, Tiruchirappalli, Tamil Nadu",
+    "note": "Open magazine reports puliogare among the dishes served through the day. There is a prasadam stall where much of it can be bought."
+   },
+   {
+    "name": "Cheluvanarayana Swamy Temple",
+    "place": "Melukote (Melkote), Mandya district, Karnataka",
+    "note": "The Karnataka tourism site lists Thuni Thengol and Puliyogare as popular prasadams of the temple. Lonely Planet picks out the Melkote temple's puliyogare as a special version of tamarind rice."
+   },
+   {
+    "name": "Appakkudathan Perumal Temple",
+    "place": "Koviladi, Tamil Nadu",
+    "note": "Open magazine says puliogare (tamarind rice) is carried to the deity as a daily offering at the 6 pm evening puja. Seven appams go with it."
+   }
+  ],
+  "sources": [
+   "https://www.dtnext.in/puliyodharai-a-hot-favourite-prasadam",
+   "https://openthemagazine.com/features/living/a-divine-treat/",
+   "https://www.karnataka.com/mandya/melukote-cheluvanarayana-swamy-temple/",
+   "https://www.lonelyplanet.com/articles/sacred-cuisine-from-south-indian-temples",
+   "https://www.thenewsminute.com/amp/story/features/melukote-karnataka-town-famed-temples-and-tanks-and-its-unforgettable-puliyogare-54587",
+   "https://theprint.in/opinion/tirupati-god-was-offered-pongal-north-indian-pilgrims-brought-laddus/2280820",
+   "https://www.ramanuja.org/sri/Srirangam/BriefHistory"
+  ]
+ },
+ "variants": {
+  "tamil-nadu": {
+   "nutrition": {
+    "portion": "1 serving, one-fifth of the recipe (about 105 g)",
+    "kcal": 320,
+    "carbs_g": 43.2,
+    "protein_g": 6.3,
+    "fat_g": 14.8,
+    "sugar_g": 10.3
+   },
+   "allergens": [
+    "Peanuts",
+    "Sesame",
+    "Mustard"
+   ],
+   "fasting": "As written, this is not suitable for a standard Ekadashi or Navratri fast. It uses rice, chana and urad dal, mustard and regular salt. It is usually offered and eaten as prasadam after the fast, or on non-fasting festival days.",
+   "diabetic": "This is mostly white rice with tamarind, jaggery and oil, so the starch load is high for the portion. A smaller serving can help. So can extra vegetables or curd on the side, and less jaggery. The peanuts and oil slow absorption only slightly."
+  },
+  "andhra-pulihora": {
+   "nutrition": {
+    "portion": "1 serving, one-fifth of the recipe (about 100 g)",
+    "kcal": 287,
+    "carbs_g": 37,
+    "protein_g": 5.2,
+    "fat_g": 13.8,
+    "sugar_g": 7.8
+   },
+   "allergens": [
+    "Peanuts",
+    "Mustard",
+    "Sesame"
+   ],
+   "fasting": "As written, this is not suitable for an Ekadashi or Navratri fast. It uses rice, dals, mustard and regular salt. Samak (barnyard millet) rice is sometimes used for fasting tamarind rice. But the dals, mustard and curry-leaf tempering would still need to change, so it is a different dish.",
+   "jain": "Ginger is a root, so it is left out in Jain households. Check where the hing comes from. Extra green chilli or black pepper can replace the bite of the ginger.",
+   "diabetic": "The rice dominates the carbohydrate, and jaggery here is only a teaspoon, so the main lever is portion size. Cooling the rice before mixing, adding a side of vegetables or curd, and taking a smaller serving can lower the glycaemic effect."
+  },
+  "karnataka-puliyogare": {
+   "nutrition": {
+    "portion": "1 serving, one-fifth of the recipe (about 105 g)",
+    "kcal": 307,
+    "carbs_g": 41.8,
+    "protein_g": 6,
+    "fat_g": 14,
+    "sugar_g": 10.4
+   },
+   "allergens": [
+    "Peanuts",
+    "Sesame",
+    "Mustard"
+   ],
+   "fasting": "Not suitable for a fast as written: rice, chana and urad dal, mustard and regular salt are used. It is better kept as a prasadam to eat after a vrat.",
+   "diabetic": "The jaggery and dry coconut add a little sugar and fat on top of the rice. So one serving is a sensible limit. Use less jaggery and less rice per portion. Add vegetables or curd on the side. These can reduce the sudden rise in blood sugar."
+  }
+ }
+}

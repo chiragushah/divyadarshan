@@ -1,0 +1,30 @@
+{
+ "info": {
+  "origin": "Ghewar (ghevar) is a Rajasthani sweet. It is linked to the monsoon month of Shravana and to the festivals of Teej and Raksha Bandhan. Slurrp describes it as long linked with those festivals. An Amar Chitra Katha feature says it is prepared in July and August. Accounts say it began in the royal courts of Rajasthan. The Cuisine India Society links it to Jaipur. It says sweet-makers there perfected its crisp, airy texture. No document giving a date or a place of first making was found. These accounts cite no sources.\n\nThe custom is better recorded. Slurrp reports on Sinjara, the day before Gangaur. On that day parents send gifts, including ghevar, to newly married daughters. Slurrp calls ghevar a regular part of the day. In Jaipur, people give each other boxes of ghevar as gifts at Teej.",
+  "sources": [
+   "https://www.slurrp.com/article/gangaur-and-ghevar-a-rajasthani-festivals-sweetest-tradition-1742214655434",
+   "https://www.cuisineindiasociety.in/?p=1109",
+   "https://www.amarchitrakatha.com/history_details/stories-of-sweets-of-india/",
+   "https://en.wikipedia.org/wiki/Ghevar"
+  ]
+ },
+ "variants": {
+  "rajasthan": {
+   "nutrition": {
+    "portion": "1 small ghewar with rabri (one-sixth of the recipe, about 110 g)",
+    "kcal": 426,
+    "carbs_g": 45.8,
+    "protein_g": 6.5,
+    "fat_g": 24.9,
+    "sugar_g": 29.9
+   },
+   "allergens": [
+    "Gluten (wheat)",
+    "Milk",
+    "Tree nuts (pistachios, almonds)"
+   ],
+   "fasting": "Not suitable for a vrat: the base is maida and it is syrup-soaked and topped with rabri. It is a festive sweet shared after the day's observances.",
+   "diabetic": "This is one of the heaviest items in this group. One piece has refined flour, a sugar-syrup soak, absorbed ghee and sweet rabri. Share a small slice among several people, or eat the plain disc without syrup. This reduces the load. It is best eaten after a balanced meal, not alone."
+  }
+ }
+}

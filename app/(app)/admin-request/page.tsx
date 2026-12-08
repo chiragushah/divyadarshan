@@ -4,8 +4,10 @@ import { useState, useEffect } from 'react'
 import { useSession } from 'next-auth/react'
 import Link from 'next/link'
 import { Loader2, CheckCircle, Clock, XCircle, Shield, LockOpen, PartyPopper } from 'lucide-react'
+import { useT } from '@/lib/i18n/client'
 
 export default function AdminRequestPage() {
+  const t = useT()
   const { data: session, status } = useSession()
   const [existing, setExisting] = useState<any>(null)
   const [loading, setLoading]   = useState(true)
@@ -42,8 +44,8 @@ export default function AdminRequestPage() {
   if (status === 'unauthenticated') return (
     <div className="max-w-lg mx-auto px-6 py-20 text-center">
       <div className="mb-4"><LockOpen size={44} style={{ color: 'var(--crimson)' }} /></div>
-      <h1 className="font-serif text-3xl font-medium mb-3">Sign in required</h1>
-      <Link href="/auth/signin" className="btn btn-primary">Sign In</Link>
+      <h1 className="font-serif text-3xl font-medium mb-3">{t('Sign in required')}</h1>
+      <Link href="/auth/signin" className="btn btn-primary">{t('Sign In')}</Link>
     </div>
   )
 
@@ -61,10 +63,10 @@ export default function AdminRequestPage() {
         <div style={{ width: 64, height: 64, borderRadius: '50%', background: 'var(--pastel-red)', border: '1.5px solid #FFCCCC', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 16px' }}>
           <Shield size={28} style={{ color: 'var(--crimson)' }} />
         </div>
-        <div className="section-title">Admin Access</div>
-        <h1 className="font-serif text-3xl font-medium mb-2">Request Admin Panel</h1>
+        <div className="section-title">{t('Admin Access')}</div>
+        <h1 className="font-serif text-3xl font-medium mb-2">{t('Request Admin Panel')}</h1>
         <p className="text-sm" style={{ color: 'var(--muted)', maxWidth: 400, margin: '0 auto' }}>
-          Admin access lets you manage temples, create group yatra plans, push announcements and view analytics.
+          {t('Admin access lets you manage temples, create group yatra plans, push announcements and view analytics.')}
         </p>
       </div>
 
@@ -74,34 +76,34 @@ export default function AdminRequestPage() {
           {existing.status === 'pending' && (
             <>
               <Clock size={40} style={{ color: '#F59E0B', margin: '0 auto 12px' }} />
-              <h2 className="font-serif text-2xl font-medium mb-2">Request Pending</h2>
+              <h2 className="font-serif text-2xl font-medium mb-2">{t('Request Pending')}</h2>
               <p className="text-sm mb-4" style={{ color: 'var(--muted)' }}>
-                Your request has been submitted and is under review. We'll notify you once it's approved.
+                {t("Your request has been submitted and is under review. We'll notify you once it's approved.")}
               </p>
               <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold"
                 style={{ background: '#FFFBEB', border: '1px solid #FDE68A', color: '#92400E' }}>
-                <Clock size={12} /> Under Review
+                <Clock size={12} /> {t('Under Review')}
               </div>
             </>
           )}
           {existing.status === 'approved' && (
             <>
               <CheckCircle size={40} style={{ color: '#16A34A', margin: '0 auto 12px' }} />
-              <h2 className="font-serif text-2xl font-medium mb-2" style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>Access Approved! <PartyPopper size={22} /></h2>
+              <h2 className="font-serif text-2xl font-medium mb-2" style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>{t('Access Approved!')} <PartyPopper size={22} /></h2>
               <p className="text-sm mb-4" style={{ color: 'var(--muted)' }}>
-                You now have admin access to DivyaDarshanam.
+                {t('You now have admin access to DivyaDarshanam.')}
               </p>
               <Link href="/admin/dashboard" className="btn btn-primary">
-                Open Admin Dashboard →
+                {t('Open Admin Dashboard')} →
               </Link>
             </>
           )}
           {existing.status === 'rejected' && (
             <>
               <XCircle size={40} style={{ color: '#DC2626', margin: '0 auto 12px' }} />
-              <h2 className="font-serif text-2xl font-medium mb-2">Request Not Approved</h2>
+              <h2 className="font-serif text-2xl font-medium mb-2">{t('Request Not Approved')}</h2>
               <p className="text-sm" style={{ color: 'var(--muted)' }}>
-                Your request was not approved. Contact us at admin@divyadarshanam.in for more information.
+                {t('Your request was not approved. Contact us at {email} for more information.', { email: 'admin@divyadarshanam.in' })}
               </p>
             </>
           )}
@@ -111,14 +113,14 @@ export default function AdminRequestPage() {
           {success ? (
             <div className="text-center py-6">
               <CheckCircle size={40} style={{ color: '#16A34A', margin: '0 auto 12px' }} />
-              <h2 className="font-serif text-2xl font-medium mb-2">Request Submitted!</h2>
+              <h2 className="font-serif text-2xl font-medium mb-2">{t('Request Submitted!')}</h2>
               <p className="text-sm" style={{ color: 'var(--muted)' }}>
-                We'll review your request and get back to you within 24 hours.
+                {t("We'll review your request and get back to you within 24 hours.")}
               </p>
             </div>
           ) : (
             <form onSubmit={submit}>
-              <h2 className="font-serif text-xl font-medium mb-6">Submit Access Request</h2>
+              <h2 className="font-serif text-xl font-medium mb-6">{t('Submit Access Request')}</h2>
 
               {/* Who's requesting */}
               <div className="flex items-center gap-3 p-3 rounded-xl mb-6"
@@ -138,37 +140,37 @@ export default function AdminRequestPage() {
               </div>
 
               <div className="mb-4">
-                <label className="label">Organisation / Role (optional)</label>
-                <input className="input" placeholder="e.g. Temple Trust, Travel Agency, Independent"
+                <label className="label">{t('Organisation / Role (optional)')}</label>
+                <input className="input" placeholder={t('e.g. Temple Trust, Travel Agency, Independent')}
                   value={form.organisation}
                   onChange={e => setForm(f => ({ ...f, organisation: e.target.value }))} />
               </div>
 
               <div className="mb-6">
-                <label className="label">Why do you need admin access? *</label>
+                <label className="label">{t('Why do you need admin access?')} *</label>
                 <textarea className="input h-32 resize-none"
-                  placeholder="e.g. I manage group yatras for a pilgrim community of 500+ members and need to create and publish group travel plans..."
+                  placeholder={t('e.g. I manage group yatras for a pilgrim community of 500+ members and need to create and publish group travel plans...')}
                   value={form.reason} required
                   onChange={e => setForm(f => ({ ...f, reason: e.target.value }))} />
                 <p className="text-xs mt-1" style={{ color: 'var(--muted)' }}>
-                  Be specific — this helps us review faster.
+                  {t('Be specific — this helps us review faster.')}
                 </p>
               </div>
 
               {/* What you get */}
               <div className="p-4 rounded-xl mb-6" style={{ background: 'var(--pastel-red)', border: '1.5px solid #FFCCCC' }}>
-                <p className="text-xs font-semibold mb-2" style={{ color: 'var(--crimson)' }}>Admin access includes:</p>
+                <p className="text-xs font-semibold mb-2" style={{ color: 'var(--crimson)' }}>{t('Admin access includes:')}</p>
                 <div className="grid grid-cols-2 gap-1">
                   {['Create group yatra plans', 'Push announcements', 'View analytics', 'Manage temples', 'Review users', 'Moderate reviews'].map(f => (
                     <div key={f} className="flex items-center gap-1.5 text-xs" style={{ color: 'var(--crimson)' }}>
-                      <span>✓</span> {f}
+                      <span>✓</span> {t(f)}
                     </div>
                   ))}
                 </div>
               </div>
 
               <button type="submit" disabled={saving || !form.reason.trim()} className="btn btn-primary w-full justify-center">
-                {saving ? <><Loader2 size={14} className="animate-spin" /> Submitting…</> : 'Submit Request →'}
+                {saving ? <><Loader2 size={14} className="animate-spin" /> {t('Submitting…')}</> : t('Submit Request') + ' →'}
               </button>
             </form>
           )}
@@ -176,7 +178,7 @@ export default function AdminRequestPage() {
       )}
 
       <p className="text-center text-xs mt-6" style={{ color: 'var(--muted)' }}>
-        Questions? Contact <a href="mailto:admin@divyadarshanam.in" style={{ color: 'var(--crimson)' }}>admin@divyadarshanam.in</a>
+        {t('Questions? Contact')} <a href="mailto:admin@divyadarshanam.in" style={{ color: 'var(--crimson)' }}>admin@divyadarshanam.in</a>
       </p>
     </div>
   )

@@ -9,10 +9,12 @@ import { finverseLink } from '@/lib/utils'
 import ItineraryRenderer from '@/components/ItineraryRenderer'
 import PlanActionBar from '@/components/PlanActionBar'
 import PlanMyTripModal from '@/components/PlanMyTripModal'
+import { useT } from '@/lib/i18n/client'
 
 function PlannerForm() {
   const searchParams = useSearchParams()
   const { data: session } = useSession()
+  const t = useT()
 
   const destination = searchParams.get('destination') || ''
   const deity       = searchParams.get('deity') || ''
@@ -30,7 +32,7 @@ function PlannerForm() {
     auspicious_date: '',
     is_international: false,
     country: '',
-    notes:    city && state ? `Temple located in ${city}, ${state}.` : '',
+    notes:    city && state ? t('Temple located in {city}, {state}.', { city, state }) : '',
   })
   const [result,   setResult]   = useState('')
   const [loading,  setLoading]  = useState(false)
@@ -43,7 +45,7 @@ function PlannerForm() {
       ...f,
       to:    destination || f.to,
       deity: deity || f.deity,
-      notes: city && state ? `Temple located in ${city}, ${state}.` : f.notes,
+      notes: city && state ? t('Temple located in {city}, {state}.', { city, state }) : f.notes,
     }))
   }, [destination, deity, city, state])
 
@@ -120,7 +122,7 @@ function PlannerForm() {
       setResult(data.itinerary)
       setProvider(data.provider)
     } catch {
-      setError('Something went wrong. Please try again.')
+      setError(t('Something went wrong. Please try again.'))
     } finally {
       setLoading(false)
     }
@@ -131,10 +133,10 @@ function PlannerForm() {
     <div className="max-w-4xl mx-auto px-6 py-10">
       {/* Header */}
       <div className="mb-8">
-        <div className="section-title">Powered by Claude AI</div>
-        <h1 className="font-serif text-4xl font-medium">AI Yatra Planner</h1>
+        <div className="section-title">{t('Powered by Claude AI')}</div>
+        <h1 className="font-serif text-4xl font-medium">{t('AI Yatra Planner')}</h1>
         <p className="mt-2 text-sm" style={{ color: 'var(--muted)' }}>
-          Get a complete day-wise pilgrimage itinerary with routes, stays, darshan timings and insider tips.
+          {t('Get a complete day-wise pilgrimage itinerary with routes, stays, darshan timings and insider tips.')}
         </p>
       </div>
 
@@ -144,7 +146,7 @@ function PlannerForm() {
           style={{ background: 'rgba(192,87,10,.08)', border: '1.5px solid rgba(192,87,10,.2)', color: 'var(--saffron)' }}>
           <Landmark size={18} style={{ color: 'var(--saffron)', flexShrink: 0 }} />
           <div>
-            <span className="font-semibold">Pre-filled from temple: </span>
+            <span className="font-semibold">{t('Pre-filled from temple:')} </span>
             <span>{destination}</span>
             {city && state && <span className="ml-1" style={{ color: 'var(--muted2)', fontSize: 12 }}>({city}, {state})</span>}
           </div>
@@ -152,7 +154,7 @@ function PlannerForm() {
             onClick={() => setForm({ from: '', to: '', mode: 'Train', days: 3, pilgrims: 2, deity: '', notes: '' })}
             className="ml-auto text-xs underline"
             style={{ color: 'var(--muted2)' }}>
-            Clear
+            {t('Clear')}
           </button>
         </div>
       )}
@@ -162,8 +164,8 @@ function PlannerForm() {
         <form onSubmit={generate}>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
-              <label className="label">Starting City</label>
-              <input className="input" placeholder="e.g. Mumbai, Delhi, Pune…"
+              <label className="label">{t('Starting City')}</label>
+              <input className="input" placeholder={t('e.g. Mumbai, Delhi, Pune…')}
                 value={form.from} onChange={e => set('from', e.target.value)} required />
             </div>
                         {/* International Traveller Toggle */}
@@ -175,63 +177,63 @@ function PlannerForm() {
                 </div>
                 <div>
                   <div style={{ fontWeight:600, fontSize:14, color: form.is_international ? '#1E40AF' : 'var(--ink)', display:'flex', alignItems:'center', gap:6 }}>
-                    <Plane size={15} /> I am travelling from outside India
+                    <Plane size={15} /> {t('I am travelling from outside India')}
                   </div>
                   <div style={{ fontSize:12, color:'var(--muted2)', marginTop:2 }}>
-                    AI will include international flights, forex, visa tips and NRI-friendly hotels
+                    {t('AI will include international flights, forex, visa tips and NRI-friendly hotels')}
                   </div>
                 </div>
               </div>
               {form.is_international && (
                 <div style={{ marginTop:10 }}>
-                  <label className="label">Your Country</label>
+                  <label className="label">{t('Your Country')}</label>
                   <select className="input" value={form.country} onChange={e => set('country', e.target.value)}>
-                    <option value="">Select your country…</option>
-                    {COUNTRIES.map(c => <option key={c} value={c}>{c}</option>)}
+                    <option value="">{t('Select your country…')}</option>
+                    {COUNTRIES.map(c => <option key={c} value={c}>{t(c)}</option>)}
                   </select>
                 </div>
               )}
             </div>
             <div>
-              <label className="label">Destination / Yatra</label>
-              <input className="input" placeholder="e.g. Char Dham, Varanasi, Tirupati…"
+              <label className="label">{t('Destination / Yatra')}</label>
+              <input className="input" placeholder={t('e.g. Char Dham, Varanasi, Tirupati…')}
                 value={form.to} onChange={e => set('to', e.target.value)} required />
             </div>
             <div>
-              <label className="label">Travel Mode</label>
+              <label className="label">{t('Travel Mode')}</label>
               <select className="input" value={form.mode} onChange={e => set('mode', e.target.value)}>
                 {['Train', 'Flight', 'Road / Car', 'Bus', 'Mixed'].map(m => (
-                  <option key={m}>{m}</option>
+                  <option key={m} value={m}>{t(m)}</option>
                 ))}
               </select>
             </div>
             <div>
-              <label className="label">Duration (Days)</label>
+              <label className="label">{t('Duration (Days)')}</label>
               <input className="input" type="number" min={1} max={30}
                 value={form.days} onChange={e => set('days', parseInt(e.target.value))} />
             </div>
             <div>
-              <label className="label">Number of Pilgrims</label>
+              <label className="label">{t('Number of Pilgrims')}</label>
               <input className="input" type="number" min={1} max={20}
                 value={form.pilgrims} onChange={e => set('pilgrims', parseInt(e.target.value))} />
             </div>
             <div>
-              <label className="label">Deity Focus (optional)</label>
-              <input className="input" placeholder="e.g. Shiva, Vishnu, Devi…"
+              <label className="label">{t('Deity Focus (optional)')}</label>
+              <input className="input" placeholder={t('e.g. Shiva, Vishnu, Devi…')}
                 value={form.deity} onChange={e => set('deity', e.target.value)} />
             </div>
             <div className="md:col-span-2">
-              <label className="label">Special Requests (optional)</label>
+              <label className="label">{t('Special Requests (optional)')}</label>
               <textarea className="input h-20 resize-none"
-                placeholder="Budget trip, elderly pilgrims, specific festivals, vegetarian only, no trekking…"
+                placeholder={t('Budget trip, elderly pilgrims, specific festivals, vegetarian only, no trekking…')}
                 value={form.notes} onChange={e => set('notes', e.target.value)} />
             </div>
           </div>
           <button type="submit" disabled={loading || !form.from || !form.to}
             className="btn btn-primary mt-5 w-full md:w-auto">
             {loading
-              ? <><Loader2 size={16} className="animate-spin" /> Generating Itinerary…</>
-              : 'Generate Pilgrimage Plan'}
+              ? <><Loader2 size={16} className="animate-spin" /> {t('Generating Itinerary…')}</>
+              : t('Generate Pilgrimage Plan')}
           </button>
         </form>
       </div>
@@ -248,7 +250,7 @@ function PlannerForm() {
       {result && (
         <div className="card card-p">
           <div className="flex items-center justify-between mb-6">
-            <h2 className="font-serif text-2xl font-medium">Your Yatra Plan</h2>
+            <h2 className="font-serif text-2xl font-medium">{t('Your Yatra Plan')}</h2>
           </div>
 
           <ItineraryRenderer text={result} />
@@ -260,10 +262,10 @@ function PlannerForm() {
               <div className="flex items-start justify-between gap-3">
                 <div>
                   <div className="text-xs font-bold uppercase tracking-widest mb-1"
-                    style={{ color: 'rgba(237,224,196,0.7)' }}>Premium Service</div>
-                  <h3 className="font-serif text-xl font-semibold text-white">Want us to plan this trip for you?</h3>
+                    style={{ color: 'rgba(237,224,196,0.7)' }}>{t('Premium Service')}</div>
+                  <h3 className="font-serif text-xl font-semibold text-white">{t('Want us to plan this trip for you?')}</h3>
                   <p className="text-sm mt-1" style={{ color: 'rgba(237,224,196,0.8)' }}>
-                    Our travel experts handle hotels, darshan slots, trains and local guides — end to end.
+                    {t('Our travel experts handle hotels, darshan slots, trains and local guides — end to end.')}
                   </p>
                 </div>
                 <Landmark size={32} color="white" style={{ flexShrink: 0 }} />
@@ -273,44 +275,44 @@ function PlannerForm() {
                   <span key={f} style={{
                     background: 'rgba(255,255,255,0.12)', color: 'white', fontSize: 11, fontWeight: 600,
                     padding: '3px 10px', borderRadius: 20, border: '1px solid rgba(255,255,255,0.2)',
-                  }}>{f}</span>
+                  }}>{t(f)}</span>
                 ))}
               </div>
             </div>
             <div style={{ background: 'var(--ivory2)', padding: '14px 20px' }}
               className="flex items-center justify-between gap-4">
               <p className="text-xs" style={{ color: 'var(--muted)' }}>
-                No payment now · Expert contacts you in 24 hrs · Pay only after approval
+                {t('No payment now · Expert contacts you in 24 hrs · Pay only after approval')}
               </p>
               <button onClick={() => setShowPlanModal(true)}
                 className="btn btn-primary whitespace-nowrap" style={{ flexShrink: 0 }}>
-                Plan My Trip →
+                {t('Plan My Trip →')}
               </button>
             </div>
           </div>
 
           {/* PLAN & BOOK */}
           <div className="mt-8 pt-6 border-t" style={{ borderColor: 'var(--border)' }}>
-            <h3 className="font-serif text-xl font-medium mb-1">Plan & Book Your Trip</h3>
+            <h3 className="font-serif text-xl font-medium mb-1">{t('Plan & Book Your Trip')}</h3>
             <p className="text-xs mb-4" style={{ color: 'var(--muted2)' }}>
-              From <strong>{form.from}</strong> to <strong>{form.to}</strong> — book everything in one place
+              {t('From {from} to {to} — book everything in one place', { from: form.from, to: form.to })}
             </p>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
               {[
-                { icon: <Hotel size={20} />, label: 'Hotels in ' + form.to, sub: 'Google Hotels',
+                { icon: <Hotel size={20} />, label: t('Hotels in {place}', { place: form.to }), sub: 'Google Hotels',
                   url: 'https://www.google.com/travel/hotels/' + encodeURIComponent(form.to + ', India') },
-                { icon: <TrainFront size={20} />, label: 'Trains from ' + form.from, sub: 'IRCTC',
+                { icon: <TrainFront size={20} />, label: t('Trains from {place}', { place: form.from }), sub: 'IRCTC',
                   url: 'https://www.irctc.co.in/nget/train-search' },
-                { icon: <Bus size={20} />, label: 'Buses to ' + form.to, sub: 'RedBus',
+                { icon: <Bus size={20} />, label: t('Buses to {place}', { place: form.to }), sub: 'RedBus',
                   url: 'https://www.google.com/search?q=redbus+' + form.from.replace(/ /g,'+') + '+to+' + form.to.replace(/ /g,'+') },
-                { icon: <Plane size={20} />, label: 'Flights to ' + form.to, sub: 'Google Flights',
+                { icon: <Plane size={20} />, label: t('Flights to {place}', { place: form.to }), sub: 'Google Flights',
                   url: 'https://www.google.com/search?q=flights+from+' + form.from.replace(/ /g,'+') + '+to+' + form.to.replace(/ /g,'+') },
               ].map(b => (
                 <a key={b.label} href={b.url} target="_blank" rel="noopener" className="book-btn">
                   <span style={{ display: 'inline-flex', alignItems: 'center', color: 'var(--saffron)' }}>{b.icon}</span>
                   <div>
                     <div style={{ fontSize: 12, fontWeight: 700, color: 'var(--ink)' }}>{b.label}</div>
-                    <div style={{ fontSize: 10, color: 'var(--muted2)' }}>via {b.sub}</div>
+                    <div style={{ fontSize: 10, color: 'var(--muted2)' }}>{t('via {name}', { name: b.sub })}</div>
                   </div>
                 </a>
               ))}
@@ -321,23 +323,23 @@ function PlannerForm() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8 pt-6 border-t"
             style={{ borderColor: 'var(--border)' }}>
             <div className="card card-p" style={{ borderColor: 'var(--border2)' }}>
-              <h4 className="font-serif text-lg font-medium mb-1">How much will this cost?</h4>
+              <h4 className="font-serif text-lg font-medium mb-1">{t('How much will this cost?')}</h4>
               <p className="text-xs mb-3" style={{ color: 'var(--muted)' }}>
-                Get a detailed cost breakdown with the Yatra Budget calculator.
+                {t('Get a detailed cost breakdown with the Yatra Budget calculator.')}
               </p>
               <Link href={`/plan/budget?destination=${encodeURIComponent(form.to)}&pilgrims=${form.pilgrims}`}
                 className="btn btn-secondary btn-sm w-full justify-center">
-                Calculate Budget →
+                {t('Calculate Budget →')}
               </Link>
             </div>
             <div className="card card-p" style={{ borderColor: 'var(--border2)' }}>
-              <h4 className="font-serif text-lg font-medium mb-1">Start saving for this yatra</h4>
+              <h4 className="font-serif text-lg font-medium mb-1">{t('Start saving for this yatra')}</h4>
               <p className="text-xs mb-3" style={{ color: 'var(--muted)' }}>
-                Set a monthly savings goal and track progress until you're ready to go.
+                {t("Set a monthly savings goal and track progress until you're ready to go.")}
               </p>
               <Link href={`/yatra/goals?yatra=${encodeURIComponent(form.to)}`}
                 className="btn btn-gold btn-sm w-full justify-center">
-                Set Savings Goal →
+                {t('Set Savings Goal →')}
               </Link>
             </div>
           </div>

@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "Wedding kheer."
+  },
+  {
+   "kind": "recipe",
+   "dish": "laddu",
+   "variant": "north-boondi",
+   "note": "Wedding sweet."
+  },
+  {
+   "kind": "offering",
+   "title": "Shringar for Rama–Sita",
+   "note": "Offer new clothes, flowers, and sindoor to Sita."
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 'use client'
 import { useEffect, useMemo, useState } from 'react'
 import { Sparkles, Pencil } from 'lucide-react'
+import { useT } from '@/lib/i18n/client'
 
 type Seg = { index: number; name: string; endLabel: string; last: boolean }
 type Props = { naks: Seg[]; rashis: Seg[]; nakNames: string[]; rashiNames: string[]; dayLabel: string }
@@ -23,6 +24,7 @@ const tone = (g: boolean | null) => g === true ? { bg: '#E8F5EC', fg: '#166534',
 const ZONES = [['India (IST)', 330], ['Nepal', 345], ['Sri Lanka', 330], ['UAE / Oman', 240], ['Saudi / Qatar / Kuwait', 180], ['UK (GMT)', 0], ['UK summer (BST)', 60], ['Singapore / Malaysia', 480], ['US Eastern (EST)', -300], ['US Pacific (PST)', -480], ['Australia Sydney (AEST)', 600]] as const
 
 export default function PersonalPanchang({ naks, rashis, nakNames, rashiNames, dayLabel }: Props) {
+  const tr = useT()
   const [j, setJ] = useState<{ nak: number; rashi: number } | null | undefined>(undefined)
   const [edit, setEdit] = useState(false)
   const [mode, setMode] = useState<'birth' | 'star'>('birth')
@@ -34,12 +36,12 @@ export default function PersonalPanchang({ naks, rashis, nakNames, rashiNames, d
 
   async function save(e: React.FormEvent) {
     e.preventDefault(); setErr('')
-    if (mode === 'birth' && (!f.date || !f.time)) { setErr('Enter both your birth date and time.'); return }
+    if (mode === 'birth' && (!f.date || !f.time)) { setErr(tr('Enter both your birth date and time.')); return }
     setBusy(true)
     const body = mode === 'birth' ? { date: f.date, time: f.time, utcOffsetMin: f.off } : { nak: f.nak, rashi: rOpts.includes(f.rashi) ? f.rashi : rOpts[0] }
     const r = await fetch('/api/me/janma', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
     const x = await r.json().catch(() => ({})); setBusy(false)
-    if (!r.ok) { setErr(x.error || 'Could not save. Please try again.'); return }
+    if (!r.ok) { setErr(x.error ? tr(x.error) : tr('Could not save. Please try again.')); return }
     setJ(x.janma); setEdit(false)
   }
   async function clear() { await fetch('/api/me/janma', { method: 'DELETE' }); setJ(null); setEdit(true) }
@@ -50,67 +52,67 @@ export default function PersonalPanchang({ naks, rashis, nakNames, rashiNames, d
 
   if (!j || edit) return (
     <section className="card card-p" style={{ marginBottom: 20, borderLeft: '4px solid var(--saffron, #C0570A)' }}>
-      <h2 className="font-serif" style={{ fontSize: 20, fontWeight: 600, display: 'flex', alignItems: 'center', gap: 8 }}><Sparkles size={18} color="#C0570A" /> Your personal panchang</h2>
+      <h2 className="font-serif" style={{ fontSize: 20, fontWeight: 600, display: 'flex', alignItems: 'center', gap: 8 }}><Sparkles size={18} color="#C0570A" /> {tr('Your personal panchang')}</h2>
       <p style={{ fontSize: 14, color: 'var(--muted)', margin: '6px 0 14px', lineHeight: 1.6 }}>
-        Add your birth star (janma nakshatra) and Moon sign to see, every day, whether the day&rsquo;s star and Moon are favourable for you (Tarabalam and Chandrabalam), and get a warning on Chandrashtama days.
+        {tr('Add your birth star (janma nakshatra) and Moon sign to see, every day, whether the day’s star and Moon are favourable for you (Tarabalam and Chandrabalam), and get a warning on Chandrashtama days.')}
       </p>
       <div style={{ display: 'flex', gap: 8, marginBottom: 14, flexWrap: 'wrap' }}>
-        <button type="button" style={tab(mode === 'birth')} onClick={() => setMode('birth')}>I know my birth date and time</button>
-        <button type="button" style={tab(mode === 'star')} onClick={() => setMode('star')}>I know my nakshatra</button>
+        <button type="button" style={tab(mode === 'birth')} onClick={() => setMode('birth')}>{tr('I know my birth date and time')}</button>
+        <button type="button" style={tab(mode === 'star')} onClick={() => setMode('star')}>{tr('I know my nakshatra')}</button>
       </div>
       <form onSubmit={save} style={{ display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'flex-end' }}>
         {mode === 'birth' ? (<>
-          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>Birth date<input style={input} type="date" required min="1900-01-01" max="2100-12-31" value={f.date} onChange={e => setF({ ...f, date: e.target.value })} /></label>
-          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>Birth time<input style={input} type="time" required value={f.time} onChange={e => setF({ ...f, time: e.target.value })} /></label>
-          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>Born in<select style={input} value={f.off} onChange={e => setF({ ...f, off: +e.target.value })}>{ZONES.map(([n, o]) => <option key={n} value={o}>{n}</option>)}</select></label>
+          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>{tr('Birth date')}<input style={input} type="date" required min="1900-01-01" max="2100-12-31" value={f.date} onChange={e => setF({ ...f, date: e.target.value })} /></label>
+          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>{tr('Birth time')}<input style={input} type="time" required value={f.time} onChange={e => setF({ ...f, time: e.target.value })} /></label>
+          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>{tr('Born in')}<select style={input} value={f.off} onChange={e => setF({ ...f, off: +e.target.value })}>{ZONES.map(([n, o]) => <option key={n} value={o}>{tr(n)}</option>)}</select></label>
         </>) : (<>
-          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>Nakshatra<select style={input} value={f.nak} onChange={e => { const n = +e.target.value; setF({ ...f, nak: n, rashi: rashisForNak(n)[0] }) }}>{nakNames.map((n, i) => <option key={n} value={i}>{n}</option>)}</select></label>
-          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>Rashi (Moon sign)<select style={input} value={rOpts.includes(f.rashi) ? f.rashi : rOpts[0]} onChange={e => setF({ ...f, rashi: +e.target.value })}>{rOpts.map(r => <option key={r} value={r}>{rashiNames[r]}</option>)}</select></label>
+          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>{tr('Nakshatra')}<select style={input} value={f.nak} onChange={e => { const n = +e.target.value; setF({ ...f, nak: n, rashi: rashisForNak(n)[0] }) }}>{nakNames.map((n, i) => <option key={n} value={i}>{tr(n)}</option>)}</select></label>
+          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>{tr('Rashi (Moon sign)')}<select style={input} value={rOpts.includes(f.rashi) ? f.rashi : rOpts[0]} onChange={e => setF({ ...f, rashi: +e.target.value })}>{rOpts.map(r => <option key={r} value={r}>{tr(rashiNames[r])}</option>)}</select></label>
         </>)}
-        <button className="btn btn-primary" disabled={busy} style={{ padding: '8px 18px' }}>{busy ? 'Saving…' : 'Show my day'}</button>
-        {j && <button type="button" className="btn btn-ghost" onClick={() => setEdit(false)}>Cancel</button>}
+        <button className="btn btn-primary" disabled={busy} style={{ padding: '8px 18px' }}>{tr(busy ? 'Saving…' : 'Show my day')}</button>
+        {j && <button type="button" className="btn btn-ghost" onClick={() => setEdit(false)}>{tr('Cancel')}</button>}
       </form>
       {err && <p role="alert" style={{ color: '#9B1C1C', fontSize: 13.5, marginTop: 10 }}>{err}</p>}
-      <p style={{ fontSize: 12, color: 'var(--muted2)', marginTop: 12 }}>We keep only your nakshatra and rashi, not your birth date or time.</p>
+      <p style={{ fontSize: 12, color: 'var(--muted2)', marginTop: 12 }}>{tr('We keep only your nakshatra and rashi, not your birth date or time.')}</p>
     </section>
   )
 
   return (
     <section className="card card-p" style={{ marginBottom: 20, borderLeft: '4px solid var(--saffron, #C0570A)' }}>
       <div style={{ display: 'flex', alignItems: 'baseline', gap: 10, flexWrap: 'wrap' }}>
-        <h2 className="font-serif" style={{ fontSize: 20, fontWeight: 600, display: 'flex', alignItems: 'center', gap: 8 }}><Sparkles size={18} color="#C0570A" /> Your day, {dayLabel}</h2>
-        <span style={{ fontSize: 13, color: 'var(--muted)' }}>for {nakNames[j.nak]} nakshatra, {rashiNames[j.rashi]} rashi</span>
-        <button onClick={() => setEdit(true)} style={{ marginLeft: 'auto', background: 'none', border: 'none', color: 'var(--crimson)', fontSize: 13, cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: 4 }}><Pencil size={13} /> Change</button>
+        <h2 className="font-serif" style={{ fontSize: 20, fontWeight: 600, display: 'flex', alignItems: 'center', gap: 8 }}><Sparkles size={18} color="#C0570A" /> {tr('Your day, {date}', { date: dayLabel })}</h2>
+        <span style={{ fontSize: 13, color: 'var(--muted)' }}>{tr('for {nak} nakshatra, {rashi} rashi', { nak: tr(nakNames[j.nak]), rashi: tr(rashiNames[j.rashi]) })}</span>
+        <button onClick={() => setEdit(true)} style={{ marginLeft: 'auto', background: 'none', border: 'none', color: 'var(--crimson)', fontSize: 13, cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: 4 }}><Pencil size={13} /> {tr('Change')}</button>
       </div>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 16, marginTop: 12 }}>
         <div>
-          <div style={{ fontSize: 12, fontWeight: 700, color: 'var(--muted2)', marginBottom: 6 }}>Tarabalam (star strength)</div>
+          <div style={{ fontSize: 12, fontWeight: 700, color: 'var(--muted2)', marginBottom: 6 }}>{tr('Tarabalam (star strength)')}</div>
           {naks.map(s => { const t = tara(j.nak, s.index), c = tone(t[1]); return (
             <div key={s.index + s.endLabel} style={{ padding: '6px 0', borderBottom: '1px solid #00000010' }}>
               <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
-                <strong style={{ fontSize: 14.5 }}>{t[0]}</strong>
-                <span style={{ fontSize: 11.5, fontWeight: 700, padding: '2px 8px', borderRadius: 100, background: c.bg, color: c.fg }}>{c.t}</span>
-                <span style={{ fontSize: 12.5, color: 'var(--muted2)' }}>{s.name}{naks.length > 1 ? (s.last ? ' (rest of the day)' : ` until ${s.endLabel}`) : ''}</span>
+                <strong style={{ fontSize: 14.5 }}>{tr(t[0])}</strong>
+                <span style={{ fontSize: 11.5, fontWeight: 700, padding: '2px 8px', borderRadius: 100, background: c.bg, color: c.fg }}>{tr(c.t)}</span>
+                <span style={{ fontSize: 12.5, color: 'var(--muted2)' }}>{naks.length > 1 ? (s.last ? tr('{x} (rest of the day)', { x: tr(s.name) }) : tr('{x} until {e}', { x: tr(s.name), e: s.endLabel })) : tr(s.name)}</span>
               </div>
-              <p style={{ fontSize: 13.5, color: 'var(--muted)', margin: '3px 0 0', lineHeight: 1.55 }}>{t[2]}</p>
+              <p style={{ fontSize: 13.5, color: 'var(--muted)', margin: '3px 0 0', lineHeight: 1.55 }}>{tr(t[2])}</p>
             </div>) })}
         </div>
         <div>
-          <div style={{ fontSize: 12, fontWeight: 700, color: 'var(--muted2)', marginBottom: 6 }}>Chandrabalam (Moon strength)</div>
+          <div style={{ fontSize: 12, fontWeight: 700, color: 'var(--muted2)', marginBottom: 6 }}>{tr('Chandrabalam (Moon strength)')}</div>
           {rashis.map(s => { const h = house(j.rashi, s.index), good = [1, 3, 6, 7, 10, 11].includes(h), c = h === 8 ? { bg: '#FDECEC', fg: '#9B1C1C', t: 'Chandrashtama' } : tone(good ? true : false); return (
             <div key={s.index + s.endLabel} style={{ padding: '6px 0', borderBottom: '1px solid #00000010' }}>
               <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
-                <strong style={{ fontSize: 14.5 }}>Moon {h}{['st', 'nd', 'rd'][h - 1] || 'th'} from your sign</strong>
-                <span style={{ fontSize: 11.5, fontWeight: 700, padding: '2px 8px', borderRadius: 100, background: c.bg, color: c.fg }}>{c.t}</span>
-                <span style={{ fontSize: 12.5, color: 'var(--muted2)' }}>Moon in {s.name}{rashis.length > 1 ? (s.last ? ' (rest of the day)' : ` until ${s.endLabel}`) : ''}</span>
+                <strong style={{ fontSize: 14.5 }}>{tr('Moon {h}{sfx} from your sign', { h, sfx: ['st', 'nd', 'rd'][h - 1] || 'th' })}</strong>
+                <span style={{ fontSize: 11.5, fontWeight: 700, padding: '2px 8px', borderRadius: 100, background: c.bg, color: c.fg }}>{tr(c.t)}</span>
+                <span style={{ fontSize: 12.5, color: 'var(--muted2)' }}>{rashis.length > 1 ? (s.last ? tr('Moon in {x} (rest of the day)', { x: tr(s.name) }) : tr('Moon in {x} until {e}', { x: tr(s.name), e: s.endLabel })) : tr('Moon in {x}', { x: tr(s.name) })}</span>
               </div>
               <p style={{ fontSize: 13.5, color: 'var(--muted)', margin: '3px 0 0', lineHeight: 1.55 }}>
-                {h === 8 ? 'Chandrashtama: avoid new beginnings, travel and arguments; a good time for prayer and rest.' : good ? 'The Moon supports you. A good time for your plans.' : 'The Moon is weak for you. Routine work is fine; take big decisions with care.'}
+                {tr(h === 8 ? 'Chandrashtama: avoid new beginnings, travel and arguments; a good time for prayer and rest.' : good ? 'The Moon supports you. A good time for your plans.' : 'The Moon is weak for you. Routine work is fine; take big decisions with care.')}
               </p>
             </div>) })}
         </div>
       </div>
-      <p style={{ fontSize: 12, color: 'var(--muted2)', marginTop: 12 }}>A general guide from your birth star and Moon sign. For a major muhurat (marriage, griha pravesh), please also consult your family pandit. <button onClick={clear} style={{ background: 'none', border: 'none', color: 'var(--muted2)', textDecoration: 'underline', cursor: 'pointer', fontSize: 12, padding: 0 }}>Remove my details</button></p>
+      <p style={{ fontSize: 12, color: 'var(--muted2)', marginTop: 12 }}>{tr('A general guide from your birth star and Moon sign. For a major muhurat (marriage, griha pravesh), please also consult your family pandit.')} <button onClick={clear} style={{ background: 'none', border: 'none', color: 'var(--muted2)', textDecoration: 'underline', cursor: 'pointer', fontSize: 12, padding: 0 }}>{tr('Remove my details')}</button></p>
     </section>
   )
 }

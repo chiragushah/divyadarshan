@@ -7,6 +7,8 @@ import { useRouter, usePathname } from 'next/navigation'
 import TempleCard from '@/components/temple/TempleCard'
 import { CalendarDays, Flame, Landmark, Map, MapPin, Radio } from 'lucide-react'
 import type { Temple } from '@/types'
+import { useT, useLang } from '@/lib/i18n/client'
+import { fmtDate } from '@/lib/i18n'
 
 const TABS: { id: string; icon?: React.ReactNode; label: string }[] = [
   { id: 'directory', label: 'All Temples' },
@@ -85,6 +87,8 @@ interface Props {
 }
 
 export default function ExploreClient({ initialTemples, total, page, states, cities, activeFilters }: Props) {
+  const t        = useT()
+  const lang     = useLang()
   const router   = useRouter()
   const pathname = usePathname()
   const activeTab = activeFilters.tab || 'directory'
@@ -137,14 +141,14 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
           if (dbT.length > 0) {
             setNearbyTemples(dbT)
           } else {
-            setLocationError('No sacred places found nearby. Try a larger radius.')
+            setLocationError(t('No sacred places found nearby. Try a larger radius.'))
           }
         } catch {
-          setLocationError('No sacred places found nearby. Try a larger radius.')
+          setLocationError(t('No sacred places found nearby. Try a larger radius.'))
         }
       }
     } catch (err: any) {
-      setLocationError('Could not fetch nearby temples. Please check your connection.')
+      setLocationError(t('Could not fetch nearby temples. Please check your connection.'))
     } finally {
       setLocLoading(false)
     }
@@ -160,7 +164,7 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
         setUserCoords({ lat: latitude, lon: longitude })
         fetchNearby(latitude, longitude, radiusKm)
       },
-      () => { setLocationError('Could not get your location. Please allow location access and try again.'); setLocLoading(false) },
+      () => { setLocationError(t('Could not get your location. Please allow location access and try again.')); setLocLoading(false) },
       { timeout: 10000 }
     )
   }, [activeTab, retryKey])
@@ -215,9 +219,10 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
     const festStates = monthFestivals.flatMap(f => f.states)
     return [...initialTemples]
       .map(t => {
-        const td = ((t as any).deity || '').toLowerCase()
-        const ts = (t as any).state || ''
-        const tc = ((t as any).categories || []).join(' ').toLowerCase()
+        const en = (t as any)._en || t
+        const td = (en.deity || '').toLowerCase()
+        const ts = en.state || ''
+        const tc = (en.categories || []).join(' ').toLowerCase()
         return { ...t, _score: (deities.some(d => td.includes(d)) ? 2 : 0) + (festStates.includes(ts) ? 1 : 0) + (deities.some(d => tc.includes(d)) ? 1 : 0) }
       })
       .filter((t: any) => t._score > 0)
@@ -246,7 +251,7 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
               }}
               className="px-5 py-3.5 text-sm whitespace-nowrap border-b-2 transition-all"
               style={{ borderColor: activeTab===tab.id?'var(--crimson)':'transparent', color: activeTab===tab.id?'var(--crimson)':'var(--muted)', fontFamily:'var(--font-sans)', fontWeight: activeTab===tab.id?'600':'400' }}>
-              <span style={{ display:'inline-flex', alignItems:'center', gap:6 }}>{tab.icon}{tab.label}</span>
+              <span style={{ display:'inline-flex', alignItems:'center', gap:6 }}>{tab.icon}{t(tab.label)}</span>
             </button>
           ))}
         </div>
@@ -259,16 +264,16 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
             {locLoading && (
               <div className="flex flex-col items-center justify-center py-20 gap-4">
                 <MapPin size={40} style={{ color: 'var(--crimson)' }} />
-                <p className="text-sm font-semibold" style={{ color: 'var(--ink)' }}>Finding sacred places near you…</p>
-                <p className="text-xs" style={{ color: 'var(--muted)' }}>Hindu temples · Jain temples · Gurudwaras · Buddhist sites</p>
+                <p className="text-sm font-semibold" style={{ color: 'var(--ink)' }}>{t('Finding sacred places near you…')}</p>
+                <p className="text-xs" style={{ color: 'var(--muted)' }}>{t('Hindu temples · Jain temples · Gurudwaras · Buddhist sites')}</p>
               </div>
             )}
             {locationError && (
               <div className="card card-p text-center py-12">
                 <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 12 }}><Map size={40} style={{ color: 'var(--crimson)' }} /></div>
-                <p className="font-serif text-xl font-medium mb-2">Location access needed</p>
+                <p className="font-serif text-xl font-medium mb-2">{t('Location access needed')}</p>
                 <p className="text-sm mb-4" style={{ color: 'var(--muted)' }}>{locationError}</p>
-                <button className="btn btn-primary" onClick={() => { setUserCoords(null); setNearbyTemples([]); setLocationError(''); setRetryKey(k => k+1) }}>Try Again</button>
+                <button className="btn btn-primary" onClick={() => { setUserCoords(null); setNearbyTemples([]); setLocationError(''); setRetryKey(k => k+1) }}>{t('Try Again')}</button>
               </div>
             )}
             {!locLoading && !locationError && userCoords && (
@@ -278,12 +283,12 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
                     <MapPin size={20} style={{ color: 'var(--crimson)' }} />
                     <div>
                       <p className="text-sm font-semibold" style={{ color: 'var(--ink)' }}>
-                        {visibleNearby.length} sacred places found
+                        {t('{n} sacred places found', { n: visibleNearby.length })}
                         {heading !== 'any' && onWayCount > 0 && (
-                          <span style={{ color: 'var(--crimson)' }}> · {onWayCount} on your way</span>
+                          <span style={{ color: 'var(--crimson)' }}> · {t('{n} on your way', { n: onWayCount })}</span>
                         )}
                       </p>
-                      <p className="text-xs" style={{ color: 'var(--muted)' }}>Within {radiusKm}km · from DivyaDarshanam</p>
+                      <p className="text-xs" style={{ color: 'var(--muted)' }}>{t('Within {n} km · from DivyaDarshanam', { n: radiusKm })}</p>
                     </div>
                   </div>
                 </div>
@@ -292,13 +297,13 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
                 <div className="card card-p mb-6 flex flex-col gap-4">
                   {/* Direction of travel */}
                   <div className="flex items-start gap-3 flex-wrap">
-                    <span className="text-xs font-semibold mt-1" style={{ color: 'var(--muted)', minWidth: 70 }}>Heading</span>
+                    <span className="text-xs font-semibold mt-1" style={{ color: 'var(--muted)', minWidth: 70 }}>{t('Heading')}</span>
                     <div className="flex items-center gap-2 flex-wrap flex-1">
                       {DIRECTIONS.map(d => (
                         <button key={d.id} onClick={() => setHeading(d.id)}
                           className="px-3 py-1 rounded-full text-xs font-semibold transition-all"
                           style={{ background: heading===d.id?'var(--crimson)':'var(--bg)', color: heading===d.id?'white':'var(--muted)', border: `1px solid ${heading===d.id?'var(--crimson)':'var(--border)'}` }}>
-                          {d.label}
+                          {t(d.label)}
                         </button>
                       ))}
                     </div>
@@ -306,7 +311,7 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
 
                   {/* Radius slider */}
                   <div className="flex items-center gap-3 flex-wrap">
-                    <span className="text-xs font-semibold" style={{ color: 'var(--muted)', minWidth: 70 }}>Radius</span>
+                    <span className="text-xs font-semibold" style={{ color: 'var(--muted)', minWidth: 70 }}>{t('Radius')}</span>
                     <input
                       type="range" min={5} max={500} step={5} value={radiusKm}
                       onChange={e => setRadiusKm(parseInt(e.target.value))}
@@ -315,23 +320,23 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
                       className="flex-1 min-w-[160px]"
                       style={{ accentColor: 'var(--crimson)' }}
                     />
-                    <span className="text-sm font-semibold" style={{ color: 'var(--crimson)', minWidth: 60, textAlign: 'right' }}>{radiusKm} km</span>
+                    <span className="text-sm font-semibold" style={{ color: 'var(--crimson)', minWidth: 60, textAlign: 'right' }}>{t('{n} km', { n: radiusKm })}</span>
                   </div>
 
                   {/* Type filter + sort */}
                   <div className="flex items-center gap-3 flex-wrap">
-                    <span className="text-xs font-semibold" style={{ color: 'var(--muted)', minWidth: 70 }}>Deity / Type</span>
+                    <span className="text-xs font-semibold" style={{ color: 'var(--muted)', minWidth: 70 }}>{t('Deity / Type')}</span>
                     <select className="input w-auto" value={nearbyType} onChange={e => setNearbyType(e.target.value)}>
-                      <option value="">All types</option>
-                      {nearbyTypes.map(t => <option key={t} value={t}>{t}</option>)}
+                      <option value="">{t('All types')}</option>
+                      {nearbyTypes.map(v => <option key={v} value={v}>{t(v)}</option>)}
                     </select>
 
-                    <span className="text-xs font-semibold ml-auto" style={{ color: 'var(--muted)' }}>Sort by</span>
+                    <span className="text-xs font-semibold ml-auto" style={{ color: 'var(--muted)' }}>{t('Sort by')}</span>
                     {([['distance','Distance'],['name','Name']] as const).map(([val, label]) => (
                       <button key={val} onClick={() => setNearbySort(val)}
                         className="px-3 py-1 rounded-full text-xs font-semibold transition-all"
                         style={{ background: nearbySort===val?'var(--crimson)':'var(--bg)', color: nearbySort===val?'white':'var(--muted)', border: `1px solid ${nearbySort===val?'var(--crimson)':'var(--border)'}` }}>
-                        {label}
+                        {t(label)}
                       </button>
                     ))}
                   </div>
@@ -342,8 +347,8 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
                     <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 12 }}><Landmark size={40} style={{ color: 'var(--muted2)' }} /></div>
                     <p className="text-sm" style={{ color: 'var(--muted2)' }}>
                       {nearbyType
-                        ? `No ${nearbyType} temples within ${radiusKm}km. Try clearing the filter or widening the radius.`
-                        : `No sacred places found within ${radiusKm}km. Try a larger radius.`}
+                        ? t('No {type} temples within {n} km. Try clearing the filter or widening the radius.', { type: t(nearbyType), n: radiusKm })
+                        : t('No sacred places found within {n} km. Try a larger radius.', { n: radiusKm })}
                     </p>
                   </div>
                 ) : (
@@ -368,12 +373,12 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
                             {temple._onWay && (
                               <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full text-xs font-bold"
                                 style={{ background: 'var(--crimson)', color: 'white' }}>
-                                On your way
+                                {t('On your way')}
                               </span>
                             )}
                             <span className="absolute top-2 right-2 px-2 py-0.5 rounded-full text-xs font-bold"
                               style={{ background: 'rgba(0,0,0,0.6)', color: 'white' }}>
-                              {temple.distance < 1 ? `${Math.round(temple.distance*1000)} m` : `${temple.distance.toFixed(1)} km`}
+                              {temple.distance < 1 ? t('{n} m', { n: Math.round(temple.distance*1000) }) : t('{n} km', { n: temple.distance.toFixed(1) })}
                             </span>
                           </div>
                           <div className="p-4 flex-1 flex flex-col">
@@ -386,22 +391,22 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
                             {(temple.deity || temple.type) && (
                               <span className="inline-block self-start px-2 py-0.5 rounded-full text-xs mb-2"
                                 style={{ background:'rgba(192,87,10,0.08)', color:'var(--saffron)' }}>
-                                {temple.is_basic && temple.deity === 'To be confirmed' ? temple.type : (temple.deity || temple.type)}
+                                {t(temple.is_basic && temple.deity === 'To be confirmed' ? temple.type : (temple.deity || temple.type))}
                               </span>
                             )}
                             {temple.is_basic && (
                               <span className="inline-block self-start px-2 py-0.5 rounded-full text-xs mb-2"
                                 style={{ background:'#FFF8E7', color:'#6B5200', border:'1px solid #F0DDA8' }}>
-                                Basic listing
+                                {t('Basic listing')}
                               </span>
                             )}
                             <div className="mt-auto flex items-center gap-3 pt-1">
-                              {href && <span className="text-xs font-semibold" style={{ color:'var(--crimson)' }}>View temple →</span>}
+                              {href && <span className="text-xs font-semibold" style={{ color:'var(--crimson)' }}>{t('View temple →')}</span>}
                               <a href={`https://www.google.com/maps/search/?api=1&query=${temple.lat},${temple.lon}`}
                                 target="_blank" rel="noopener"
                                 onClick={(e) => e.stopPropagation()}
                                 className="text-xs underline" style={{ color:'var(--muted)' }}>
-                                Directions
+                                {t('Directions')}
                               </a>
                             </div>
                           </div>
@@ -426,15 +431,15 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
                 <div style={{ flexShrink:0, display:'flex' }}><Flame size={32} style={{ color:'var(--saffron)' }} /></div>
                 <div>
                   <div className="text-xs font-bold uppercase tracking-widest mb-1" style={{ color:'var(--saffron)' }}>
-                    {new Date().toLocaleString('default',{month:'long'})} · Auspicious Occasion
+                    {fmtDate(new Date(), lang, { month: 'long' })} · {t('Auspicious Occasion')}
                   </div>
-                  <h2 className="font-serif text-2xl font-semibold mb-1" style={{ color:'var(--ink)' }}>{f.festival}</h2>
-                  <p className="text-sm" style={{ color:'var(--muted)' }}>{f.desc}</p>
+                  <h2 className="font-serif text-2xl font-semibold mb-1" style={{ color:'var(--ink)' }}>{t(f.festival)}</h2>
+                  <p className="text-sm" style={{ color:'var(--muted)' }}>{t(f.desc)}</p>
                   <div className="flex flex-wrap gap-2 mt-3">
                     {f.deities.map(d => (
                       <span key={d} className="px-3 py-1 rounded-full text-xs font-semibold"
                         style={{ background:'rgba(192,87,10,0.1)', color:'var(--saffron)', border:'1px solid rgba(192,87,10,0.2)' }}>
-                        {d}
+                        {t(d)}
                       </span>
                     ))}
                   </div>
@@ -442,15 +447,15 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
               </div>
             ))}
             <div className="flex items-center justify-between mb-5">
-              <p className="text-sm font-semibold" style={{ color:'var(--ink)' }}>Recommended temples this month</p>
-              <p className="text-xs" style={{ color:'var(--muted)' }}>{seasonalTemples.length} temples</p>
+              <p className="text-sm font-semibold" style={{ color:'var(--ink)' }}>{t('Recommended temples this month')}</p>
+              <p className="text-xs" style={{ color:'var(--muted)' }}>{t('{n} temples', { n: seasonalTemples.length })}</p>
             </div>
             {seasonalTemples.length > 0 ? (
               <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
                 {seasonalTemples.map((temple: any) => <TempleCard key={temple.id} temple={temple} />)}
               </div>
             ) : (
-              <div className="text-center py-16 text-sm" style={{ color:'var(--muted2)' }}>No specific temples found for this month.</div>
+              <div className="text-center py-16 text-sm" style={{ color:'var(--muted2)' }}>{t('No specific temples found for this month.')}</div>
             )}
           </div>
         )}
@@ -458,39 +463,39 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
         {(activeTab === 'directory' || activeTab === 'darshan') && (
           <>
             <div className="flex flex-wrap gap-3 mb-6">
-              <input type="text" placeholder="Search temples, cities, deities..."
+              <input type="text" placeholder={t('Search temples, cities, deities...')}
                 defaultValue={activeFilters.q||''} className="input flex-1 min-w-[200px] max-w-sm"
                 onChange={e => { clearTimeout((window as any)._st); (window as any)._st = setTimeout(()=>update('q',e.target.value),400) }} />
               <select className="input w-auto" value={activeFilters.state||''} onChange={e=>updateState(e.target.value)}>
-                <option value="">All States</option>
-                {states.map(s => <option key={s} value={s}>{s}</option>)}
+                <option value="">{t('All States')}</option>
+                {states.map(s => <option key={s} value={s}>{t(s)}</option>)}
               </select>
               <select className="input w-auto" value={activeFilters.city||''} onChange={e=>update('city',e.target.value)}>
-                <option value="">{activeFilters.state ? 'All Cities' : 'All Cities (any state)'}</option>
+                <option value="">{activeFilters.state ? t('All Cities') : t('All Cities (any state)')}</option>
                 {cities.map(c => <option key={c} value={c}>{c}</option>)}
               </select>
               <select className="input w-auto" value={activeFilters.deity||''} onChange={e=>update('deity',e.target.value)}>
-                <option value="">All Deities</option>
+                <option value="">{t('All Deities')}</option>
                 {['Shiva','Vishnu','Durga/Shakti','Ganesha','Krishna','Rama','Murugan','Hanuman'].map(d=>(
-                  <option key={d} value={d}>{d}</option>
+                  <option key={d} value={d}>{t(d)}</option>
                 ))}
               </select>
               {Object.values(activeFilters).some(Boolean) && (
-                <button onClick={()=>router.push('/explore')} className="btn btn-ghost btn-sm text-xs">Clear filters x</button>
+                <button onClick={()=>router.push('/explore')} className="btn btn-ghost btn-sm text-xs">{t('Clear filters x')}</button>
               )}
             </div>
             <div className="flex items-center justify-between mb-5">
               <p className="text-sm" style={{ color:'var(--muted)' }}>
-                {activeFilters.category && <><strong style={{ color:'var(--crimson)' }}>{activeFilters.category}</strong> · </>}
-                {total.toLocaleString()} temples
+                {activeFilters.category && <><strong style={{ color:'var(--crimson)' }}>{t(activeFilters.category)}</strong> · </>}
+                {t('{n} temples', { n: total.toLocaleString('en-IN') })}
               </p>
               {activeFilters.category && (
-                <button onClick={()=>update('category','')} className="text-xs" style={{ color:'var(--crimson)' }}>Clear filter x</button>
+                <button onClick={()=>update('category','')} className="text-xs" style={{ color:'var(--crimson)' }}>{t('Clear filter x')}</button>
               )}
             </div>
             {initialTemples.length===0 ? (
               <div className="text-center py-16 text-sm" style={{ color:'var(--muted2)' }}>
-                No temples found. <button onClick={()=>router.push('/explore')} className="underline">Clear filters</button>
+                {t('No temples found.')} <button onClick={()=>router.push('/explore')} className="underline">{t('Clear filters')}</button>
               </div>
             ) : (
               <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
@@ -499,9 +504,9 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
             )}
             {total > 48 && (
               <div className="flex justify-center gap-2 mt-10">
-                {page>1 && <button onClick={()=>update('page',String(page-1))} className="btn btn-secondary btn-sm">Previous</button>}
-                <span className="btn btn-ghost btn-sm" style={{ color:'var(--muted)' }}>Page {page} of {Math.ceil(total/48)}</span>
-                {page<Math.ceil(total/48) && <button onClick={()=>update('page',String(page+1))} className="btn btn-secondary btn-sm">Next</button>}
+                {page>1 && <button onClick={()=>update('page',String(page-1))} className="btn btn-secondary btn-sm">{t('Previous')}</button>}
+                <span className="btn btn-ghost btn-sm" style={{ color:'var(--muted)' }}>{t('Page {page} of {pages}', { page, pages: Math.ceil(total/48) })}</span>
+                {page<Math.ceil(total/48) && <button onClick={()=>update('page',String(page+1))} className="btn btn-secondary btn-sm">{t('Next')}</button>}
               </div>
             )}
           </>

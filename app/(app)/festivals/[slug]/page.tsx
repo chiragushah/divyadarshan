@@ -16,7 +16,11 @@ import connectDB from '@/lib/mongodb/connect'
 import { Temple } from '@/models'
 import KarmaPing from '@/components/karma/KarmaPing'
 import RemindMe from '@/components/festival/RemindMe'
+import { festivalPrasadL } from '@/lib/i18n/content'
 import AddToCalendar from '@/components/festival/AddToCalendar'
+import { getT, getLang } from '@/lib/i18n/server'
+import { fmtDate } from '@/lib/i18n'
+import { festivalL, recipeL } from '@/lib/i18n/content'
 
 export const dynamic = 'force-dynamic'
 
@@ -47,10 +51,11 @@ export function generateStaticParams() {
 }
 
 export function generateMetadata({ params }: Props): Metadata {
-  const f = getFestival(params.slug)
-  if (!f) return { title: 'Festival — DivyaDarshanam' }
+  const t = getT()
+  const f = festivalL(getFestival(params.slug), getLang())
+  if (!f) return { title: t('Festival — DivyaDarshanam') }
   return {
-    title: `${f.name} — Significance, Rituals, Food, Dance & Temples | DivyaDarshanam`,
+    title: t('{name} — Significance, Rituals, Food, Dance & Temples | DivyaDarshanam', { name: f.name }),
     description: f.significance.slice(0, 160),
   }
 }
@@ -58,38 +63,48 @@ export function generateMetadata({ params }: Props): Metadata {
 export default async function FestivalDetailPage({ params }: Props) {
   const f = getFestival(params.slug)
   if (!f) notFound()
+  const lang = getLang()
+  const t = getT()
+  // Display text comes from the localized copy; dates, links and logic use the English object.
+  const fl = festivalL(f, lang)
   // Prefer a real festival image when we have one; else fall back to the lead temple's photo.
   const heroImage = f.image || await leadTempleImage(f)
 
   const facts: { label: string; value: string }[] = [
-    { label: 'Deity worshipped', value: f.deity },
-    { label: 'When', value: f.whenText },
-    { label: 'Hindu calendar', value: f.calendarBasis },
-    { label: 'Duration', value: f.duration },
-    { label: 'Celebrated in', value: f.regionText },
+    { label: t('Deity worshipped'), value: fl.deity },
+    { label: t('When'), value: fl.whenText },
+    { label: t('Hindu calendar'), value: fl.calendarBasis },
+    { label: t('Duration'), value: fl.duration },
+    { label: t('Celebrated in'), value: fl.regionText },
   ]
 
   const hasDates = f.dates2026 || f.dates2027
 
   // Prasad recipes for this festival (cooked prasad -> full recipe page; the rest -> short offering notes)
-  const prasadPlan = entriesForFestival(f.slug)
-  const recipeCards = (prasadPlan?.entries || []).flatMap(e => {
+  const prasadPlanEn = entriesForFestival(f.slug)
+  // Hindi intro/notes/titles for display; the English list drives which recipes are shown.
+  const prasadPlanL = prasadPlanEn ? festivalPrasadL(f.slug, prasadPlanEn, lang) : undefined
+  const prasadPlan = prasadPlanEn && prasadPlanL ? { ...prasadPlanEn, intro: prasadPlanL.intro } : prasadPlanEn
+  const noteOf = (i: number) => (prasadPlanL?.entries?.[i] as any)?.note
+  const recipeCards = (prasadPlan?.entries || []).flatMap((e, i) => {
     if (e.kind !== 'recipe') return []
     const r = getRecipe(e.dish)
     if (!r) return []
     const v = getVariant(r, e.variant)
-    return [{ r, v, note: e.note }]
+    const rl = recipeL(r, lang)
+    const vl = rl.variants.find(x => x.id === v.id) || v
+    return [{ r, v, rl, vl, note: noteOf(i) ?? e.note }]
   })
   const occ = nextOccurrence(f)
   const festOpt = occ ? [{ slug: f.slug, name: f.name, iso: isoOf(occ.date), display: occ.display, approx: occ.approx }] : [{ slug: f.slug, name: f.name, iso: '', display: f.whenText.split('(')[0].trim(), approx: true }]
   const seenKeys = new Set<string>()
-  const reminderItems = recipeCards.flatMap(({ r, v }) => {
+  const reminderItems = recipeCards.flatMap(({ r, v, rl, vl }) => {
     const key = `${r.id}/${v.id}`
     if (seenKeys.has(key)) return []
     seenKeys.add(key)
-    return [{ key, dish: r.id, variant: v.id, title: `${r.name} (${v.region.split(' (')[0]})`, region: v.region, baseServes: baseServings(v.serves), servings: baseServings(v.serves), lines: v.ingredients.flatMap(g => g.items.map(i => i.split(' — ')[0])) }]
+    return [{ key, dish: r.id, variant: v.id, title: `${rl.name} (${vl.region.split(' (')[0]})`, region: v.region, baseServes: baseServings(v.serves), servings: baseServings(v.serves), lines: v.ingredients.flatMap(g => g.items.map(i => i.split(' — ')[0])) }]
   })
-  const offeringNotes = (prasadPlan?.entries || []).flatMap(e => (e.kind === 'offering' ? [e] : []))
+  const offeringNotes = (prasadPlan?.entries || []).flatMap((e, i) => (e.kind === 'offering' ? [{ ...e, ...((prasadPlanL?.entries?.[i] as any) || {}) }] : []))
 
   return (
     <div>
@@ -103,16 +118,16 @@ export default async function FestivalDetailPage({ params }: Props) {
         )}
         <div className="max-w-5xl mx-auto" style={{ position: 'relative', padding: '28px 24px 48px' }}>
           <Link href="/festivals" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: 'rgba(255,255,255,0.9)', textDecoration: 'none', fontSize: 13, fontWeight: 600, marginBottom: 20 }}>
-            <ArrowLeft size={15} /> All festivals
+            <ArrowLeft size={15} /> {t('All festivals')}
           </Link>
           <div style={{ fontSize: 12, fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', opacity: 0.9, marginTop: 8 }}>
-            {f.season} · {f.deityGroup}
+            {t(f.season)} · {t(f.deityGroup)}
           </div>
-          <h1 className="font-serif" style={{ fontSize: 'clamp(30px, 5vw, 46px)', fontWeight: 600, lineHeight: 1.1, marginTop: 4, color: 'white' }}>{f.name}</h1>
-          {f.alsoKnown && <p style={{ fontSize: 15, opacity: 0.9, marginTop: 6, fontStyle: 'italic' }}>{f.alsoKnown}</p>}
-          {f.greeting && (
+          <h1 className="font-serif" style={{ fontSize: 'clamp(30px, 5vw, 46px)', fontWeight: 600, lineHeight: 1.1, marginTop: 4, color: 'white' }}>{fl.name}</h1>
+          {fl.alsoKnown && <p style={{ fontSize: 15, opacity: 0.9, marginTop: 6, fontStyle: 'italic' }}>{fl.alsoKnown}</p>}
+          {fl.greeting && (
             <div style={{ marginTop: 16, display: 'inline-block', background: 'rgba(255,255,255,0.18)', border: '1px solid rgba(255,255,255,0.3)', padding: '8px 16px', borderRadius: 100, fontSize: 15, fontWeight: 600 }}>
-              {f.greeting}
+              {fl.greeting}
             </div>
           )}
         </div>
@@ -132,15 +147,15 @@ export default async function FestivalDetailPage({ params }: Props) {
           {occ && (
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginTop: 16, paddingTop: 16, borderTop: '1px solid var(--ivory3)' }}>
               <span style={{ fontSize: 13.5, color: 'var(--muted)', marginRight: 'auto' }}>
-                Next: <strong style={{ color: 'var(--ink)' }}>{occ.display}</strong>{occ.daysAway === 0 ? ' (today)' : occ.daysAway === 1 ? ' (tomorrow)' : ` (in ${occ.daysAway} days)`}{occ.approx ? ', approximate' : ''}
+                {t('Next:')} <strong style={{ color: 'var(--ink)' }}>{lang === 'hi' ? fmtDate(occ.date, lang) : occ.display}</strong> ({occ.daysAway === 0 ? t('today') : occ.daysAway === 1 ? t('tomorrow') : t('in {n} days', { n: occ.daysAway })}){occ.approx ? `, ${t('approximate')}` : ''}
               </span>
-              <RemindMe slug={f.slug} name={f.name} />
-              <AddToCalendar title={`${f.name} — DivyaDarshanam`} dateISO={occ.date.toISOString()} description={f.significance.slice(0, 180)} url={`https://divyadarshanam.org/festivals/${f.slug}`} />
+              <RemindMe slug={f.slug} name={fl.name} />
+              <AddToCalendar title={`${fl.name} — DivyaDarshanam`} dateISO={occ.date.toISOString()} description={fl.significance.slice(0, 180)} url={`https://divyadarshanam.org/festivals/${f.slug}`} />
             </div>
           )}
-          {f.deityNote && (
+          {fl.deityNote && (
             <p style={{ fontSize: 13.5, color: 'var(--muted)', marginTop: 16, paddingTop: 16, borderTop: '1px solid var(--ivory3)', lineHeight: 1.65 }}>
-              {f.deityNote}
+              {fl.deityNote}
             </p>
           )}
         </div>
@@ -150,23 +165,23 @@ export default async function FestivalDetailPage({ params }: Props) {
           <div className="card card-p" style={{ marginBottom: 28, background: 'var(--ivory2)', borderLeft: `4px solid ${f.accent}` }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12 }}>
               <CalendarDays size={18} style={{ color: f.accent }} />
-              <h2 className="font-serif" style={{ fontSize: 18, fontWeight: 600 }}>When it falls</h2>
+              <h2 className="font-serif" style={{ fontSize: 18, fontWeight: 600 }}>{t('When it falls')}</h2>
             </div>
             <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
               {f.dates2026 && (
                 <div style={{ background: 'white', border: '1.5px solid var(--ivory3)', borderRadius: 12, padding: '12px 18px', minWidth: 160 }}>
                   <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--muted2)' }}>2026</div>
-                  <div style={{ fontSize: 16, fontWeight: 700, color: f.accent, marginTop: 2 }}>{f.dates2026}</div>
+                  <div style={{ fontSize: 16, fontWeight: 700, color: f.accent, marginTop: 2 }}>{fl.dates2026 || f.dates2026}</div>
                 </div>
               )}
               {f.dates2027 && (
                 <div style={{ background: 'white', border: '1.5px solid var(--ivory3)', borderRadius: 12, padding: '12px 18px', minWidth: 160 }}>
                   <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--muted2)' }}>2027</div>
-                  <div style={{ fontSize: 16, fontWeight: 700, color: f.accent, marginTop: 2 }}>{f.dates2027}</div>
+                  <div style={{ fontSize: 16, fontWeight: 700, color: f.accent, marginTop: 2 }}>{fl.dates2027 || f.dates2027}</div>
                 </div>
               )}
             </div>
-            {f.dateNote && <p style={{ fontSize: 12.5, color: 'var(--muted)', marginTop: 12, lineHeight: 1.6 }}>{f.dateNote}</p>}
+            {fl.dateNote && <p style={{ fontSize: 12.5, color: 'var(--muted)', marginTop: 12, lineHeight: 1.6 }}>{fl.dateNote}</p>}
           </div>
         )}
 
@@ -174,30 +189,30 @@ export default async function FestivalDetailPage({ params }: Props) {
         {occ && <FestivalPanchang y={occ.date.getFullYear()} m={occ.date.getMonth() + 1} d={occ.date.getDate()} accent={f.accent} approx={occ.approx} />}
 
         {/* Significance */}
-        <Section title="Significance — why we celebrate" accent={f.accent}>
-          <p style={{ fontSize: 15.5, color: 'var(--ink2)', lineHeight: 1.8 }}>{f.significance}</p>
+        <Section title={t('Significance — why we celebrate')} accent={f.accent}>
+          <p style={{ fontSize: 15.5, color: 'var(--ink2)', lineHeight: 1.8 }}>{fl.significance}</p>
         </Section>
 
         {/* Mythology */}
-        {f.mythology && (
-          <Section title="The legend behind it" accent={f.accent} icon={<BookOpen size={20} />}>
-            <p style={{ fontSize: 15, color: 'var(--ink2)', lineHeight: 1.8 }}>{f.mythology}</p>
+        {fl.mythology && (
+          <Section title={t('The legend behind it')} accent={f.accent} icon={<BookOpen size={20} />}>
+            <p style={{ fontSize: 15, color: 'var(--ink2)', lineHeight: 1.8 }}>{fl.mythology}</p>
           </Section>
         )}
 
         {/* History */}
-        {f.history && (
-          <Section title="Origin & history" accent={f.accent} icon={<Landmark size={20} />}>
-            <p style={{ fontSize: 15, color: 'var(--ink2)', lineHeight: 1.8 }}>{f.history}</p>
+        {fl.history && (
+          <Section title={t('Origin & history')} accent={f.accent} icon={<Landmark size={20} />}>
+            <p style={{ fontSize: 15, color: 'var(--ink2)', lineHeight: 1.8 }}>{fl.history}</p>
           </Section>
         )}
 
         {/* Rituals — step-by-step when available, else fallback list */}
-        {f.ritualSteps && f.ritualSteps.length > 0 ? (
-          <Section title="How to observe it — step by step" accent={f.accent} icon={<ScrollText size={20} />}>
+        {fl.ritualSteps && fl.ritualSteps.length > 0 ? (
+          <Section title={t('How to observe it — step by step')} accent={f.accent} icon={<ScrollText size={20} />}>
             <ol style={{ listStyle: 'none', margin: 0, padding: 0, counterReset: 'step' }}>
-              {f.ritualSteps.map((s, i) => (
-                <li key={i} style={{ display: 'flex', gap: 14, paddingBottom: i < f.ritualSteps!.length - 1 ? 16 : 0 }}>
+              {fl.ritualSteps.map((s, i) => (
+                <li key={i} style={{ display: 'flex', gap: 14, paddingBottom: i < fl.ritualSteps!.length - 1 ? 16 : 0 }}>
                   <div style={{ flexShrink: 0, width: 28, height: 28, borderRadius: '50%', background: f.accent, color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 13, fontWeight: 700 }}>{i + 1}</div>
                   <div style={{ flex: 1 }}>
                     {s.when && (
@@ -211,16 +226,16 @@ export default async function FestivalDetailPage({ params }: Props) {
           </Section>
         ) : (
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: 18, marginBottom: 28 }}>
-            <ListCard title="How it should be celebrated" subtitle="The traditional / prescribed way" items={f.howToCelebrate} accent={f.accent} icon={<ScrollText size={20} />} />
-            <ListCard title="How it is celebrated" subtitle="Living customs, region by region" items={f.howCelebrated} accent={f.accent} icon={<Sparkles size={20} />} />
+            <ListCard title={t('How it should be celebrated')} subtitle={t('The traditional / prescribed way')} items={fl.howToCelebrate} accent={f.accent} icon={<ScrollText size={20} />} />
+            <ListCard title={t('How it is celebrated')} subtitle={t('Living customs, region by region')} items={fl.howCelebrated} accent={f.accent} icon={<Sparkles size={20} />} />
           </div>
         )}
 
         {/* Regional variations (enriched) */}
-        {f.regional && f.regional.length > 0 && (
-          <Section title="How different regions celebrate" accent={f.accent} icon={<MapIcon size={20} />}>
+        {fl.regional && fl.regional.length > 0 && (
+          <Section title={t('How different regions celebrate')} accent={f.accent} icon={<MapIcon size={20} />}>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 14 }}>
-              {f.regional.map((r, i) => (
+              {fl.regional.map((r, i) => (
                 <div key={i} style={{ background: 'var(--ivory2)', borderRadius: 12, padding: 16, border: '1px solid var(--ivory3)' }}>
                   <div style={{ fontSize: 14.5, fontWeight: 700, color: f.accent, marginBottom: 5 }}>{r.region}</div>
                   <div style={{ fontSize: 13.5, color: 'var(--ink2)', lineHeight: 1.6 }}>{r.note}</div>
@@ -231,10 +246,10 @@ export default async function FestivalDetailPage({ params }: Props) {
         )}
 
         {/* Attire — state/region-wise when available, else simple tags */}
-        {f.attireByRegion && f.attireByRegion.length > 0 ? (
-          <Section title="What to wear — state by state" accent={f.accent} icon={<Shirt size={20} />}>
+        {fl.attireByRegion && fl.attireByRegion.length > 0 ? (
+          <Section title={t('What to wear — state by state')} accent={f.accent} icon={<Shirt size={20} />}>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: 14 }}>
-              {f.attireByRegion.map((a, i) => (
+              {fl.attireByRegion.map((a, i) => (
                 <div key={i} style={{ background: 'var(--ivory2)', borderRadius: 12, padding: 16, border: '1px solid var(--ivory3)' }}>
                   <div style={{ fontSize: 14.5, fontWeight: 700, color: f.accent, marginBottom: 5 }}>{a.region}</div>
                   <div style={{ fontSize: 13.5, color: 'var(--ink2)', lineHeight: 1.6 }}>{a.note}</div>
@@ -242,10 +257,10 @@ export default async function FestivalDetailPage({ params }: Props) {
               ))}
             </div>
           </Section>
-        ) : f.attire && f.attire.length > 0 ? (
-          <Section title="What to wear" accent={f.accent} icon={<Shirt size={20} />}>
+        ) : fl.attire && fl.attire.length > 0 ? (
+          <Section title={t('What to wear')} accent={f.accent} icon={<Shirt size={20} />}>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-              {f.attire.map((a, i) => (
+              {fl.attire.map((a, i) => (
                 <span key={i} style={{ background: `${f.accent}12`, color: 'var(--ink2)', border: `1px solid ${f.accent}33`, padding: '8px 14px', borderRadius: 10, fontSize: 13.5, lineHeight: 1.4 }}>{a}</span>
               ))}
             </div>
@@ -253,43 +268,43 @@ export default async function FestivalDetailPage({ params }: Props) {
         ) : null}
 
         {/* Food & Prasad — state-wise when available, else the two-up tag cards */}
-        {(f.foodByRegion && f.foodByRegion.length > 0) || (f.prasadByRegion && f.prasadByRegion.length > 0) ? (
+        {(fl.foodByRegion && fl.foodByRegion.length > 0) || (fl.prasadByRegion && fl.prasadByRegion.length > 0) ? (
           <>
-            {f.foodByRegion && f.foodByRegion.length > 0 ? (
-              <Section title="Festive food — state by state" accent={f.accent} icon={<UtensilsCrossed size={20} />}>
-                <RegionGrid items={f.foodByRegion} accent={f.accent} />
+            {fl.foodByRegion && fl.foodByRegion.length > 0 ? (
+              <Section title={t('Festive food — state by state')} accent={f.accent} icon={<UtensilsCrossed size={20} />}>
+                <RegionGrid items={fl.foodByRegion} accent={f.accent} />
               </Section>
             ) : (
-              <Section title="Festive food" accent={f.accent} icon={<UtensilsCrossed size={20} />}>
-                <TagRow items={f.food} accent={f.accent} />
+              <Section title={t('Festive food')} accent={f.accent} icon={<UtensilsCrossed size={20} />}>
+                <TagRow items={fl.food} accent={f.accent} />
               </Section>
             )}
-            {f.prasadByRegion && f.prasadByRegion.length > 0 ? (
-              <Section title="Prasad & offerings — state by state" accent={f.accent} icon={<Flame size={20} />}>
-                <RegionGrid items={f.prasadByRegion} accent={f.accent} />
+            {fl.prasadByRegion && fl.prasadByRegion.length > 0 ? (
+              <Section title={t('Prasad & offerings — state by state')} accent={f.accent} icon={<Flame size={20} />}>
+                <RegionGrid items={fl.prasadByRegion} accent={f.accent} />
               </Section>
             ) : (
-              <Section title="Prasad & offerings" accent={f.accent} icon={<Flame size={20} />}>
-                <TagRow items={f.prasad} accent={f.accent} />
+              <Section title={t('Prasad & offerings')} accent={f.accent} icon={<Flame size={20} />}>
+                <TagRow items={fl.prasad} accent={f.accent} />
               </Section>
             )}
           </>
         ) : (
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: 18, marginBottom: 28 }}>
-            <TagCard title="Festive food" subtitle="What is cooked & eaten" items={f.food} accent={f.accent} icon={<UtensilsCrossed size={20} />} />
-            <TagCard title="Prasad & offerings" subtitle="What is offered to the deity" items={f.prasad} accent={f.accent} icon={<Flame size={20} />} />
+            <TagCard title={t('Festive food')} subtitle={t('What is cooked & eaten')} items={fl.food} accent={f.accent} icon={<UtensilsCrossed size={20} />} />
+            <TagCard title={t('Prasad & offerings')} subtitle={t('What is offered to the deity')} items={fl.prasad} accent={f.accent} icon={<Flame size={20} />} />
           </div>
         )}
 
         {/* Prasad recipes — detailed, state / culture-wise */}
         {prasadPlan && (recipeCards.length > 0 || offeringNotes.length > 0) && (
-          <Section title="Prasad recipes — cook it as it is offered" accent={f.accent} icon={<ChefHat size={20} />}>
+          <Section title={t('Prasad recipes — cook it as it is offered')} accent={f.accent} icon={<ChefHat size={20} />}>
             <p style={{ fontSize: 14.5, color: 'var(--ink2)', lineHeight: 1.7, margin: '0 0 16px' }}>
-              {prasadPlan.intro || 'The same prasad is cooked differently in every state and community. Each recipe below opens a full page with ingredients, method and how it is offered — with the other regional versions one tap away.'}
+              {prasadPlan.intro || t('The same prasad is cooked differently in every state and community. Each recipe below opens a full page with ingredients, method and how it is offered — with the other regional versions one tap away.')}
             </p>
             {recipeCards.length > 0 && (
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(270px, 1fr))', gap: 14, marginBottom: offeringNotes.length ? 22 : 0 }}>
-                {recipeCards.map(({ r, v, note }, i) => (
+                {recipeCards.map(({ r, v, vl, note }, i) => (
                   <Link
                     key={`${r.id}-${v.id}-${i}`}
                     href={recipeHref(r.id, v.id, f.slug)}
@@ -297,27 +312,27 @@ export default async function FestivalDetailPage({ params }: Props) {
                     style={{ textDecoration: 'none', padding: 16, display: 'flex', flexDirection: 'column', gap: 6, borderTop: `3px solid ${f.accent}` }}
                   >
                     <span style={{ alignSelf: 'flex-start', fontSize: 11.5, fontWeight: 700, color: f.accent, background: `${f.accent}12`, border: `1px solid ${f.accent}33`, borderRadius: 100, padding: '2px 10px' }}>
-                      {v.region}
+                      {vl.region}
                     </span>
-                    <span className="font-serif" style={{ fontSize: 18, fontWeight: 600, color: 'var(--ink)', lineHeight: 1.25 }}>{v.title}</span>
+                    <span className="font-serif" style={{ fontSize: 18, fontWeight: 600, color: 'var(--ink)', lineHeight: 1.25 }}>{vl.title}</span>
                     {note && <span style={{ fontSize: 13, color: 'var(--muted)', lineHeight: 1.5 }}>{note}</span>}
                     <span style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12.5, color: 'var(--muted)', marginTop: 2 }}>
-                      <Clock size={13} /> {v.prep}{v.cook !== 'None' ? ` + ${v.cook}` : ''}
-                      {r.variants.length > 1 && <span> · {r.variants.length} regional versions</span>}
+                      <Clock size={13} /> {vl.prep}{v.cook !== 'None' ? ` + ${vl.cook}` : ''}
+                      {r.variants.length > 1 && <span> · {t('{n} regional versions', { n: r.variants.length })}</span>}
                     </span>
                     {dietFor(r.id, v.id).length > 0 && (
                       <span style={{ display: 'flex', flexWrap: 'wrap', gap: 4, marginTop: 2 }}>
-                        {dietFor(r.id, v.id).map(t => <span key={t} style={{ fontSize: 10.5, fontWeight: 700, color: '#166534', background: '#16653412', border: '1px solid #16653433', borderRadius: 100, padding: '1px 7px' }}>{DIET_LABEL[t]}</span>)}
+                        {dietFor(r.id, v.id).map(tag => <span key={tag} style={{ fontSize: 10.5, fontWeight: 700, color: '#166534', background: '#16653412', border: '1px solid #16653433', borderRadius: 100, padding: '1px 7px' }}>{t(DIET_LABEL[tag])}</span>)}
                       </span>
                     )}
-                    <span style={{ fontSize: 12.5, color: 'var(--crimson)', fontWeight: 600, marginTop: 2 }}>Full recipe →</span>
+                    <span style={{ fontSize: 12.5, color: 'var(--crimson)', fontWeight: 600, marginTop: 2 }}>{t('Full recipe →')}</span>
                   </Link>
                 ))}
               </div>
             )}
             {offeringNotes.length > 0 && (
               <div>
-                <div className="section-title" style={{ marginBottom: 10 }}>Offerings that need no cooking</div>
+                <div className="section-title" style={{ marginBottom: 10 }}>{t('Offerings that need no cooking')}</div>
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(270px, 1fr))', gap: 12 }}>
                   {offeringNotes.map((o, i) => (
                     <div key={i} style={{ background: 'var(--ivory2)', border: '1px solid var(--ivory3)', borderRadius: 12, padding: 14 }}>
@@ -329,7 +344,7 @@ export default async function FestivalDetailPage({ params }: Props) {
               </div>
             )}
             <div style={{ marginTop: 18, display: 'flex', gap: 16, alignItems: 'center', flexWrap: 'wrap' }}>
-              <Link href="/festivals/prasad" style={{ fontSize: 13.5, fontWeight: 600, color: 'var(--crimson)', textDecoration: 'none' }}>Browse the whole prasad recipe book →</Link>
+              <Link href="/festivals/prasad" style={{ fontSize: 13.5, fontWeight: 600, color: 'var(--crimson)', textDecoration: 'none' }}>{t('Browse the whole prasad recipe book →')}</Link>
               <BasketLink />
             </div>
           </Section>
@@ -353,9 +368,9 @@ export default async function FestivalDetailPage({ params }: Props) {
         )}
 
         {/* Dance */}
-        <Section title="Dance & performing arts" accent={f.accent} icon={<Music size={20} />}>
+        <Section title={t('Dance & performing arts')} accent={f.accent} icon={<Music size={20} />}>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 14 }}>
-            {f.dance.map((d, i) => (
+            {fl.dance.map((d, i) => (
               <div key={i} style={{ background: 'var(--ivory2)', borderRadius: 12, padding: 16, border: '1px solid var(--ivory3)' }}>
                 <div style={{ fontSize: 15, fontWeight: 700, color: 'var(--ink)', marginBottom: 4 }}>{d.name}</div>
                 <div style={{ fontSize: 13, color: 'var(--muted)', lineHeight: 1.6 }}>{d.note}</div>
@@ -365,36 +380,39 @@ export default async function FestivalDetailPage({ params }: Props) {
         </Section>
 
         {/* Temples to visit */}
-        <Section title="Temples to visit for this festival" accent={f.accent} icon={<Landmark size={20} />}>
+        <Section title={t('Temples to visit for this festival')} accent={f.accent} icon={<Landmark size={20} />}>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 14 }}>
-            {f.temples.map((t, i) => (
-              <Link key={i} href={templeHref(t)} className="card" style={{ textDecoration: 'none', padding: 16, display: 'flex', flexDirection: 'column', gap: 6 }}>
+            {f.temples.map((tp, i) => {
+              const tl = fl.temples[i] || tp
+              return (
+              <Link key={i} href={templeHref(tp)} className="card" style={{ textDecoration: 'none', padding: 16, display: 'flex', flexDirection: 'column', gap: 6 }}>
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: 8 }}>
                   <MapPin size={16} style={{ color: f.accent, flexShrink: 0, marginTop: 2 }} />
-                  <span style={{ fontSize: 15, fontWeight: 700, color: 'var(--ink)', lineHeight: 1.35 }}>{t.name}</span>
+                  <span style={{ fontSize: 15, fontWeight: 700, color: 'var(--ink)', lineHeight: 1.35 }}>{tl.name}</span>
                 </div>
-                {t.place && <div style={{ fontSize: 13, color: 'var(--muted)', paddingLeft: 24 }}>{t.place}</div>}
+                {tl.place && <div style={{ fontSize: 13, color: 'var(--muted)', paddingLeft: 24 }}>{tl.place}</div>}
                 <span style={{ fontSize: 12, color: 'var(--crimson)', fontWeight: 600, paddingLeft: 24, marginTop: 2 }}>
-                  {t.slug ? 'View temple →' : 'Find on DivyaDarshanam →'}
+                  {tp.slug ? t('View temple →') : t('Find on DivyaDarshanam →')}
                 </span>
               </Link>
-            ))}
+              )
+            })}
           </div>
         </Section>
 
         {/* Tip */}
-        {f.tip && (
+        {fl.tip && (
           <div className="card card-p" style={{ background: 'var(--ivory2)', borderLeft: `4px solid ${f.accent}`, marginBottom: 28 }}>
-            <div className="section-title" style={{ marginBottom: 6, display: 'flex', alignItems: 'center', gap: 6 }}><Lightbulb size={14} style={{ color: f.accent }} /> Insider tip</div>
-            <p style={{ fontSize: 14.5, color: 'var(--ink2)', lineHeight: 1.7, margin: 0 }}>{f.tip}</p>
+            <div className="section-title" style={{ marginBottom: 6, display: 'flex', alignItems: 'center', gap: 6 }}><Lightbulb size={14} style={{ color: f.accent }} /> {t('Insider tip')}</div>
+            <p style={{ fontSize: 14.5, color: 'var(--ink2)', lineHeight: 1.7, margin: 0 }}>{fl.tip}</p>
           </div>
         )}
 
         {/* Footer nav */}
         <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 8 }}>
-          <Link href="/festivals" className="btn btn-secondary">← All festivals</Link>
-          <Link href="/explore" className="btn btn-primary">Explore temples</Link>
-          <Link href="/plan/calendar" className="btn btn-ghost">Festival calendar</Link>
+          <Link href="/festivals" className="btn btn-secondary">{t('← All festivals')}</Link>
+          <Link href="/explore" className="btn btn-primary">{t('Explore temples')}</Link>
+          <Link href="/plan/calendar" className="btn btn-ghost">{t('Festival calendar')}</Link>
         </div>
       </div>
     </div>

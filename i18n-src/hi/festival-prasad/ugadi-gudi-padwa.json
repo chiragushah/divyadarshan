@@ -1,0 +1,51 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "ugadi-pachadi",
+   "variant": "andhra-telangana",
+   "note": "आंध्र और तेलंगाना में सबसे पहले देवता को चढ़ाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "ugadi-pachadi",
+   "variant": "karnataka",
+   "note": "कर्नाटक में बेवु-बेल्ला।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "ugadi-pachadi",
+   "variant": "maharashtra-gudi-padwa",
+   "note": "गुड़ी पड़वा पर नीम और गुड़।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "maharashtra",
+   "note": "गुड़ी पड़वा का नैवेद्य।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "karnataka-holige",
+   "note": "युगादि होळिगे।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "puran-poli",
+   "variant": "andhra-bobbatlu",
+   "note": "उगादि बोब्बट्लु।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "puliyodarai",
+   "variant": "andhra-pulihora",
+   "note": "उगादि के भोजन का हिस्सा।"
+  },
+  {
+   "kind": "offering",
+   "title": "नया आम और मौसम की उपज",
+   "note": "मौसम का पहला कच्चा आम, नीम के फूल और ताज़ी उपज चढ़ाएँ।"
+  }
+ ]
+}

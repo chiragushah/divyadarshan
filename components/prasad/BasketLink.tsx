@@ -3,8 +3,10 @@ import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { ShoppingBasket } from 'lucide-react'
 import { loadBasket } from '@/lib/prasad/basket'
+import { useT } from '@/lib/i18n/client'
 
 export default function BasketLink({ light }: { light?: boolean }) {
+  const t = useT()
   const [n, setN] = useState(0)
   useEffect(() => {
     const upd = () => setN(loadBasket().length)
@@ -22,7 +24,7 @@ export default function BasketLink({ light }: { light?: boolean }) {
         border: light ? '1px solid rgba(255,255,255,0.4)' : '1px solid var(--crimson)',
       }}
     >
-      <ShoppingBasket size={16} /> Plan my puja{n > 0 ? ` (${n})` : ''}
+      <ShoppingBasket size={16} /> {t('Plan my puja')}{n > 0 ? ` (${n})` : ''}
     </Link>
   )
 }

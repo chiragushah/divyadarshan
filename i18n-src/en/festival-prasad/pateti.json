@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "sev-ravo",
+   "variant": "parsi-sev",
+   "note": "Sweet sev at the Navroz breakfast."
+  },
+  {
+   "kind": "recipe",
+   "dish": "sev-ravo",
+   "variant": "parsi-ravo",
+   "note": "The semolina pudding."
+  },
+  {
+   "kind": "offering",
+   "title": "Sandalwood for the sacred fire",
+   "note": "Offer sandalwood to the fire at the fire temple."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "annakut",
+   "variant": "nathdwara-rajasthan",
+   "note": "नाथद्वारा का भव्य अन्नकूट।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "annakut",
+   "variant": "braj-govardhan",
+   "note": "ब्रज का गोवर्धन अन्नकूट।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "chhappan-bhog",
+   "variant": "braj-pushtimarg",
+   "note": "अक्सर उसी सुबह चढ़ाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "makhan-mishri",
+   "variant": "braj",
+   "note": "गिरिराज को चढ़ाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "गिरिराज के अभिषेक के लिए।"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "kheer-payasam",
+   "variant": "north-sharad-purnima",
+   "note": "रात भर चाँदनी में रखा जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "kheel-batasha",
+   "variant": "north-india-lakshmi",
+   "note": "लक्ष्मी के लिए सफ़ेद मिठाइयाँ।"
+  },
+  {
+   "kind": "offering",
+   "title": "तुलसी और कमल",
+   "note": "कृष्ण को तुलसी और लक्ष्मी को कमल चढ़ाएँ।"
+  }
+ ]
+}

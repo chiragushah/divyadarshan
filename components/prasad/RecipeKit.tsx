@@ -3,8 +3,11 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import { ChefHat, Check, Minus, Plus, Scale, ShoppingBasket, Timer, X, Eye, Sun, ChevronLeft, ChevronRight, AlertTriangle, MessageCircle, Printer, Link2 } from 'lucide-react'
 import type { IngredientGroup } from '@/lib/data/prasad/types'
-import { scaleLine, SERVING_PRESETS } from '@/lib/prasad/scale'
+import { SERVING_PRESETS } from '@/lib/prasad/scale'
 import { loadBasket, upsertBasket, removeFromBasket } from '@/lib/prasad/basket'
+import { useT, useLang } from '@/lib/i18n/client'
+import type { TFn } from '@/lib/i18n'
+import { scaleLineL, lineAt } from './i18n'
 
 export interface KitStep { title: string; text: string; why?: string; cue?: string }
 
@@ -21,11 +24,14 @@ interface Props {
   steps: KitStep[]
   offering: string
   ritual: string[]
+  /** Reader-language title, region and ingredient lines (same shape as `ingredients`). Scaling uses the English lines. */
+  display?: { title: string; region: string; ingredients: IngredientGroup[] }
 }
 
 // ───────────────────────── timers ─────────────────────────
 interface TimerHit { label: string; seconds: number }
-const TIME_RE = /(\d+(?:\.\d+)?)(?:\s*[–-]\s*(\d+(?:\.\d+)?))?\s*(seconds?|secs?|minutes?|mins?|hours?|hrs?)\b/gi
+// English and Hindi units (सेकंड, मिनट, घंटा/घंटे). \b does not work after Devanagari, so a look-ahead ends the unit.
+const TIME_RE = /(\d+(?:\.\d+)?)(?:\s*(?:[–-]|से)\s*(\d+(?:\.\d+)?))?\s*(seconds?|secs?|minutes?|mins?|hours?|hrs?|सेकंड|मिनट|घंटों|घंटे|घंटा)(?![A-Za-z\u0900-\u097F])/gi
 
 function findTimers(...texts: (string | undefined)[]): TimerHit[] {
   const out: TimerHit[] = []
@@ -36,7 +42,7 @@ function findTimers(...texts: (string | undefined)[]): TimerHit[] {
     let m: RegExpExecArray | null
     while ((m = TIME_RE.exec(t))) {
       const u = m[3].toLowerCase()
-      const mult = u.startsWith('h') ? 3600 : u.startsWith('s') ? 1 : 60
+      const mult = u.startsWith('h') || u.startsWith('घ') ? 3600 : u.startsWith('s') || u.startsWith('से') ? 1 : 60
       const lo = parseFloat(m[1])
       const seconds = Math.round(lo * mult)
       if (seconds < 10 || seconds > 6 * 3600) continue
@@ -73,6 +79,10 @@ interface RunTimer { id: number; label: string; endAt: number; done: boolean; st
 
 // ───────────────────────── main ─────────────────────────
 export default function RecipeKit(p: Props) {
+  const t = useT()
+  const lang = useLang()
+  const shownTitle = p.display?.title ?? p.title
+  const shownRegion = p.display?.region ?? p.region
   const key = `${p.dish}/${p.variantId}`
   const [servings, setServings] = useState(p.baseServes)
   const [custom, setCustom] = useState('')
@@ -90,13 +100,15 @@ export default function RecipeKit(p: Props) {
 
   const togglePlan = () => {
     if (inPlan) { removeFromBasket(key); setInPlan(false); return }
-    upsertBasket({ key, dish: p.dish, variant: p.variantId, title: p.title, region: p.region, baseServes: p.baseServes, servings, lines: flatLines.map(l => l.split(' — ')[0]) })
+    // Basket keeps the English lines (the shopping list merges and scales them); titleHi is only for display.
+    const item = { key, dish: p.dish, variant: p.variantId, title: p.title, region: p.region, baseServes: p.baseServes, servings, lines: flatLines.map(l => l.split(' — ')[0]), ...(lang === 'hi' && p.display ? { titleHi: p.display.title } : {}) }
+    upsertBasket(item)
     setInPlan(true)
   }
   const pageUrl = () => `${typeof window !== 'undefined' ? window.location.origin : 'https://divyadarshanam.org'}/festivals/prasad/${p.dish}?v=${p.variantId}`
   const waText = () => {
-    const lines = p.ingredients.flatMap(g => g.items.map(i => '• ' + scaleLine(i, factor).split(' — ')[0]))
-    return `*${p.title}* — ${p.region}\nQuantities for ${servings}\n\n${lines.join('\n')}\n\nFull recipe with every step explained:\n${pageUrl()}`
+    const lines = p.ingredients.flatMap((g, gi) => g.items.map((i, k) => '• ' + scaleLineL(i, lineAt(p.display?.ingredients, gi, k), factor).split(' — ')[0]))
+    return `*${shownTitle}* — ${shownRegion}\n${t('Quantities for {n}', { n: servings })}\n\n${lines.join('\n')}\n\n${t('Full recipe with every step explained:')}\n${pageUrl()}`
   }
   const [copied, setCopied] = useState(false)
   const copyLink = async () => { try { await navigator.clipboard.writeText(pageUrl()); setCopied(true); setTimeout(() => setCopied(false), 2000) } catch { /* ignore */ } }
@@ -124,51 +136,51 @@ export default function RecipeKit(p: Props) {
       {/* toolbar */}
       <div style={{ background: `${p.accent}0d`, border: `1px solid ${p.accent}33`, borderRadius: 14, padding: 16, marginBottom: 18 }}>
         <div className="section-title" style={{ marginBottom: 8, display: 'flex', alignItems: 'center', gap: 6 }}>
-          <Scale size={14} style={{ color: p.accent }} /> How many are you serving?
+          <Scale size={14} style={{ color: p.accent }} /> {t('How many are you serving?')}
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
-          <button style={chip(servings === p.baseServes && !custom)} onClick={() => { setServings(p.baseServes); setCustom('') }}>As written ({p.baseServes})</button>
+          <button style={chip(servings === p.baseServes && !custom)} onClick={() => { setServings(p.baseServes); setCustom('') }}>{t('As written ({n})', { n: p.baseServes })}</button>
           {SERVING_PRESETS.filter(n => n !== p.baseServes).map(n => (
             <button key={n} style={chip(servings === n && !custom)} onClick={() => { setServings(n); setCustom('') }}>{n}</button>
           ))}
           <input
             inputMode="numeric" value={custom} onChange={e => applyCustom(e.target.value.replace(/\D/g, '').slice(0, 4))}
-            placeholder="Other" aria-label="Number of servings"
+            placeholder={t('Other')} aria-label={t('Number of servings')}
             style={{ width: 74, padding: '7px 10px', borderRadius: 100, border: `1.5px solid ${custom ? p.accent : 'var(--ivory3)'}`, fontSize: 13, fontWeight: 700 }}
           />
         </div>
         <p style={{ fontSize: 12.5, color: 'var(--muted)', margin: '8px 0 0', lineHeight: 1.55 }}>
-          Written for <strong>{p.serves}</strong>. {factor !== 1 && <>Showing quantities for <strong>{servings}</strong> (×{Math.round(factor * 100) / 100}). </>}
-          {factor > 3 && <span style={{ color: '#9a3412' }}>For a big batch, cook in several rounds of the written size rather than one huge pot — sugar syrups, doughs and tempering do not scale in a straight line, and spices usually need less than the maths says.</span>}
+          {t('Written for')} <strong>{p.serves}</strong>. {factor !== 1 && <>{t('Showing quantities for')} <strong>{servings}</strong> (×{Math.round(factor * 100) / 100}). </>}
+          {factor > 3 && <span style={{ color: '#9a3412' }}>{t('For a big batch, cook in several rounds of the written size rather than one huge pot — sugar syrups, doughs and tempering do not scale in a straight line, and spices usually need less than the maths says.')}</span>}
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: 12 }}>
-          <button onClick={() => setCook(true)} className="btn btn-primary" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}><ChefHat size={16} /> Start cook mode</button>
+          <button onClick={() => setCook(true)} className="btn btn-primary" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}><ChefHat size={16} /> {t('Start cook mode')}</button>
           <button onClick={togglePlan} className="btn btn-secondary" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>
-            {inPlan ? <><Check size={16} /> In your puja plan — remove</> : <><ShoppingBasket size={16} /> Add to “Plan my puja”</>}
+            {inPlan ? <><Check size={16} /> {t('In your puja plan — remove')}</> : <><ShoppingBasket size={16} /> {t('Add to “Plan my puja”')}</>}
           </button>
-          {inPlan && <Link href="/festivals/prasad/plan" className="btn btn-secondary">View shopping list</Link>}
+          {inPlan && <Link href="/festivals/prasad/plan" className="btn btn-secondary">{t('View shopping list')}</Link>}
         </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: 10 }}>
-          <a href={`https://wa.me/?text=${encodeURIComponent(waText())}`} target="_blank" rel="noopener noreferrer" className="btn btn-secondary" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}><MessageCircle size={16} /> Share on WhatsApp</a>
-          <Link href={`/festivals/prasad/${p.dish}/card?v=${p.variantId}&s=${servings}`} className="btn btn-secondary" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}><Printer size={16} /> Printable card</Link>
-          <button onClick={copyLink} className="btn btn-secondary" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>{copied ? <><Check size={16} /> Link copied</> : <><Link2 size={16} /> Copy link</>}</button>
+          <a href={`https://wa.me/?text=${encodeURIComponent(waText())}`} target="_blank" rel="noopener noreferrer" className="btn btn-secondary" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}><MessageCircle size={16} /> {t('Share on WhatsApp')}</a>
+          <Link href={`/festivals/prasad/${p.dish}/card?v=${p.variantId}&s=${servings}`} className="btn btn-secondary" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}><Printer size={16} /> {t('Printable card')}</Link>
+          <button onClick={copyLink} className="btn btn-secondary" style={{ display: 'inline-flex', alignItems: 'center', gap: 7 }}>{copied ? <><Check size={16} /> {t('Link copied')}</> : <><Link2 size={16} /> {t('Copy link')}</>}</button>
         </div>
       </div>
 
       {/* ingredients (scaled) */}
       <h3 className="font-serif" style={{ fontSize: 20, fontWeight: 600, marginBottom: 12, display: 'flex', alignItems: 'center', gap: 8 }}>
-        <Scale size={18} style={{ color: p.accent }} /> Ingredients {factor !== 1 && <span style={{ fontSize: 13, color: p.accent, fontWeight: 700 }}>· for {servings}</span>}
+        <Scale size={18} style={{ color: p.accent }} /> {t('Ingredients')} {factor !== 1 && <span style={{ fontSize: 13, color: p.accent, fontWeight: 700 }}>· {t('for {n}', { n: servings })}</span>}
       </h3>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 16, marginBottom: 26 }}>
         {p.ingredients.map((g, gi) => (
           <div key={gi} style={{ background: 'var(--ivory2)', border: '1px solid var(--ivory3)', borderRadius: 12, padding: 16 }}>
-            {g.group && <div style={{ fontSize: 13.5, fontWeight: 700, color: p.accent, marginBottom: 8 }}>{g.group}</div>}
-            <Lines items={g.items.map(i => scaleLine(i, factor))} accent={p.accent} />
+            {(p.display?.ingredients[gi]?.group ?? g.group) && <div style={{ fontSize: 13.5, fontWeight: 700, color: p.accent, marginBottom: 8 }}>{p.display?.ingredients[gi]?.group ?? g.group}</div>}
+            <Lines items={g.items.map((i, k) => scaleLineL(i, lineAt(p.display?.ingredients, gi, k), factor))} accent={p.accent} />
           </div>
         ))}
       </div>
 
-      {cook && <CookMode {...p} servings={servings} factor={factor} onClose={() => setCook(false)} />}
+      {cook && <CookMode {...p} title={shownTitle} t={t} servings={servings} factor={factor} onClose={() => setCook(false)} />}
     </>
   )
 }
@@ -195,7 +207,9 @@ function Lines({ items, accent }: { items: string[]; accent: string }) {
 }
 
 // ───────────────────────── cook mode ─────────────────────────
-function CookMode(p: Props & { servings: number; factor: number; onClose: () => void }) {
+function CookMode(p: Props & { t: TFn; servings: number; factor: number; onClose: () => void }) {
+  const t = p.t
+  const tr = p.t
   // pages: 0 = gather, 1..n = steps, n+1 = offer
   const n = p.steps.length
   const [page, setPage] = useState(0)
@@ -263,13 +277,13 @@ function CookMode(p: Props & { servings: number; factor: number; onClose: () => 
   const fontPx = [20, 25, 31][size]
   const st = page >= 1 && page <= n ? p.steps[page - 1] : null
   const hits = st ? findTimers(st.text, st.cue) : []
-  const scaledAll = p.ingredients.map(g => ({ group: g.group, items: g.items.map(i => scaleLine(i, p.factor)) }))
+  const scaledAll = p.ingredients.map((g, gi) => ({ group: p.display?.ingredients[gi]?.group ?? g.group, items: g.items.map((i, k) => scaleLineL(i, lineAt(p.display?.ingredients, gi, k), p.factor)) }))
 
   const btn: React.CSSProperties = { background: 'rgba(255,255,255,0.12)', color: 'white', border: '1px solid rgba(255,255,255,0.28)', borderRadius: 100, padding: '8px 14px', fontSize: 14, fontWeight: 700, cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: 6 }
 
   return (
     <div
-      role="dialog" aria-modal="true" aria-label={`Cook mode — ${p.title}`}
+      role="dialog" aria-modal="true" aria-label={t('Cook mode — {title}', { title: p.title })}
       onTouchStart={e => { touch.current = e.touches[0].clientX }}
       onTouchEnd={e => {
         if (touch.current == null) return
@@ -282,16 +296,16 @@ function CookMode(p: Props & { servings: number; factor: number; onClose: () => 
       <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '12px 16px', borderBottom: '1px solid rgba(255,255,255,0.14)', flexWrap: 'wrap' }}>
         <div style={{ flex: 1, minWidth: 160 }}>
           <div style={{ fontSize: 12, letterSpacing: '.1em', textTransform: 'uppercase', opacity: 0.7, fontWeight: 700 }}>
-            Cook mode · {page === 0 ? 'Gather' : page === n + 1 ? 'Offer' : `Step ${page} of ${n}`}
+            {t('Cook mode')} · {page === 0 ? t('Gather') : page === n + 1 ? t('Offer') : t('Step {page} of {n}', { page, n })}
           </div>
-          <div className="font-serif" style={{ fontSize: 18, fontWeight: 600, color: 'white' }}>{p.title} <span style={{ opacity: 0.7, fontSize: 14 }}>· for {p.servings}</span></div>
+          <div className="font-serif" style={{ fontSize: 18, fontWeight: 600, color: 'white' }}>{p.title} <span style={{ opacity: 0.7, fontSize: 14 }}>· {t('for {n}', { n: p.servings })}</span></div>
         </div>
-        <button style={btn} onClick={() => setSize(s => Math.max(0, s - 1))} aria-label="Smaller text"><Minus size={14} /> A</button>
-        <button style={btn} onClick={() => setSize(s => Math.min(2, s + 1))} aria-label="Bigger text"><Plus size={14} /> A</button>
-        <span title={awake === 'on' ? 'Screen will stay on' : awake === 'unsupported' ? 'This browser cannot keep the screen on' : 'Screen may dim'} style={{ ...btn, background: 'transparent', cursor: 'default', opacity: 0.85 }}>
-          <Sun size={14} /> {awake === 'on' ? 'Screen stays on' : awake === 'unsupported' ? 'Screen may dim' : 'Screen may dim'}
+        <button style={btn} onClick={() => setSize(s => Math.max(0, s - 1))} aria-label={t('Smaller text')}><Minus size={14} /> A</button>
+        <button style={btn} onClick={() => setSize(s => Math.min(2, s + 1))} aria-label={t('Bigger text')}><Plus size={14} /> A</button>
+        <span title={awake === 'on' ? t('Screen will stay on') : awake === 'unsupported' ? t('This browser cannot keep the screen on') : t('Screen may dim')} style={{ ...btn, background: 'transparent', cursor: 'default', opacity: 0.85 }}>
+          <Sun size={14} /> {awake === 'on' ? t('Screen stays on') : t('Screen may dim')}
         </span>
-        <button style={{ ...btn, background: '#8B1A1A', borderColor: '#8B1A1A' }} onClick={p.onClose}><X size={15} /> Close</button>
+        <button style={{ ...btn, background: '#8B1A1A', borderColor: '#8B1A1A' }} onClick={p.onClose}><X size={15} /> {t('Close')}</button>
       </div>
 
       {/* progress */}
@@ -304,8 +318,8 @@ function CookMode(p: Props & { servings: number; factor: number; onClose: () => 
         <div style={{ maxWidth: 820, margin: '0 auto', fontSize: fontPx, lineHeight: 1.6 }}>
           {page === 0 && (
             <>
-              <h2 className="font-serif" style={{ fontSize: fontPx + 8, fontWeight: 600, color: 'white', marginBottom: 6 }}>Gather everything first</h2>
-              <p style={{ fontSize: fontPx - 6, opacity: 0.75, marginBottom: 16 }}>Tap an item to tick it off. Quantities are for {p.servings}.</p>
+              <h2 className="font-serif" style={{ fontSize: fontPx + 8, fontWeight: 600, color: 'white', marginBottom: 6 }}>{t('Gather everything first')}</h2>
+              <p style={{ fontSize: fontPx - 6, opacity: 0.75, marginBottom: 16 }}>{t('Tap an item to tick it off. Quantities are for {n}.', { n: p.servings })}</p>
               {scaledAll.map((g, gi) => (
                 <div key={gi} style={{ marginBottom: 18 }}>
                   {g.group && <div style={{ fontWeight: 700, color: '#F4B183', marginBottom: 6, fontSize: fontPx - 3 }}>{g.group}</div>}
@@ -326,7 +340,7 @@ function CookMode(p: Props & { servings: number; factor: number; onClose: () => 
               ))}
               {p.mise.length > 0 && (
                 <>
-                  <h3 className="font-serif" style={{ fontSize: fontPx + 2, fontWeight: 600, color: 'white', margin: '24px 0 8px' }}>Before you start</h3>
+                  <h3 className="font-serif" style={{ fontSize: fontPx + 2, fontWeight: 600, color: 'white', margin: '24px 0 8px' }}>{t('Before you start')}</h3>
                   <ul style={{ paddingLeft: 22, margin: 0, fontSize: fontPx - 4 }}>{p.mise.map((m, i) => <li key={i} style={{ marginBottom: 8 }}>{m.split(' — ')[0]}{m.includes(' — ') && <div style={{ opacity: 0.7, fontSize: fontPx - 7 }}>{m.split(' — ').slice(1).join(' — ')}</div>}</li>)}</ul>
                 </>
               )}
@@ -340,22 +354,22 @@ function CookMode(p: Props & { servings: number; factor: number; onClose: () => 
               <p style={{ margin: '0 0 18px' }}>{st.text}</p>
               {st.cue && (
                 <div style={{ display: 'flex', gap: 10, background: 'rgba(74,222,128,0.12)', border: '1px solid rgba(74,222,128,0.4)', borderRadius: 12, padding: '12px 16px', fontSize: fontPx - 3, marginBottom: 16 }}>
-                  <Eye size={22} style={{ flexShrink: 0, marginTop: 4 }} /> <span><strong>It’s right when: </strong>{st.cue}</span>
+                  <Eye size={22} style={{ flexShrink: 0, marginTop: 4 }} /> <span><strong>{t('It’s right when:')} </strong>{st.cue}</span>
                 </div>
               )}
               {hits.length > 0 && (
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 16 }}>
                   {hits.map(h => (
-                    <button key={h.label} onClick={() => startTimer(h, st.title || `Step ${page}`)}
+                    <button key={h.label} onClick={() => startTimer(h, st.title || t('Step {n}', { n: page }))}
                       style={{ ...btn, background: '#C0570A', borderColor: '#C0570A', fontSize: Math.min(fontPx - 4, 20), padding: '12px 20px' }}>
-                      <Timer size={18} /> Start timer · {h.label}
+                      <Timer size={18} /> {t('Start timer')} · {h.label}
                     </button>
                   ))}
                 </div>
               )}
               {st.why && (
                 <div>
-                  <button onClick={() => setShowWhy(s => !s)} style={{ ...btn, fontSize: 13 }}>{showWhy ? 'Hide' : 'Why this step?'}</button>
+                  <button onClick={() => setShowWhy(s => !s)} style={{ ...btn, fontSize: 13 }}>{showWhy ? t('Hide') : t('Why this step?')}</button>
                   {showWhy && <p style={{ fontSize: fontPx - 5, opacity: 0.85, marginTop: 10 }}>{st.why}</p>}
                 </div>
               )}
@@ -364,14 +378,14 @@ function CookMode(p: Props & { servings: number; factor: number; onClose: () => 
 
           {page === n + 1 && (
             <>
-              <h2 className="font-serif" style={{ fontSize: fontPx + 8, fontWeight: 600, color: 'white', marginBottom: 10 }}>Now offer it</h2>
+              <h2 className="font-serif" style={{ fontSize: fontPx + 8, fontWeight: 600, color: 'white', marginBottom: 10 }}>{t('Now offer it')}</h2>
               <p style={{ margin: '0 0 16px' }}>{p.offering}</p>
               {p.ritual.length > 0 && (
                 <ol style={{ paddingLeft: 24, margin: 0, fontSize: fontPx - 3 }}>
                   {p.ritual.map((r, i) => <li key={i} style={{ marginBottom: 12 }}>{r}</li>)}
                 </ol>
               )}
-              <p style={{ fontSize: fontPx - 7, opacity: 0.65, marginTop: 20 }}>The offering verses are on the recipe page, under “Words for the offering”.</p>
+              <p style={{ fontSize: fontPx - 7, opacity: 0.65, marginTop: 20 }}>{t('The offering verses are on the recipe page, under “Words for the offering”.')}</p>
             </>
           )}
         </div>
@@ -386,10 +400,10 @@ function CookMode(p: Props & { servings: number; factor: number; onClose: () => 
               <div key={t.id} style={{ flexShrink: 0, display: 'flex', alignItems: 'center', gap: 10, padding: '8px 14px', borderRadius: 12, background: t.done ? '#b91c1c' : 'rgba(255,255,255,0.1)', border: '1px solid rgba(255,255,255,0.2)' }}>
                 {t.done ? <AlertTriangle size={20} /> : <Timer size={20} />}
                 <div>
-                  <div style={{ fontSize: 22, fontWeight: 800, fontVariantNumeric: 'tabular-nums' }}>{t.done ? 'Time’s up' : fmtClock(left)}</div>
+                  <div style={{ fontSize: 22, fontWeight: 800, fontVariantNumeric: 'tabular-nums' }}>{t.done ? tr('Time’s up') : fmtClock(left)}</div>
                   <div style={{ fontSize: 12, opacity: 0.8 }}>{t.step} · {t.label}</div>
                 </div>
-                <button aria-label="Dismiss timer" onClick={() => setTimers(ts => ts.filter(x => x.id !== t.id))} style={{ ...btn, padding: '4px 8px' }}><X size={14} /></button>
+                <button aria-label={tr('Dismiss timer')} onClick={() => setTimers(ts => ts.filter(x => x.id !== t.id))} style={{ ...btn, padding: '4px 8px' }}><X size={14} /></button>
               </div>
             )
           })}
@@ -399,14 +413,14 @@ function CookMode(p: Props & { servings: number; factor: number; onClose: () => 
       {/* nav */}
       <div style={{ display: 'flex', gap: 12, padding: '12px 16px 16px', borderTop: '1px solid rgba(255,255,255,0.14)' }}>
         <button disabled={page === 0} onClick={() => { setPage(x => Math.max(0, x - 1)); setShowWhy(false) }}
-          style={{ ...btn, flex: 1, justifyContent: 'center', padding: '16px', fontSize: 18, opacity: page === 0 ? 0.35 : 1 }}><ChevronLeft size={22} /> Back</button>
+          style={{ ...btn, flex: 1, justifyContent: 'center', padding: '16px', fontSize: 18, opacity: page === 0 ? 0.35 : 1 }}><ChevronLeft size={22} /> {t('Back')}</button>
         {page < n + 1 ? (
           <button onClick={() => { setPage(x => Math.min(n + 1, x + 1)); setShowWhy(false) }}
             style={{ ...btn, flex: 2, justifyContent: 'center', padding: '16px', fontSize: 18, background: p.accent === '#8B1A1A' ? '#C0570A' : p.accent, borderColor: 'transparent' }}>
-            {page === 0 ? 'Start cooking' : page === n ? 'Ready to offer' : 'Next step'} <ChevronRight size={22} />
+            {page === 0 ? t('Start cooking') : page === n ? t('Ready to offer') : t('Next step')} <ChevronRight size={22} />
           </button>
         ) : (
-          <button onClick={p.onClose} style={{ ...btn, flex: 2, justifyContent: 'center', padding: '16px', fontSize: 18, background: '#15803d', borderColor: 'transparent' }}><Check size={20} /> Done</button>
+          <button onClick={p.onClose} style={{ ...btn, flex: 2, justifyContent: 'center', padding: '16px', fontSize: 18, background: '#15803d', borderColor: 'transparent' }}><Check size={20} /> {t('Done')}</button>
         )}
       </div>
     </div>

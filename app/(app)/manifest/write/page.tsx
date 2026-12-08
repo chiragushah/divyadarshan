@@ -1,6 +1,7 @@
 'use client'
 import { useState } from 'react'
 import Link from 'next/link'
+import { useT } from '@/lib/i18n/client'
 
 const CATEGORIES = ['Health & healing', 'Marriage & relationships', 'Career & business', 'Children & family', 'Education & exams', 'Home & property', 'Financial freedom', 'Peace & wellbeing', 'Spiritual growth', 'Gratitude — already fulfilled', 'Other']
 const DEITIES = ['Ganesha', 'Lakshmi', 'Durga', 'Shiva', 'Krishna', 'Saraswati', 'Hanuman', 'Parvati', 'Kali', 'Surya', 'Navagraha Shanti', 'Other']
@@ -18,6 +19,7 @@ type Form = {
 }
 
 export default function WriteSankalpPage() {
+  const t = useT()
   const [step, setStep] = useState(1)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
@@ -31,10 +33,10 @@ export default function WriteSankalpPage() {
   // Per-step validation — the message says exactly what is missing.
   const stepError = (s: number): string => {
     if (s === 1) {
-      if (!form.intention.trim()) return 'Write your intention before continuing.'
-      if (form.intention.trim().length < MIN_INTENTION) return `Add a little more detail — at least ${MIN_INTENTION} characters, so your intention is specific.`
+      if (!form.intention.trim()) return t('Write your intention before continuing.')
+      if (form.intention.trim().length < MIN_INTENTION) return t('Add a little more detail — at least {n} characters, so your intention is specific.', { n: MIN_INTENTION })
     }
-    if (s === 2 && !form.deity) return 'Choose the deity you are dedicating this to.'
+    if (s === 2 && !form.deity) return t('Choose the deity you are dedicating this to.')
     return ''
   }
   const next = () => {
@@ -55,7 +57,7 @@ export default function WriteSankalpPage() {
       const data = await res.json()
       if (data.error) { setError(data.error); setLoading(false); return }
       setSuccess(true)
-    } catch { setError('Your Sankalp could not be saved. Check your connection and try again.') }
+    } catch { setError(t('Your Sankalp could not be saved. Check your connection and try again.')) }
     setLoading(false)
   }
 
@@ -138,12 +140,12 @@ export default function WriteSankalpPage() {
       <style dangerouslySetInnerHTML={{ __html: css }} />
       <section className="sw-done" aria-live="polite">
         <div className="sw-flame" aria-hidden="true" />
-        <h1>Your Sankalp is made.</h1>
-        <p>Your intention has been written and kept private. Now keep faith, keep acting, and keep believing.</p>
-        <p style={{ fontStyle: 'italic', fontFamily: "var(--font-serif), 'Cormorant Garamond', Georgia, serif", fontSize: 18 }}>“The universe conspires to help one who makes a sincere Sankalp with a pure heart.”</p>
+        <h1>{t('Your Sankalp is made.')}</h1>
+        <p>{t('Your intention has been written and kept private. Now keep faith, keep acting, and keep believing.')}</p>
+        <p style={{ fontStyle: 'italic', fontFamily: "var(--font-serif), 'Cormorant Garamond', Georgia, serif", fontSize: 18 }}>{t('“The universe conspires to help one who makes a sincere Sankalp with a pure heart.”')}</p>
         <div className="sw-actions">
-          <Link href="/manifest/my-sankalpas" className="sw-btn sw-btn--primary">See my Sankalpas</Link>
-          {form.gratitude_yatra && <Link href="/plan" className="sw-btn sw-btn--ghost">Plan my gratitude yatra</Link>}
+          <Link href="/manifest/my-sankalpas" className="sw-btn sw-btn--primary">{t('See my Sankalpas')}</Link>
+          {form.gratitude_yatra && <Link href="/plan" className="sw-btn sw-btn--ghost">{t('Plan my gratitude yatra')}</Link>}
         </div>
       </section>
     </div>
@@ -155,14 +157,14 @@ export default function WriteSankalpPage() {
   return (
     <div className="sw">
       <style dangerouslySetInnerHTML={{ __html: css }} />
-      <Link href="/manifest" className="sw-back">← Back to Manifest</Link>
-      <h1 className="sw-h1">Write your Sankalp</h1>
-      <p className="sw-sub">Three short steps, the same way a priest helps you make a vow in a temple. Private by default.</p>
+      <Link href="/manifest" className="sw-back">{t('← Back to Manifest')}</Link>
+      <h1 className="sw-h1">{t('Write your Sankalp')}</h1>
+      <p className="sw-sub">{t('Three short steps, the same way a priest helps you make a vow in a temple. Private by default.')}</p>
 
-      <ol className="sw-steps" aria-label="Progress">
-        <li className={step > 1 ? 'is-done' : step === 1 ? 'is-now' : ''}><span>Step 1</span>Your intention</li>
-        <li className={step > 2 ? 'is-done' : step === 2 ? 'is-now' : ''}><span>Step 2</span>Dedicate it</li>
-        <li className={step === 3 ? 'is-now' : ''}><span>Step 3</span>Make the vow</li>
+      <ol className="sw-steps" aria-label={t('Progress')}>
+        <li className={step > 1 ? 'is-done' : step === 1 ? 'is-now' : ''}><span>{t('Step {n}', { n: 1 })}</span>{t('Your intention')}</li>
+        <li className={step > 2 ? 'is-done' : step === 2 ? 'is-now' : ''}><span>{t('Step {n}', { n: 2 })}</span>{t('Dedicate it')}</li>
+        <li className={step === 3 ? 'is-now' : ''}><span>{t('Step {n}', { n: 3 })}</span>{t('Make the vow')}</li>
       </ol>
 
       {error && <div className="sw-error" role="alert">{error}</div>}
@@ -170,21 +172,21 @@ export default function WriteSankalpPage() {
       <div className="sw-card">
         {step === 1 && (
           <>
-            <h2 className="sw-q">What do you seek?</h2>
-            <p className="sw-help">Be specific and honest. Your deity responds to honesty; you respond to clarity. Write it the way you would say it aloud before the sanctum.</p>
-            <label className="sw-label" htmlFor="intention">Your intention</label>
+            <h2 className="sw-q">{t('What do you seek?')}</h2>
+            <p className="sw-help">{t('Be specific and honest. Your deity responds to honesty; you respond to clarity. Write it the way you would say it aloud before the sanctum.')}</p>
+            <label className="sw-label" htmlFor="intention">{t('Your intention')}</label>
             <textarea id="intention" className={`sw-textarea${invalidIntention ? ' is-invalid' : ''}`} value={form.intention}
               onChange={e => set('intention', e.target.value)} aria-invalid={invalidIntention} aria-describedby="intention-count"
-              placeholder="I seek good health for my mother, who has been unwell since… / I want my business to reach ₹50 lakh by Diwali 2026…" />
+              placeholder={t('I seek good health for my mother, who has been unwell since… / I want my business to reach ₹50 lakh by Diwali 2026…')} />
             <div className="sw-count" id="intention-count">
-              <span>{intentionLen < MIN_INTENTION ? `At least ${MIN_INTENTION} characters` : <span className="ok">Specific enough</span>}</span>
-              <span>{intentionLen} characters</span>
+              <span>{intentionLen < MIN_INTENTION ? t('At least {n} characters', { n: MIN_INTENTION }) : <span className="ok">{t('Specific enough')}</span>}</span>
+              <span>{intentionLen === 1 ? t('1 character') : t('{n} characters', { n: intentionLen })}</span>
             </div>
 
-            <label className="sw-label">What is it about? <small>(optional)</small></label>
-            <div className="sw-chips" role="group" aria-label="Category">
+            <label className="sw-label">{t('What is it about?')} <small>{t('(optional)')}</small></label>
+            <div className="sw-chips" role="group" aria-label={t('Category')}>
               {CATEGORIES.map(c => (
-                <button key={c} type="button" className="sw-chip" aria-pressed={form.category === c} onClick={() => set('category', form.category === c ? '' : c)}>{c}</button>
+                <button key={c} type="button" className="sw-chip" aria-pressed={form.category === c} onClick={() => set('category', form.category === c ? '' : c)}>{t(c)}</button>
               ))}
             </div>
           </>
@@ -192,72 +194,74 @@ export default function WriteSankalpPage() {
 
         {step === 2 && (
           <>
-            <h2 className="sw-q">Who do you dedicate it to?</h2>
-            <p className="sw-help">Every intention has a divine energy that governs it. Not sure? <Link href="/manifest#how" style={{ color: 'var(--crimson)' }}>See which deity governs what</Link>.</p>
-            <label className="sw-label">Deity</label>
-            <div className="sw-chips" role="group" aria-label="Deity">
+            <h2 className="sw-q">{t('Who do you dedicate it to?')}</h2>
+            <p className="sw-help">{t('Every intention has a divine energy that governs it. Not sure? {link}.').split(/(\{link\})/).map((part, i) =>
+              part === '{link}' ? <Link key={i} href="/manifest#how" style={{ color: 'var(--crimson)' }}>{t('See which deity governs what')}</Link> : part)}</p>
+            <label className="sw-label">{t('Deity')}</label>
+            <div className="sw-chips" role="group" aria-label={t('Deity')}>
               {DEITIES.map(d => (
-                <button key={d} type="button" className="sw-chip" aria-pressed={form.deity === d} onClick={() => set('deity', d)}>{d}</button>
+                <button key={d} type="button" className="sw-chip" aria-pressed={form.deity === d} onClick={() => set('deity', d)}>{t(d)}</button>
               ))}
             </div>
 
-            <label className="sw-label" htmlFor="temple">A temple you have in mind <small>(optional)</small></label>
-            <input id="temple" className="sw-input" value={form.temple_name} onChange={e => set('temple_name', e.target.value)} placeholder="e.g. Siddhivinayak, Mumbai" />
+            <label className="sw-label" htmlFor="temple">{t('A temple you have in mind')} <small>{t('(optional)')}</small></label>
+            <input id="temple" className="sw-input" value={form.temple_name} onChange={e => set('temple_name', e.target.value)} placeholder={t('e.g. Siddhivinayak, Mumbai')} />
           </>
         )}
 
         {step === 3 && (
           <>
-            <h2 className="sw-q">Make the vow</h2>
-            <p className="sw-help">A timeline keeps you honest. A gratitude yatra turns the wish into a promise.</p>
+            <h2 className="sw-q">{t('Make the vow')}</h2>
+            <p className="sw-help">{t('A timeline keeps you honest. A gratitude yatra turns the wish into a promise.')}</p>
 
-            <label className="sw-label" htmlFor="timeline">By when? <small>(optional)</small></label>
+            <label className="sw-label" htmlFor="timeline">{t('By when?')} <small>{t('(optional)')}</small></label>
             <select id="timeline" className="sw-select" value={form.timeline} onChange={e => set('timeline', e.target.value)}>
-              <option value="">Choose a timeline</option>
-              {TIMELINES.map(t => <option key={t} value={t}>{t}</option>)}
+              <option value="">{t('Choose a timeline')}</option>
+              {TIMELINES.map(tl => <option key={tl} value={tl}>{t(tl)}</option>)}
             </select>
 
             <label className="sw-vow">
               <input type="checkbox" checked={form.gratitude_yatra} onChange={e => set('gratitude_yatra', e.target.checked)} />
               <span>
-                <strong>I will go on a gratitude yatra when this comes true.</strong>
-                <p>A promise to visit the temple in person and give thanks. This is what makes a Sankalp a vow rather than a wish.</p>
+                <strong>{t('I will go on a gratitude yatra when this comes true.')}</strong>
+                <p>{t('A promise to visit the temple in person and give thanks. This is what makes a Sankalp a vow rather than a wish.')}</p>
               </span>
             </label>
 
-            <label className="sw-label">Who can see it?</label>
-            <div className="sw-opts" role="group" aria-label="Privacy">
+            <label className="sw-label">{t('Who can see it?')}</label>
+            <div className="sw-opts" role="group" aria-label={t('Privacy')}>
               {PRIVACY.map(p => (
                 <button key={p.v} type="button" className="sw-opt" aria-pressed={form.privacy === p.v} onClick={() => set('privacy', p.v as Form['privacy'])}>
-                  <strong>{p.label}</strong><span>{p.desc}</span>
+                  <strong>{t(p.label)}</strong><span>{t(p.desc)}</span>
                 </button>
               ))}
             </div>
 
-            <div className="sw-review" aria-label="Review your Sankalp">
-              <h3>Your Sankalp</h3>
+            <div className="sw-review" aria-label={t('Review your Sankalp')}>
+              <h3>{t('Your Sankalp')}</h3>
               <blockquote>“{form.intention.trim()}”</blockquote>
               <dl>
-                <dt>Dedicated to</dt><dd>{form.deity}</dd>
-                {form.category && <><dt>About</dt><dd>{form.category}</dd></>}
-                {form.temple_name && <><dt>Temple</dt><dd>{form.temple_name}</dd></>}
-                <dt>Timeline</dt><dd>{form.timeline || 'In divine time'}</dd>
-                <dt>Gratitude yatra</dt><dd>{form.gratitude_yatra ? 'Promised' : 'Not yet'}</dd>
-                <dt>Visibility</dt><dd>{PRIVACY.find(p => p.v === form.privacy)?.label}</dd>
+                <dt>{t('Dedicated to')}</dt><dd>{t(form.deity)}</dd>
+                {form.category && <><dt>{t('Topic')}</dt><dd>{t(form.category)}</dd></>}
+                {form.temple_name && <><dt>{t('Temple')}</dt><dd>{form.temple_name}</dd></>}
+                <dt>{t('Timeline')}</dt><dd>{t(form.timeline || 'In divine time')}</dd>
+                <dt>{t('Gratitude yatra')}</dt><dd>{form.gratitude_yatra ? t('Promised') : t('Not yet')}</dd>
+                <dt>{t('Visibility')}</dt><dd>{t(PRIVACY.find(p => p.v === form.privacy)?.label || '')}</dd>
               </dl>
             </div>
           </>
         )}
 
         <div className="sw-actions">
-          {step > 1 ? <button type="button" className="sw-btn sw-btn--ghost" onClick={back}>Back</button> : <span />}
+          {step > 1 ? <button type="button" className="sw-btn sw-btn--ghost" onClick={back}>{t('Back')}</button> : <span />}
           {step < 3
-            ? <button type="button" className="sw-btn sw-btn--primary" onClick={next}>Continue</button>
-            : <button type="button" className="sw-btn sw-btn--primary" onClick={submit} disabled={loading}>{loading ? 'Making your Sankalp…' : 'Make my Sankalp'}</button>}
+            ? <button type="button" className="sw-btn sw-btn--primary" onClick={next}>{t('Continue')}</button>
+            : <button type="button" className="sw-btn sw-btn--primary" onClick={submit} disabled={loading}>{loading ? t('Making your Sankalp…') : t('Make my Sankalp')}</button>}
         </div>
       </div>
 
-      <p className="sw-fine">By making a Sankalp you accept the <Link href="/manifest#disclaimer">notice on what this is and isn't</Link>. Your intention stays private unless you choose otherwise.</p>
+      <p className="sw-fine">{t("By making a Sankalp you accept the {link}. Your intention stays private unless you choose otherwise.").split(/(\{link\})/).map((part, i) =>
+        part === '{link}' ? <Link key={i} href="/manifest#disclaimer">{t("notice on what this is and isn't")}</Link> : part)}</p>
     </div>
   )
 }

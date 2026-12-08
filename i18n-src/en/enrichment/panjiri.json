@@ -1,0 +1,52 @@
+{
+ "info": {
+  "origin": "Ayurvedic texts describe a preparation called panchajiraka paka for the time after childbirth (sutika kala). A 2019 review in AYUSHDHARA (Anumol et al.) notes that it is mentioned in the Bhavaprakasha. The name panjiri is commonly traced to this term, from pancha (five) and jiraka (cumin or similar spices). A Marathi dictionary of 1857 defines a sweet of five ingredients. But no page I opened proves a direct line from the old preparation to the festival sweet.\n\nAs a festival food, Outlook Traveller lists panjiri among the prasad sweets of Janmashtami. It describes a dry, nutty version made with coriander seeds and mewa. The Daily Pioneer says dhaniya panjiri is common in homes that avoid grain during the fast.\n\nI found no dated temple record showing when panjiri became part of worship.",
+  "sources": [
+   "https://wisdomlib.org/uploads/journals/ayushdhara/vol-6-issue-6-november-december-2019/499-432-1141.pdf",
+   "https://en.wikipedia.org/wiki/Panjiri",
+   "https://oteats.outlooktraveller.com/features/guides/here-are-the-culinary-rituals-associated-with-janmashtami-from-across-india",
+   "https://dailypioneer.com/news/makkhan-se-prasad-krishnas-story-through-food",
+   "https://cultureandheritage.org/2024/02/chhappan-bhog-of-shri-nathji-temple-nathdwara-rajasthan-a-divine-feast-for-the-deity.html",
+   "https://www.amarujala.com/lifestyle/travel/janmashtami-2025-nathdwara-chhappan-bhog-shrinathji-temple-rajasthan-janmashtami-celebration-2025-08-08",
+   "https://www.nathdwaratemple.org/darshan/bhog",
+   "https://en.wikipedia.org/wiki/Shrinathji_Temple",
+   "https://www.indiatvnews.com/lifestyle/spirituality/56-bhog-list-janmashtami-items-2025-08-15-1003043"
+  ]
+ },
+ "variants": {
+  "braj-dhaniya": {
+   "nutrition": {
+    "portion": "1 serving, two tablespoons (about 20 g), one-eighteenth of the recipe",
+    "kcal": 95,
+    "carbs_g": 10.4,
+    "protein_g": 1.3,
+    "fat_g": 6.4,
+    "sugar_g": 5.8
+   },
+   "allergens": [
+    "Milk",
+    "Tree nuts (almonds, cashews)"
+   ],
+   "fasting": "It has no grain and no salt. So it fits Janmashtami and Ekadashi fasts as written. This is why dhaniya panjiri is the usual midnight offering. Makhana and nuts are generally accepted. Check whether your household allows gond.",
+   "diabetic": "Each spoonful is mostly ghee and nuts with about 6 g sugars, so the load is modest at the stated portion. Keeping to two tablespoons and reducing the powdered sugar are the practical steps; do not treat it as free food."
+  },
+  "punjab-atta": {
+   "nutrition": {
+    "portion": "1 serving, about three tablespoons (about 30 g), one-fourteenth of the recipe",
+    "kcal": 157,
+    "carbs_g": 15.9,
+    "protein_g": 2,
+    "fat_g": 9.7,
+    "sugar_g": 6.7
+   },
+   "allergens": [
+    "Milk",
+    "Gluten (wheat)",
+    "Tree nuts (almonds, cashews, pistachios)"
+   ],
+   "fasting": "This is not suitable for a grain-free fast because the base is wheat flour. Roasted singhara or kuttu flour is a common vrat swap. But the texture and sweetness change, so treat it as a different recipe.",
+   "jain": "Dry ginger (sonth) is accepted in some Jain households and avoided in others. Leave it out if your family avoids ginger in any form.",
+   "diabetic": "Wheat flour, gond and sugar together give about 16 g carbohydrate per serving, with around 7 g sugars. To lower the rise in blood sugar, take a smaller spoonful, use less sugar and eat it with a meal. It is also high in calories because of the ghee."
+  }
+ }
+}

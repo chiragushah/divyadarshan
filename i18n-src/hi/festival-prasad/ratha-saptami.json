@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "sweet-pongal",
+   "variant": "andhra-chakkera",
+   "note": "आंध्र में बाहर धूप में पकाया जाता है।"
+  },
+  {
+   "kind": "recipe",
+   "dish": "sweet-pongal",
+   "variant": "tamil-sakkarai",
+   "note": "तमिलनाडु में सक्करई पोंगल।"
+  },
+  {
+   "kind": "offering",
+   "title": "आक के पत्ते, लाल फूल, गुड़ और दूध",
+   "note": "स्नान के समय आक (मदार) के सात पत्ते सिर और कंधों पर रखें, और सूर्य को लाल फूल, गुड़ और उबला दूध चढ़ाएँ।"
+  }
+ ]
+}

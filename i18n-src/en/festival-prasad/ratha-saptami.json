@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "sweet-pongal",
+   "variant": "andhra-chakkera",
+   "note": "Cooked outdoors in sunlight in Andhra."
+  },
+  {
+   "kind": "recipe",
+   "dish": "sweet-pongal",
+   "variant": "tamil-sakkarai",
+   "note": "Sakkarai pongal in Tamil Nadu."
+  },
+  {
+   "kind": "offering",
+   "title": "Arka leaves, red flowers, jaggery and milk",
+   "note": "Place seven arka (calotropis) leaves on the head and shoulders for the bath, and offer red flowers, jaggery and boiled milk to Surya."
+  }
+ ]
+}

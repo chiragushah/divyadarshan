@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "karthigai-pori",
+   "variant": "tamil-nadu",
+   "note": "Puffed rice and jaggery offered at the lamp-lighting."
+  },
+  {
+   "kind": "recipe",
+   "dish": "appam",
+   "variant": "tamil-nei-appam",
+   "note": "Nei appam offered with pori."
+  },
+  {
+   "kind": "offering",
+   "title": "Vibhuti and lamps",
+   "note": "Light rows of lamps at dusk and smear vibhuti on the forehead."
+  }
+ ]
+}

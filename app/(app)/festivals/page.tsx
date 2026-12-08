@@ -1,15 +1,19 @@
 import type { Metadata } from 'next'
 import { FESTIVALS } from '@/lib/data/festivals'
+import { getT, getLang } from '@/lib/i18n/server'
+import { festivalL } from '@/lib/i18n/content'
 import FestivalsClient from './FestivalsClient'
 import connectDB from '@/lib/mongodb/connect'
 import { Temple } from '@/models'
 
 export const dynamic = 'force-dynamic'
 
-export const metadata: Metadata = {
-  title: 'Festivals of India — Significance, Rituals & Temples | DivyaDarshanam',
-  description:
-    'A detailed guide to the festivals of India — their significance, how they are celebrated, the food and prasad, dances, the deity worshipped and the temples to visit for each.',
+export function generateMetadata(): Metadata {
+  const t = getT()
+  return {
+    title: t('Festivals of India — Significance, Rituals & Temples | DivyaDarshanam'),
+    description: t('A detailed guide to the festivals of India — their significance, how they are celebrated, the food and prasad, dances, the deity worshipped and the temples to visit for each.'),
+  }
 }
 
 // Turn a stored temple image into a loadable URL (proxy Wikimedia, pass Blob URLs through).
@@ -38,10 +42,14 @@ export default async function FestivalsPage() {
     imgBySlug = {}
   }
 
+  const lang = getLang()
   const festivals = FESTIVALS.map(f => {
     const s = f.temples.find(t => t.slug)?.slug
+    const fl = festivalL(f, lang)
+    // Search matches both the English and the Hindi text; filter codes stay English.
+    const searchText = [f, fl].map(x => `${x.name} ${x.alsoKnown || ''} ${x.deity} ${x.significance} ${x.regionText}`).join(' ')
     // Prefer a real festival image when we have one; else fall back to the lead temple's photo.
-    return { ...f, heroImage: f.image || (s && imgBySlug[s]) || '' }
+    return { ...fl, slug: f.slug, deityGroup: f.deityGroup, season: f.season, searchText, heroImage: f.image || (s && imgBySlug[s]) || '' }
   })
 
   return <FestivalsClient festivals={festivals} />

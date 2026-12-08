@@ -1,0 +1,53 @@
+{
+ "slug": "chotila-chamunda-temple",
+ "temple_slug": "chotila-chamunda-temple",
+ "name": "चामुंडा माताजी मंदिर, चोटीला",
+ "kind": "Kuldevi",
+ "place": "चोटीला",
+ "district": "सुरेंद्रनगर",
+ "state": "गुजरात",
+ "communities": [],
+ "summary": "यह मंदिर सुरेंद्रनगर ज़िले में चोटीला पहाड़ी की चोटी पर है। यह देवी के उग्र रूप चामुंडा को समर्पित है। गुजरात टूरिज़्म के अनुसार वे गुजरात के कई समुदायों की कुलदेवी हैं। पर पढ़े गए स्रोतों में यह नहीं बताया गया कि कौन-से समुदाय।",
+ "facts": [
+  {
+   "label": "देवी",
+   "value": "चामुंडा माताजी (चामुंडा देवी)"
+  },
+  {
+   "label": "स्थान",
+   "value": "चोटीला पहाड़ी की चोटी, लगभग 1,173-1,250 फ़ुट (स्रोतों में अलग-अलग); चोटीला तालुका, सुरेंद्रनगर ज़िला"
+  },
+  {
+   "label": "परंपरा",
+   "value": "गुजरात टूरिज़्म: गुजरात के कई समुदायों की कुलदेवी (किसी समुदाय का नाम नहीं)"
+  },
+  {
+   "label": "इतिहास",
+   "value": "स्थानीय परंपरा (apnisanskriti.com): सपना आने के बाद खुदाई करने पर मूर्ति मिली। विकिपीडिया: प्राचीन समय में यह कस्बा चोटगढ़ कहलाता था और 1566 ई. में काठियों के अधिकार में आया"
+  },
+  {
+   "label": "मुख्य उत्सव",
+   "value": "नवरात्रि महोत्सव (गुजरात टूरिज़्म: 11-19 अक्टूबर 2026)। Apnisanskriti.com के अनुसार कार्तिक महीने में, हर पूर्णिमा पर, और श्रावण की सप्तमी और अष्टमी को भक्तों की भीड़ रहती है"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Chotila (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chotila"
+  },
+  {
+   "title": "Shri Chamunda Mata Mandir Navratri Mahotsav, Chotila (Incredible India / Gujarat Tourism)",
+   "url": "https://www.incredibleindia.gov.in/en/festivals-and-events/gujarat/shri-chamunda-mata-mandir-navratri-mahotsav-chotila"
+  },
+  {
+   "title": "Chamunda Devi Temple, Chotila (Apni Sanskriti)",
+   "url": "https://www.apnisanskriti.com/chamunda-devi-temple-chotila-surendranagar-gujarat"
+  },
+  {
+   "title": "Surendranagar district site: Chotila",
+   "url": "https://surendranagar.nic.in/?p=26062"
+  }
+ ],
+ "confidence": "sourced",
+ "confidenceNote": "स्थान और कस्बे का इतिहास विकिपीडिया और ज़िले की वेबसाइट से है। उत्सव की तारीखें और 'कई समुदायों की कुलदेवी' वाली बात गुजरात टूरिज़्म से है, जिसे अपनी संस्कृति (Apni Sanskriti) ने भी दोहराया है। मंदिर की स्थापना की तारीख और किन समुदायों की वे कुलदेवी हैं, यह किसी स्रोत में नहीं मिला। परिवार अपने बड़ों से पक्का करें।"
+}

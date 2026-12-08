@@ -1,0 +1,21 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "khichdi-bhog",
+   "variant": "bengal-bhoger-khichuri",
+   "note": "Khichuri bhog."
+  },
+  {
+   "kind": "recipe",
+   "dish": "labra",
+   "variant": "bengal",
+   "note": "Served beside the khichuri."
+  },
+  {
+   "kind": "offering",
+   "title": "Tools and machines",
+   "note": "Place the offering on the tools and machines."
+  }
+ ]
+}

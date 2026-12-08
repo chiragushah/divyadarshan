@@ -1,0 +1,34 @@
+{
+ "entries": [
+  {
+   "kind": "recipe",
+   "dish": "annakut",
+   "variant": "nathdwara-rajasthan",
+   "note": "The grand Nathdwara Annakut."
+  },
+  {
+   "kind": "recipe",
+   "dish": "annakut",
+   "variant": "braj-govardhan",
+   "note": "Braj’s Govardhan Annakut."
+  },
+  {
+   "kind": "recipe",
+   "dish": "chhappan-bhog",
+   "variant": "braj-pushtimarg",
+   "note": "Often offered the same morning."
+  },
+  {
+   "kind": "recipe",
+   "dish": "makhan-mishri",
+   "variant": "braj",
+   "note": "Offered to Giriraj."
+  },
+  {
+   "kind": "recipe",
+   "dish": "panchamrit",
+   "variant": "north-maharashtra",
+   "note": "For the abhishek of Giriraj."
+  }
+ ]
+}

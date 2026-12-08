@@ -1,11 +1,13 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
-export const metadata: Metadata = { title: 'Pilgrim Stories | DivyaDarshanam' }
+import { getT } from '@/lib/i18n/server'
+export function generateMetadata(): Metadata { const t = getT(); return { title: t('Pilgrim Stories | DivyaDarshanam') } }
 
 // Only real stories, shared with the pilgrim's permission, go here. Each needs name, loc, title, quote, deity, initial.
 const STORIES: { name: string; loc: string; title: string; quote: string; deity: string; initial: string }[] = []
 
 export default function StoriesPage() {
+  const t = getT()
   return (
     <>
       <style dangerouslySetInnerHTML={{ __html: `
@@ -30,12 +32,12 @@ export default function StoriesPage() {
         .avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#8B1A1A,#C0570A);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:18px;flex-shrink:0}
       ` }} />
       <div className="page">
-        <Link href="/" className="back">← Back to Home</Link>
-        <div className="label">Community</div>
-        <h1>Pilgrim Stories</h1>
-        <p className="sub">Stories from pilgrims who planned their yatras with DivyaDarshanam, shared in their own words and with their permission.</p>
+        <Link href="/" className="back">← {t('Back to Home')}</Link>
+        <div className="label">{t('Community')}</div>
+        <h1>{t('Pilgrim Stories')}</h1>
+        <p className="sub">{t('Stories from pilgrims who planned their yatras with DivyaDarshanam, shared in their own words and with their permission.')}</p>
 
-        {STORIES.length === 0 && <p className="card" style={{marginBottom:32,color:'#6B5B4E'}}>We are collecting the first stories now. If DivyaDarshanam helped you plan a darshan, a yatra or a festival at home, we would love to hear about it.</p>}
+        {STORIES.length === 0 && <p className="card" style={{marginBottom:32,color:'#6B5B4E'}}>{t('We are collecting the first stories now. If DivyaDarshanam helped you plan a darshan, a yatra or a festival at home, we would love to hear about it.')}</p>}
         <div style={{display:'flex',flexDirection:'column',gap:20,marginBottom:48}}>
           {STORIES.map(s => (
             <div key={s.name} className="story-card">
@@ -45,7 +47,7 @@ export default function StoriesPage() {
                 <div className="avatar">{s.initial}</div>
                 <div>
                   <p style={{fontWeight:700,color:'#1A0A00',fontSize:14}}>{s.name}</p>
-                  <p style={{fontSize:12,color:'#A89B8C'}}>{s.loc} · Devotee of {s.deity}</p>
+                  <p style={{fontSize:12,color:'#A89B8C'}}>{t('{loc} · Devotee of {deity}', { loc: s.loc, deity: s.deity })}</p>
                 </div>
               </div>
             </div>
@@ -53,10 +55,10 @@ export default function StoriesPage() {
         </div>
 
         <div style={{background:'#FFF5F0',border:'1.5px solid #FFD4B8',borderRadius:16,padding:28,textAlign:'center'}}>
-          <h3 style={{fontFamily:"'Playfair Display',serif",fontSize:'1.3rem',color:'#8B1A1A',marginBottom:8}}>Share Your Story</h3>
-          <p style={{color:'#6B5B4E',marginBottom:16}}>Have a pilgrimage story to share? Write to us and it may help another pilgrim plan theirs.</p>
+          <h3 style={{fontFamily:"'Playfair Display',serif",fontSize:'1.3rem',color:'#8B1A1A',marginBottom:8}}>{t('Share Your Story')}</h3>
+          <p style={{color:'#6B5B4E',marginBottom:16}}>{t('Have a pilgrimage story to share? Write to us and it may help another pilgrim plan theirs.')}</p>
           <Link href="/contact" style={{display:'inline-flex',alignItems:'center',gap:8,padding:'12px 28px',borderRadius:100,background:'#8B1A1A',color:'white',textDecoration:'none',fontWeight:700,fontSize:14}}>
-            Share Your Story →
+            {t('Share Your Story →')}
           </Link>
         </div>
       </div>
