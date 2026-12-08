@@ -1,4 +1,7 @@
 import type { Metadata } from 'next'
+import { GroceryChips, Disclosure } from '@/components/partners/PartnerLinks'
+import { buildShoppingList } from '@/lib/prasad/merge'
+import { searchTerm, buyable } from '@/lib/prasad/shop'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, ChefHat, Clock, Users, Flame, Lightbulb, MapPin, Scale, BookOpen, Wrench, ListChecks, AlertTriangle, Shuffle, Archive, UtensilsCrossed, Eye, Landmark, Leaf } from 'lucide-react'
@@ -252,6 +255,25 @@ export default function PrasadRecipePage({ params, searchParams }: Props) {
             <MadeThisButton dish={recipe.id} variant={variant.id} accent={accent} />
             <span style={{ fontSize: 13, color: 'var(--muted)' }}>{t('Made it for a puja or festival? Mark it to earn karma points.')}</span>
           </div>
+
+          {(() => {
+            const items = buildShoppingList([{ key: recipe.id, dish: recipe.id, variant: variant.id, title: recipe.name, region: variant.region, baseServes: baseServings(variant.serves), servings: baseServings(variant.serves), lines: variant.ingredients.flatMap((g: any) => g.items) }]).filter(l => buyable(l.name))
+            if (!items.length) return null
+            return (
+              <details className="card card-p" style={{ margin: '14px 0' }}>
+                <summary style={{ cursor: 'pointer', fontWeight: 700, fontSize: 15.5 }}>{t('Order the ingredients ({n} items)', { n: items.length })}</summary>
+                <div style={{ marginTop: 10 }}>
+                  {items.map(l => (
+                    <div key={l.name} style={{ display: 'flex', gap: 10, alignItems: 'center', flexWrap: 'wrap', padding: '7px 0', borderTop: '1px solid #00000010' }}>
+                      <span style={{ minWidth: 150, fontSize: 14, textTransform: 'capitalize', fontWeight: 600 }}>{l.name}</span>
+                      <GroceryChips q={searchTerm(l.name)} src="recipe" />
+                    </div>
+                  ))}
+                  <Disclosure />
+                </div>
+              </details>
+            )
+          })()}
 
           {glossary.length > 0 && (
             <div style={{ margin: '22px 0 4px' }}>

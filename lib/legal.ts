@@ -125,6 +125,7 @@ export const TERMS: Record<'en' | 'hi', { title: string; intro: string; sections
       ]},
       { h: 'Trips, packages and other websites', p: [
         'Yatra packages, trip requests and group yatras on the site are enquiries. Any trip you book is arranged directly with the operator under their terms and payment conditions. We link to other websites, such as temple sites and IRCTC, but are not responsible for their content or services.',
+        'Some links to travel and grocery sites (for example flights, trains, buses, hotels, Blinkit or BigBasket) are partner links. If you book or buy after clicking one, the partner may pay us a small commission. You pay the same price, and the booking, payment, delivery, cancellations and refunds are between you and that site. We count clicks on these links to see which ones help pilgrims; we do not share your personal details with the partner.',
       ]},
       { h: 'Karma points', p: [
         'Karma points reward good habits on the site. They have no cash value, cannot be sold or transferred, and may be adjusted if they were earned by misuse. We may change how points are earned or used, and will announce changes on the site.',
@@ -165,6 +166,7 @@ export const TERMS: Record<'en' | 'hi', { title: string; intro: string; sections
       ]},
       { h: 'यात्राएँ, पैकेज और दूसरी वेबसाइटें', p: [
         'साइट पर यात्रा पैकेज, यात्रा अनुरोध और समूह यात्राएँ पूछताछ हैं। आप जो भी यात्रा बुक करते हैं, वह सीधे संचालक के साथ उसकी शर्तों और भुगतान नियमों पर तय होती है। हम मंदिरों की वेबसाइटों और IRCTC जैसी दूसरी साइटों के लिंक देते हैं, पर उनकी सामग्री या सेवाओं के लिए ज़िम्मेदार नहीं हैं।',
+        'यात्रा और किराने की साइटों (जैसे फ़्लाइट, ट्रेन, बस, होटल, Blinkit या BigBasket) के कुछ लिंक साझेदार लिंक हैं। किसी लिंक पर क्लिक करके आप बुकिंग या खरीदारी करें, तो साझेदार हमें थोड़ा कमीशन दे सकता है। आपकी कीमत वही रहती है, और बुकिंग, भुगतान, डिलीवरी, रद्द करना और रिफ़ंड आपके और उस साइट के बीच हैं। कौन-से लिंक तीर्थयात्रियों के काम आते हैं, यह जानने के लिए हम इन लिंक पर क्लिक गिनते हैं; आपकी निजी जानकारी साझेदार को नहीं देते।',
       ]},
       { h: 'कर्म अंक', p: [
         'कर्म अंक साइट पर अच्छी आदतों के लिए मिलते हैं। इनका कोई नक़द मूल्य नहीं है, इन्हें बेचा या किसी और को दिया नहीं जा सकता, और दुरुपयोग से कमाए गए अंक बदले जा सकते हैं। अंक कमाने या इस्तेमाल करने के नियम हम बदल सकते हैं, और बदलाव साइट पर बताएँगे।',

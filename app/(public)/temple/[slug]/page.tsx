@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import { TravelLinks } from '@/components/partners/PartnerLinks'
+import { goLink } from '@/lib/partners'
 import { notFound, permanentRedirect } from 'next/navigation'
 import { TEMPLE_MERGES } from '@/lib/data/templeMerges'
 import Link from 'next/link'
@@ -601,26 +603,8 @@ export default async function TemplePage({ params }: Props) {
                 </a>
               )}
 
-              {/* Affiliate buttons — hover handled via CSS .book-btn class */}
-              <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:10, marginBottom:12 }}>
-                {t.booking_links?.hotels && (
-                  <a href={t.booking_links.hotels} target="_blank" rel="noopener" className="book-btn">
-                    <Hotel size={20} style={{ verticalAlign:'middle' }} />
-                    <div>
-                      <div style={{ fontSize:12, fontWeight:700, color:'var(--ink)' }}>{tr('Hotels Nearby')}</div>
-                      <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('via {name}', { name: 'MakeMyTrip' })}</div>
-                    </div>
-                  </a>
-                )}
-                {t.booking_links?.trains && (
-                  <a href={t.booking_links.trains} target="_blank" rel="noopener" className="book-btn">
-                    <TrainFront size={20} style={{ verticalAlign:'middle' }} />
-                    <div>
-                      <div style={{ fontSize:12, fontWeight:700, color:'var(--ink)' }}>{tr('Train Tickets')}</div>
-                      <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('via {name}', { name: 'IRCTC' })}</div>
-                    </div>
-                  </a>
-                )}
+              <div style={{ marginBottom: 12 }}>
+                <TravelLinks ctx={{ to: t.city || t.name }} src="temple" title={tr('Book your travel to {place}', { place: t.city || t.name })} />
               </div>
 
               {/* Plan Yatra CTA — for accurate trains, buses, flights */}
@@ -793,21 +777,21 @@ export default async function TemplePage({ params }: Props) {
                 
 
                 {/* Hotels - Google Hotels */}
-                <a href={`https://www.google.com/travel/hotels/${encodeURIComponent(t.city + ', ' + t.state + ', India')}`}
-                  target="_blank" rel="noopener"
+                <a href={goLink('booking', 'temple', { to: t.city || t.name })}
+                  target="_blank" rel="noopener sponsored nofollow"
                   className="flex items-center gap-3 p-2.5 rounded-xl transition-colors"
                   style={{ background:'rgba(52,168,83,0.06)', border:'1px solid rgba(52,168,83,0.15)', textDecoration:'none' }}>
                   <Hotel size={18} style={{ verticalAlign:'middle' }} />
                   <div className="flex-1">
-                    <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>Google Hotels</div>
-                    <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('Compare prices near {city}', { city: tl.city })}</div>
+                    <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>{tr('Hotels Nearby')}</div>
+                    <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('via {name}', { name: 'Booking.com' })}</div>
                   </div>
                   <span style={{ color:'#34A853', fontSize:12 }}>→</span>
                 </a>
 
                 {/* Trains - IRCTC */}
-                <a href="https://www.irctc.co.in/nget/train-search"
-                  target="_blank" rel="noopener"
+                <a href={goLink('irctc', 'temple', { to: t.city || t.name })}
+                  target="_blank" rel="noopener sponsored nofollow"
                   className="flex items-center gap-3 p-2.5 rounded-xl transition-colors"
                   style={{ background:'rgba(0,100,0,0.06)', border:'1px solid rgba(0,100,0,0.15)', textDecoration:'none' }}>
                   <TrainFront size={18} style={{ verticalAlign:'middle' }} />
@@ -819,8 +803,8 @@ export default async function TemplePage({ params }: Props) {
                 </a>
 
                 {/* Bus - RedBus */}
-                <a href={`https://www.google.com/search?q=bus+to+${encodeURIComponent(t.city)}+India`}
-                  target="_blank" rel="noopener"
+                <a href={goLink('redbus', 'temple', { to: t.city || t.name })}
+                  target="_blank" rel="noopener sponsored nofollow"
                   className="flex items-center gap-3 p-2.5 rounded-xl transition-colors"
                   style={{ background:'rgba(210,43,43,0.06)', border:'1px solid rgba(210,43,43,0.15)', textDecoration:'none' }}>
                   <Bus size={18} style={{ verticalAlign:'middle' }} />
@@ -832,14 +816,14 @@ export default async function TemplePage({ params }: Props) {
                 </a>
 
                 {/* Flights - Google Flights */}
-                <a href={`https://www.google.com/flights?q=flights+to+${encodeURIComponent(t.city + ' ' + t.state + ' India')}`}
-                  target="_blank" rel="noopener"
+                <a href={goLink('makemytrip-flights', 'temple', { to: t.city || t.name })}
+                  target="_blank" rel="noopener sponsored nofollow"
                   className="flex items-center gap-3 p-2.5 rounded-xl transition-colors"
                   style={{ background:'rgba(251,188,4,0.08)', border:'1px solid rgba(251,188,4,0.25)', textDecoration:'none' }}>
                   <Plane size={18} style={{ verticalAlign:'middle' }} />
                   <div className="flex-1">
                     <div style={{ fontWeight:600, fontSize:12, color:'var(--ink)' }}>{tr('Flights to {state}', { state: tl.state })}</div>
-                    <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('via {name}', { name: 'Google Flights' })}</div>
+                    <div style={{ fontSize:10, color:'var(--muted2)' }}>{tr('via {name}', { name: 'MakeMyTrip' })}</div>
                   </div>
                   <span style={{ color:'#FBBC04', fontSize:12 }}>→</span>
                 </a>

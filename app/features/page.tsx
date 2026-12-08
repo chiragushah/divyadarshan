@@ -21,6 +21,7 @@ const GROUPS: Group[] = [
   { id: 'plan', title: 'Plan the yatra', lead: 'From the first idea to the packed bag.', items: [
     { title: 'AI yatra planner', desc: 'Give your starting city, destination, days and group, and get a day-by-day plan with stays, budget, season and dress code.', href: '/plan', member: true },
     { title: 'Download and share plans', desc: 'Save a plan as PDF or Word, send it on WhatsApp, or share it with another pilgrim’s account.', href: '/plan', member: true },
+    { title: 'Book trains, buses, flights and hotels', desc: 'From any plan or temple page, open IRCTC, ixigo, redBus, MakeMyTrip, Booking.com and others, already pointed at your destination.', href: '/plan' },
     { title: 'Budget calculator', desc: 'Cost of travel, stay, food and offerings, and how many months of saving it takes.', href: '/plan/budget' },
     { title: 'Packing checklist', desc: 'A list made for your destination, season and who is travelling.', href: '/plan/checklist' },
     { title: 'Yatra packages', desc: 'Curated trips such as Char Dham, or describe the trip you want and our team will call you.', href: '/packages' },
@@ -31,6 +32,7 @@ const GROUPS: Group[] = [
     { title: 'Festival guide', desc: '74 festivals with their meaning, stories, rituals step by step, regional customs, food and temples to visit.', href: '/festivals' },
     { title: 'Upcoming festivals and reminders', desc: 'A countdown to each festival, one tap to add it to your calendar, and an email before it arrives.', href: '/festivals/upcoming' },
     { title: 'Prasad recipe book', desc: '{r} prasad dishes in their regional versions, with Jain, vegan, fasting and no onion-garlic filters.', href: '/festivals/prasad' },
+    { title: 'Order the ingredients', desc: 'Every recipe and puja shopping list links each item to Blinkit, BigBasket, Zepto, Instamart, Amazon and JioMart.', href: '/festivals/prasad' },
     { title: 'Cook mode and puja planner', desc: 'Scale a recipe for 1 to 1,000 people, cook step by step with timers, and turn several recipes into one shopping list.', href: '/festivals/prasad/plan' },
   ] },
   { id: 'sankalp', title: 'Sankalp and Kuldevi', lead: 'For the intention behind the journey, and the family deity at its root.', items: [

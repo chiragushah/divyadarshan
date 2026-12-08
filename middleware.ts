@@ -82,7 +82,7 @@ export async function middleware(request: NextRequest) {
   if (pathname.startsWith('/temple/')) return NextResponse.next()
 
   const PUBLIC = ['/auth/', '/api/auth', '/api/analytics', '/api/admin', '/api/health',
-    '/api/announcement', '/api/panchang', '/api/whatsapp', '/api/temples', '/api/nearby', '/api/image-proxy', '/api/alerts', '/api/cron']
+    '/go/', '/api/announcement', '/api/panchang', '/api/whatsapp', '/api/temples', '/api/nearby', '/api/image-proxy', '/api/alerts', '/api/cron']
   if (PUBLIC.some(p => pathname.startsWith(p))) return NextResponse.next()
 
   // Get session token

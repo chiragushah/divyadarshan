@@ -4,12 +4,13 @@ import { useRouter } from 'next/navigation'
 import GrowthDashboard from '@/components/admin/GrowthDashboard'
 import MarketplaceAdmin from '@/components/admin/MarketplaceAdmin'
 import MembersAdmin from '@/components/admin/MembersAdmin'
+import PartnersAdmin from '@/components/admin/PartnersAdmin'
 import {
   Loader2, Users, Search, Cpu, Eye, LogOut,
   TrendingUp, Clock, Star, MapPin, AlertTriangle,
   Download, Megaphone, Plus, Pencil, Trash2, X, Check,
   BarChart2, IndianRupee, RefreshCw, ChevronRight, Route, Zap, Send,
-  FileText, Share2, UserCheck, Bell, Heart, ShoppingBag, Crown}
+  FileText, Share2, UserCheck, Bell, Heart, ShoppingBag, Crown, Handshake}
 from 'lucide-react'
 
 const fmt  = (n: number) => (n || 0).toLocaleString('en-IN')
@@ -26,6 +27,7 @@ const dateStr = (d: string) => new Date(d).toLocaleDateString('en-IN', { day:'nu
 const TABS = [
   { id:'growth',       icon: BarChart2,    label:'Growth'          },
   { id:'members',      icon: Crown,          label:'Members'         },
+  { id:'partners',     icon: Handshake,      label:'Partners'        },
   { id:'marketplace',  icon: ShoppingBag,    label:'Marketplace'     },
   { id:'overview',     icon: TrendingUp,   label:'Overview'        },
   { id:'users',        icon: Users,        label:'Users'           },
@@ -161,7 +163,7 @@ export default function AdminDashboard() {
 
   const load = useCallback(async (t=tab, d=days) => {
     if (t === 'group_yatra') { loadGyPlans(); return }
-    if (t === 'growth' || t === 'marketplace' || t === 'members') { setLoading(false); return }
+    if (t === 'growth' || t === 'marketplace' || t === 'members' || t === 'partners') { setLoading(false); return }
     setLoading(true)
     const res = await fetch(`/api/admin/stats?type=${t}&days=${d}`)
     if (res.status === 401) { router.push('/admin'); return }
@@ -329,7 +331,7 @@ export default function AdminDashboard() {
             </div>
           </div>
 
-          {tab==='growth' ? <GrowthDashboard /> : tab==='marketplace' ? <MarketplaceAdmin /> : tab==='members' ? <MembersAdmin /> : loading && !data && tab!=='group_yatra' ? (
+          {tab==='growth' ? <GrowthDashboard /> : tab==='marketplace' ? <MarketplaceAdmin /> : tab==='members' ? <MembersAdmin /> : tab==='partners' ? <PartnersAdmin /> : loading && !data && tab!=='group_yatra' ? (
             <div style={{ display:'flex', alignItems:'center', justifyContent:'center', height:300, gap:12, color:C.muted2 }}>
               <Loader2 size={20} style={{ animation:'spin 1s linear infinite' }}/> Loading…
             </div>

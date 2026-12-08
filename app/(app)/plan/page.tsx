@@ -1,4 +1,5 @@
 'use client'
+import { TravelLinks } from '@/components/partners/PartnerLinks'
 export const dynamic = 'force-dynamic'
 import { useState, useEffect, Suspense } from 'react'
 import { useSession } from 'next-auth/react'
@@ -285,26 +286,7 @@ function PlannerForm() {
             <p className="text-xs mb-4" style={{ color: 'var(--muted2)' }}>
               {t('From {from} to {to} — book everything in one place', { from: form.from, to: form.to })}
             </p>
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
-              {[
-                { icon: <Hotel size={20} />, label: t('Hotels in {place}', { place: form.to }), sub: 'Google Hotels',
-                  url: 'https://www.google.com/travel/hotels/' + encodeURIComponent(form.to + ', India') },
-                { icon: <TrainFront size={20} />, label: t('Trains from {place}', { place: form.from }), sub: 'IRCTC',
-                  url: 'https://www.irctc.co.in/nget/train-search' },
-                { icon: <Bus size={20} />, label: t('Buses to {place}', { place: form.to }), sub: 'RedBus',
-                  url: 'https://www.google.com/search?q=redbus+' + form.from.replace(/ /g,'+') + '+to+' + form.to.replace(/ /g,'+') },
-                { icon: <Plane size={20} />, label: t('Flights to {place}', { place: form.to }), sub: 'Google Flights',
-                  url: 'https://www.google.com/search?q=flights+from+' + form.from.replace(/ /g,'+') + '+to+' + form.to.replace(/ /g,'+') },
-              ].map(b => (
-                <a key={b.label} href={b.url} target="_blank" rel="noopener" className="book-btn">
-                  <span style={{ display: 'inline-flex', alignItems: 'center', color: 'var(--saffron)' }}>{b.icon}</span>
-                  <div>
-                    <div style={{ fontSize: 12, fontWeight: 700, color: 'var(--ink)' }}>{b.label}</div>
-                    <div style={{ fontSize: 10, color: 'var(--muted2)' }}>{t('via {name}', { name: b.sub })}</div>
-                  </div>
-                </a>
-              ))}
-            </div>
+            <TravelLinks ctx={{ from: form.from, to: form.to }} src="plan" />
           </div>
 
           {/* Bridge cards */}

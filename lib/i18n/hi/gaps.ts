@@ -327,5 +327,19 @@ const hi: Record<string, string> = {
   "Enter the city, town or village where you were born.": "जिस शहर, कस्बे या गाँव में आपका जन्म हुआ, वह लिखें।",
   "Choose the time zone of your birth place.": "अपने जन्म स्थान का समय क्षेत्र चुनें।",
   "Your birth place sets the local clock at the time of birth, including daylight saving abroad. We keep only your nakshatra and rashi, not your birth date, time or place.": "जन्म स्थान से जन्म के समय की स्थानीय घड़ी तय होती है, विदेश में डेलाइट सेविंग सहित। हम केवल आपका नक्षत्र और राशि रखते हैं, जन्म तिथि, समय या स्थान नहीं।",
+  // Booking and shopping partners
+  "These open the partner’s own site; prices and bookings are theirs. We may earn a small commission when you book or buy, at no extra cost to you.": "ये साझेदार की अपनी साइट खोलते हैं; कीमत और बुकिंग उन्हीं की है। आपके बुक करने या खरीदने पर हमें थोड़ा कमीशन मिल सकता है, आपको कोई अतिरिक्त खर्च नहीं।",
+  "Book your travel to {place}": "{place} की यात्रा बुक करें",
+  "Order the ingredients ({n} items)": "सामग्री मँगवाएँ ({n} चीज़ें)",
+  "Under each item are links to order it from online grocers. Prices and delivery are theirs; we may earn a small commission when you buy, at no extra cost to you.": "हर चीज़ के नीचे ऑनलाइन किराना दुकानों से मँगवाने के लिंक हैं। कीमत और डिलीवरी उन्हीं की है; आपके खरीदने पर हमें थोड़ा कमीशन मिल सकता है, आपको कोई अतिरिक्त खर्च नहीं।",
+  "Flights": "फ़्लाइट",
+  "Trains": "ट्रेन",
+  "Buses": "बस",
+  "Hotels": "होटल",
+  "Groceries": "किराना",
+  "Book trains, buses, flights and hotels": "ट्रेन, बस, फ़्लाइट और होटल बुक करें",
+  "From any plan or temple page, open IRCTC, ixigo, redBus, MakeMyTrip, Booking.com and others, already pointed at your destination.": "किसी भी योजना या मंदिर पृष्ठ से IRCTC, ixigo, redBus, MakeMyTrip, Booking.com और दूसरी साइटें खोलें, आपके गंतव्य के साथ।",
+  "Order the ingredients": "सामग्री मँगवाएँ",
+  "Every recipe and puja shopping list links each item to Blinkit, BigBasket, Zepto, Instamart, Amazon and JioMart.": "हर विधि और पूजा की खरीदारी सूची में हर चीज़ के लिए Blinkit, BigBasket, Zepto, Instamart, Amazon और JioMart के लिंक हैं।",
 }
 export default hi
