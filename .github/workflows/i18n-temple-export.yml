@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths: ['i18n-src/temples-export.trigger']
+permissions:
+  contents: write
 jobs:
   export:
     runs-on: ubuntu-latest
@@ -12,12 +14,12 @@ jobs:
         run: |
           for p in 1 2 3 4 5 6; do
             curl -fsSL -m 60 -A "Mozilla/5.0 (DivyaDarshanam export)" "https://www.divyadarshanam.org/api/temples?limit=100&page=$p" -o "page$p.json"
-            head -c 300 "page$p.json"; echo
           done
           jq -s '{temples: (map(.temples) | add)}' page*.json > temples-en.json
           jq '.temples | length' temples-en.json
-      - uses: actions/upload-artifact@v4
-        with:
-          name: temples-en
-          path: temples-en.json
-          retention-days: 3
+      - name: Push to the i18n-export branch
+        run: |
+          git init -q out && cd out && cp ../temples-en.json .
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git checkout -q -b i18n-export && git add temples-en.json && git commit -qm "Temple text export"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" i18n-export
