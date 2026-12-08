@@ -46,7 +46,7 @@ export default function HomePage() {
           <div className="nav-links">
             <a href="/explore">{t('Explore Temples')}</a>
             <a href="/plan">{t('Plan Yatra')}</a>
-            <a href="/manifest">{t('Manifest')}</a>
+            <a href="/features">{t('Features')}</a>
             <LangToggle />
             <a href="/auth/signin">{t('Sign In')}</a>
             <a href="/auth/signup" className="nav-cta">{t('Start Free')} &rarr;</a>
@@ -137,6 +137,24 @@ export default function HomePage() {
             </div>
           ))}
         </div>
+        <div style={{textAlign:'center',marginTop:36}}>
+          <a href="/features" className="cta-main">{t('See every feature and how karma points work')} &rarr;</a>
+        </div>
+      </div>
+
+      <div className="karma-home" style={{background:'#2A0B0B',color:'#F7EDE2',padding:'64px 24px'}}>
+        <div style={{maxWidth:1060,margin:'0 auto',display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(280px,1fr))',gap:32,alignItems:'center'}}>
+          <div>
+            <h2 style={{fontFamily:"'Playfair Display',serif",fontSize:'clamp(1.8rem,3vw,2.6rem)',color:'#fff',lineHeight:1.15}}>{t('Karma points for the habits that matter')}</h2>
+            <p style={{marginTop:12,color:'#E3CFC0',lineHeight:1.7}}>{t('Check the panchang, make prasad at home, visit a temple, write your sankalp. Each one adds to a private record of your practice that grows from Yatri to Seva Ratna.')}</p>
+            <a href="/features#karma" style={{display:'inline-block',marginTop:20,color:'#F2C230',fontWeight:700,textDecoration:'none'}}>{t('How karma points work')} &rarr;</a>
+          </div>
+          <ul style={{listStyle:'none',fontSize:15}}>
+            {[['Checked today’s panchang','+5'],['Made a prasad recipe','+10'],['Marked a temple visit','+25'],['7-day panchang streak','+25'],['A friend joined with your invite','+100']].map(([l,p]) => (
+              <li key={l} style={{display:'flex',justifyContent:'space-between',gap:16,padding:'10px 0',borderTop:'1px solid rgba(255,255,255,.14)'}}><span>{t(l)}</span><b style={{color:'#F2C230'}}>{p}</b></li>
+            ))}
+          </ul>
+        </div>
       </div>
 
       <div className="testi">
@@ -169,6 +187,7 @@ export default function HomePage() {
         <p style={{fontWeight:700,color:'#8B1A1A',fontSize:16,marginBottom:4}}>DivyaDarshanam</p>
         <p>&copy; 2026 DivyaDarshanam &middot; {t('Built with 🙏 for pilgrims across India')}</p>
         <div className="footer-links">
+          <a href="/features">{t('All Features')}</a>
           <a href="/about">{t('About Us')}</a>
           <a href="/team">{t('Our Team')}</a>
           <a href="/stories">{t('Pilgrim Stories')}</a>

@@ -76,7 +76,7 @@ export async function middleware(request: NextRequest) {
 
   // Always public
   // Allow public pages
-  const PUBLIC_PAGES = ['/about', '/team', '/stories', '/contact', '/volunteer', '/privacy', '/terms', '/offline']
+  const PUBLIC_PAGES = ['/about', '/team', '/stories', '/contact', '/volunteer', '/privacy', '/terms', '/offline', '/features']
   if (PUBLIC_PAGES.includes(pathname)) return NextResponse.next()
   // Temple pages: signed-out visitors get a short public preview (the page itself decides what to show).
   if (pathname.startsWith('/temple/')) return NextResponse.next()
