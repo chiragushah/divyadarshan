@@ -11,7 +11,8 @@ jobs:
       - name: Download temple text from the public API
         run: |
           for p in 1 2 3 4 5 6; do
-            curl -fsS -m 60 "https://divyadarshanam.org/api/temples?limit=100&page=$p" -o "page$p.json"
+            curl -fsSL -m 60 -A "Mozilla/5.0 (DivyaDarshanam export)" "https://www.divyadarshanam.org/api/temples?limit=100&page=$p" -o "page$p.json"
+            head -c 300 "page$p.json"; echo
           done
           jq -s '{temples: (map(.temples) | add)}' page*.json > temples-en.json
           jq '.temples | length' temples-en.json
