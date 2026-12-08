@@ -8,9 +8,13 @@ jobs:
   export:
     runs-on: ubuntu-latest
     steps:
-      - name: Download temple text
+      - name: Download temple text from the public API
         run: |
-          curl -fsS -m 120 -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" "${{ secrets.APP_URL }}/api/cron/i18n-temple-export" -o temples-en.json && ls -l temples-en.json
+          for p in 1 2 3 4 5 6; do
+            curl -fsS -m 60 "https://divyadarshanam.org/api/temples?limit=100&page=$p" -o "page$p.json"
+          done
+          jq -s '{temples: (map(.temples) | add)}' page*.json > temples-en.json
+          jq '.temples | length' temples-en.json
       - uses: actions/upload-artifact@v4
         with:
           name: temples-en
