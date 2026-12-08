@@ -78,7 +78,7 @@ export default async function FestivalDetailPage({ params }: Props) {
     { label: t('Celebrated in'), value: fl.regionText },
   ]
 
-  const hasDates = f.dates2026 || f.dates2027
+  const hasDates = f.dates2026 || f.dates2027 || f.dates2028
 
   // Prasad recipes for this festival (cooked prasad -> full recipe page; the rest -> short offering notes)
   const prasadPlanEn = entriesForFestival(f.slug)
@@ -160,7 +160,7 @@ export default async function FestivalDetailPage({ params }: Props) {
           )}
         </div>
 
-        {/* Dates 2026 / 2027 */}
+        {/* Dates 2026 / 2027 / 2028 */}
         {hasDates && (
           <div className="card card-p" style={{ marginBottom: 28, background: 'var(--ivory2)', borderLeft: `4px solid ${f.accent}` }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 12 }}>
@@ -178,6 +178,12 @@ export default async function FestivalDetailPage({ params }: Props) {
                 <div style={{ background: 'white', border: '1.5px solid var(--ivory3)', borderRadius: 12, padding: '12px 18px', minWidth: 160 }}>
                   <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--muted2)' }}>2027</div>
                   <div style={{ fontSize: 16, fontWeight: 700, color: f.accent, marginTop: 2 }}>{fl.dates2027 || f.dates2027}</div>
+                </div>
+              )}
+              {f.dates2028 && (
+                <div style={{ background: 'white', border: '1.5px solid var(--ivory3)', borderRadius: 12, padding: '12px 18px', minWidth: 160 }}>
+                  <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--muted2)' }}>2028</div>
+                  <div style={{ fontSize: 16, fontWeight: 700, color: f.accent, marginTop: 2 }}>{fl.dates2028 || f.dates2028}</div>
                 </div>
               )}
             </div>

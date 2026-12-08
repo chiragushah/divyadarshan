@@ -9,43 +9,43 @@
  "prep": "50 min + 20 min resting",
  "cook": "1 hr 15 min (frying in 4-5 batches)",
  "equipment": [
-  "Long rolling pin and a smooth work surface - you must roll the sheets as thin as paper",
-  "Wide, deep kadai - gives the pieces room to puff up and float",
-  "Sharp knife - a clean cut keeps the layers open",
-  "Slotted spoon and a wire rack - to drain before and after the syrup",
-  "Plate greased with ghee - put the syrup-coated khaja on it so that it does not stick"
+  "Long rolling pin and a smooth work surface — you must roll the sheets as thin as paper",
+  "Wide, deep kadai — gives the pieces room to puff up and float",
+  "Sharp knife — a clean cut keeps the layers open",
+  "Slotted spoon and a wire rack — to drain before and after the syrup",
+  "Plate greased with ghee — put the syrup-coated khaja on it so that it does not stick"
  ],
  "ingredients": [
   {
    "group": "Dough",
    "items": [
-    "3 cups (375 g) maida - this fine white flour gives thin, pale sheets",
-    "3 tbsp (45 g) melted ghee - rubbed into the flour so that the fried dough is crisp and crumbly",
-    "1/2 tsp salt - brings out the sweetness",
-    "About 2/3 cup (150 ml) cold water - add a little at a time to make a firm dough"
+    "3 cups (375 g) maida — this fine white flour gives thin, pale sheets",
+    "3 tbsp (45 g) melted ghee — rubbed into the flour so that the fried dough is crisp and crumbly",
+    "1/2 tsp salt — brings out the sweetness",
+    "About 2/3 cup (150 ml) cold water — add a little at a time to make a firm dough"
    ]
   },
   {
    "group": "Layering paste",
    "items": [
-    "2 tbsp (30 g) ghee, at room temperature - it keeps the sheets apart",
-    "2 tbsp (15 g) maida - whisked into the ghee (makes about 4 tbsp of paste)"
+    "2 tbsp (30 g) ghee, at room temperature — it keeps the sheets apart",
+    "2 tbsp (15 g) maida — whisked into the ghee (makes about 4 tbsp of paste)"
    ]
   },
   {
    "group": "Frying",
    "items": [
-    "About 1 litre ghee or refined oil - enough for the pieces to float. Ghee gives the traditional smell"
+    "About 1 litre ghee or refined oil — enough for the pieces to float. Ghee gives the traditional smell"
    ]
   },
   {
    "group": "Syrup",
    "items": [
-    "1 1/2 cups (300 g) sugar - cooked to a sticky syrup",
+    "1 1/2 cups (300 g) sugar — cooked to a sticky syrup",
     "3/4 cup (180 ml) water",
-    "1/2 tsp cardamom powder - freshly ground",
-    "1/2 tsp fennel (saunf) powder - the Incredible India page lists aniseed among Silao khaja's flavours",
-    "1 pinch black pepper powder (optional) - used in some published home versions"
+    "1/2 tsp cardamom powder — freshly ground",
+    "1/2 tsp fennel (saunf) powder — the Incredible India page lists aniseed among Silao khaja's flavours",
+    "1 pinch black pepper powder (optional) — used in some published home versions"
    ]
   }
  ],

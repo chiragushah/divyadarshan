@@ -36,7 +36,8 @@
  ],
  "image": "/festivals/narasimha-jayanti.jpg",
  "dates2026": "30 April 2026",
- "dates2027": "19 May 2027 (confirm locally)",
+ "dates2027": "18 May 2027",
+ "dates2028": "~6 May 2028 (confirm locally)",
  "dateNote": "Narasimha Jayanti is the Chaturdashi of the bright fortnight of Vaishakha; worship is at dusk (sandhya), the hour of the Lord’s appearance. Dates shift across April–May.",
  "mythology": "The demon-king Hiranyakashipu won a boon that he could not be killed by man or beast, indoors or outdoors, by day or night, on earth or in sky, by any weapon. Made invincible, he demanded to be worshipped as god — but his own son Prahlad remained devoted to Vishnu. When the enraged father challenged whether Vishnu was in a pillar, Lord Narasimha — half-man, half-lion — burst from it at dusk (neither day nor night), on the threshold (neither in nor out), placed the demon on his lap (neither earth nor sky) and tore him apart with his claws (no weapon) — honouring the boon to the letter while destroying evil and saving his devotee.",
  "history": "Narasimha is one of the most widely worshipped avatars in the South, with the nine-form Nava Narasimha kshetra at Ahobilam as its principal centre, and great temples at Simhachalam and Yadadri.",
@@ -87,9 +88,10 @@
  "deityNote": "The man-lion avatar who appeared at dusk to slay the demon Hiranyakashipu and save his devotee Prahlad.",
  "season": "Summer",
  "months": [
+  4,
   5
  ],
- "whenText": "May (fourteenth day of the bright fortnight of Vaishakha, at dusk)",
+ "whenText": "April–May (fourteenth day of the bright fortnight of Vaishakha, at dusk)",
  "calendarBasis": "Chaturdashi of Shukla paksha, Vaishakha — worship at sandhya (dusk)",
  "duration": "1 day",
  "regionText": "Andhra Pradesh, Telangana (Ahobilam, Simhachalam, Yadadri) and Vaishnava temples",

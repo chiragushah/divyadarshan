@@ -9,6 +9,7 @@ import GoogleTranslate from "@/components/translate/GoogleTranslate";
 import LangToggle from "@/components/i18n/LangToggle";
 import { useT } from "@/lib/i18n/client";
 import GaneshaStrip from "@/components/nav/GaneshaStrip";
+import { SHOW_STORE } from "@/lib/featureFlags";
 
 type Item = { href: string; label: string; desc: string };
 type Group = { label: string; items?: Item[]; href?: string; also?: string[] };
@@ -35,16 +36,17 @@ const NAV: Group[] = [
     { href: "/plan/budget",    label: "Budget calculator",  desc: "Estimate costs and savings time" },
     { href: "/packages",       label: "Yatra packages",     desc: "Curated trips and custom requests" },
   ]},
-  { label: "Store", also: ["/shop", "/vendor"], items: [
+  ...(SHOW_STORE ? [{ label: "Store", also: ["/shop", "/vendor"], items: [
     { href: "/shop",        label: "Pooja Store",              desc: "Puja items from trusted sellers; pay with karma points" },
     { href: "/shop/orders", label: "My orders",                desc: "Track what you have bought" },
     { href: "/vendor",      label: "Sell on DivyaDarshanam",   desc: "Open your shop for puja items" },
-  ]},
+  ]}] : []),
   { label: "Manifest", href: "/manifest", also: ["/manifest"] },
   { label: "Kuldevi",  href: "/kuldevi",  also: ["/kuldevi"] },
   { label: "My Yatra", items: [
     { href: "/karma",         label: "Karma points",    desc: "Your streak, level and good habits" },
     { href: "/yatra/journal", label: "Journal",         desc: "Record the temples you visit" },
+    { href: "/yatra/inbox",   label: "Shared with me",  desc: "Yatra plans other pilgrims sent you" },
     { href: "/yatra/goals",   label: "Savings goals",   desc: "Save towards your next yatra" },
     { href: "/yatra/group",   label: "Group yatras",    desc: "Join a trip with other pilgrims" },
     { href: "/yatra/split",   label: "Group expenses",  desc: "Split costs fairly" },
@@ -125,7 +127,15 @@ export default function Navbar() {
     { href: "/profile", label: "Profile", desc: "" },
     { href: "/manifest/my-sankalpas", label: "My Sankalpas", desc: "" },
     { href: "/yatra/journal", label: "Journal", desc: "" },
+    { href: "/yatra/inbox", label: "Shared with me", desc: "" },
   ];
+  // Unread yatra plans shared with this pilgrim, shown as a small count on the account menu.
+  const [unread, setUnread] = useState(0);
+  useEffect(() => {
+    if (!session?.user?.email) return;
+    fetch("/api/yatra/share?count=1").then(r => r.ok ? r.json() : null).then(j => setUnread(j?.unread || 0)).catch(() => {});
+  }, [session?.user?.email, pathname]);
+  const badge = (n: number) => n > 0 ? <span aria-label={t("{n} new", { n })} style={{ marginLeft: 6, minWidth: 18, height: 18, padding: "0 5px", borderRadius: 9, background: "#C0570A", color: "#fff", fontSize: 11, fontWeight: 700, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>{n}</span> : null;
 
   return (
     <>
@@ -184,14 +194,14 @@ export default function Navbar() {
                       <span style={{ width: 28, height: 28, borderRadius: "50%", background: "#8B1A1A", color: "#fff", fontSize: 12, fontWeight: 600, display: "inline-flex", alignItems: "center", justifyContent: "center", overflow: "hidden" }}>
                         {session.user?.image ? <img src={session.user.image} alt="" style={{ width: "100%", height: "100%", objectFit: "cover" }} /> : (session.user?.name?.[0] || "U").toUpperCase()}
                       </span>
-                      {firstName}
+                      {firstName}{badge(unread)}
                       <ChevronDown size={14} aria-hidden style={{ opacity: .55 }} />
                     </button>
                     {open === "account" && (
                       <div className="dd-panel right" role="menu">
                         {accountItems.map((it) => (
                           <Link key={it.href} href={it.href} role="menuitem" className="dd-item" aria-current={pathname === it.href ? "page" : undefined}>
-                            <span className="t">{t(it.label)}</span>
+                            <span className="t">{t(it.label)}{it.href === "/yatra/inbox" && badge(unread)}</span>
                           </Link>
                         ))}
                         <div style={{ borderTop: "1px solid #eee9e1", margin: "6px 0" }} />
@@ -234,7 +244,7 @@ export default function Navbar() {
                   {isOpen && (
                     <div style={{ padding: "2px 0 8px", borderBottom: "1px solid #eee9e1" }}>
                       {g.items.map((it) => (
-                        <Link key={it.href} href={it.href} className="dd-m-sub" aria-current={best === it.href ? "page" : undefined} onClick={() => setMobileOpen(false)}>{t(it.label)}</Link>
+                        <Link key={it.href} href={it.href} className="dd-m-sub" aria-current={best === it.href ? "page" : undefined} onClick={() => setMobileOpen(false)}>{t(it.label)}{it.href === "/yatra/inbox" && badge(unread)}</Link>
                       ))}
                     </div>
                   )}

@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { useSession } from 'next-auth/react'
 import { useT } from '@/lib/i18n/client'
+import { SITE_STATS } from '@/lib/siteStats'
 import { BarChart3, Bell, ChevronRight, HandHeart, Heart, Landmark, Laptop, Map, MapPin, Medal, Phone, Trophy, Users, X } from 'lucide-react'
 
 const AMOUNTS = [5000, 10000, 25000, 50000, 100000]
@@ -130,14 +131,14 @@ export default function ContributionModal({ onClose }: { onClose: () => void }) 
                   {[
                     { icon:<Landmark size={24}/>, title:'Temple Volunteers', desc:'Hire people to verify, enrich and add new temple data across India' },
                     { icon:<Users size={24}/>, title:'Old Age Home Collaboration', desc:'Partner with seniors to provide warm, knowledgeable pilgrim support' },
-                    { icon:<Map size={24}/>, title:'More Temples', desc:'Expand our database from 370 to 5,000+ temples across every state' },
+                    { icon:<Map size={24}/>, title:'More Temples', desc:'Expand our database from {n} to 5,000+ temples across every state' },
                     { icon:<Laptop size={24}/>, title:'Better Technology', desc:'Faster AI, better images, mobile app and offline access for pilgrims' },
                   ].map(item => (
                     <div key={item.title} style={{ display:'flex', gap:10, alignItems:'flex-start' }}>
                       <span style={{ flexShrink:0, display:'inline-flex', color:'#C0570A' }}>{item.icon}</span>
                       <div>
                         <div style={{ fontSize:13, fontWeight:600, color:'#1A0A00', marginBottom:2 }}>{t(item.title)}</div>
-                        <div style={{ fontSize:12, color:'#6B5B4E', lineHeight:1.5 }}>{t(item.desc)}</div>
+                        <div style={{ fontSize:12, color:'#6B5B4E', lineHeight:1.5 }}>{t(item.desc, { n: SITE_STATS.temples })}</div>
                       </div>
                     </div>
                   ))}

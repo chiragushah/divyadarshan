@@ -5,6 +5,7 @@ import { Flame, CheckCircle2, Circle } from 'lucide-react'
 import type { Level } from '@/lib/karma'
 import { useT, useLang } from '@/lib/i18n/client'
 import { fmtDate } from '@/lib/i18n'
+import { SHOW_STORE } from '@/lib/featureFlags'
 
 interface Data {
   total: number; balance?: number; level: Level; next: Level | null; progress: number; toNext: number
@@ -53,6 +54,7 @@ export default function KarmaClient({ ways, levels, dailyCap }: { ways: { key: s
           )}
         </div>
 
+        {SHOW_STORE && (
         <div className="card card-p" style={{ border: '1.5px solid #F2C46B', background: '#FFFBF0' }}>
           <div style={{ fontSize: 13, color: 'var(--muted)' }}>{t('Points you can spend')}</div>
           <div className="font-serif" style={{ fontSize: 40, fontWeight: 700, lineHeight: 1.1, color: '#8A5A00' }}>{d ? (d.balance ?? d.total).toLocaleString('en-IN') : '—'}</div>
@@ -60,6 +62,7 @@ export default function KarmaClient({ ways, levels, dailyCap }: { ways: { key: s
           <p style={{ fontSize: 12.5, color: 'var(--muted)', marginTop: 8, lineHeight: 1.55 }}>{t('100 points = ₹10. Use them for up to 20% of an order of puja items, and earn 1 point for every ₹10 you spend.')}</p>
           <Link href="/shop" className="btn btn-primary" style={{ marginTop: 10, display: 'inline-block' }}>{t('Shop puja items')}</Link>
         </div>
+        )}
 
         <div className="card card-p">
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -89,7 +92,7 @@ export default function KarmaClient({ ways, levels, dailyCap }: { ways: { key: s
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 18 }}>
         <div className="card card-p">
           <h2 className="font-serif" style={{ fontSize: 22, fontWeight: 600, marginBottom: 10 }}>{t('Ways to earn')}</h2>
-          {ways.filter(w => !w.key.startsWith('streak') && w.how).map(w => (
+          {ways.filter(w => !w.key.startsWith('streak') && w.how && (SHOW_STORE || w.key !== 'shop_purchase')).map(w => (
             <div key={w.key} style={{ display: 'flex', justifyContent: 'space-between', gap: 12, padding: '9px 0', borderTop: '1px solid #00000010', fontSize: 14 }}>
               <Link href={WHERE[w.key] ?? '/'} style={{ color: 'var(--ink)', textDecoration: 'none' }}>{t(w.how)}</Link>
               <strong style={{ color: '#8B1A1A', whiteSpace: 'nowrap' }}>{w.key === 'shop_purchase' ? t('+1 per ₹10') : '+' + w.points}</strong>

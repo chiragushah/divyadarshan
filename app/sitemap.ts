@@ -4,7 +4,7 @@ import { Temple } from '@/models'
 import { PRASAD_RECIPES } from '@/lib/data/prasad'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const base = process.env.NEXT_PUBLIC_APP_URL || 'https://divyadarshanam.in'
+  const base = process.env.NEXT_PUBLIC_APP_URL || 'https://divyadarshanam.org'
 
   await connectDB()
   const temples = await Temple.find({ is_basic: { $ne: true } }).select('slug updatedAt').lean() as any

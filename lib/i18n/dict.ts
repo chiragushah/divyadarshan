@@ -17,4 +17,5 @@ import packages from './hi/packages'
 import circuits from './hi/circuits'
 import pages from './hi/pages'
 import shop from './hi/shop'
-export const HI: Record<string, string> = Object.assign({}, shop, common, home, auth, panchang, festivals, prasad, temples, explore, plan, yatra, manifest, kuldevi, karma, profile, packages, circuits, pages)
+import gaps from './hi/gaps'
+export const HI: Record<string, string> = Object.assign({}, shop, common, home, auth, panchang, festivals, prasad, temples, explore, plan, yatra, manifest, kuldevi, karma, profile, packages, circuits, pages, gaps)

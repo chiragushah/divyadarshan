@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Logo from '@/components/Logo'
 import { getT } from '@/lib/i18n/server'
+import { SITE_STATS } from '@/lib/siteStats'
 
 export default function Footer() {
   const t = getT()
@@ -21,7 +22,7 @@ export default function Footer() {
               marginTop: 16, fontSize: 14, color: '#888888', lineHeight: 1.7, maxWidth: 280,
               fontFamily: "'Inter', sans-serif",
             }}>
-              {t("India's most complete temple discovery platform. Explore 356+ sacred temples, plan pilgrimages and track your yatra journey.")}
+              {t("India's most complete temple discovery platform. Explore {n}+ sacred temples, plan pilgrimages and track your yatra journey.", { n: SITE_STATS.temples })}
             </p>
             {/* Tagline */}
             <p style={{ marginTop: 12, fontSize: 12, color: '#C0570A', fontFamily: "'Inter', sans-serif", letterSpacing: '0.05em' }}>
@@ -89,8 +90,8 @@ export default function Footer() {
             </p>
           </div>
           <div style={{ display: 'flex', gap: 20 }}>
-            {['Privacy', 'Terms', 'Contact'].map(l => (
-              <Link key={l} href="#" style={{ fontSize: 13, color: '#AAAAAA', textDecoration: 'none', fontFamily: "'Inter', sans-serif" }}>{t(l)}</Link>
+            {[['Privacy', '/privacy'], ['Terms', '/terms'], ['Contact', '/contact']].map(([l, href]) => (
+              <Link key={l} href={href} style={{ fontSize: 13, color: '#888888', textDecoration: 'none', fontFamily: "'Inter', sans-serif" }}>{t(l)}</Link>
             ))}
           </div>
         </div>

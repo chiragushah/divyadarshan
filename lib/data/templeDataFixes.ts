@@ -2,7 +2,7 @@
 // Production data is never edited directly; when the database is corrected these entries can be removed.
 // Coordinates are to about 1 km (good enough for "near me" and directions). Audit: December 2026.
 
-export interface TempleDataFix { lat?: number; lng?: number; city?: string; note: string }
+export interface TempleDataFix { lat?: number; lng?: number; city?: string; deity?: string; type?: string; note: string }
 
 export const TEMPLE_DATA_FIXES: Record<string, TempleDataFix> = {
   // Missing coordinates (these temples never showed up in "Temples near me")
@@ -34,6 +34,19 @@ export const TEMPLE_DATA_FIXES: Record<string, TempleDataFix> = {
   // Ellora: the Jain caves group sat on exactly the same point as Cave 32, and close to Kailasha (Cave 16)
   'ellora-jain-caves':               { lat: 20.0300, lng: 75.1795, note: 'separated from Cave 32 / Kailasha markers' },
   'ellora-jain-cave-32-indra-sabha': { lat: 20.0307, lng: 75.1806, note: 'separated from the Jain caves group marker' },
+
+  // Wrong deity or tradition labels (8 Dec 2026 fact-check). Hindi labels are fixed in i18n-src/hi/temples.
+  'mandapeshwar-caves':                { deity: 'Shiva', type: 'Cave', note: 'a Shiva cave shrine, was tagged Buddha/Buddhist' },
+  'mata-kuan-rani-temple':             { deity: 'Kuan Rani (Princess of the Well)', type: 'Mixed', note: 'revered by Hindus and Tibetan Buddhists, was tagged Buddha' },
+  'gnana-saraswati-temple-basar':      { deity: 'Saraswati', type: 'Temple', note: 'a Saraswati temple, was tagged Durga/Shakti' },
+  'haridwar-har-ki-pauri':             { deity: 'Ganga', note: 'a Ganga ghat, was tagged Shiva' },
+  'gop-sun-temple-gujarat':            { type: 'Temple', note: 'a Sun temple, was typed Shaiva' },
+  'guruvayur-krishna-temple':          { type: 'Vaishnava', note: 'not one of the 108 Divya Desams' },
+  'simhachalam-temple':                { type: 'Vaishnava', note: 'not one of the 108 Divya Desams' },
+  'kasba-ganesh-temple-pune':          { type: 'Ganapatya', note: 'Pune\'s gramadevata, not an Ashtavinayak' },
+  'sankat-mochan-hanuman-temple':      { type: 'Hanuman', note: 'a Hanuman temple, was typed Shaiva' },
+  'shitaladevi-temple-mahim-mumbai':   { deity: 'Shitala Devi', note: 'was tagged Durga' },
+  'kushinagar-mahaparinirvana-temple': { deity: 'Buddha', type: 'Buddhist', note: 'was typed UNESCO (it is not a World Heritage Site)' },
 }
 
 export function applyDataFix<T extends Record<string, any>>(t: T): T {
@@ -43,5 +56,7 @@ export function applyDataFix<T extends Record<string, any>>(t: T): T {
   if (f.lat != null) (t as any).lat = f.lat
   if (f.lng != null) (t as any).lng = f.lng
   if (f.city && 'city' in t) (t as any).city = f.city
+  if (f.deity && 'deity' in t) (t as any).deity = f.deity
+  if (f.type && 'type' in t) (t as any).type = f.type
   return t
 }

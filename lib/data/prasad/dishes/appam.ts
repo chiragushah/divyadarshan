@@ -140,7 +140,7 @@ const recipe: PrasadRecipe = {
         'Add 1 tbsp of grated fresh coconut to the batter and leave out the fried pieces. This gives a lighter, moister appam.',
         'For a vegan version, use coconut oil for frying. The appam stays the same, because it has no milk products.',
         'In some temples the appam is made with rice flour (not soaked rice), melted jaggery and no banana. It is firmer and keeps longer.',
-        'Jain households and those who do not use banana sometimes make the batter with sweetened coconut milk in place of banana. This is a home change and not a temple custom.',
+        'Households that do not use banana sometimes make the batter with sweetened coconut milk in place of banana. This is a home change and not a temple custom.',
       ],
       tips: [
         'The batter should be thick, not runny. It must hold its shape in the cup.',

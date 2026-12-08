@@ -10,5 +10,6 @@ export const TEMPLE_MERGES: Record<string, string> = {
   'shatrunjaya-jain-tirth-palitana': 'palitana-temples',
   'vani-saptashringi-cable-car-temple': 'saptashringi-temple',
   'mysore-palace-temple-chamundeshwari': 'chamundeshwari-temple',
+  'vighneshwar-ozar-temple': 'vigneshwar-ozar-ashtavinayak', // 8 Dec 2026: same Ashtavinayak shrine, was placed in Nashik
 }
 export const REMOVED_TEMPLE_SLUGS = Object.keys(TEMPLE_MERGES)

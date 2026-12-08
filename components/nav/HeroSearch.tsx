@@ -1,5 +1,5 @@
 'use client'
-import { useState, useCallback } from 'react'
+import { useState, useCallback, useRef } from 'react'
 import { useRouter } from 'next/navigation'
 import { Search, Loader2 } from 'lucide-react'
 import { useT } from '@/lib/i18n/client'
@@ -11,6 +11,7 @@ export default function HeroSearch() {
   const [loading, setLoading] = useState(false)
   const [showDropdown, setShowDropdown] = useState(false)
   const router = useRouter()
+  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
 
   const search = useCallback(async (q: string) => {
     if (q.trim().length < 2) { setResults([]); setShowDropdown(false); return }
@@ -34,8 +35,8 @@ export default function HeroSearch() {
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const q = e.target.value
     setQuery(q)
-    const timer = setTimeout(() => search(q), 400)
-    return () => clearTimeout(timer)
+    if (timerRef.current) clearTimeout(timerRef.current)
+    timerRef.current = setTimeout(() => search(q), 400)
   }
 
   const handleSubmit = (e: React.FormEvent) => {

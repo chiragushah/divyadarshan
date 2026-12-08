@@ -9,12 +9,13 @@ import { finverseLink } from '@/lib/utils'
 import ItineraryRenderer from '@/components/ItineraryRenderer'
 import PlanActionBar from '@/components/PlanActionBar'
 import PlanMyTripModal from '@/components/PlanMyTripModal'
-import { useT } from '@/lib/i18n/client'
+import { useT, useLang } from '@/lib/i18n/client'
 
 function PlannerForm() {
   const searchParams = useSearchParams()
   const { data: session } = useSession()
   const t = useT()
+  const lang = useLang()
 
   const destination = searchParams.get('destination') || ''
   const deity       = searchParams.get('deity') || ''
@@ -51,37 +52,9 @@ function PlannerForm() {
 
   const set = (k: string, v: any) => setForm(f => ({ ...f, [k]: v }))
 
-  // Auspicious dates 2026
-  const AUSPICIOUS_DATES = [
-    { date: '2026-01-14', label: 'Makar Sankranti', type: 'festival' },
-    { date: '2026-01-26', label: 'Basant Panchami', type: 'festival' },
-    { date: '2026-02-11', label: 'Mahashivratri', type: 'major' },
-    { date: '2026-02-26', label: 'Holi', type: 'festival' },
-    { date: '2026-03-13', label: 'Ram Navami', type: 'major' },
-    { date: '2026-03-20', label: 'Hanuman Jayanti', type: 'major' },
-    { date: '2026-04-06', label: 'Ekadashi (Papamochani)', type: 'ekadashi' },
-    { date: '2026-04-13', label: 'Purnima (Chaitra)', type: 'purnima' },
-    { date: '2026-04-14', label: 'Baisakhi / Tamil New Year', type: 'festival' },
-    { date: '2026-04-21', label: 'Ekadashi (Kamada)', type: 'ekadashi' },
-    { date: '2026-04-28', label: 'Amavasya', type: 'amavasya' },
-    { date: '2026-05-05', label: 'Ekadashi (Varuthini)', type: 'ekadashi' },
-    { date: '2026-05-12', label: 'Purnima (Vaishakha)', type: 'purnima' },
-    { date: '2026-05-20', label: 'Ekadashi (Mohini)', type: 'ekadashi' },
-    { date: '2026-06-03', label: 'Ekadashi (Apara)', type: 'ekadashi' },
-    { date: '2026-06-11', label: 'Purnima (Jyeshtha)', type: 'purnima' },
-    { date: '2026-06-18', label: 'Ekadashi (Nirjala) — Most sacred', type: 'ekadashi' },
-    { date: '2026-07-10', label: 'Purnima / Guru Purnima', type: 'purnima' },
-    { date: '2026-08-03', label: 'Hariyali Teej', type: 'festival' },
-    { date: '2026-08-09', label: 'Purnima (Shravana)', type: 'purnima' },
-    { date: '2026-08-14', label: 'Janmashtami', type: 'major' },
-    { date: '2026-09-17', label: 'Ganesh Chaturthi', type: 'major' },
-    { date: '2026-10-01', label: 'Navratri begins', type: 'major' },
-    { date: '2026-10-12', label: 'Dussehra', type: 'festival' },
-    { date: '2026-10-20', label: 'Kojagiri Purnima', type: 'purnima' },
-    { date: '2026-11-01', label: 'Diwali', type: 'major' },
-    { date: '2026-11-05', label: 'Chhath Puja', type: 'festival' },
-    { date: '2026-12-18', label: 'Purnima (Margashirsha)', type: 'purnima' },
-  ]
+  // Upcoming festival dates come from the festival guide (same dates as the festival pages).
+  const [AUSPICIOUS_DATES, setAuspicious] = useState<{ date: string; label: string; english: string; approx: boolean }[]>([])
+  useEffect(() => { fetch('/api/festivals/upcoming').then(r => r.ok ? r.json() : null).then(j => j?.dates && setAuspicious(j.dates)).catch(() => {}) }, [])
   const AUSPICIOUS_COLORS: Record<string,string> = {
     major:     '#8B1A1A',
     festival:  '#C0570A',
@@ -97,7 +70,7 @@ function PlannerForm() {
     'Bahrain','Kuwait','Qatar','Oman','Kenya','Tanzania','Mauritius',
     'Sri Lanka','Nepal','Bangladesh','Fiji','Trinidad & Tobago','Other',
   ]
-  const upcomingDates = AUSPICIOUS_DATES.filter(d => d.date >= new Date().toISOString().slice(0,10)).slice(0, 12)
+  const upcomingDates = AUSPICIOUS_DATES
 
 
   const generate = async (e: React.FormEvent) => {
@@ -113,7 +86,7 @@ function PlannerForm() {
           notes: [
             form.notes,
             form.is_international ? `INTERNATIONAL TRAVELLER FROM ${form.country || 'abroad'}: Include (1) best international airports to fly into India for this destination (2) approximate international flight costs in USD and INR (3) recommended arrival city and onward train/flight to destination (4) currency exchange tips (5) SIM card and travel insurance advice (6) NRI-friendly accommodation options (7) any visa requirements to note (8) total trip budget in both USD and INR.` : '',
-            form.auspicious_date ? `IMPORTANT: The pilgrim wants to travel on or around ${form.auspicious_date} which is ${(AUSPICIOUS_DATES || []).find((d: any) => d.date === form.auspicious_date)?.label || 'an auspicious date'}. Please align the itinerary so they arrive and do main darshan on this sacred day.` : ''
+            form.auspicious_date ? `IMPORTANT: The pilgrim wants to travel on or around ${form.auspicious_date} which is ${(AUSPICIOUS_DATES || []).find((d: any) => d.date === form.auspicious_date)?.english || 'an auspicious date'}. Please align the itinerary so they arrive and do main darshan on this sacred day.` : ''
           ].filter(Boolean).join(' ')
         }),
       })
@@ -151,7 +124,7 @@ function PlannerForm() {
             {city && state && <span className="ml-1" style={{ color: 'var(--muted2)', fontSize: 12 }}>({city}, {state})</span>}
           </div>
           <button
-            onClick={() => setForm({ from: '', to: '', mode: 'Train', days: 3, pilgrims: 2, deity: '', notes: '' })}
+            onClick={() => setForm({ from: '', to: '', mode: 'Train', days: 3, pilgrims: 2, deity: '', auspicious_date: '', is_international: false, country: '', notes: '' })}
             className="ml-auto text-xs underline"
             style={{ color: 'var(--muted2)' }}>
             {t('Clear')}
@@ -221,6 +194,17 @@ function PlannerForm() {
               <label className="label">{t('Deity Focus (optional)')}</label>
               <input className="input" placeholder={t('e.g. Shiva, Vishnu, Devi…')}
                 value={form.deity} onChange={e => set('deity', e.target.value)} />
+            </div>
+            <div className="md:col-span-2">
+              <label className="label">{t('Travel around a festival (optional)')}</label>
+              <select className="input" value={form.auspicious_date} onChange={e => set('auspicious_date', e.target.value)}>
+                <option value="">{t('No particular date')}</option>
+                {upcomingDates.map(d => (
+                  <option key={d.date + d.label} value={d.date}>
+                    {d.label} · {new Date(d.date + 'T00:00:00').toLocaleDateString(lang === 'hi' ? 'hi-IN' : 'en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}{d.approx ? ' ' + t('(approx.)') : ''}
+                  </option>
+                ))}
+              </select>
             </div>
             <div className="md:col-span-2">
               <label className="label">{t('Special Requests (optional)')}</label>

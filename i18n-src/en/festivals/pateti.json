@@ -39,7 +39,7 @@
  "accent": "#00838F",
  "deity": "Ahura Mazda (the Wise Lord of Zoroastrianism)",
  "deityGroup": "Parsi",
- "deityNote": "Pateti is the Zoroastrian day of introspection and repentance that precedes Navroz, the Parsi New Year. Included here by request — the one non-Hindu festival in this guide.",
+ "deityNote": "Pateti is the Zoroastrian day of introspection and repentance that precedes Navroz, the Parsi New Year. Included here by request, as one of the few festivals in this guide from outside the Hindu tradition.",
  "season": "Monsoon",
  "months": [
   8
@@ -121,5 +121,5 @@
   }
  ],
  "greeting": "Navroz Mubarak! / Saal Mubarak!",
- "tip": "Included by request as the one non-Hindu festival in this guide. Note that most Indian Parsis celebrate Navroz in August (Shahenshahi calendar), while Jamshedi Navroz is on 21 March."
+ "tip": "Included by request, as one of the few festivals in this guide from outside the Hindu tradition. Note that most Indian Parsis celebrate Navroz in August (Shahenshahi calendar), while Jamshedi Navroz is on 21 March."
 }

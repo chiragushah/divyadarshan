@@ -1,17 +1,18 @@
 'use client'
 import { useEffect, useState } from 'react'
 import { useT } from '@/lib/i18n/client'
+import { SITE_STATS } from '@/lib/siteStats'
 
 const DEFAULT_STATS = [
-  { value: '294', label: 'Sacred Temples' },
+  { value: String(SITE_STATS.temples), label: 'Sacred Temples' },
   { value: '45', label: 'Prasad Recipes' },
   { value: '12', label: 'Pilgrimage Circuits' },
-  { value: '28', label: 'States & UTs' },
+  { value: String(SITE_STATS.states), label: 'States & UTs' },
 ]
 
 export default function StatsBar() {
   const t = useT()
-  const [templeCount, setTempleCount] = useState('294')
+  const [templeCount, setTempleCount] = useState(String(SITE_STATS.temples))
 
   useEffect(() => {
     fetch('/api/health')
@@ -24,7 +25,7 @@ export default function StatsBar() {
     { value: templeCount, label: 'Sacred Temples' },
     { value: '45', label: 'Prasad Recipes' },
     { value: '12', label: 'Pilgrimage Circuits' },
-    { value: '28', label: 'States & UTs' },
+    { value: String(SITE_STATS.states), label: 'States & UTs' },
   ]
 
   return (

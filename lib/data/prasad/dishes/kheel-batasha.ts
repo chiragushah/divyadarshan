@@ -140,7 +140,7 @@ const recipe: PrasadRecipe = {
         'Gujarati and Marwari homes add dhana (dried coriander seed) and sugar candy (khadi sakar) to the same plate. A few also add roasted dhani (puffed jowar).',
         'In some families the kheel is mixed with jaggery syrup and shaped by hand into kheel ke laddoo.',
         'A tiny pinch of saffron in the batasha syrup gives a pale yellow colour for festival sweets.',
-        'This offering is vegan as it is. It is suitable for fasting and has no onion or garlic. Jain households use it with no change.',
+        'This offering is vegan as it is and has no onion or garlic. Jain households use it with no change. Kheel is puffed rice, so it does not suit a grain-free fast.',
         'For a quick version, you can use batasha from the shop with homemade kheel. But homemade batasha is preferred for the puja.',
       ],
       tips: [
@@ -272,7 +272,7 @@ const recipe: PrasadRecipe = {
         'In Odisha, mudhi muan is often made with a pinch of black pepper or dry ginger, and with chopped coconut.',
         'Some Bengali households add roasted peanuts or sesame to the moa for crunch.',
         'A version with nolen gur and a few drops of kewra water is a special winter sweet.',
-        'For a vegan version, use coconut oil in place of ghee. Apart from the ghee, the sweet is already vegan and suitable for fasting.',
+        'For a vegan version, use coconut oil in place of ghee. Apart from the ghee, the sweet is already vegan.',
         'For a lighter sweetness, use only 3/4 cup of jaggery and add a spoonful of roasted gram.',
       ],
       tips: [

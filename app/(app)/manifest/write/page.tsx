@@ -8,8 +8,8 @@ const DEITIES = ['Ganesha', 'Lakshmi', 'Durga', 'Shiva', 'Krishna', 'Saraswati',
 const TIMELINES = ['By this month', 'Within 3 months', 'Within 6 months', 'By end of this year', 'Within 2 years', 'In divine time', 'No specific timeline']
 const PRIVACY = [
   { v: 'private', label: 'Private', desc: 'Only you can see it' },
-  { v: 'anonymous', label: 'Anonymous', desc: 'Shared without your name' },
-  { v: 'public', label: 'Public', desc: 'Shared with your name' },
+  { v: 'anonymous', label: 'Anonymous', desc: 'Shared on the Sankalp wall without your name' },
+  { v: 'public', label: 'Public', desc: 'Shared on the Sankalp wall with your first name' },
 ]
 const MIN_INTENTION = 20
 
@@ -141,7 +141,7 @@ export default function WriteSankalpPage() {
       <section className="sw-done" aria-live="polite">
         <div className="sw-flame" aria-hidden="true" />
         <h1>{t('Your Sankalp is made.')}</h1>
-        <p>{t('Your intention has been written and kept private. Now keep faith, keep acting, and keep believing.')}</p>
+        <p>{form.privacy === 'private' ? t('Your intention has been written and kept private. Now keep faith, keep acting, and keep believing.') : t('Your intention has been written and shared on the Sankalp wall{who}. Now keep faith, keep acting, and keep believing.', { who: form.privacy === 'anonymous' ? t(' without your name') : '' })}</p>
         <p style={{ fontStyle: 'italic', fontFamily: "var(--font-serif), 'Cormorant Garamond', Georgia, serif", fontSize: 18 }}>{t('“The universe conspires to help one who makes a sincere Sankalp with a pure heart.”')}</p>
         <div className="sw-actions">
           <Link href="/manifest/my-sankalpas" className="sw-btn sw-btn--primary">{t('See my Sankalpas')}</Link>

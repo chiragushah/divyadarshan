@@ -1,7 +1,7 @@
 {
  "id": "bangladesh",
  "region": "Bangladesh (East Bengal tradition)",
- "culture": "Bangladeshi Hindu households and puja mandaps - Durga Puja bhog",
+ "culture": "Bangladeshi Hindu households and puja mandaps — Durga Puja bhog",
  "title": "Bhoger Labra (Bangladesh style)",
  "intro": "A ghee-cooked labra of gourds, papaya, pumpkin and roots, spiced with ginger and cumin-coriander paste, then finished with a separate panch phoron and red chilli tempering (phoron). It uses more gourds and papaya than the usual Kolkata pandal labra, and some cooks add coconut.",
  "story": "Bangladeshi newspapers describe labra as a mixed vegetable dish made for puja, cooked without onion or garlic because it is a puja dish. UNB says it is offered to the goddesses as prasad; The Daily Star lists it on a puja menu with khichuri and says it is also eaten through the year, mostly at breakfast with rooti, paratha or luchi.\n\nThe two printed recipes draw on a wide range of vegetables: pumpkin, aubergine, green papaya, pointed gourd, ridge gourd, radish, cauliflower and carrot in one, and potato, sweet potato, taro, pumpkin, radish, carrot, raw banana, ridge gourd, cauliflower, cabbage, spinach and broad beans in the other. Fat is ghee in one and about 1/4 cup mustard oil with a spoon of ghee near the end in the other. Both use a cumin-based spice paste, panch phoron, bay leaf and dry red chilli, and neither uses onion or garlic.\n\nThe version below follows the first, ghee-led recipe, with coconut and mustard-oil frying from the second noted in the variations. The printed recipes give few quantities, so the amounts here are reasoned out for a family-size pot and untested.",
@@ -9,36 +9,36 @@
  "prep": "35 min",
  "cook": "40 min",
  "equipment": [
-  "Wide heavy kadai or pot with a lid - the vegetables must cook in their own steam",
-  "Small tadka pan - for the final panch phoron tempering",
-  "Sharp knife and board - cut every vegetable into similar 3 cm pieces",
-  "Mortar or grinder - for the ginger, cumin, coriander and optional coconut paste"
+  "Wide heavy kadai or pot with a lid — the vegetables must cook in their own steam",
+  "Small tadka pan — for the final panch phoron tempering",
+  "Sharp knife and board — cut every vegetable into similar 3 cm pieces",
+  "Mortar or grinder — for the ginger, cumin, coriander and optional coconut paste"
  ],
  "ingredients": [
   {
    "group": "Vegetables (about 1.5 kg after peeling)",
    "items": [
-    "250 g pumpkin, peeled, in 3 cm cubes - sweet, breaks down to thicken the gravy",
-    "200 g brinjal (1 medium), in 3 cm cubes - soak in salt water so it keeps its colour",
-    "150 g green papaya, peeled, in 3 cm cubes - mild and absorbent",
-    "150 g pointed gourd (potol, 4 small), peeled in strips and halved - holds its shape",
-    "150 g ridge gourd (1), peeled and cut in 3 cm pieces - releases water, so cook it last",
+    "250 g pumpkin, peeled, in 3 cm cubes — sweet, breaks down to thicken the gravy",
+    "200 g brinjal (1 medium), in 3 cm cubes — soak in salt water so it keeps its colour",
+    "150 g green papaya, peeled, in 3 cm cubes — mild and absorbent",
+    "150 g pointed gourd (potol, 4 small), peeled in strips and halved — holds its shape",
+    "150 g ridge gourd (1), peeled and cut in 3 cm pieces — releases water, so cook it last",
     "100 g radish, in thick half-moons",
     "100 g carrot (1 medium), in thick rounds",
     "150 g sweet potato, in 3 cm cubes",
-    "200 g cauliflower (about 10 florets) - medium florets, not tiny",
+    "200 g cauliflower (about 10 florets) — medium florets, not tiny",
     "100 g broad beans, strings removed, in 3 cm pieces"
    ]
   },
   {
    "group": "Paste and spices",
    "items": [
-    "1 tbsp ginger paste - the only pungent aromatic, in place of onion and garlic",
+    "1 tbsp ginger paste — the only pungent aromatic, in place of onion and garlic",
     "1 tsp ground cumin (or cumin paste)",
     "1 tsp ground coriander (or coriander paste)",
     "1/2 tsp turmeric",
-    "1/2 tsp red chilli powder - optional, for mild heat",
-    "1/3 cup (30 g) grated fresh coconut - optional; grind with 2 tbsp water to a smooth paste",
+    "1/2 tsp red chilli powder — optional, for mild heat",
+    "1/3 cup (30 g) grated fresh coconut — optional; grind with 2 tbsp water to a smooth paste",
     "2 bay leaves (tejpata)",
     "2 whole dry red chillies",
     "1 1/2 tsp salt",
@@ -48,8 +48,8 @@
   {
    "group": "Fat and phoron",
    "items": [
-    "3 tbsp ghee, divided - 2 tbsp for cooking, 1 tbsp for the phoron",
-    "1 tsp panch phoron - equal parts fenugreek, nigella, cumin, fennel and black mustard seeds",
+    "3 tbsp ghee, divided — 2 tbsp for cooking, 1 tbsp for the phoron",
+    "1 tsp panch phoron — equal parts fenugreek, nigella, cumin, fennel and black mustard seeds",
     "1 dry red chilli for the phoron",
     "1 tsp ghee, raw, to finish"
    ]
@@ -142,7 +142,7 @@
  "tips": [
   "Cut vegetables large and of similar size.",
   "Add vegetables in stages, hardest first.",
-  "Never skip the separate phoron - that is where the fragrance comes from.",
+  "Never skip the separate phoron — that is where the fragrance comes from.",
   "Use only a little water; the vegetables supply the rest."
  ],
  "differs": "Bangladeshi version: ghee, more gourds and papaya, cumin-coriander paste, optional coconut and a separate panch phoron tempering, against the potato-and-cauliflower pandal labra of West Bengal."

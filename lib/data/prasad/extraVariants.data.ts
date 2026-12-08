@@ -14,7 +14,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "prep": "35 min + 1 hr chilling",
       "cook": "None",
       "equipment": [
-        "Large steel or earthen pot - a clay pot keeps the drink cool",
+        "Large steel or earthen pot — a clay pot keeps the drink cool",
         "Whisk and a fine strainer",
         "Grater and a masher",
         "Brass or steel glasses to serve"
@@ -23,35 +23,35 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         {
           "group": "Base",
           "items": [
-            "1 litre (4 cups) water - cool, boiled and cooled",
-            "250 g (1 1/4 cups) powdered crystal sugar or yellow jaggery - strain it if you use jaggery",
-            "250 ml (1 cup) full-fat milk - boiled and cooled completely",
-            "125 g fresh chhena - crumbled very fine",
-            "50 g khoya - grated"
+            "1 litre (4 cups) water — cool, boiled and cooled",
+            "250 g (1 1/4 cups) powdered crystal sugar or yellow jaggery — strain it if you use jaggery",
+            "250 ml (1 cup) full-fat milk — boiled and cooled completely",
+            "125 g fresh chhena — crumbled very fine",
+            "50 g khoya — grated"
           ]
         },
         {
           "group": "Fruit and body",
           "items": [
-            "2 ripe bananas - mashed smooth",
-            "1 ripe mango - about 150 g pulp",
+            "2 ripe bananas — mashed smooth",
+            "1 ripe mango — about 150 g pulp",
             "Juice of 1 small orange",
-            "1/2 apple - finely grated",
+            "1/2 apple — finely grated",
             "2 tbsp raisins",
             "1/4 cup grated fresh coconut",
-            "1 cm ginger - finely grated",
-            "50 g khai (parched rice) - lightly crushed",
-            "100 g roasted chickpea flour (chhatua) - sifted"
+            "1 cm ginger — finely grated",
+            "50 g khai (parched rice) — lightly crushed",
+            "100 g roasted chickpea flour (chhatua) — sifted"
           ]
         },
         {
           "group": "Spices",
           "items": [
             "1/4 tsp black pepper powder",
-            "4 green cardamom pods - seeds ground",
-            "2 cloves - ground",
+            "4 green cardamom pods — seeds ground",
+            "2 cloves — ground",
             "1 pinch nutmeg powder",
-            "1 grain-sized piece edible (pacha) camphor - optional, and use no more than a grain"
+            "1 grain-sized piece edible (pacha) camphor — optional, and use no more than a grain"
           ]
         }
       ],
@@ -156,43 +156,43 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "prep": "50 min + 20 min resting",
       "cook": "1 hr 15 min (frying in 4-5 batches)",
       "equipment": [
-        "Long rolling pin and a smooth work surface - you must roll the sheets as thin as paper",
-        "Wide, deep kadai - gives the pieces room to puff up and float",
-        "Sharp knife - a clean cut keeps the layers open",
-        "Slotted spoon and a wire rack - to drain before and after the syrup",
-        "Plate greased with ghee - put the syrup-coated khaja on it so that it does not stick"
+        "Long rolling pin and a smooth work surface — you must roll the sheets as thin as paper",
+        "Wide, deep kadai — gives the pieces room to puff up and float",
+        "Sharp knife — a clean cut keeps the layers open",
+        "Slotted spoon and a wire rack — to drain before and after the syrup",
+        "Plate greased with ghee — put the syrup-coated khaja on it so that it does not stick"
       ],
       "ingredients": [
         {
           "group": "Dough",
           "items": [
-            "3 cups (375 g) maida - this fine white flour gives thin, pale sheets",
-            "3 tbsp (45 g) melted ghee - rubbed into the flour so that the fried dough is crisp and crumbly",
-            "1/2 tsp salt - brings out the sweetness",
-            "About 2/3 cup (150 ml) cold water - add a little at a time to make a firm dough"
+            "3 cups (375 g) maida — this fine white flour gives thin, pale sheets",
+            "3 tbsp (45 g) melted ghee — rubbed into the flour so that the fried dough is crisp and crumbly",
+            "1/2 tsp salt — brings out the sweetness",
+            "About 2/3 cup (150 ml) cold water — add a little at a time to make a firm dough"
           ]
         },
         {
           "group": "Layering paste",
           "items": [
-            "2 tbsp (30 g) ghee, at room temperature - it keeps the sheets apart",
-            "2 tbsp (15 g) maida - whisked into the ghee (makes about 4 tbsp of paste)"
+            "2 tbsp (30 g) ghee, at room temperature — it keeps the sheets apart",
+            "2 tbsp (15 g) maida — whisked into the ghee (makes about 4 tbsp of paste)"
           ]
         },
         {
           "group": "Frying",
           "items": [
-            "About 1 litre ghee or refined oil - enough for the pieces to float. Ghee gives the traditional smell"
+            "About 1 litre ghee or refined oil — enough for the pieces to float. Ghee gives the traditional smell"
           ]
         },
         {
           "group": "Syrup",
           "items": [
-            "1 1/2 cups (300 g) sugar - cooked to a sticky syrup",
+            "1 1/2 cups (300 g) sugar — cooked to a sticky syrup",
             "3/4 cup (180 ml) water",
-            "1/2 tsp cardamom powder - freshly ground",
-            "1/2 tsp fennel (saunf) powder - the Incredible India page lists aniseed among Silao khaja's flavours",
-            "1 pinch black pepper powder (optional) - used in some published home versions"
+            "1/2 tsp cardamom powder — freshly ground",
+            "1/2 tsp fennel (saunf) powder — the Incredible India page lists aniseed among Silao khaja's flavours",
+            "1 pinch black pepper powder (optional) — used in some published home versions"
           ]
         }
       ],
@@ -309,33 +309,33 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "cook": "25 min",
       "equipment": [
         "Rolling pin and a smooth work surface",
-        "Wide, shallow pan for frying - lets the pieces spread",
+        "Wide, shallow pan for frying — lets the pieces spread",
         "Second pan for the syrup",
-        "Sharp knife - clean cuts show the layers",
+        "Sharp knife — clean cuts show the layers",
         "Slotted spoon"
       ],
       "ingredients": [
         {
           "group": "Dough",
           "items": [
-            "1 1/2 cups (190 g) maida - plus extra for dusting",
-            "1 1/2 tbsp (20 g) ghee, room temperature - rubbed in to make the kaja crisp",
+            "1 1/2 cups (190 g) maida — plus extra for dusting",
+            "1 1/2 tbsp (20 g) ghee, room temperature — rubbed in to make the kaja crisp",
             "1 pinch salt",
-            "2 pinches baking soda (optional) - makes the kaja puff up lighter",
-            "About 1/3 cup (80 ml) water - add it little by little"
+            "2 pinches baking soda (optional) — makes the kaja puff up lighter",
+            "About 1/3 cup (80 ml) water — add it little by little"
           ]
         },
         {
           "group": "Layering",
           "items": [
-            "2 tsp ghee - brushed over the rolled sheet",
-            "1 tbsp maida - dusted over the ghee"
+            "2 tsp ghee — brushed over the rolled sheet",
+            "1 tbsp maida — dusted over the ghee"
           ]
         },
         {
           "group": "Frying",
           "items": [
-            "About 750 ml oil - for deep frying. You can use ghee"
+            "About 750 ml oil — for deep frying. You can use ghee"
           ]
         },
         {
@@ -344,7 +344,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
             "3/4 cup (150 g) sugar",
             "1/2 cup (120 ml) water",
             "1/4 tsp cardamom powder",
-            "1/2 tsp lemon juice - stops the sugar from turning back into grains"
+            "1/2 tsp lemon juice — stops the sugar from turning back into grains"
           ]
         }
       ],
@@ -452,7 +452,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "prep": "25 min",
       "cook": "45 min",
       "equipment": [
-        "Small deep heavy kadai (20-22 cm) - holds the ghee deep enough to fry the muthia evenly without burning",
+        "Small deep heavy kadai (20-22 cm) — holds the ghee deep enough to fry the muthia evenly without burning",
         "Slotted spoon — to lift the muthia out and drain them",
         "Mixer-grinder or heavy mortar — to crush the cooled muthia to a coarse crumb. A rolling pin and clean cloth also work",
         "Wide steel plate or parat — for mixing the churma with jaggery by hand",
@@ -465,14 +465,14 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
             "2½ cups (320 g) coarse whole-wheat flour (karkara atta) — coarse flour gives the grainy churma. If you can get only fine atta, replace 3 tbsp of it with fine semolina",
             "¼ cup (50 g) ghee, melted — rubbed in to make the dough crisp and crumbly",
             "About ½ cup (120 ml) lukewarm water — add it little by little. The dough must be stiff",
-            "Ghee or oil for frying, about 2 cups (400 ml) - comes about halfway up the muthia in a small deep kadai. You turn them as they fry. Strain the rest and use it again"
+            "Ghee or oil for frying, about 2 cups (400 ml) — comes about halfway up the muthia in a small deep kadai. You turn them as they fry. Strain the rest and use it again"
           ]
         },
         {
           "group": "To bind and flavour",
           "items": [
             "1 cup (about 200 g) grated jaggery (gor) — dark, soft jaggery melts best. Remove any grit",
-            "⅓ cup (70 g) ghee - plus 1 tbsp more if the mixture feels dry",
+            "⅓ cup (70 g) ghee — plus 1 tbsp more if the mixture feels dry",
             "2 tbsp chopped almonds — optional but traditional in many homes",
             "2 tbsp chopped cashews",
             "2 tbsp raisins",
@@ -675,7 +675,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         }
       ],
       "variations": [
-        "Jaggery version (untested here): melt about 120 g (2/3 cup) grated jaggery with 2 tbsp water and strain it. Cook it down until it holds a roll. The laru are brown and softer.",
+        "Jaggery version: melt about 120 g (2/3 cup) grated jaggery with 2 tbsp water and strain it. Cook it down until it holds a roll. The laru are brown and softer.",
         "Desiccated coconut: soak 120 g (1 1/2 cups) for 15 minutes in about 100 ml warm water or milk. Cook for less time.",
         "Roll the laru in extra desiccated coconut."
       ],
@@ -944,7 +944,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
     {
       "id": "dry-powder-janmashtami",
       "region": "Maharashtra",
-      "culture": "Marathi households - Janmashtami (Gokulashtami) and pooja naivedya",
+      "culture": "Marathi households — Janmashtami (Gokulashtami) and pooja naivedya",
       "title": "Sunthwada (dry-powder kind)",
       "intro": "This is a fine, dry mix with no ghee. Dry ginger, roasted fennel, sesame, poppy seeds and coriander seed are ground with dry dates, nuts and two kinds of sugar. Then crushed dry coconut and raisins are mixed in. It is a soft, sandy powder that smells nice. You serve it with a spoon and do not roll it. It is clearly lighter and less oily than the crumble roasted in ghee.",
       "story": "In Maharashtra, home cooks describe sunthwada as a customary naivedya for Krishna's Janmashtami puja. Some say the puja is not complete without it. It is served in small amounts because dry ginger is strong.\n\nThis form is made from roasted whole spices and seeds, not from ginger fried in ghee. Everything is roasted separately, cooled, ground and mixed. So the whole mix keeps for weeks, and you can make it days before the festival. It uses dry dates (kharik) and rock sugar, so it is gently sweet.\n\nEach household uses different amounts of ginger, seeds and sugar. The quantities below join the two published home versions into a mild, balanced mix.",
@@ -952,34 +952,34 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "prep": "15 min",
       "cook": "12 min",
       "equipment": [
-        "Heavy dry pan or tawa - to roast each ingredient separately on low heat",
-        "Spice grinder or mixer jar - to powder the seeds, ginger and sugar. Grind in short bursts so that the dates do not turn to paste",
-        "Wide plate - to cool every roasted ingredient fully before grinding",
-        "Airtight steel or glass jar - the mix is dry and must stay dry"
+        "Heavy dry pan or tawa — to roast each ingredient separately on low heat",
+        "Spice grinder or mixer jar — to powder the seeds, ginger and sugar. Grind in short bursts so that the dates do not turn to paste",
+        "Wide plate — to cool every roasted ingredient fully before grinding",
+        "Airtight steel or glass jar — the mix is dry and must stay dry"
       ],
       "ingredients": [
         {
           "group": "Roast separately",
           "items": [
-            "8 almonds - whole",
-            "8 cashews - whole",
-            "1/4 cup (40 g) dry dates (kharik), pitted and chopped - they turn soft and puff a little. They give sweetness and hold the powder together",
-            "1 tbsp fennel seeds (saunf) - the mildest sweet smell in the mix",
-            "1 tbsp poppy seeds (khaskhas) - white. Roast only until they begin to smell nice",
+            "8 almonds — whole",
+            "8 cashews — whole",
+            "1/4 cup (40 g) dry dates (kharik), pitted and chopped — they turn soft and puff a little. They give sweetness and hold the powder together",
+            "1 tbsp fennel seeds (saunf) — the mildest sweet smell in the mix",
+            "1 tbsp poppy seeds (khaskhas) — white. Roast only until they begin to smell nice",
             "1 tsp sesame seeds",
             "1 tsp coriander seeds",
-            "1/2 cup (40 g) dry desiccated or sliced dry coconut (kopra) - kept coarse, not ground"
+            "1/2 cup (40 g) dry desiccated or sliced dry coconut (kopra) — kept coarse, not ground"
           ]
         },
         {
           "group": "Grind and mix",
           "items": [
-            "1 1/2 tbsp dry ginger powder (sunth) - fresh powder with a strong smell. Old powder tastes dusty",
-            "2 tbsp powdered sugar - fine, so that it mixes well with the seeds",
-            "1 tbsp rock sugar (mishri), broken - when ground it gives a crisp, cool sweetness",
-            "5 green cardamom pods, seeds only (about 1/2 tsp) - softens the sharp taste of ginger",
-            "1 tbsp raisins - added whole at the end",
-            "1 tsp chironji (charoli) - optional. Whole, added at the end"
+            "1 1/2 tbsp dry ginger powder (sunth) — fresh powder with a strong smell. Old powder tastes dusty",
+            "2 tbsp powdered sugar — fine, so that it mixes well with the seeds",
+            "1 tbsp rock sugar (mishri), broken — when ground it gives a crisp, cool sweetness",
+            "5 green cardamom pods, seeds only (about 1/2 tsp) — softens the sharp taste of ginger",
+            "1 tbsp raisins — added whole at the end",
+            "1 tsp chironji (charoli) — optional. Whole, added at the end"
           ]
         }
       ],
@@ -1078,7 +1078,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
     {
       "id": "bangladesh",
       "region": "Bangladesh (East Bengal tradition)",
-      "culture": "Bangladeshi Hindu households and puja mandaps - Durga Puja bhog",
+      "culture": "Bangladeshi Hindu households and puja mandaps — Durga Puja bhog",
       "title": "Bhoger Labra (Bangladesh style)",
       "intro": "A ghee-cooked labra of gourds, papaya, pumpkin and roots, spiced with ginger and cumin-coriander paste, then finished with a separate panch phoron and red chilli tempering (phoron). It uses more gourds and papaya than the usual Kolkata pandal labra, and some cooks add coconut.",
       "story": "Bangladeshi newspapers describe labra as a mixed vegetable dish made for puja, cooked without onion or garlic because it is a puja dish. UNB says it is offered to the goddesses as prasad; The Daily Star lists it on a puja menu with khichuri and says it is also eaten through the year, mostly at breakfast with rooti, paratha or luchi.\n\nThe two printed recipes draw on a wide range of vegetables: pumpkin, aubergine, green papaya, pointed gourd, ridge gourd, radish, cauliflower and carrot in one, and potato, sweet potato, taro, pumpkin, radish, carrot, raw banana, ridge gourd, cauliflower, cabbage, spinach and broad beans in the other. Fat is ghee in one and about 1/4 cup mustard oil with a spoon of ghee near the end in the other. Both use a cumin-based spice paste, panch phoron, bay leaf and dry red chilli, and neither uses onion or garlic.\n\nThe version below follows the first, ghee-led recipe, with coconut and mustard-oil frying from the second noted in the variations. The printed recipes give few quantities, so the amounts here are reasoned out for a family-size pot and untested.",
@@ -1086,36 +1086,36 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "prep": "35 min",
       "cook": "40 min",
       "equipment": [
-        "Wide heavy kadai or pot with a lid - the vegetables must cook in their own steam",
-        "Small tadka pan - for the final panch phoron tempering",
-        "Sharp knife and board - cut every vegetable into similar 3 cm pieces",
-        "Mortar or grinder - for the ginger, cumin, coriander and optional coconut paste"
+        "Wide heavy kadai or pot with a lid — the vegetables must cook in their own steam",
+        "Small tadka pan — for the final panch phoron tempering",
+        "Sharp knife and board — cut every vegetable into similar 3 cm pieces",
+        "Mortar or grinder — for the ginger, cumin, coriander and optional coconut paste"
       ],
       "ingredients": [
         {
           "group": "Vegetables (about 1.5 kg after peeling)",
           "items": [
-            "250 g pumpkin, peeled, in 3 cm cubes - sweet, breaks down to thicken the gravy",
-            "200 g brinjal (1 medium), in 3 cm cubes - soak in salt water so it keeps its colour",
-            "150 g green papaya, peeled, in 3 cm cubes - mild and absorbent",
-            "150 g pointed gourd (potol, 4 small), peeled in strips and halved - holds its shape",
-            "150 g ridge gourd (1), peeled and cut in 3 cm pieces - releases water, so cook it last",
+            "250 g pumpkin, peeled, in 3 cm cubes — sweet, breaks down to thicken the gravy",
+            "200 g brinjal (1 medium), in 3 cm cubes — soak in salt water so it keeps its colour",
+            "150 g green papaya, peeled, in 3 cm cubes — mild and absorbent",
+            "150 g pointed gourd (potol, 4 small), peeled in strips and halved — holds its shape",
+            "150 g ridge gourd (1), peeled and cut in 3 cm pieces — releases water, so cook it last",
             "100 g radish, in thick half-moons",
             "100 g carrot (1 medium), in thick rounds",
             "150 g sweet potato, in 3 cm cubes",
-            "200 g cauliflower (about 10 florets) - medium florets, not tiny",
+            "200 g cauliflower (about 10 florets) — medium florets, not tiny",
             "100 g broad beans, strings removed, in 3 cm pieces"
           ]
         },
         {
           "group": "Paste and spices",
           "items": [
-            "1 tbsp ginger paste - the only pungent aromatic, in place of onion and garlic",
+            "1 tbsp ginger paste — the only pungent aromatic, in place of onion and garlic",
             "1 tsp ground cumin (or cumin paste)",
             "1 tsp ground coriander (or coriander paste)",
             "1/2 tsp turmeric",
-            "1/2 tsp red chilli powder - optional, for mild heat",
-            "1/3 cup (30 g) grated fresh coconut - optional; grind with 2 tbsp water to a smooth paste",
+            "1/2 tsp red chilli powder — optional, for mild heat",
+            "1/3 cup (30 g) grated fresh coconut — optional; grind with 2 tbsp water to a smooth paste",
             "2 bay leaves (tejpata)",
             "2 whole dry red chillies",
             "1 1/2 tsp salt",
@@ -1125,8 +1125,8 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         {
           "group": "Fat and phoron",
           "items": [
-            "3 tbsp ghee, divided - 2 tbsp for cooking, 1 tbsp for the phoron",
-            "1 tsp panch phoron - equal parts fenugreek, nigella, cumin, fennel and black mustard seeds",
+            "3 tbsp ghee, divided — 2 tbsp for cooking, 1 tbsp for the phoron",
+            "1 tsp panch phoron — equal parts fenugreek, nigella, cumin, fennel and black mustard seeds",
             "1 dry red chilli for the phoron",
             "1 tsp ghee, raw, to finish"
           ]
@@ -1219,7 +1219,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "tips": [
         "Cut vegetables large and of similar size.",
         "Add vegetables in stages, hardest first.",
-        "Never skip the separate phoron - that is where the fragrance comes from.",
+        "Never skip the separate phoron — that is where the fragrance comes from.",
         "Use only a little water; the vegetables supply the rest."
       ],
       "differs": "Bangladeshi version: ghee, more gourds and papaya, cumin-coriander paste, optional coconut and a separate panch phoron tempering, against the potato-and-cauliflower pandal labra of West Bengal."
@@ -1229,7 +1229,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
     {
       "id": "odisha-habisa-kartika",
       "region": "Odisha (Puri and across the state)",
-      "culture": "Kartika Habisa vow - habisyalis and Odia Hindu households in the holy month of Kartika",
+      "culture": "Kartika Habisa vow — habisyalis and Odia Hindu households in the holy month of Kartika",
       "title": "Habisa Dalma",
       "intro": "A pale, gentle moong dalma made without turmeric, potato, onion, garlic or mustard oil, cooked with raw banana, yam, saru and pumpkin, and finished with ghee, roasted cumin and fresh coconut. The sour note, where it is available, comes from elephant apple (oou).",
       "story": "Kartika is described as the most auspicious month for Odia Hindus. Many keep the Habisa vow, eating a single pure vegetarian meal a day, and many women, the habisyalis, travel to Puri to stay near Lord Jagannath for the month. Habisa dalma is described as the centrepiece of the Kartika meal and the trademark dish of the month.\n\nThe rules are stricter than for everyday dalma. Published accounts state that onion, garlic, mustard oil, turmeric and potato are left out; the recipes here use ghee and unroasted moong dal. The meal is built around ghee rice, a thin or semi-thick habisa dalma, boiled elephant apple with chilli (oou khata), a crushed lime-chilli relish and agasti saga bhaja.\n\nBecause the dish is meant to be plain, it relies on the vegetables for sweetness and body and on ghee and cumin for aroma. A few households temper at the start, others pour the ghee tempering over at the end; both are documented.",
@@ -1237,21 +1237,21 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "prep": "20 min",
       "cook": "50 min",
       "equipment": [
-        "Heavy-bottomed pot or earthen handi with lid - traditionally boiled, not pressure-cooked",
-        "Small ladle or tadka pan - for the ghee tempering",
-        "Dry pan and mortar - for roasting and crushing the cumin",
-        "Wooden spoon - for gentle mashing"
+        "Heavy-bottomed pot or earthen handi with lid — traditionally boiled, not pressure-cooked",
+        "Small ladle or tadka pan — for the ghee tempering",
+        "Dry pan and mortar — for roasting and crushing the cumin",
+        "Wooden spoon — for gentle mashing"
       ],
       "ingredients": [
         {
           "group": "Dal and vegetables",
           "items": [
-            "3/4 cup (150 g) yellow moong dal, unroasted, washed 2-3 times and soaked 30 minutes - the soaked dal cooks soft with the vegetables",
-            "1 medium raw banana (about 150 g), peeled, in 3 cm cubes - keep in water so it does not darken",
+            "3/4 cup (150 g) yellow moong dal, unroasted, washed 2-3 times and soaked 30 minutes — the soaked dal cooks soft with the vegetables",
+            "1 medium raw banana (about 150 g), peeled, in 3 cm cubes — keep in water so it does not darken",
             "2 saru (taro, about 100 g), peeled, in 3 cm cubes",
-            "100 g elephant-foot yam (olua), peeled, in 3 cm cubes - rinse well",
+            "100 g elephant-foot yam (olua), peeled, in 3 cm cubes — rinse well",
             "100 g pumpkin, peeled, in 3 cm cubes",
-            "2 small pieces elephant apple (oou), fresh or dried - optional; gives the traditional tang",
+            "2 small pieces elephant apple (oou), fresh or dried — optional; gives the traditional tang",
             "1 tsp grated ginger",
             "1 tsp salt, or to taste",
             "4 cups (950 ml) water"
@@ -1260,13 +1260,13 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
         {
           "group": "Tempering and finish",
           "items": [
-            "2 tbsp ghee, for tempering - natural cow ghee",
+            "2 tbsp ghee, for tempering — natural cow ghee",
             "2 dry red chillies, broken",
             "2 bay leaves",
             "1 tsp cumin seeds",
             "A pinch of hing (asafoetida)",
-            "1/3 cup (30 g) fresh grated coconut - added at the end",
-            "1 tsp roasted cumin powder - dry-roast cumin seeds until fragrant, then crush",
+            "1/3 cup (30 g) fresh grated coconut — added at the end",
+            "1 tsp roasted cumin powder — dry-roast cumin seeds until fragrant, then crush",
             "1 tbsp ghee, raw, to finish",
             "1 tbsp chopped coriander leaves, to garnish"
           ]
@@ -1350,13 +1350,13 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       ],
       "variations": [
         "Some households pour a ghee-cumin-chilli tempering over the finished dal instead of tempering at the start.",
-        "Add a pinch of black pepper with the roasted cumin, as in the Kalinga TV version.",
+        "Some cooks add a pinch of black pepper with the roasted cumin.",
         "Without elephant apple, a few drops of lime juice give a faint tang.",
         "Not vegan (ghee); yam and saru are roots, so it is not Jain."
       ],
       "tips": [
         "Use unroasted moong dal.",
-        "Boil rather than pressure-cook - the texture is different and the vegetables hold up.",
+        "Boil rather than pressure-cook — the texture is different and the vegetables hold up.",
         "Leave out turmeric, potato and mustard oil to stay true to Habisa.",
         "Add coconut and cumin powder after turning off the heat."
       ],
@@ -1367,7 +1367,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
     {
       "id": "karnataka-mosaru-avalakki",
       "region": "Karnataka (also Andhra and Telangana as Atukula Daddojanam)",
-      "culture": "Kannada households - Gokulashtami naivedya",
+      "culture": "Kannada households — Gokulashtami naivedya",
       "title": "Mosaru Avalakki",
       "intro": "Thick poha softened in water, folded into whisked curd with fresh coconut, and finished with a hot ghee tempering of mustard, urad dal, chana dal, cashews, curry leaves and chilli. It is creamy and savoury-sweet rather than cold and chunky like the Maharashtrian version, and is eaten the moment it is made.",
       "story": "Mosaru avalakki, literally curd and flattened rice, is a Kannada dish linked to Gokulashtami. One home-cook account says it is the dish her mother made on Gokulashtami and calls it useful food for festival fasting days. Its Andhra and Telangana counterpart is atukula daddojanam, and one source names Gopalkala as Maharashtra's version of the same kind of offering.\n\nCompared with Gopalkala, there is no cucumber or peanut as standard, and the curd dish is finished with a ghee tempering of mustard, dal, cashew and curry leaves. Some families add a little milk to loosen the curd, and a few add ginger, green chilli and pomegranate.\n\nBecause poha absorbs curd quickly, the dish is made just before it is eaten, within minutes.",
@@ -1375,20 +1375,20 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "prep": "20 min",
       "cook": "5 min",
       "equipment": [
-        "Colander - to drain the soaked poha",
-        "Wide mixing bowl - steel or glass; avoid aluminium with curd",
-        "Small tadka pan or ladle - for the ghee tempering",
-        "Whisk - to make the curd smooth"
+        "Colander — to drain the soaked poha",
+        "Wide mixing bowl — steel or glass; avoid aluminium with curd",
+        "Small tadka pan or ladle — for the ghee tempering",
+        "Whisk — to make the curd smooth"
       ],
       "ingredients": [
         {
           "group": "Base",
           "items": [
-            "1 cup (80 g) thick poha (avalakki) - thick flakes only; thin flakes dissolve in curd",
-            "1 cup (250 g) fresh curd (mosaru), mildly sour - sour curd overwhelms the dish",
+            "1 cup (80 g) thick poha (avalakki) — thick flakes only; thin flakes dissolve in curd",
+            "1 cup (250 g) fresh curd (mosaru), mildly sour — sour curd overwhelms the dish",
             "2-4 tbsp milk, to loosen if needed",
             "1/3 cup (30 g) fresh grated coconut",
-            "1 1/2 tsp sugar - balances the sourness",
+            "1 1/2 tsp sugar — balances the sourness",
             "3/4 tsp salt, or to taste"
           ]
         },
@@ -1405,7 +1405,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
             "A pinch of hing (asafoetida)",
             "8-10 curry leaves",
             "1 tbsp chopped coriander leaves, to garnish",
-            "2 tbsp pomegranate pearls - optional"
+            "2 tbsp pomegranate pearls — optional"
           ]
         }
       ],
@@ -1504,7 +1504,7 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
     {
       "id": "kashmiri-pandit-tahar",
       "region": "Kashmir (Kashmiri Pandit households and diaspora)",
-      "culture": "Kashmiri Pandit households - Monjhar (first day of Pausha), birthdays and auspicious days",
+      "culture": "Kashmiri Pandit households — Monjhar (first day of Pausha), birthdays and auspicious days",
       "title": "Tahar (Taeher)",
       "intro": "Plain yellow rice: long-grain rice cooked with a little turmeric, drained and steamed, then mixed with mustard oil and coarse salt just before serving. It is not sweet and has no vegetables or spices, and it is served beside dum aloo and other Kashmiri dishes.",
       "story": "Kashmiri Pandit accounts describe Tahar as yellow rice cooked on auspicious days: tithi birthdays and the festival of Monjhar, held on the first day after the lunar month of Margashirsha ends, as Pausha begins. The rice is cooked specially for the household deity (Griha Devta / Ghar Devta) and then shared with family and neighbours; the day is believed to bring luck and success to the family.\n\nOn birthdays, Rana Safvi writes, Tahar is offered first to God and to animals, and is the main prasad of the day. It is usually served with dum aloo, chaman kaliya (paneer in a turmeric curd gravy) or nadru yakhni, and mustard oil and coarse salt are mixed in before serving.\n\nThe Kashmiri Overseas Association page spells the festival rice as taeher, and describes it as yellow cooked rice mixed with mustard.",
@@ -1512,25 +1512,25 @@ export const EXTRA_VARIANTS: Record<string, RecipeVariant[]> = {
       "prep": "25 min (including soaking)",
       "cook": "20 min",
       "equipment": [
-        "Heavy pot with a tight lid - for the steam (dum) stage",
-        "Colander - for draining the part-cooked rice",
-        "Small pan - to smoke the mustard oil",
-        "Flat tawa or griddle - to place under the pot for gentle dum heat"
+        "Heavy pot with a tight lid — for the steam (dum) stage",
+        "Colander — for draining the part-cooked rice",
+        "Small pan — to smoke the mustard oil",
+        "Flat tawa or griddle — to place under the pot for gentle dum heat"
       ],
       "ingredients": [
         {
           "group": "Rice",
           "items": [
-            "1 1/2 cups (300 g) long-grain basmati rice - washed until the water runs clear",
+            "1 1/2 cups (300 g) long-grain basmati rice — washed until the water runs clear",
             "6 cups (1.4 litres) water, for boiling",
-            "1/2 tsp turmeric powder - enough for a clear yellow; more turns the rice bitter"
+            "1/2 tsp turmeric powder — enough for a clear yellow; more turns the rice bitter"
           ]
         },
         {
           "group": "Finish",
           "items": [
-            "2 tbsp mustard oil - heated until it smokes to remove its raw smell; use ghee if mustard oil is not accepted",
-            "1 tsp coarse salt (or to taste) - mixed in after cooking, as in the Kashmiri practice"
+            "2 tbsp mustard oil — heated until it smokes to remove its raw smell; use ghee if mustard oil is not accepted",
+            "1 tsp coarse salt (or to taste) — mixed in after cooking, as in the Kashmiri practice"
           ]
         }
       ],

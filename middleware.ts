@@ -1,6 +1,7 @@
 import { getToken } from 'next-auth/jwt'
 import { NextResponse } from 'next/server'
 import type { NextRequest } from 'next/server'
+import { SHOW_STORE } from '@/lib/featureFlags'
 
 const authAttempts = new Map()
 
@@ -51,6 +52,12 @@ export async function middleware(request: NextRequest) {
     }
   }
 
+  // Pooja Store is hidden while SHOW_STORE is off; the admin can still open it for demos.
+  if (!SHOW_STORE && /^\/(shop|vendor)(\/|$)|^\/api\/shop(\/|$)/.test(pathname) && !request.cookies.get('admin_token')) {
+    if (pathname.startsWith('/api/')) return NextResponse.json({ error: 'Not available' }, { status: 404 })
+    return NextResponse.redirect(new URL('/karma', request.url))
+  }
+
   // Admin routes
   if (pathname.startsWith('/admin') && !pathname.startsWith('/admin-request')) {
     if (pathname === '/admin') return NextResponse.next()
@@ -61,8 +68,10 @@ export async function middleware(request: NextRequest) {
 
   // Always public
   // Allow public pages
-  const PUBLIC_PAGES = ['/about', '/team', '/stories', '/contact', '/volunteer']
+  const PUBLIC_PAGES = ['/about', '/team', '/stories', '/contact', '/volunteer', '/privacy', '/terms', '/offline']
   if (PUBLIC_PAGES.includes(pathname)) return NextResponse.next()
+  // Temple pages: signed-out visitors get a short public preview (the page itself decides what to show).
+  if (pathname.startsWith('/temple/')) return NextResponse.next()
 
   const PUBLIC = ['/auth/', '/api/auth', '/api/analytics', '/api/admin', '/api/health',
     '/api/announcement', '/api/panchang', '/api/whatsapp', '/api/temples', '/api/nearby', '/api/image-proxy', '/api/alerts', '/api/cron']

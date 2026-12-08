@@ -9,6 +9,10 @@ import ReviewsSection from '@/components/temple/ReviewsSection'
 import TempleStatusBadge from '@/components/temple/TempleStatusBadge'
 import DataConfidenceBadge from '@/components/temple/DataConfidenceBadge'
 import ReportButton from '@/components/temple/ReportButton'
+import ShareTemple from '@/components/temple/ShareTemple'
+import TemplePreview from '@/components/temple/TemplePreview'
+import { getServerSession } from 'next-auth'
+import { authOptions } from '@/lib/auth/options'
 import MarkVisited from '@/components/temple/MarkVisited'
 import LiveDarshanSection from '@/components/temple/LiveDarshanSection'
 import { LIVE_DARSHAN } from '@/lib/featureFlags'
@@ -20,6 +24,7 @@ import NearbyCircuit from '@/components/temple/NearbyCircuit'
 import TemplePrasad from '@/components/prasad/TemplePrasad'
 import { buildCircuit, circuitMapsUrl } from '@/lib/nearbyCircuit'
 import { getT, getLang } from '@/lib/i18n/server'
+import { fixTempleContent } from '@/lib/data/templeContentFixes'
 import { templeL } from '@/lib/i18n/content'
 import { fmtDate } from '@/lib/i18n'
 import { TEMPLE_TEXT_FIELDS } from '@/lib/i18n/templeFields'
@@ -31,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const tr = getT()
   await connectDB()
   // All text fields are selected so templeL can check the Hindi version still matches this English text.
-  const temple = await Temple.findOne({ slug: params.slug }).select(['slug', 'is_basic', ...TEMPLE_TEXT_FIELDS].join(' ')).lean() as any
+  const temple = await Temple.findOne({ slug: params.slug }).select(['slug', 'is_basic', 'image_url', ...TEMPLE_TEXT_FIELDS].join(' ')).lean() as any
   if (!temple) return { title: tr('Temple Not Found') }
   const tl = templeL(temple, getLang())
   if (temple.is_basic) return {
@@ -42,7 +47,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${tl.name} — ${tl.city}, ${tl.state} | DivyaDarshanam`,
     description: tr('{name} in {city}, {state}. Dedicated to {deity}.', { name: tl.name, city: tl.city, state: tl.state, deity: tl.deity }) + ` ${tl.description?.slice(0, 140) || ''}...`,
-    openGraph: { title: `${tl.name} | DivyaDarshanam`, description: tl.description?.slice(0, 160) },
+    openGraph: { title: `${tl.name} | DivyaDarshanam`, description: tl.description?.slice(0, 160), url: `https://divyadarshanam.org/temple/${temple.slug}`, ...(temple.image_url ? { images: [{ url: temple.image_url }] } : {}) },
   }
 }
 
@@ -90,6 +95,11 @@ export default async function TemplePage({ params }: Props) {
   if (TEMPLE_MERGES[params.slug]) permanentRedirect(`/temple/${TEMPLE_MERGES[params.slug]}`)
   await connectDB()
   let temple = await Temple.findOne({ slug: params.slug }).lean() as any
+  // Signed-out visitors (and link previews) see a short public preview; the full page is for signed-in pilgrims.
+  if (temple && !(await getServerSession(authOptions).catch(() => null))) {
+    const lang = getLang()
+    return <TemplePreview t={fixTempleContent(temple, templeL({ ...temple }, lang), lang)} slug={temple.slug} imageUrl={temple.image_url} imageCredit={temple.image_credit} sources={temple.description_sources} />
+  }
   if (temple?.is_basic && !temple.enriched_at) {
     // First visit to a basic listing: pull the Wikipedia text and a credited photo once, then keep them.
     try {
@@ -112,7 +122,7 @@ export default async function TemplePage({ params }: Props) {
   // Reader's language: tl for everything shown; t (English) for links, coordinates, logic and search URLs.
   const lang = getLang()
   const tr = getT()
-  const tl: any = templeL(t, lang)
+  const tl: any = fixTempleContent(t, templeL(t, lang), lang)
   const facilities = tl.facilities || {}
   const nearby = tl.nearby_places || []
   const relatedL = related.map(r => templeL(r, lang))
@@ -251,6 +261,7 @@ export default async function TemplePage({ params }: Props) {
               </p>
             )}
 
+            <div className="mb-4"><ShareTemple slug={t.slug} name={tl.name} city={tl.city} /></div>
             <div className="flex items-center justify-between mb-6">
               <ReportButton templeSlug={t.slug} templeName={t.name} templeNameL={tl.name} />
               <span className="text-xs px-2 py-1 rounded" style={{ background:'var(--sandstone)', color:'var(--muted2)' }}>

@@ -33,13 +33,14 @@
  "image": "/festivals/ananta-chaturdashi.jpg",
  "dates2026": "25 September 2026",
  "dates2027": "14 September 2027",
+ "dates2028": "2 September 2028",
  "dateNote": "Ananta Chaturdashi is the Chaturdashi of the bright fortnight of Bhadrapada — the tenth and final day of Ganeshotsav. Dates shift across August–September.",
  "mythology": "The day carries two observances. The Anant Vrat worships Vishnu in his infinite, eternal form as Ananta, reclining on the thousand-hooded serpent Shesha upon the cosmic ocean; devotees tie a fourteen-knotted sacred thread (the anant) for protection and prosperity. The Mahabharata tells that when the Pandavas lost everything, Krishna advised Yudhishthira to observe the Anant Vrat, by which they regained their kingdom and fortune. The same day is the climax of Ganeshotsav, when Lord Ganesha, hosted for ten days, is given a joyous farewell and immersed (visarjan).",
  "history": "The grand Ganesh visarjan processions of Maharashtra reach their peak on Ananta Chaturdashi; the Anant Vrat is observed in Vaishnava households, and the period overlaps the Jain Das Lakshana.",
  "ritualSteps": [
   {
    "when": "Anant Vrat",
-   "step": "Worship Vishnu-Ananta and tie the fourteen-knotted anant thread (red or yellow) on the wrist."
+   "step": "Worship Vishnu-Ananta and tie the fourteen-knotted anant thread (red or yellow) on the arm: the right for men, the left for women."
   },
   {
    "when": "Offering",
@@ -71,7 +72,7 @@
  "attire": [
   "Festive traditional wear for visarjan",
   "Women: nauvari/paithani or silk sarees; Men: kurta with pheta or dhoti-kurta",
-  "The anant thread worn on the wrist after the vrat"
+  "The anant thread worn on the arm after the vrat"
  ],
  "name": "Ananta Chaturdashi",
  "alsoKnown": "Anant Chaudas; Anant Vrat; Ganesh Visarjan day",
@@ -91,7 +92,7 @@
  "regionText": "Maharashtra (Ganesh visarjan), and Vishnu temples for the Anant Vrat",
  "significance": "Ananta Chaturdashi carries two great observances. It is the day of the Anant Vrat — the worship of Lord Vishnu in his infinite, eternal form as Ananta, who reclines upon the thousand-hooded serpent Shesha on the cosmic ocean; devotees tie a sacred fourteen-knotted thread (the anant) for protection and prosperity, a vow said in the Mahabharata to have restored the Pandavas’ fortunes. It is also the tenth and final day of Ganeshotsav, when Lord Ganesha is given a joyous, emotional farewell and immersed (visarjan) with the cry of “Ganpati Bappa Morya, pudhchya varshi lavkar ya.”",
  "howToCelebrate": [
-  "For the Anant Vrat: worship Vishnu-Ananta and tie the fourteen-knotted anant thread (red/yellow) on the wrist.",
+  "For the Anant Vrat: worship Vishnu-Ananta and tie the fourteen-knotted anant thread (red/yellow) on the arm.",
   "Offer fourteen of each item (fruits, sweets, puris) reflecting the fourteen worlds.",
   "For Ganeshotsav: perform the final aarti and carry Ganesha in procession for visarjan.",
   "Immerse the idol in water with prayers for his swift return next year."

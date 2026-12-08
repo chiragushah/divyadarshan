@@ -15,6 +15,9 @@ export interface ISankalp extends Document {
   status: 'active' | 'fulfilled' | 'released'
   fulfilled_note?: string
   fulfilled_at?: Date
+  prayers?: number
+  reports?: number
+  hidden?: boolean
   createdAt: Date
 }
 
@@ -33,6 +36,9 @@ const SankalpSchema = new Schema<ISankalp>({
   status:         { type: String, enum: ['active','fulfilled','released'], default: 'active' },
   fulfilled_note: { type: String, default: '' },
   fulfilled_at:   { type: Date },
+  prayers:        { type: Number, default: 0 },   // "I prayed for this" taps on the Sankalp wall
+  reports:        { type: Number, default: 0 },   // reports from readers; hidden from the wall at 3
+  hidden:         { type: Boolean, default: false },
 }, { timestamps: true })
 
 export const Sankalp = models.Sankalp || model<ISankalp>('Sankalp', SankalpSchema)

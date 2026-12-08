@@ -6,24 +6,24 @@ import { useT } from '@/lib/i18n/client'
 
 export default function OfflinePage() {
   const t = useT()
-  const [cachedPages, setCachedPages] = useState<string[]>([])
+  const [cachedPages, setCachedPages] = useState<{ path: string; title: string }[]>([])
   const [checking, setChecking] = useState(true)
 
   useEffect(() => {
-    // Check what pages are available in cache
-    if ('caches' in window) {
-      caches.open('divyadarshanam-v2-pages').then(cache => {
-        cache.keys().then(keys => {
-          const pages = keys
-            .map(k => new URL(k.url).pathname)
-            .filter(p => p !== '/offline' && p !== '/')
-          setCachedPages(pages)
-          setChecking(false)
-        })
-      }).catch(() => setChecking(false))
-    } else {
-      setChecking(false)
-    }
+    // Pages saved by the service worker while online (public/sw.js, cache "divyadarshanam-v3-pages"), newest first,
+    // each labelled with its own page title.
+    if (!('caches' in window)) { setChecking(false); return }
+    caches.open('divyadarshanam-v3-pages').then(async cache => {
+      const keys = [...(await cache.keys())].reverse()
+      const rows = await Promise.all(keys.map(async k => {
+        const path = new URL(k.url).pathname
+        if (path === '/offline' || path === '/') return null
+        let title = path
+        try { const html = await (await cache.match(k))!.text(); const m = html.match(/<title[^>]*>([^<]+)<\/title>/i); if (m) title = m[1].replace(/\s*\|\s*DivyaDarshanam\s*$/, '').replace(/&amp;/g, '&').trim() } catch {}
+        return { path, title }
+      }))
+      setCachedPages(rows.filter(Boolean).slice(0, 40) as { path: string; title: string }[])
+    }).catch(() => {}).finally(() => setChecking(false))
   }, [])
 
   const PAGE_LABELS: Record<string, { icon: JSX.Element; label: string }> = {
@@ -54,11 +54,11 @@ export default function OfflinePage() {
             {t('Available offline')}
           </p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-            {cachedPages.map(p => (
+            {cachedPages.map(({ path: p, title }) => (
               <Link key={p} href={p}
                 style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '12px 16px', borderRadius: 10, background: 'white', border: '1.5px solid #E8E0D4', textDecoration: 'none', color: '#1A1A1A', fontSize: 14, fontWeight: 500 }}>
-                <span style={{ display: 'inline-flex', alignItems: 'center' }}>{PAGE_LABELS[p]?.icon || <MapPin size={18}/>}</span>
-                {PAGE_LABELS[p] ? t(PAGE_LABELS[p].label) : p}
+                <span style={{ display: 'inline-flex', alignItems: 'center' }}>{PAGE_LABELS[p]?.icon || (p.startsWith('/temple/') ? <Landmark size={18}/> : <MapPin size={18}/>)}</span>
+                {PAGE_LABELS[p] ? t(PAGE_LABELS[p].label) : title}
               </Link>
             ))}
           </div>

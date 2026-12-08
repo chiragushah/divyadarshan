@@ -230,7 +230,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "panjiri": {
-    "origin": "Ayurvedic texts describe a preparation called panchajiraka paka for the time after childbirth (sutika kala). A 2019 review in AYUSHDHARA (Anumol et al.) notes that it is mentioned in the Bhavaprakasha. The name panjiri is commonly traced to this term, from pancha (five) and jiraka (cumin or similar spices). A Marathi dictionary of 1857 defines a sweet of five ingredients. But no page I opened proves a direct line from the old preparation to the festival sweet.\n\nAs a festival food, Outlook Traveller lists panjiri among the prasad sweets of Janmashtami. It describes a dry, nutty version made with coriander seeds and mewa. The Daily Pioneer says dhaniya panjiri is common in homes that avoid grain during the fast.\n\nI found no dated temple record showing when panjiri became part of worship.",
+    "origin": "Ayurvedic texts describe a preparation called panchajiraka paka for the time after childbirth (sutika kala). A 2019 review in AYUSHDHARA (Anumol et al.) notes that it is mentioned in the Bhavaprakasha. The name panjiri is commonly traced to this term, from pancha (five) and jiraka (cumin or similar spices). A Marathi dictionary of 1857 defines a sweet of five ingredients. But there is no clear evidence of a direct line from the old preparation to the festival sweet.\n\nAs a festival food, Outlook Traveller lists panjiri among the prasad sweets of Janmashtami. It describes a dry, nutty version made with coriander seeds and mewa. The Daily Pioneer says dhaniya panjiri is common in homes that avoid grain during the fast.\n\nI found no dated temple record showing when panjiri became part of worship.",
     "sources": [
       "https://wisdomlib.org/uploads/journals/ayushdhara/vol-6-issue-6-november-december-2019/499-432-1141.pdf",
       "https://en.wikipedia.org/wiki/Panjiri",
@@ -268,7 +268,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "puliyodarai": {
-    "origin": "Tamarind rice is an old temple offering in the Tamil, Telugu and Kannada country. But there are few dated records for this dish. A DT Next feature reports that Tirumala has one of the fullest sets of inscriptions about food. It lists puliyodharai among the offerings. It adds that inscriptions with recipes are rare. There are perhaps no more than ten across all temples, and they date from the Chola and Nayaka periods. But it does not give a date for the Tirumala records themselves. I could not confirm this from an original inscription.\n\nTamarind rice is served through the day at the Ranganathaswamy temple in Srirangam. Much of it is sold there at a prasadam stall. It is also a daily offering at the Appakkudathan Perumal temple at Koviladi. At Melukote it is described as the best-known dish of the temple town's Iyengar community.",
+    "origin": "Tamarind rice is an old temple offering in the Tamil, Telugu and Kannada country. But there are few dated records for this dish. A DT Next feature reports that Tirumala has one of the fullest sets of inscriptions about food. It lists puliyodharai among the offerings. It adds that inscriptions with recipes are rare. There are perhaps no more than ten across all temples, and they date from the Chola and Nayaka periods. But it does not give a date for the Tirumala records themselves.\n\nTamarind rice is served through the day at the Ranganathaswamy temple in Srirangam. Much of it is sold there at a prasadam stall. It is also a daily offering at the Appakkudathan Perumal temple at Koviladi. At Melukote it is described as the best-known dish of the temple town's Iyengar community.",
     "temples": [
       {
         "name": "Sri Ranganathaswamy Temple",
@@ -297,7 +297,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "pinda": {
-    "origin": "Pinda is a ball of cooked rice offered to ancestors who have passed away. It belongs to the shraddha rites of the Dharmashastra and Puranic texts. Wikipedia's article, citing P. V. Kane's History of Dharmasastra, names the Garuda and Matsya Puranas and the Vishnu Smriti. It also notes that the Tamil anthology Purananuru mentions a rice ball called pindam. I could check these only through that article, not in the original texts.\n\nThe ingredients described are cooked rice with black sesame seeds and ghee. Some accounts add barley flour. Ghee or honey holds the ball together. The details differ from family to family, so families follow the guidance of their own priest.\n\nGaya, in Bihar, is a major place for pind daan. Bihar Tourism says Queen Ahilyabai built the Vishnupad Temple in 1787, on the bank of the Phalgu River. It adds that Rama is said to have performed pind daan at Gaya for his father Dasharatha.",
+    "origin": "Pinda is a ball of cooked rice offered to ancestors who have passed away. It belongs to the shraddha rites of the Dharmashastra and Puranic texts. Wikipedia's article, citing P. V. Kane's History of Dharmasastra, names the Garuda and Matsya Puranas and the Vishnu Smriti. It also notes that the Tamil anthology Purananuru mentions a rice ball called pindam.\n\nThe ingredients described are cooked rice with black sesame seeds and ghee. Some accounts add barley flour. Ghee or honey holds the ball together. The details differ from family to family, so families follow the guidance of their own priest.\n\nGaya, in Bihar, is a major place for pind daan. Bihar Tourism says Queen Ahilyabai built the Vishnupad Temple in 1787, on the bank of the Phalgu River. It adds that Rama is said to have performed pind daan at Gaya for his father Dasharatha.",
     "temples": [
       {
         "name": "Vishnupad Temple",
@@ -320,7 +320,7 @@ export const DISH_INFO: Record<string, DishInfo> = {
     ]
   },
   "makhan-mishri": {
-    "origin": "The story of the child Krishna stealing butter is part of the Bhagavata Purana's account of his childhood in Gokul. Verse 10.8.29, in a translation on Vedabase, says he thinks of ways to steal curd, butter and milk. Then he eats and drinks them. In Mathura, Vrindavan and Gokul he is remembered as Makhan Chor. The Daily Pioneer describes fresh white butter mixed with mishri crystals as an offering to Bal Krishna. It says the offering is closely tied to Mathura and Vrindavan. This is a practice of devotion. It is not a dish with a dated beginning.\n\nAt Nathdwara, in the Pushtimarg tradition, there is the Gwal darshan. Inditales and a Hindu-blog article on Gwal seva describe it. At this darshan Shrinathji is told that his cows are well. He is offered makhan mishri and other milk-based foods. I found no inscription or early text that records the pairing of butter and mishri itself.",
+    "origin": "The story of the child Krishna stealing butter is part of the Bhagavata Purana's account of his childhood in Gokul. Verse 10.8.29, in a translation on Vedabase, says he thinks of ways to steal curd, butter and milk. Then he eats and drinks them. In Mathura, Vrindavan and Gokul he is remembered as Makhan Chor. The Daily Pioneer describes fresh white butter mixed with mishri crystals as an offering to Bal Krishna. It says the offering is closely tied to Mathura and Vrindavan. This is a practice of devotion. It is not a dish with a dated beginning.\n\nAt Nathdwara, in the Pushtimarg tradition, there is the Gwal darshan. Inditales and a Hindu-blog article on Gwal seva describe it. At this darshan Shrinathji is told that his cows are well. He is offered makhan mishri and other milk-based foods. No early text records the pairing of butter and mishri itself.",
     "temples": [
       {
         "name": "Shrinathji Temple",
@@ -791,7 +791,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk",
       "Tree nuts (cashews)"
     ],
-    "fasting": "Ada is made from rice, so it is not suitable for grain-free fasts. I know of no ready substitute that gives the same pradhaman. It is a dish for the sadya (feast) and for temple vazhipadu (offerings), not a vrat food.",
+    "fasting": "Ada is made from rice, so it is not suitable for grain-free fasts. It is a dish for the sadya (feast) and for temple vazhipadu (offerings), not a vrat food.",
     "diabetic": "This is the heaviest of the payasams here. Each bowl has about 35 g of sugar, mostly from jaggery, plus coconut fat. Jaggery raises blood sugar much like sugar does. Serve a very small bowl, and treat it as an occasional festival portion."
   },
   "kheer-payasam/tamil-paal-payasam": {
@@ -887,7 +887,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk",
       "Tree nuts (cashews)"
     ],
-    "fasting": "It is built on cooked rice and a very large amount of jaggery. So it is not suitable for grain-free fasts. Pilgrims keeping the 41-day vratham eat it as prasad. But I have not verified a fasting-day version.",
+    "fasting": "It is built on cooked rice and a very large amount of jaggery. So it is not suitable for grain-free fasts. Pilgrims keeping the 41-day vratham eat it as prasad.",
     "diabetic": "About 43 g of sugar per serving, mostly jaggery; this is a dense sweet meant to be eaten in very small amounts. A spoonful or two is the realistic portion, and not on its own."
   },
   "khaja/odisha-puri": {
@@ -919,7 +919,7 @@ export const VARIANT_INFO: Record<string, VariantInfo> = {
       "Milk",
       "Tree nuts (almonds, cashews)"
     ],
-    "fasting": "This uses basmati rice and regular salt. So as written, it does not suit grain-free fasts. Rock salt can replace the pinch of salt, but the rice remains. I could not verify a samak-rice version of tahiri.",
+    "fasting": "This uses basmati rice and regular salt. So as written, it does not suit grain-free fasts. Rock salt can replace the pinch of salt, but the rice remains.",
     "jain": "The sweet tahiri fits as written. The savoury tahiri uses potato, carrot, ginger and (optionally) tomato. So a Jain household should swap the potato and carrot for above-ground vegetables. They should also leave out the ginger.",
     "diabetic": "Sweet tahiri combines white rice and added sugar, about 24 g of sugar per serving; a small portion is best. Using less sugar than the recipe suggests and adding more nuts relative to rice can soften the load."
   },

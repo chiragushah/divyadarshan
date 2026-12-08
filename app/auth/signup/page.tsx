@@ -26,7 +26,7 @@ export default function SignUpPage() {
     e.preventDefault()
     if (!form.name || !form.email || !form.phone || !form.password) { setError(t('All fields are required')); return }
     if (form.password !== form.confirm) { setError(t('Passwords do not match')); return }
-    if (form.password.length < 6) { setError(t('Password must be at least 6 characters')); return }
+    if (form.password.length < 8) { setError(t('Password must be at least 8 characters')); return }
     if (!/^\d{10}$/.test(form.phone.replace(/\s|\+91/g,''))) { setError(t('Enter a valid 10-digit mobile number')); return }
     setLoading(true); setError('')
     try {
@@ -114,12 +114,13 @@ export default function SignUpPage() {
               <label style={lbl}>{t('Mobile Number')} *</label>
               <input type="tel" style={inp} placeholder="+91 98765 43210" value={form.phone} onChange={e => set('phone',e.target.value)} required />
               <label style={lbl}>{t('Password')} *</label>
-              <input type="password" style={inp} placeholder={t('Minimum 6 characters')} value={form.password} onChange={e => set('password',e.target.value)} required />
+              <input type="password" style={inp} placeholder={t('Minimum 8 characters')} minLength={8} value={form.password} onChange={e => set('password',e.target.value)} required />
               <label style={lbl}>{t('Confirm Password')} *</label>
               <input type="password" style={inp} placeholder={t('Repeat password')} value={form.confirm} onChange={e => set('confirm',e.target.value)} required />
               <button type="submit" disabled={loading} style={{ width:'100%', padding:'13px 0', borderRadius:12, border:'none', background:loading?'#ccc':'#8B1A1A', color:'white', fontWeight:700, fontSize:15, cursor:loading?'not-allowed':'pointer', fontFamily:'inherit', display:'flex', alignItems:'center', justifyContent:'center', gap:8 }}>
                 {loading ? <><Loader2 size={16} className="animate-spin"/>{t('Creating account…')}</> : t('Create Free Account →')}
               </button>
+              <p style={{ textAlign:'center', fontSize:11.5, color:'#A89B8C', marginTop:10, lineHeight:1.6 }}>{t('By continuing you agree to our {terms} & {privacy}').split(/(\{terms\}|\{privacy\})/).map((p, i) => p === '{terms}' ? <Link key={i} href="/terms" style={{ color:'#8B1A1A' }}>{t('Terms')}</Link> : p === '{privacy}' ? <Link key={i} href="/privacy" style={{ color:'#8B1A1A' }}>{t('Privacy Policy')}</Link> : p)}</p>
               <p style={{ textAlign:'center', fontSize:12, color:'#A89B8C', marginTop:14 }}>
                 {t('Already have an account?')} <button type="button" onClick={() => setTab('signin')} style={{ background:'none', border:'none', color:'#8B1A1A', fontWeight:700, cursor:'pointer', fontFamily:'inherit' }}>{t('Sign in')}</button>
               </p>

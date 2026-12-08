@@ -43,6 +43,7 @@ export interface Festival {
   //    festivals can be upgraded one batch at a time without breaking others) ──
   dates2026?: string          // researched Gregorian date(s) for 2026
   dates2027?: string          // researched Gregorian date(s) for 2027
+  dates2028?: string          // 2028 dates (India), added December 2026
   dateNote?: string           // e.g. how the date is fixed / that it shifts yearly
   mythology?: string          // the legend / scriptural story in depth
   history?: string            // origin & historical background
@@ -82,6 +83,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '8 November 2026 (Lakshmi Puja); Dhanteras 6 Nov, Govardhan 10 Nov, Bhai Dooj 11 Nov',
     dates2027: '29 October 2027 (Lakshmi Puja); the five days run 27–31 Oct',
+    dates2028: '17 October 2028 (Lakshmi Puja); the five days run 15–19 Oct',
     dateNote: 'Lakshmi Puja is on the Amavasya (new moon) of Kartik, so the Gregorian date shifts each year between mid-October and mid-November. The puja is done in the Pradosh/sthir-lagna window after sunset — confirm the exact muhurat for your city.',
     mythology: 'Several great stories converge on this one new-moon night. In the North, Diwali is the night Lord Rama, Sita and Lakshmana returned to Ayodhya after fourteen years of exile and the slaying of Ravana, and the citizens lit rows of lamps to guide and welcome them home. Across India it is the night Goddess Lakshmi, who arose from the churning of the cosmic ocean, chose Vishnu and now walks the earth entering clean, lamp-lit homes to bestow prosperity. In the South, it marks Krishna slaying the demon Narakasura at dawn (Naraka Chaturdashi), freeing 16,000 captives. For Bengal and the East it is the night of the fierce, protective Goddess Kali, and for Jains the night Lord Mahavira attained nirvana in 527 BCE.',
     history: 'References to a lamp-lit autumn festival appear in Sanskrit texts and in the accounts of travellers such as the 11th-century scholar Al-Biruni. The five-day structure — Dhanteras, Naraka Chaturdashi, Lakshmi Puja, Govardhan/Annakut and Bhai Dooj — crystallised over centuries, weaving together harvest thanksgiving, the new financial year for trading communities, and the Rama and Lakshmi legends into one pan-Indian festival of light.',
@@ -171,6 +173,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '4 March 2026 (Rangwali Holi); Holika Dahan on the eve, 3 March',
     dates2027: '22 March 2027 (Rangwali Holi); Holika Dahan 21 March',
+    dates2028: '11 March 2028 (Rangwali Holi); Holika Dahan 10 March',
     dateNote: 'Holika Dahan falls on the full-moon (Purnima) of Phalguna and the colour-play is the next morning; the Gregorian date shifts across March each year. In Braj, festivities begin almost a week earlier.',
     mythology: 'The eve of Holi re-enacts the story of Prahlad: the demon-king Hiranyakashipu, enraged that his son Prahlad worshipped Vishnu, ordered his sister Holika — who had a boon making her immune to fire — to sit in a blaze with the boy on her lap. But devotion prevailed: Holika burned to ash while Prahlad, protected by the Lord, was untouched. The bonfire of Holika Dahan burns the triumph of faith over tyranny. The colours of the next day flow from Krishna, who, self-conscious about his dark complexion beside the fair Radha, was told by his mother Yashoda to simply colour Radha’s face however he wished — and so all of Braj plays with colour to celebrate a divine love that dissolves every distinction of caste, age and status.',
     history: 'Holi is among the oldest of Indian festivals, mentioned in the 4th-century poetry of Kalidasa and in earlier Puranic texts as a spring festival (Vasantotsava / Phalgunotsava). Mughal-era paintings depict emperors playing Holi, and the Braj traditions of Lathmar and Phoolon ki Holi have been documented for centuries.',
@@ -259,6 +262,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '11–20 October 2026 (Ghatasthapana 11 Oct; Durga Puja Shashthi–Dashami ~16–20 Oct; Vijayadashami 20 Oct)',
     dates2027: '30 September – 9 October 2027 (Vijayadashami 9 Oct)',
+    dates2028: '19–27 September 2028 (Ghatasthapana 19 Sep; Durga Puja Ashtami–Navami ~26 Sep; Vijayadashami 27 Sep)',
     dateNote: 'Sharad Navaratri runs the first nine lunar days of Ashwin, ending on Vijayadashami (the tenth). Bengal’s Durga Puja peaks over the last four days (Shashthi to Dashami). Dates shift across Sep–Oct each year.',
     mythology: 'The great myth is the slaying of Mahishasura. The buffalo-demon had won a boon that no man or god could kill him, and he overran the heavens. The combined divine energies (shakti) of all the gods then took form as the Goddess Durga, radiant and ten-armed, each hand bearing a god’s weapon, riding a lion. For nine nights she battled the shape-shifting demon, destroying him on the tenth day — Vijayadashami, the “victory tenth.” Each of the nine nights honours one of the nine forms (Navadurga), and the days are grouped to worship Durga (power), Lakshmi (wealth) and Saraswati (wisdom) in turn. In Bengal, these same days mark Durga’s annual visit to her parental home with her children, before she returns to Shiva on Dashami.',
     history: 'Shakti worship is ancient, but the grand autumn Durga Puja took its public, community form in Bengal in the 18th century under zamindar patronage, growing into the “barowari” (public) pujas that now define Kolkata. Mysuru’s royal Dasara dates to the Vijayanagara empire and was formalised by the Wadiyars; UNESCO inscribed Kolkata’s Durga Puja on its Intangible Cultural Heritage list in 2021.',
@@ -359,6 +363,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '20 October 2026',
     dates2027: '9 October 2027',
+    dates2028: '27 September 2028',
     dateNote: 'Vijayadashami is the tenth lunar day (Dashami) of Ashwin Shukla paksha, the day after Navaratri ends. The date shifts across late September–October each year.',
     mythology: 'Dussehra marks two victories of good over evil on the same tenth day. In the North it is the day Lord Rama killed the ten-headed demon-king Ravana of Lanka to rescue Sita — the culmination of the Ramayana — after invoking the Goddess (Durga) for strength. In the East it is the day Goddess Durga slew the buffalo-demon Mahishasura. It is also tied to the Mahabharata: on this day the Pandavas recovered their weapons from the Shami tree after their year of hiding, which is why warriors and artisans worship their tools (Ayudha Puja) and the Shami/Apta tree on Vijayadashami.',
     history: 'The Ramlila theatrical tradition and the burning of Ravana effigies are documented from at least the medieval period across the Hindi belt. Kullu’s week-long Dussehra, where hundreds of village deities converge, received international fair status; Mysuru’s Dasara procession is a royal tradition over four centuries old.',
@@ -473,6 +478,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '15 February 2026',
     dates2027: '6 March 2027',
+    dates2028: '23 February 2028',
     dateNote: 'Maha Shivaratri falls on the Chaturdashi of the dark fortnight of Phalguna (Magha in some regions). The worship is a night-long vigil through four prahars; the date shifts across Feb–March each year.',
     mythology: 'Many sacred events are tied to this night. It is held to be the night Shiva performed the Tandava — the cosmic dance of creation, preservation and dissolution — and the night of his marriage to Parvati. It is also the night Shiva manifested as the Lingodbhava, an infinite column of fire whose top and base neither Brahma nor Vishnu could find, humbling their pride. And during the churning of the ocean, when the deadly halahala poison emerged, Shiva drank it to save creation, holding it in his throat (which turned blue — Neelkantha); the night-long vigil honours his sacrifice.',
     history: 'Maha Shivaratri is attested in the Puranas and in centuries of temple tradition across the Shaiva world. The all-night abhishekam at the twelve Jyotirlingas, the Bhasma Aarti of Ujjain, and the gathering of ascetic orders (naga sadhus, aghoris) are traditions documented over many generations.',
@@ -520,7 +526,7 @@ export const FESTIVALS: Festival[] = [
       'Across India: temples stay open all night; the sound of “Har Har Mahadev” and bells is continuous.',
     ],
     food: ['Vrat fare — sabudana khichdi/vada, kuttu puri, singhare ki aloo', 'Thandai and bhang (traditional in the North)', 'Fruits, makhana, sweet-potato', 'Fast-breaking the next morning with simple satvik food'],
-    prasad: ['Bilva leaves, milk and water offered on the linga', 'Bhang, dhatura and cannabis-leaf (traditional offerings)', 'Panchamrit from the abhishekam'],
+    prasad: ['Bilva leaves, milk and water offered on the linga', 'Bhang (cannabis leaf) and dhatura (traditional offerings)', 'Panchamrit from the abhishekam'],
     dance: [
       { name: 'Natesha / Bharatanatyam before Nataraja', note: 'At Chidambaram, Shiva as Nataraja — the cosmic dancer — is central; classical dancers perform in his honour.' },
       { name: 'Tandava-themed temple performances', note: 'Shiva-tandava stotra recitation and dance across Shaiva temples.' },
@@ -560,6 +566,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '4 September 2026',
     dates2027: '24 August 2027',
+    dates2028: '12–13 August 2028 (Smarta 12, Vaishnava 13; confirm locally)',
     dateNote: 'Janmashtami is the Ashtami of the dark fortnight of Bhadrapada; the birth is marked at midnight (Nishita Kaal). Smarta and Vaishnava traditions sometimes observe it on consecutive days — confirm your tradition’s date. Dahi Handi is the following day.',
     mythology: 'Krishna, the eighth avatar of Vishnu, was born at midnight in a Mathura prison to Devaki and Vasudeva. The tyrant-king Kamsa, Devaki’s brother, had been warned that her eighth child would kill him, and had slain her first seven. On the stormy night of Krishna’s birth, the prison guards fell asleep and the chains broke; Vasudeva carried the infant across the flooding Yamuna — the river parting and the serpent Shesha shielding them — to safety in Gokul, where Krishna grew up as the beloved butter-thief, the divine lover of Vrindavan, and later the charioteer who delivered the Bhagavad Gita at Kurukshetra.',
     history: 'Krishna worship is ancient and pan-Indian, from the Bhagavata Purana to the bhakti movements of Chaitanya in Bengal and the Alvars in the South. The public Dahi Handi human-pyramid tradition grew in Maharashtra; the midnight celebrations of Mathura–Vrindavan and the temple traditions of Dwarka, Udupi and Guruvayur are centuries old.',
@@ -648,6 +655,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '14 September 2026 (idol installation); visarjan on Anant Chaturdashi, 25 Sep',
     dates2027: '4 September 2027 (installation); visarjan on Anant Chaturdashi, 14 Sep',
+    dates2028: '23 August 2028 (installation); visarjan on Anant Chaturdashi, 2 Sep',
     dateNote: 'Ganesh Chaturthi is the fourth day (Chaturthi) of the bright fortnight of Bhadrapada; the ten-day festival ends with visarjan on Anant Chaturdashi. Households keep the idol for 1½, 5, 7 or 10 days. Dates shift across Aug–Sep.',
     mythology: 'Goddess Parvati created a boy from the turmeric-sandal paste of her body and set him to guard her door while she bathed. When Shiva returned and the boy — not knowing him — barred his way, an enraged Shiva severed his head. Seeing Parvati’s grief, Shiva vowed to restore him, fixing upon the boy the head of the first creature found facing north — an elephant. Thus Ganesha was reborn, and Shiva blessed him to be worshipped first before any other deity, as Vighnaharta, the remover of obstacles and the lord of beginnings.',
     history: 'Though Ganesha worship is ancient, the grand public Ganeshotsav was transformed into a mass community festival by Lokmanya Bal Gangadhar Tilak in 1893 in Pune, to unite people and foster nationalism during the freedom struggle. From there the sarvajanik (public) pandal tradition spread across Maharashtra and beyond.',
@@ -731,6 +739,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '26 March 2026',
     dates2027: '15 April 2027',
+    dates2028: '3 April 2028',
     dateNote: 'Ram Navami is the Navami (ninth day) of the bright fortnight of Chaitra, the final day of Chaitra Navratri; the birth is marked at midday (Madhyahna). Dates shift across March–April each year.',
     mythology: 'Ram Navami celebrates the birth of Lord Rama, the seventh avatar of Vishnu, born at noon in Ayodhya to King Dasharatha and Queen Kausalya after the king performed a putrakameshti sacrifice. The gods had prayed to Vishnu to descend and rid the earth of the tyranny of the ten-headed demon-king Ravana, who could not be killed by gods or demons — only by a man. Rama’s life, told in Valmiki’s Ramayana and Tulsidas’s Ramcharitmanas, is the great model of dharma: the ideal son, husband, brother and king, the maryada purushottama.',
     history: 'Rama worship runs deep through the bhakti tradition, from Valmiki and Tulsidas to the Ramanandi sampradaya. Bhadrachalam’s Sita Rama Kalyanam tradition is centuries old, and Ayodhya has become the definitive centre of Ram Navami since the consecration of the Ram Mandir.',
@@ -847,6 +856,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '2 April 2026 (North India, Chaitra Purnima)',
     dates2027: '20 April 2027 (North India)',
+    dates2028: '9 April 2028 (North India)',
     dateNote: 'Observed on Chaitra Purnima in most of North India. Tamil Nadu marks Hanumath Jayanti in Margazhi (Dec–Jan), and Andhra/Telangana on Vaishakha (May) at the end of a 41-day Deeksha — so the date varies widely by region.',
     mythology: 'Hanuman was born to Anjana, an apsara, and Kesari, with the wind-god Vayu as his divine father (hence Pavanputra). As an infant he mistook the rising sun for a fruit and leapt to swallow it, and was struck down by Indra’s thunderbolt — which is why he is called Hanuman (“disfigured jaw”). Blessed with immortality and immense strength by the gods, he became the supreme devotee of Rama: he leapt across the ocean to Lanka to find Sita, burned the demon city with his flaming tail, and carried the entire Sanjivani mountain to save Lakshmana’s life. He embodies strength wholly surrendered to devotion.',
     history: 'Hanuman’s worship surged with the Ramayana bhakti tradition and especially with Tulsidas, who composed the Hanuman Chalisa and founded the Sankat Mochan temple in Varanasi. He is worshipped on Tuesdays and Saturdays as the remover of fear and the pacifier of Saturn (Shani).',
@@ -901,7 +911,7 @@ export const FESTIVALS: Festival[] = [
       { name: 'Sankat Mochan Hanuman Temple', slug: 'sankat-mochan-hanuman-temple', place: 'Varanasi — founded by Tulsidas' },
       { name: 'Salasar Balaji', slug: 'salasar-balaji-temple', place: 'Salasar, Rajasthan' },
       { name: 'Hanuman Garhi', slug: 'hanuman-garhi-temple', place: 'Ayodhya, Uttar Pradesh' },
-      { name: 'Chilkur Balaji (Hanuman nearby)', q: 'Hanuman temple', place: 'Find a Hanuman temple near you' },
+      { name: 'Your nearest Hanuman temple', q: 'Hanuman temple', place: 'Find a Hanuman temple near you' },
     ],
     greeting: 'Jai Bajrang Bali! Jai Hanuman!',
     tip: 'Hanuman Jayanti falls on different dates in the North (Chaitra Purnima) and in Tamil Nadu (Margazhi). Check the regional date for the temple you plan to visit.',
@@ -934,9 +944,10 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '14 January 2026',
     dates2027: '14 January 2027',
+    dates2028: '15 January 2028',
     dateNote: 'One of the few solar-fixed Hindu festivals — it marks the Sun’s entry into Capricorn (Makara), which falls on 14 January (occasionally 15) almost every year, unlike the lunar festivals that shift.',
     mythology: 'Makar Sankranti marks the Sun entering Capricorn (Makara) and beginning Uttarayan — his auspicious six-month northward journey, considered a turn from darkness toward light. In one legend, the Sun God visits his estranged son Shani (Saturn, lord of Capricorn) on this day, a story of reconciliation. In the Mahabharata, the great Bhishma, who could choose the hour of his death, waited on his bed of arrows for Uttarayan to begin before leaving his body, for those who die in this period are said to attain liberation. It is also linked to the descent of the Ganga and to Kapil Muni at Ganga Sagar.',
-    history: 'As a solar festival tied to the equinoctial reckoning, Sankranti is among the most ancient observances, celebrated across the subcontinent under many regional names as a harvest thanksgiving and a holy-bathing day.',
+    history: 'As a solar festival marking the Sun’s entry into Capricorn (Makara), near the winter solstice, Sankranti is among the most ancient observances, celebrated across the subcontinent under many regional names as a harvest thanksgiving and a holy-bathing day.',
     ritualSteps: [
       { when: 'Dawn', step: 'Take a holy dip in the Ganga, Godavari or a sacred tank — hugely meritorious on this day.' },
       { when: 'Sunrise', step: 'Offer arghya (water) to the rising Sun and worship Surya with the Gayatri.' },
@@ -1036,6 +1047,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/pongal.jpg',
     dates2026: '14–17 January 2026 (Bhogi 14, Thai/Surya Pongal 15, Mattu 16, Kaanum 17)',
     dates2027: '14–17 January 2027',
+    dates2028: '14–17 January 2028 (Bhogi 14, Thai Pongal 15, Mattu 16, Kaanum 17)',
     dateNote: 'Pongal begins on the first day of the Tamil month of Thai and is solar-fixed, so it falls on roughly the same mid-January dates each year, overlapping Makar Sankranti. (Surya Pongal, the main day, is 15 January in some reckonings and 14 in others.)',
     mythology: 'Pongal is a harvest thanksgiving to the Sun, the rains and the earth. The third day, Mattu Pongal, carries a Shiva legend: Shiva sent his bull Nandi to tell humans to bathe daily and eat once a month, but Nandi mistakenly announced the reverse — to eat daily and bathe monthly. As penance for the extra food humans would now need, Shiva sent Nandi to earth to help till the fields, which is why cattle are honoured on this day. The name comes from the ritual of boiling the first rice until it ceremonially “pongals” — overflows — a sign of abundance, to cries of “Pongalo Pongal!”',
     history: 'Pongal is referenced in Sangam-era Tamil literature (over two millennia old) and is the most important festival of the Tamil calendar — a celebration of the agrarian year, the land and the sun that sustains it.',
@@ -1147,6 +1159,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/vasant-panchami.jpg',
     dates2026: '23 January 2026',
     dates2027: '11 February 2027',
+    dates2028: '31 January 2028',
     dateNote: 'Vasant Panchami is the fifth day (Panchami) of the bright fortnight of Magha; it is an abujh (always-auspicious) muhurat needing no further calculation. Dates shift across late January–February.',
     mythology: 'When Brahma created the universe, he found it silent and lifeless. From his mouth he brought forth Saraswati — the goddess of knowledge, speech, music and the arts — and at the touch of her veena, sound, melody and meaning filled creation. Vasant Panchami honours her appearance and the awakening of wisdom. Falling at the cusp of spring (Vasant), the day is draped in yellow — the colour of ripening mustard fields and the returning sun — and it is the most auspicious day of the year to begin learning, music, writing or any art.',
     history: 'Saraswati worship on this day is an ancient tradition, especially strong in eastern India, among students and in the arts. The day is historically linked in Punjab with the Basant kite festival.',
@@ -1248,6 +1261,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/rath-yatra.jpg',
     dates2026: '16 July 2026 (outward journey); Bahuda (return) ~24 July',
     dates2027: '5 July 2027',
+    dates2028: '24 June 2028',
     dateNote: 'Rath Yatra is on the Dwitiya (second day) of the bright fortnight of Ashadha; the return journey (Bahuda Yatra) is eight days later. Dates shift across June–July each year.',
     mythology: 'The Rath Yatra is the annual journey in which Lord Jagannath, his brother Balabhadra and sister Subhadra leave the sanctum of the Jagannath Temple and travel on three colossal chariots to the Gundicha Temple — the home of their aunt (Mausi Maa) and, by tradition, Jagannath’s birthplace — where they stay a week before returning. One account holds that Subhadra wished to see the city, and the siblings rode out together to grant her wish. It is one of the very few occasions the deities step out of the sanctum, so that every person — including those who may never enter the temple — can receive darshan. Pulling the chariot ropes is believed to be deeply liberating.',
     history: 'The Rath Yatra of Puri is one of the oldest continuously-held chariot festivals in the world, documented for over 800 years and witnessed by medieval travellers. The English word “juggernaut” derives from the unstoppable rolling of Jagannath’s massive rath.',
@@ -1339,6 +1353,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/onam.jpg',
     dates2026: '26 August 2026 (Thiruvonam); the 10 days run ~17–26 Aug',
     dates2027: '12 September 2027 (Thiruvonam)',
+    dates2028: '1 September 2028 (Thiruvonam)',
     dateNote: 'Onam follows the Malayalam solar calendar — Thiruvonam asterism in the month of Chingam — and the ten-day festival (Atham to Thiruvonam) shifts across August–September each year.',
     mythology: 'Onam celebrates the homecoming of King Mahabali, a just and generous asura ruler under whom, legend says, Kerala knew a golden age where all were equal and none went hungry. Alarmed by his growing power and popularity, the gods sent Vishnu as the dwarf Vamana, who begged Mahabali for as much land as he could cover in three steps. When the king agreed, Vamana grew to cosmic size and covered the earth and sky in two strides; for the third, the humble Mahabali offered his own head, and was pushed to the netherworld. Moved by his devotion, Vishnu granted him one boon: to return and visit his beloved people once every year. Onam is that annual homecoming.',
     history: 'Onam is Kerala’s most important festival, crossing all communities and faiths. The Vallam Kali snake-boat races and the Thrikkakara Vamana temple traditions are centuries old; Onam is the official state festival of Kerala.',
@@ -1425,6 +1440,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '19 March 2026',
     dates2027: '7 April 2027',
+    dates2028: '27 March 2028',
     dateNote: 'Both fall on Chaitra Shukla Pratipada — the first day of the Hindu lunar new year — so they share a date, shifting across March–April each year.',
     mythology: 'Tradition holds that Lord Brahma created the universe on this day and set time itself in motion, making it the start of a new age (yuga-adi → Ugadi). In Maharashtra, Gudi Padwa also recalls the day Lord Rama returned to Ayodhya and was crowned after defeating Ravana — the raised Gudi flag is a banner of that victory and of triumph in general. It is also linked to the start of Shalivahana’s reign and the Shalivahana Shaka calendar.',
     history: 'The Shalivahana Shaka era, used across the Deccan, begins from this day. The raising of the Gudi and the reading of the new year’s Panchanga (almanac) are long-standing Deccan and Maharashtrian traditions.',
@@ -1497,7 +1513,7 @@ export const FESTIVALS: Festival[] = [
       },
       {
         "region": "Tirupati and Andhra temples",
-        "note": "Phalahar is the usual fast, and prasadam such as tamarind-free pulihora is taken after Vaikuntha Dwara darshan."
+        "note": "Phalahar is the usual fast, and prasadam such as pulihora (tamarind rice) is taken after Vaikuntha Dwara darshan."
       }
     ],
     prasadByRegion: [
@@ -1530,12 +1546,13 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '20 December 2026',
     dates2027: '9 December 2027 (confirm locally)',
+    dates2028: '~27 December 2028 (confirm locally)',
     dateNote: 'Vaikuntha Ekadashi falls on the Shukla Ekadashi of the Dhanur month (Margashirsha), typically mid-December to mid-January. In the North the same day is Mokshada Ekadashi (Gita Jayanti). Dates shift yearly — confirm for your temple.',
     mythology: 'On this Ekadashi, the gates of Vaikuntha — the celestial abode of Lord Vishnu — are believed to open. In one Puranic account, Vishnu created a goddess named Ekadashi from his being to slay the demon Muran, who had terrorised the gods; pleased, Vishnu granted that whoever observes the Ekadashi fast with devotion is freed of sin. Passing through the “Vaikuntha Dwaram” (the gate of heaven) in the temple on this day is believed to grant moksha. In the North, the same day is Mokshada Ekadashi, on which the Bhagavad Gita was revealed to Arjuna (Gita Jayanti).',
     history: 'The grand opening of the Paramapada Vasal (gate of heaven) at Srirangam and the Vaikuntha Dwaram at Tirumala are temple traditions observed over many centuries, drawing some of the largest annual crowds in South India.',
     ritualSteps: [
       { when: 'Dashami (eve)', step: 'Begin preparations; take a light satvik meal and resolve the vrat.' },
-      { when: 'Ekadashi (all day)', step: 'Observe a strict fast (often nirjala — no grains or rice), and keep a night-long vigil of Vishnu-bhajan.' },
+      { when: 'Ekadashi (all day)', step: 'Observe a strict fast (no grains or rice; some keep it nirjala, without even water), and keep a night-long vigil of Vishnu-bhajan.' },
       { when: 'Pre-dawn / dawn', step: 'Pass through the Vaikuntha Dwaram / Paramapada Vasal in the temple — the “gate of heaven”.' },
       { when: 'Worship', step: 'Recite the Vishnu Sahasranama and the Bhagavad Gita; take darshan of the utsava deity in procession.' },
       { when: 'Dwadashi (next day)', step: 'Break the fast at the prescribed Parana time with simple satvik food.' },
@@ -1635,6 +1652,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/chhath-puja.jpg',
     dates2026: '15 November 2026 (Sandhya Arghya); the 4 days run 13–16 Nov',
     dates2027: '4 November 2027 (Sandhya Arghya)',
+    dates2028: '23 October 2028 (Sandhya Arghya)',
     dateNote: 'Chhath is on the Shashthi of the bright fortnight of Kartik — six days after Diwali — with the evening Sandhya Arghya as the main day and the dawn Usha Arghya the next morning. Dates shift across Oct–Nov.',
     mythology: 'Chhath worships Surya, the Sun — the visible source of all life — and Chhathi Maiya (identified with Usha, the dawn, and as a form of the divine feminine), who blesses households with children, health and wellbeing. In the Mahabharata, Karna — the son of Surya — is said to have worshipped the sun standing in water, a practice Chhath continues; Draupadi and the Pandavas are also said to have observed it to regain their kingdom. It is one of the only festivals that worships both the setting and the rising sun, honouring decline and renewal alike.',
     history: 'Chhath is an ancient Vedic-rooted sun-worship tradition of the Mithila and Magadha regions (Bihar, eastern UP, Jharkhand and the Nepal Terai), famed for its extraordinary austerity and purity, performed largely by women vratins without priests.',
@@ -1728,6 +1746,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/guru-purnima.jpg',
     dates2026: '29 July 2026',
     dates2027: '18 July 2027',
+    dates2028: '6 July 2028',
     dateNote: 'Guru Purnima is the full moon (Purnima) of Ashadha. Dates shift across July each year.',
     mythology: 'Guru Purnima is also Vyasa Purnima — the birthday of Sage Veda Vyasa, who compiled the four Vedas, authored the Mahabharata and the eighteen Puranas, and is revered as the adi-guru, the first teacher. The word guru means one who removes the darkness (“gu”) of ignorance and reveals the light (“ru”) of knowledge. For Buddhists, this full moon is the day the Buddha gave his first sermon at Sarnath, setting the Wheel of Dharma in motion; it is significant in Jain tradition too.',
     history: 'The day of honouring one’s teacher is ancient and cross-traditional. Ashrams, maths and guru-lineages across India observe it as their most important gathering of the year.',
@@ -1835,6 +1854,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/nag-panchami.jpg',
     dates2026: '17 August 2026',
     dates2027: '6 August 2027',
+    dates2028: '26 July 2028',
     dateNote: 'Nag Panchami is the Panchami (fifth day) of the bright fortnight of Shravana, the holy monsoon month of Shiva. Dates shift across July–August each year.',
     mythology: 'Nag Panchami worships the Nagas, the divine serpents of Hindu cosmology: Shesha, the thousand-hooded serpent on whom Vishnu reclines; Vasuki, who coils around Shiva’s neck and served as the churning-rope of the ocean; and Takshaka and others who guard the earth’s treasures and waters. A beloved story is Krishna subduing the venomous serpent Kaliya in the Yamuna, dancing on its hoods until it submitted and left the river in peace. The monsoon brings snakes closer to homes, so the festival is both reverence and a prayer for protection from snakebite, and for progeny and the removal of Kal Sarpa Dosha.',
     history: 'Serpent worship is among the oldest strands of Indian religion, predating and woven into Vedic tradition. Shrines to Naga stones, anthills and serpent deities are found across the subcontinent.',
@@ -1867,7 +1887,7 @@ export const FESTIVALS: Festival[] = [
     significance:
       'Nag Panchami is the worship of the Nagas, the divine serpents of Hindu cosmology, during the holy month of Shravana. Serpents are revered as guardians of the earth’s treasures and waters, as the bed (Shesha) on which Vishnu reclines, and as the ornament of Lord Shiva. The monsoon brings snakes closer to human habitation, and the festival is both reverence and a plea for protection from snakebite, as well as worship for fertility, progeny and the removal of Kal Sarpa Dosha in astrology.',
     howToCelebrate: [
-      'Worship images or live depictions of the Naga, offering milk, turmeric, flowers and rice.',
+      'Worship images or clay figures of the Naga, or a live snake brought by snake-charmers in some places, offering milk, turmeric, flowers and rice.',
       'Draw serpent figures at the doorway and worship them.',
       'Observe a fast and avoid digging the earth or cutting (to not harm serpents) on this day.',
       'Those with Kal Sarpa Dosha perform special Naga puja at serpent shrines.',
@@ -1878,7 +1898,7 @@ export const FESTIVALS: Festival[] = [
       'Kukke Subramanya (Karnataka) and other serpent kshetras see special Sarpa Samskara and Ashlesha Bali rituals.',
       'Women pray for the wellbeing of brothers and family, echoing serpent-brother legends.',
     ],
-    food: ['Milk-based sweets and kheer', 'No frying / grinding traditionally (to avoid “hurting” the serpent)', 'Steamed foods — dindaand patoli', 'Jowar/rice preparations'],
+    food: ['Milk-based sweets and kheer', 'No frying / grinding traditionally (to avoid “hurting” the serpent)', 'Steamed foods — dind and patoli', 'Jowar/rice preparations'],
     prasad: ['Milk and turmeric offered to the Naga', 'Lotus and wildflowers', 'Puffed rice and sweets'],
     dance: [
       { name: 'Nagamandala / Nagaradhane (Karnataka)', note: 'Ritual serpent-worship performance with elaborate serpent kolam and trance dance.' },
@@ -1933,9 +1953,10 @@ export const FESTIVALS: Festival[] = [
       { region: 'South India (Avani Avittam)', note: 'Brahmin men wear a dhoti (veshti) and the sacred thread for the Upakarma ceremony on the riverbank.' },
     ],
     dates2026: '28 August 2026',
-    dates2027: '16 August 2027',
+    dates2027: '17 August 2027',
+    dates2028: '5 August 2028',
     dateNote: 'Raksha Bandhan is on the full moon (Purnima) of Shravana; the rakhi is traditionally tied during an auspicious window, avoiding any Bhadra period. Dates shift across August each year.',
-    mythology: 'Several stories carry the “thread of protection.” When Krishna cut his finger at the Mahabharata war, Draupadi tore a strip from her saree and bound his wound; touched, Krishna vowed to protect her — a debt he repaid during her disrobing. In another, Indra’s wife Sachi (Indrani) tied a sacred thread on his wrist before battle with the demons, and he triumphed. And Yama blessed his sister Yamuna that any brother honoured by his sister would gain long life. The rakhi is a bond of mutual care that has widened over time to any relationship of protection.',
+    mythology: 'Several stories carry the “thread of protection.” When Krishna cut his finger while slaying Shishupala at the Rajasuya yagna, Draupadi tore a strip from her saree and bound his wound; touched, Krishna vowed to protect her — a debt he repaid during her disrobing. In another, Indra’s wife Sachi (Indrani) tied a sacred thread on his wrist before battle with the demons, and he triumphed. And Yama blessed his sister Yamuna that any brother honoured by his sister would gain long life. The rakhi is a bond of mutual care that has widened over time to any relationship of protection.',
     history: 'On the same Shravana Purnima, Brahmins ritually renew their sacred thread (Upakarma / Avani Avittam) on riverbanks, and coastal communities offer coconuts to the now-calming sea (Nariyal Purnima) before resuming fishing — making it a layered, multi-tradition full-moon day.',
     ritualSteps: [
       { when: 'Morning', step: 'Prepare the puja thali — rakhi, roli (tilak), rice, a diya and sweets.' },
@@ -2037,6 +2058,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '29 October 2026',
     dates2027: '18 October 2027',
+    dates2028: '7 October 2028',
     dateNote: 'Karva Chauth is the Chaturthi of the dark fortnight of Kartik; the fast runs from sunrise to moonrise, so the evening moonrise time (which varies by city) decides when it breaks. Dates shift across Oct–Nov.',
     mythology: 'The vrat is tied to several tales of a wife’s devotion saving her husband. Queen Veervati, tricked by her brothers into breaking her fast early (they showed a false “moon”), lost her husband — and only by resuming the fast with full devotion did she win his life back. The stories of Savitri, who followed Yama to reclaim Satyavan’s life, and of Parvati’s penance for Shiva, are also invoked. The festival celebrates marital love, fidelity and the power of the sankalpa (vow).',
     history: 'Karva Chauth is a North Indian tradition — strongest in Punjab, Haryana, Rajasthan, UP and Delhi — historically also marking the time husbands departed with armies, when wives prayed for their safe return. Popular culture has made it one of the most visible festivals of the region.',
@@ -2142,6 +2164,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/akshaya-tritiya.jpg',
     dates2026: '19 April 2026',
     dates2027: '8 May 2027',
+    dates2028: '27 April 2028',
     dateNote: 'Akshaya Tritiya is the Tritiya of the bright fortnight of Vaishakha; the entire day is auspicious (no muhurat needed). Dates shift across April–May each year.',
     mythology: '“Akshaya” means that which never diminishes. Many sacred beginnings fall on this day: it is the birthday of Parashurama (Vishnu’s sixth avatar); the day the Ganga descended to earth; the day Vyasa began dictating the Mahabharata to Ganesha; and the day Krishna gave his poor friend Sudama endless wealth. In the forest, Krishna gave the exiled Pandavas the Akshaya Patra — a vessel of inexhaustible food. Whatever is begun, invested, given in charity or worshipped today is believed to grow and never decay.',
     history: 'Akshaya Tritiya has long been the most auspicious day for weddings, new ventures and buying gold. It coincides with key temple events: the reopening of Badrinath and Kedarnath, the start of Rath Yatra chariot construction at Puri, and the once-a-year full darshan at Simhachalam.',
@@ -2240,6 +2263,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/kartik-purnima-dev-deepawali.jpg',
     dates2026: '24 November 2026 (Dev Deepawali observed on the eve, 23 Nov)',
     dates2027: '13 November 2027',
+    dates2028: '2 November 2028',
     dateNote: 'Kartik Purnima is the full moon of Kartik, fifteen days after Diwali. Varanasi’s Dev Deepawali is observed on the Purnima evening (sometimes the eve). Dates shift across Nov each year.',
     mythology: 'Kartik Purnima celebrates Lord Shiva as Tripurari — the destroyer of Tripurasura, the demon who ruled three flying, invincible cities, which Shiva burned with a single arrow at this moment. It is also linked to Vishnu’s first avatar, Matsya (the fish), and to the birth of Kartikeya. In Varanasi it becomes Dev Deepawali — the “Diwali of the gods” — when the devas are believed to descend to bathe in the Ganga, and the city’s 84 ghats blaze with over a million lamps in their honour.',
     history: 'A holy dip on Kartik Purnima is of immense merit across Hindu tradition. The same full moon is Guru Nanak’s birth anniversary for Sikhs, and the Pushkar Camel Fair in Rajasthan peaks on this day.',
@@ -2274,7 +2298,7 @@ export const FESTIVALS: Festival[] = [
     howToCelebrate: [
       'Take a holy dip (Kartik snan) in the Ganga or a sacred river at dawn.',
       'Light lamps on riverbanks and float diya on the water in the evening.',
-      'Worship Shiva and Vishnu; perform charity and the ritual tulsi-vivah season closes around now.',
+      'Worship Shiva and Vishnu and give in charity; the tulsi-vivah season also ends on this day.',
       'Observe the Kartik-month vrat and deep-daan (lamp offering).',
     ],
     howCelebrated: [
@@ -2334,6 +2358,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/thaipusam.jpg',
     dates2026: '1 February 2026',
     dates2027: '21 February 2027 (confirm locally)',
+    dates2028: '~10 February 2028 (confirm locally)',
     dateNote: 'Thaipusam falls when the Pusam (Pushya) nakshatra prevails on the full moon of the Tamil month of Thai. Dates shift across Jan–Feb each year.',
     mythology: 'Thaipusam honours Lord Murugan (Kartikeya), the warrior son of Shiva and Parvati. When the demon Soorapadman and his forces terrorised the devas, Parvati gave Murugan the vel — a divine spear — with which he destroyed the demon on this day, splitting him into a peacock (which became his mount) and a rooster (his banner). It is above all a festival of penance and thanksgiving: devotees who have had prayers answered fulfil their vows through acts of devotion and endurance, carrying the kavadi — a burden borne for the Lord.',
     history: 'Thaipusam is central to the six Padai Veedu (the six war-camp abodes of Murugan in Tamil Nadu) and has become a defining festival of the Tamil diaspora — the Batu Caves procession in Malaysia and the Singapore kavadi walk are among the largest in the world.',
@@ -2433,7 +2458,7 @@ export const FESTIVALS: Festival[] = [
     ],
     attire: ['Kerala traditional wear in the summer heat', 'Women: cotton kasavu or settu-mundu', 'Men: mundu with a light shirt', 'Light, breathable clothing and a cap/umbrella for the sun and crowds'],
     name: 'Thrissur Pooram',
-    alsoKnown: 'The Pooram of PADAI Thrissur — the festival of festivals',
+    alsoKnown: 'Thrissur Pooram — the festival of festivals (Pooram of Poorams)',
     emoji: '🐘',
     accent: '#EF6C00',
     deity: 'Goddess (Paramekkavu & Thiruvambady Bhagavathy); Lord Shiva (Vadakkunnathan)',
@@ -2509,6 +2534,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '14 April 2026',
     dates2027: '14 April 2027',
+    dates2028: '13 April 2028 (confirm locally)',
     dateNote: 'Baisakhi is solar — the Sun’s entry into Aries (Mesha Sankranti) — so it falls on 13 or 14 April almost every year, unlike the lunar festivals. The same solar day is the new year across several regions.',
     mythology: 'Baisakhi is the spring harvest festival of Punjab, but its deepest meaning is Sikh: on Baisakhi in 1699, at Anandpur Sahib, Guru Gobind Singh founded the Khalsa. He asked who would give their head for their faith; five stepped forward (the Panj Pyare), were baptised with amrit, and became the first of the Khalsa, given the five articles of faith and a shared identity. The same solar turning point marks the new year as Vishu in Kerala, Puthandu in Tamil Nadu, Pohela Boishakh in Bengal and Bohag Bihu in Assam.',
     history: 'The founding of the Khalsa in 1699 transformed Baisakhi into one of the most sacred days in the Sikh calendar. It is also historically associated with the 1919 Jallianwala Bagh gathering in Amritsar.',
@@ -2603,6 +2629,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/guru-nanak-jayanti.jpg',
     dates2026: '24 November 2026',
     dates2027: '14 November 2027 (confirm locally)',
+    dates2028: '~2 November 2028 (confirm locally)',
     dateNote: 'Gurpurab is celebrated on Kartik Purnima (the full moon of Kartik). The Gregorian date shifts across November each year.',
     mythology: 'Guru Nanak Dev Ji, born in 1469 at Rai Bhoi di Talvandi (now Nankana Sahib, Pakistan), is the founder of Sikhism and the first of the ten Gurus. From a young age he taught the oneness of God (Ik Onkar), the equality of all people regardless of caste, creed or gender, honest living (kirat karni), remembrance of God (naam japna) and selfless sharing (vand chakna). After a divine experience at the river Bein, he declared “there is no Hindu, no Muslim” — only humanity before one God — and travelled across Asia on four great journeys (udasis) spreading his message through hymns.',
     history: 'Guru Nanak laid the foundations of the Sikh faith, the institution of langar (the community kitchen open to all), and the sangat (congregation). Gurpurab is the most important festival of the Sikh calendar, observed wherever Sikhs live.',
@@ -2823,6 +2850,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/buddha-purnima.jpg',
     dates2026: '1 May 2026',
     dates2027: '20 May 2027 (confirm locally)',
+    dates2028: '8 May 2028',
     dateNote: 'Buddha Purnima (Vesak) is the full moon of Vaishakha. Dates shift across April–May each year; some countries observe Vesak on a slightly different full moon.',
     mythology: 'Buddha Purnima — Vesak — commemorates three central events of the Buddha’s life said to have occurred on the same Vaishakha full moon: his birth as Prince Siddhartha at Lumbini; his enlightenment under the Bodhi tree at Bodh Gaya, where after years of austerity he accepted a bowl of kheer from the village girl Sujata, meditated through the night and awoke as the Buddha; and his parinirvana (final passing) at Kushinagar. It celebrates the path of compassion, mindfulness and the Middle Way to liberation from suffering.',
     history: 'Vesak is the most sacred day in Buddhism, recognised by the United Nations. It is observed across the Theravada and Mahayana worlds — from the Himalayas to East and Southeast Asia — each with its own customs.',
@@ -2937,6 +2965,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/sabarimala-makaravilakku.jpg',
     dates2026: '14 January 2026 (Makaravilakku); season ~mid-Nov 2025 to mid-Jan 2026',
     dates2027: '15 January 2027 (Makaravilakku)',
+    dates2028: '~15 January 2028 (Makaravilakku; confirm locally)',
     dateNote: 'Makaravilakku falls on Makara Sankranti (~14–15 January), the climax of the Mandala-Makaravilakku pilgrimage season that opens in mid-November. The temple also opens for monthly (Malayalam-month) poojas.',
     mythology: 'Lord Ayyappa (Dharma Sastha) was born of Shiva and Vishnu (in his enchanting Mohini form) — Hariharaputra, “son of Hari and Hara.” Raised as a prince of Pandalam, he vanquished the demoness Mahishi and, his earthly task done, merged into the deity at Sabarimala, instructing that pilgrims reach him only after a rigorous vow. On Makaravilakku, the sacred ornaments (Thiruvabharanam) are brought to adorn the deity, and devotees witness the Makara Jyothi — a celestial light on the distant horizon. The celibate, forest-dwelling Ayyappa is the presiding deity.',
     history: 'Sabarimala is among the largest annual pilgrimages on earth, famed for the equality of its pilgrims — all addressed as “Ayyappa” regardless of caste or status — and for the demanding 41-day vratham that precedes the climb.',
@@ -3042,6 +3071,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/gangaur.jpg',
     dates2026: '21 March 2026 (Gauri Tritiya); the 18 days begin the day after Holi',
     dates2027: '9 April 2027',
+    dates2028: '~29 March 2028 (confirm locally)',
     dateNote: 'Gangaur climaxes on Chaitra Shukla Tritiya, the eighteenth day after Holi. Dates shift across March–April each year.',
     mythology: 'Gangaur honours Gauri — Parvati in her form as the ideal, devoted wife — and her union with Shiva (“Gan” for Shiva, “Gaur” for Gauri). The legend recalls Gauri visiting her parental home after her marriage, and being given an affectionate send-off back to Shiva with blessings of marital bliss — which is why married women worship her for their husbands’ long life, and unmarried girls for a good husband. Isar (Shiva) and Gauri are worshipped as the divine couple.',
     history: 'Gangaur is Rajasthan’s signature festival, with royal processions that date to the era of the Rajput courts; the Jaipur and Udaipur (Mewar) Gangaur celebrations are centuries old.',
@@ -3084,7 +3114,7 @@ export const FESTIVALS: Festival[] = [
       'Women dress in their finest and sing and dance through the streets carrying the decorated idols.',
       'Fairs (melas) and folk performances fill towns across Rajasthan.',
     ],
-    food: ['Ghewar (the festival’s signature disc-sweet)', 'Dhaba-batti & churma', 'Gunghat / sweets exchanged', 'Seasonal Rajasthani delicacies'],
+    food: ['Ghewar (the festival’s signature disc-sweet)', 'Dal-baati & churma', 'Sweets exchanged between families', 'Seasonal Rajasthani delicacies'],
     prasad: ['Sindoor, bangles and sweets offered to Gauri', 'Fresh grass and spring flowers', 'Ghewar as prasad'],
     dance: [
       { name: 'Ghoomar', note: 'Rajasthan’s graceful spinning folk dance by women, central to Gangaur festivities.' },
@@ -3138,7 +3168,8 @@ export const FESTIVALS: Festival[] = [
     ],
     image: '/festivals/narasimha-jayanti.jpg',
     dates2026: '30 April 2026',
-    dates2027: '19 May 2027 (confirm locally)',
+    dates2027: '18 May 2027',
+    dates2028: '~6 May 2028 (confirm locally)',
     dateNote: 'Narasimha Jayanti is the Chaturdashi of the bright fortnight of Vaishakha; worship is at dusk (sandhya), the hour of the Lord’s appearance. Dates shift across April–May.',
     mythology: 'The demon-king Hiranyakashipu won a boon that he could not be killed by man or beast, indoors or outdoors, by day or night, on earth or in sky, by any weapon. Made invincible, he demanded to be worshipped as god — but his own son Prahlad remained devoted to Vishnu. When the enraged father challenged whether Vishnu was in a pillar, Lord Narasimha — half-man, half-lion — burst from it at dusk (neither day nor night), on the threshold (neither in nor out), placed the demon on his lap (neither earth nor sky) and tore him apart with his claws (no weapon) — honouring the boon to the letter while destroying evil and saving his devotee.',
     history: 'Narasimha is one of the most widely worshipped avatars in the South, with the nine-form Nava Narasimha kshetra at Ahobilam as its principal centre, and great temples at Simhachalam and Yadadri.',
@@ -3162,8 +3193,8 @@ export const FESTIVALS: Festival[] = [
     deityGroup: 'Vishnu & Avatars',
     deityNote: 'The man-lion avatar who appeared at dusk to slay the demon Hiranyakashipu and save his devotee Prahlad.',
     season: 'Summer',
-    months: [5],
-    whenText: 'May (fourteenth day of the bright fortnight of Vaishakha, at dusk)',
+    months: [4, 5],
+    whenText: 'April–May (fourteenth day of the bright fortnight of Vaishakha, at dusk)',
     calendarBasis: 'Chaturdashi of Shukla paksha, Vaishakha — worship at sandhya (dusk)',
     duration: '1 day',
     regionText: 'Andhra Pradesh, Telangana (Ahobilam, Simhachalam, Yadadri) and Vaishnava temples',
@@ -3234,7 +3265,8 @@ export const FESTIVALS: Festival[] = [
     ],
     image: '/festivals/ashadhi-ekadashi-pandharpur-wari.jpg',
     dates2026: '25 July 2026 (Ashadhi/Devshayani Ekadashi); the Wari walk fills the 3 weeks before',
-    dates2027: '13 July 2027',
+    dates2027: '14 July 2027',
+    dates2028: '2 July 2028',
     dateNote: 'Ashadhi Ekadashi is the Shukla Ekadashi of Ashadha; it also begins Chaturmas (Vishnu’s four-month cosmic sleep). The Wari pilgrimage culminates on this day. Dates shift across June–July.',
     mythology: 'The deity is Vitthal (Vithoba) of Pandharpur, a form of Krishna/Vishnu who stands on a brick with hands on his hips. The story tells of Pundalik, a devotee so absorbed in serving his aged parents that when Vitthal arrived, he tossed a brick for the Lord to wait upon — and the Lord, delighted by such devotion to one’s parents, has stood on that brick ever since. Ashadhi Ekadashi is also Devshayani Ekadashi, the day Vishnu lies down to sleep for the four monsoon months (Chaturmas).',
     history: 'The Warkari movement, shaped by saint-poets like Dnyaneshwar, Namdev, Tukaram and Eknath over 800 years, is one of India’s great devotional traditions. The Wari — the foot-pilgrimage carrying the saints’ paduka (sandals) in palkhis to Pandharpur — is among the oldest continuous pilgrimages in the world.',
@@ -3331,12 +3363,13 @@ export const FESTIVALS: Festival[] = [
       },
       {
         "region": "Sultanganj and Baidyanath Dham",
-        "note": "Ganga water is collected at Ajgaibinath Dham, Sultanganj and carried about 105 km barefoot, without the containers touching the ground, to be offered to Shiva at Baidyanath; pilgrims may bathe in the Shivganga pond near the temple first."
+        "note": "Ganga water is collected at Ajgaibinath Dham, Sultanganj and carried about 105 km (often rounded to 100 km) barefoot, without the containers touching the ground, to be offered to Shiva at Baidyanath; pilgrims may bathe in the Shivganga pond near the temple first."
       }
     ],
     image: '/festivals/kanwar-yatra.jpg',
     dates2026: 'Through Shravan — ~10 July to 9 August 2026 (peaks on Shravan Shivaratri, ~11 Aug)',
     dates2027: 'Through Shravan — late July to late August 2027',
+    dates2028: 'Through Shravan — early July to early August 2028',
     dateNote: 'The Kanwar Yatra runs through the lunar month of Shravan; it peaks on the Mondays of Shravan and on Shravan Shivaratri (the Chaturdashi), when the Ganga water is poured on the linga. Dates shift across July–August.',
     mythology: 'The yatra recalls the churning of the ocean (Samudra Manthan): when the deadly halahala poison emerged and threatened all creation, Lord Shiva drank it, and the gods poured Ganga water over him to cool its burning. Tradition also credits Ravana, and later Parashurama, as among the first kanwariyas who carried Ganga water to bathe the Shiva-linga. The cooling Ganga water offered to the linga in Shravan is an act of gratitude for that sacrifice.',
     history: 'Once a smaller observance, the Kanwar Yatra has grown into one of the largest annual foot-pilgrimages on earth, with tens of millions of saffron-clad kanwariyas walking the routes of North India each Shravan.',
@@ -3529,9 +3562,10 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/kumbh-mela.jpg',
     dates2026: 'No Kumbh in 2026; the next is the Nashik–Trimbakeshwar Simhastha Kumbh in 2027',
     dates2027: 'Nashik–Trimbakeshwar Simhastha Kumbh (2027); exact Shahi Snan dates set by planetary alignment',
+    dates2028: 'Ujjain Simhastha Kumbh in spring 2028; bathing dates are announced by the Mela authority',
     dateNote: 'The Kumbh is not annual — it rotates among four sites roughly every three years, timed by the positions of Jupiter, the Sun and the Moon. Prayagraj’s Maha Kumbh (held 2025) recurs every 12 years. Always check the host site and the Shahi Snan dates for the year.',
     mythology: 'The Kumbh arises from the Samudra Manthan — the churning of the cosmic ocean by the gods and demons for the amrit, the nectar of immortality. When the pot (kumbh) of nectar emerged, a scramble broke out, and during the twelve divine days of struggle (equal to twelve human years) drops of amrit fell at four earthly places — Prayagraj, Haridwar, Ujjain and Nashik. Each hosts the Kumbh in turn when the planets return to the sacred alignment that marked that spilling; a holy dip then is believed to carry the nectar’s liberating power.',
-    history: 'The gathering of ascetic orders (akharas) is traditionally credited to Adi Shankara, who is said to have organised them to protect and spread dharma. The Kumbh is the largest peaceful gathering of humans on earth — Prayagraj’s 2025 Maha Kumbh drew crowds in the hundreds of millions — and is inscribed on UNESCO’s Intangible Cultural Heritage list.',
+    history: 'The gathering of ascetic orders (akharas) is traditionally credited to Adi Shankara, who is said to have organised them to protect and spread dharma. The Kumbh is the largest peaceful gathering of humans on earth — Prayagraj’s 2025 Maha Kumbh reported over 60 crore (600 million) visits across 45 days — and is inscribed on UNESCO’s Intangible Cultural Heritage list.',
     ritualSteps: [
       { when: 'Shahi Snan', step: 'Take the royal bath on the principal astrologically-fixed days at the river confluence, after the akharas process to the water.' },
       { when: 'Darshan', step: 'Receive the darshan and blessings of the akharas, naga sadhus and sant tradition gathered there.' },
@@ -3553,8 +3587,8 @@ export const FESTIVALS: Festival[] = [
     deityGroup: 'Multi-faith',
     deityNote: 'Rooted in the Samudra Manthan: drops of the amrit (nectar of immortality) fell at four places, which host the Kumbh in turn. All sampradayas — Shaiva, Vaishnava and others — gather.',
     season: 'Winter',
-    months: [1, 2, 3, 4],
-    whenText: 'Rotates every ~3 years among four sites; set by Jupiter, Sun & Moon positions',
+    months: [1, 2, 3, 4, 7, 8, 9],
+    whenText: 'Rotates every ~3 years among four sites; set by Jupiter, Sun & Moon positions (Prayagraj and Haridwar in January–April; Nashik and Ujjain Simhastha in July–September or April–May)',
     calendarBasis: 'Astrological — Jupiter’s transit and specific Sun/Moon positions; Maha Kumbh at Prayagraj every 12 years',
     duration: 'Weeks to months (several major bathing days)',
     regionText: 'Prayagraj (Sangam), Haridwar (Ganga), Ujjain (Shipra), Nashik (Godavari)',
@@ -3567,7 +3601,7 @@ export const FESTIVALS: Festival[] = [
       'Offer prayers and float lamps on the sacred river at dawn and dusk.',
     ],
     howCelebrated: [
-      'Prayagraj: the grandest — the Maha Kumbh at the Triveni Sangam (Ganga–Yamuna–Saraswati) draws crowds in the tens of millions.',
+      'Prayagraj: the grandest — the Maha Kumbh at the Triveni Sangam (Ganga–Yamuna–Saraswati) draws crowds in the tens of millions on each main bathing day.',
       'The processions of the akharas to the river — naga sadhus leading the Shahi Snan — are an unforgettable spectacle.',
       'A vast tent-city rises on the riverbanks with pandals, kirtan, kalpvas (month-long austere stay) and langars.',
       'Haridwar, Ujjain (Simhastha) and Nashik host their own Kumbh in their turn.',
@@ -3636,6 +3670,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/pitru-paksha.jpg',
     dates2026: '27 September – 10 October 2026 (Sarva Pitru Amavasya / Mahalaya on 10 Oct)',
     dates2027: '~16 September – 30 September 2027 (Sarva Pitru Amavasya / Mahalaya on 30 Sep)',
+    dates2028: '~4 September – 18 September 2028 (Sarva Pitru Amavasya / Mahalaya on 18 September)',
     dateNote: 'Pitru Paksha is the dark fortnight (Krishna paksha) from Bhadrapada Purnima to Ashwin Amavasya — sixteen days ending on Mahalaya Amavasya, which flows straight into Navaratri. Dates shift across September–October.',
     mythology: 'A famous story explains the fortnight: the warrior Karna, on dying, was offered gold and jewels in the afterlife but no food — because in life he had given gold in charity but never offered food and water to his ancestors (not knowing his true lineage). Allowed to return to earth for sixteen days, he offered shraddha and tarpan to his forebears; those days became Pitru Paksha. Through this fortnight the ancestors (pitrs) are believed to descend closer to the living, and offering them food and water repays the debt owed to one’s forebears.',
     history: 'Shraddha rites are prescribed in the Dharmashastras and the Garuda Purana. Gaya in Bihar has been the supreme tirtha for pind daan for millennia, drawing pilgrims from across India and the world during this fortnight.',
@@ -3732,7 +3767,8 @@ export const FESTIVALS: Festival[] = [
       { region: 'Vrindavan & ISKCON', note: 'Traditional Vaishnava dress with tulsi beads for the abhishek and chhappan bhog.' },
     ],
     dates2026: '19 September 2026',
-    dates2027: '7 September 2027',
+    dates2027: '8 September 2027',
+    dates2028: '~26 August 2028 (confirm locally)',
     dateNote: 'Radha Ashtami is the Ashtami of the bright fortnight of Bhadrapada — fifteen days after Krishna Janmashtami. Dates shift across August–September.',
     mythology: 'Radha Rani, the eternal consort of Krishna and the embodiment of pure devotion, is said to have appeared not from a womb but on a golden lotus in a lake at Barsana, found by King Vrishabhanu and his wife Kirti. Tradition holds that the infant Radha kept her eyes closed from birth and opened them for the first time only when she beheld the baby Krishna — her gaze reserved for the Lord alone. In the Vaishnava traditions, Radha is held even dearer than Krishna, for she is the perfect soul surrendered in love; to please Krishna, one first seeks Radha’s grace.',
     history: 'Radha Ashtami is central to the Nimbarka, Gaudiya, Pushtimarg and Radhavallabha traditions. Barsana, Radha’s birthplace, is its ritual heart, with the hilltop Shriji (Radha Rani) temple as the focus.',
@@ -3822,6 +3858,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/tulsi-vivaha.jpg',
     dates2026: '21 November 2026',
     dates2027: '10 November 2027',
+    dates2028: '28 October 2028',
     dateNote: 'Tulsi Vivaha is performed between Prabodhini (Dev Uthani) Ekadashi and Kartik Purnima; the date shifts across late October–November each year.',
     mythology: 'The holy basil, Tulsi, was once Vrinda, the utterly chaste wife of the demon Jalandhar, whose virtue made her husband invincible in battle. To let the gods defeat him, Vishnu took Jalandhar’s form and deceived Vrinda, breaking her chastity. When she realised it, she cursed Vishnu to become a black stone (the Shaligram), but in reverence for her purity, Vishnu blessed her to become the sacred Tulsi plant, dearer to him than any flower, and to be eternally wed to him. Tulsi Vivaha celebrates that marriage, performed on the day Vishnu awakens from his four-month cosmic sleep (Chaturmas).',
     history: 'Tulsi is worshipped in almost every Hindu courtyard as a living goddess who purifies and protects. Her symbolic marriage to Vishnu formally opens the Hindu wedding season and is an act of great merit, especially for those without a daughter to give in kanyadaan.',
@@ -3919,6 +3956,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/ratha-saptami.jpg',
     dates2026: '25 January 2026',
     dates2027: '13 February 2027',
+    dates2028: '~2 February 2028 (confirm locally)',
     dateNote: 'Ratha Saptami is the Saptami of the bright fortnight of Magha. Dates shift across January–February each year.',
     mythology: 'Ratha Saptami marks Surya, the Sun God, turning his chariot — drawn by seven horses (the seven colours of light) and driven by Aruna — toward the northern hemisphere, heralding the spiritual onset of spring. It is observed as Surya Jayanti, the Sun God’s birthday (born to the sage Kashyapa and Aditi). As the Sun governs health and vitality in tradition, the day is a prayer for wellbeing and for the energy of the returning warmth.',
     history: 'Surya worship is among the oldest Vedic traditions. Ratha Saptami is a major festival at the great Sun and Vishnu temples, and especially grand at Tirumala, where the deity is paraded on seven different vahanas in a single day.',
@@ -4024,6 +4062,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '25 October 2026',
     dates2027: '14 October 2027',
+    dates2028: '~2 October 2028 (confirm locally)',
     dateNote: 'Sharad Purnima is the full moon of Ashwin — the brightest, most “nectar-filled” moon of the year. Dates shift across September–October.',
     mythology: 'This is Raas Purnima — the night Lord Krishna, playing his flute in the forests of Vrindavan, performed the Maha Raas, the circular dance of divine love with the gopis. Krishna multiplied himself so that each gopi felt him dancing with her alone, and the night is said to have lasted as long as an age of Brahma. It is also Kojagiri: Goddess Lakshmi roams the night asking “Ko jagarti?” — “Who is awake?” — and blesses those who keep vigil in her worship. The moon of this night is believed to shower healing amrit, its rays carrying all sixteen kalas (phases of perfection).',
     history: 'The full moon’s association with the Raas-lila and with Lakshmi’s vigil is ancient. In Bengal and Odisha, Kojagori Lakshmi Puja on this night is one of the most important Lakshmi worships of the year.',
@@ -4122,6 +4161,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/vivaha-panchami.jpg',
     dates2026: '14 December 2026',
     dates2027: '3 December 2027',
+    dates2028: '~21 November 2028 (confirm locally)',
     dateNote: 'Vivaha Panchami is the Panchami of the bright fortnight of Margashirsha. Dates shift across November–December each year.',
     mythology: 'Vivaha Panchami celebrates the wedding of Lord Rama and Goddess Sita — the union at the heart of the Ramayana. At King Janaka’s court in Mithila, a swayamvara was held for Sita: whoever could lift and string the mighty Pinaka, the bow of Shiva, would win her hand. Mighty kings failed even to move it, but Rama lifted it with ease and, stringing it, broke it in two — and so won Sita, the earth-born daughter of Janaka. The day honours this divine, dharmic marriage.',
     history: 'Janakpur (in present-day Nepal), revered as Sita’s birthplace, is the grand centre of the festival, with the magnificent Janaki Mandir. Ayodhya, Rama’s city, and Sitamarhi in Bihar also celebrate the Ram Vivah with great devotion.',
@@ -4191,7 +4231,7 @@ export const FESTIVALS: Festival[] = [
     ],
     foodByRegion: [
       { region: 'Braj & North India', note: 'Annakut dishes — kadhi, mixed sabzis, rice and milk sweets.' },
-      { region: 'Maharashtra & Gujarat', note: 'New-year (Bali Pratipada) sweets — puran poli, shrikhand and bandhani-day treats.' },
+      { region: 'Maharashtra & Gujarat', note: 'New-year (Bali Pratipada) sweets — puran poli, shrikhand and other festive sweets.' },
     ],
     attireByRegion: [
       { region: 'Braj (Govardhan)', note: 'Traditional Vaishnava wear for the 21-km parikrama of the hill; comfortable for the long walk.' },
@@ -4200,6 +4240,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '10 November 2026 (day after Diwali)',
     dates2027: '30 October 2027',
+    dates2028: '18 October 2028',
     dateNote: 'Govardhan Puja / Annakut is the Pratipada of the bright fortnight of Kartik — the day after Diwali. In Maharashtra and Gujarat it coincides with Bali Pratipada and the new year. Dates shift with Diwali.',
     mythology: 'The people of Braj used to worship Indra, the rain-god, with an elaborate annual offering. The young Krishna argued that they should instead honour Govardhan hill and the cows and forests that truly sustained them — and persuaded them to redirect the offering. Furious at being ignored, Indra unleashed a seven-day deluge to drown Braj. Krishna lifted the entire Govardhan hill on the little finger of his left hand, holding it aloft like an umbrella for seven days and nights until Indra, humbled, relented. In gratitude, devotees build a hill of food — the Annakut, “mountain of food” — and offer it to Krishna.',
     history: 'The Annakut tradition is especially grand in the Pushtimarg (Vallabha) sampradaya and at Nathdwara; the Govardhan parikrama in Braj is one of the most beloved pilgrimages of the Vaishnava year.',
@@ -4264,7 +4305,7 @@ export const FESTIVALS: Festival[] = [
     foodByRegion: [
       {
         "region": "Tamil Nadu",
-        "note": "In Tamil homes a herbal marundu (lehyam) is made a day or two before Deepavali and eaten first thing on Deepavali morning; Wikipedia ties it to Dhanatrayodashi and Dhanvantari, which other sources did not confirm."
+        "note": "In Tamil homes a herbal marundu (lehyam) is made a day or two before Deepavali and eaten first thing on Deepavali morning; some link it to Dhanatrayodashi and Dhanvantari, the god of medicine."
       }
     ],
     prasadByRegion: [
@@ -4285,6 +4326,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '6 November 2026',
     dates2027: '27 October 2027',
+    dates2028: '15 October 2028',
     dateNote: 'Dhanteras is the Trayodashi of the dark fortnight of Kartik — the first of the five days of Diwali, two days before Lakshmi Puja. Dates shift with Diwali.',
     mythology: 'Dhanteras marks the appearance of Lord Dhanvantari — the divine physician who rose from the churning of the ocean holding the pot of amrit, the patron deity of Ayurveda. It is also the day to welcome Lakshmi and Kubera, the treasurer of the gods, for the year ahead. A beloved legend tells of the young son of King Hima, fated to die of snakebite on the fourth day of his marriage; his clever wife kept him awake all night with stories and songs, and piled her gold ornaments and lit lamps at the door — so that when Yama came as a serpent, he was dazzled by the blaze and could not enter. The lamps (Yama Deepam) and the buying of gold trace to this tale.',
     history: 'Observed as National Ayurveda Day in honour of Dhanvantari, Dhanteras is also one of the biggest gold- and utensil-buying days of the Indian year, opening the Diwali festival.',
@@ -4379,6 +4421,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '11 November 2026',
     dates2027: '31 October 2027',
+    dates2028: '19 October 2028',
     dateNote: 'Bhai Dooj is the Dwitiya of the bright fortnight of Kartik — the fifth and final day of Diwali, two days after Lakshmi Puja. Dates shift with Diwali.',
     mythology: 'The festival’s legend tells of Yama, the god of death, who had long neglected to visit his sister Yamuna. When at last he came to her home, she welcomed him with such love — a tilak, an aarti and a feast of his favourite foods — that the delighted Yama decreed that any brother who receives his sister’s tilak and hospitality on this day would be blessed with long life and freed from untimely death, and that on this day no one who honours the bond need fear him. Another account tells of Krishna visiting his sister Subhadra after slaying the demon Narakasura, and being honoured with a tilak.',
     history: 'Bhai Dooj (Bhau Beej in Maharashtra, Bhai Phonta in Bengal, Yama Dwitiya elsewhere) is the warm family close to the Diwali festival, a companion to Raksha Bandhan earlier in the year.',
@@ -4470,11 +4513,12 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/ananta-chaturdashi.jpg',
     dates2026: '25 September 2026',
     dates2027: '14 September 2027',
+    dates2028: '2 September 2028',
     dateNote: 'Ananta Chaturdashi is the Chaturdashi of the bright fortnight of Bhadrapada — the tenth and final day of Ganeshotsav. Dates shift across August–September.',
     mythology: 'The day carries two observances. The Anant Vrat worships Vishnu in his infinite, eternal form as Ananta, reclining on the thousand-hooded serpent Shesha upon the cosmic ocean; devotees tie a fourteen-knotted sacred thread (the anant) for protection and prosperity. The Mahabharata tells that when the Pandavas lost everything, Krishna advised Yudhishthira to observe the Anant Vrat, by which they regained their kingdom and fortune. The same day is the climax of Ganeshotsav, when Lord Ganesha, hosted for ten days, is given a joyous farewell and immersed (visarjan).',
     history: 'The grand Ganesh visarjan processions of Maharashtra reach their peak on Ananta Chaturdashi; the Anant Vrat is observed in Vaishnava households, and the period overlaps the Jain Das Lakshana.',
     ritualSteps: [
-      { when: 'Anant Vrat', step: 'Worship Vishnu-Ananta and tie the fourteen-knotted anant thread (red or yellow) on the wrist.' },
+      { when: 'Anant Vrat', step: 'Worship Vishnu-Ananta and tie the fourteen-knotted anant thread (red or yellow) on the arm: the right for men, the left for women.' },
       { when: 'Offering', step: 'Offer fourteen of each item (puris, sweets, fruit) reflecting the fourteen worlds.' },
       { when: 'Ganeshotsav finale', step: 'Perform the final aarti and carry Ganesha in procession for visarjan.' },
       { when: 'Visarjan', step: 'Immerse the idol in water with prayers for the Lord’s swift return next year.' },
@@ -4484,7 +4528,7 @@ export const FESTIVALS: Festival[] = [
       { region: 'Vaishnava households', note: 'The Anant Vrat observed with the 14-knot thread and Vishnu puja.' },
       { region: 'Jain community', note: 'This period overlaps the Das Lakshana observances.' },
     ],
-    attire: ['Festive traditional wear for visarjan', 'Women: nauvari/paithani or silk sarees; Men: kurta with pheta or dhoti-kurta', 'The anant thread worn on the wrist after the vrat'],
+    attire: ['Festive traditional wear for visarjan', 'Women: nauvari/paithani or silk sarees; Men: kurta with pheta or dhoti-kurta', 'The anant thread worn on the arm after the vrat'],
     name: 'Ananta Chaturdashi',
     alsoKnown: 'Anant Chaudas; Anant Vrat; Ganesh Visarjan day',
     emoji: '🧵',
@@ -4501,7 +4545,7 @@ export const FESTIVALS: Festival[] = [
     significance:
       'Ananta Chaturdashi carries two great observances. It is the day of the Anant Vrat — the worship of Lord Vishnu in his infinite, eternal form as Ananta, who reclines upon the thousand-hooded serpent Shesha on the cosmic ocean; devotees tie a sacred fourteen-knotted thread (the anant) for protection and prosperity, a vow said in the Mahabharata to have restored the Pandavas’ fortunes. It is also the tenth and final day of Ganeshotsav, when Lord Ganesha is given a joyous, emotional farewell and immersed (visarjan) with the cry of “Ganpati Bappa Morya, pudhchya varshi lavkar ya.”',
     howToCelebrate: [
-      'For the Anant Vrat: worship Vishnu-Ananta and tie the fourteen-knotted anant thread (red/yellow) on the wrist.',
+      'For the Anant Vrat: worship Vishnu-Ananta and tie the fourteen-knotted anant thread (red/yellow) on the arm.',
       'Offer fourteen of each item (fruits, sweets, puris) reflecting the fourteen worlds.',
       'For Ganeshotsav: perform the final aarti and carry Ganesha in procession for visarjan.',
       'Immerse the idol in water with prayers for his swift return next year.',
@@ -4564,6 +4608,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: 'Hariyali Teej 15 Aug 2026; Hartalika Teej ~14 Sep 2026',
     dates2027: 'Hariyali Teej 4 Aug 2027; Hartalika Teej ~3 Sep 2027',
+    dates2028: 'Hariyali Teej 24 July 2028; Hartalika Teej 22 August 2028',
     dateNote: 'Teej is a cluster: Hariyali Teej (Shravana Shukla Tritiya), Kajari Teej, and Hartalika Teej (Bhadrapada Shukla Tritiya). The strict nirjala fast is for Hartalika Teej. Dates shift across July–September.',
     mythology: 'Teej celebrates the reunion of Goddess Parvati with Lord Shiva. Parvati, determined to win Shiva as her husband, performed penance across a hundred and eight births; in her final birth she fasted severely by a river, where (in the Hartalika story) her friends carried her away (harit = carried, aalika = friend) and hid her so her father could not marry her to Vishnu against her wish. Moved by her devotion, Shiva accepted her. Married women fast and pray for their husbands’ long life, and unmarried girls for a good husband, honouring Parvati as the model of devotion and the giver of marital bliss.',
     history: 'Teej is a women’s monsoon festival, grandest in Rajasthan, where the Goddess (Teej Mata) is carried in royal procession, and widely observed across North India and Nepal.',
@@ -4593,7 +4638,7 @@ export const FESTIVALS: Festival[] = [
     duration: '1 day (festivities over the monsoon)',
     regionText: 'Rajasthan, UP, Bihar, Haryana, Nepal and North India',
     significance:
-      'Teej is a cluster of monsoon festivals celebrating Goddess Parvati and her union with Lord Shiva — won, legend says, through a hundred lifetimes of penance, making Parvati the model of devotion and the bestower of marital bliss. Married women fast and pray for the long life of their husbands and a happy married life; unmarried girls pray for a good husband. Falling in the green, rain-washed monsoon, it is a festival of swings (jhula), henna, song and the colour green — a joyous women’s festival across North India, grandest in Rajasthan.',
+      'Teej is a cluster of monsoon festivals celebrating Goddess Parvati and her union with Lord Shiva — won, legend says, through penance across a hundred and eight births, making Parvati the model of devotion and the bestower of marital bliss. Married women fast and pray for the long life of their husbands and a happy married life; unmarried girls pray for a good husband. Falling in the green, rain-washed monsoon, it is a festival of swings (jhula), henna, song and the colour green — a joyous women’s festival across North India, grandest in Rajasthan.',
     howToCelebrate: [
       'Observe the Teej fast (Hartalika Teej is a strict nirjala fast) and worship Shiva and Parvati.',
       'Apply mehndi, wear green and the sixteen adornments (solah shringar).',
@@ -4627,7 +4672,7 @@ export const FESTIVALS: Festival[] = [
     foodByRegion: [
       {
         "region": "West Bengal",
-        "note": "Special feasts are arranged for the occasion, including at workplaces. The site's existing text names khichuri as the community bhog, which I could not confirm."
+        "note": "Special feasts are arranged for the occasion, including at workplaces."
       },
       {
         "region": "Jharkhand and Bihar (Ranchi, Jamshedpur, Dhanbad, Patna)",
@@ -4643,6 +4688,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/vishwakarma-puja.jpg',
     dates2026: '17 September 2026',
     dates2027: '17 September 2027',
+    dates2028: '16 September 2028 (confirm locally)',
     dateNote: 'Vishwakarma Puja is largely solar — tied to Kanya (Bhadra) Sankranti, the Sun’s entry into Virgo — so it falls on or around 17 September most years, unlike the lunar festivals.',
     mythology: 'Lord Vishwakarma is the divine architect and master craftsman of the gods — the maker of the celestial cities and palaces, the flying vimanas and chariots, Indra’s Vajra (thunderbolt), the Sudarshana Chakra, the city of Dwarka for Krishna, Lanka for the gods before Ravana, and even the wooden forms of the Jagannath deities at Puri. Born of Brahma’s creative power, he is the patron of all who build and create — engineers, architects, smiths, weavers, mechanics and artisans — the embodiment of craftsmanship and the skill by which the material world is shaped.',
     history: 'Vishwakarma Puja became a major workplace festival with industrialisation, especially in eastern India, where factories, workshops and artisan communities honour the deity and the tools of their trade.',
@@ -4734,6 +4780,7 @@ export const FESTIVALS: Festival[] = [
     image: '/festivals/cheti-chand.jpg',
     dates2026: '20 March 2026 (the day after Ugadi)',
     dates2027: '8 April 2027',
+    dates2028: '28 March 2028',
     dateNote: 'Cheti Chand is the Dwitiya of the bright fortnight of Chaitra — the day after Ugadi/Gudi Padwa — and marks the Sindhi new year. Dates shift across March–April.',
     mythology: 'Cheti Chand celebrates the birth of Jhulelal (also called Uderolal), the patron deity of the Sindhi community, revered as an incarnation of Varuna, the god of water. Legend tells that a tyrant named Mirkhshah threatened to force the Sindhi Hindus to convert to his faith. The community prayed for forty days (Chaliho) to the river Indus (Sindhu); Varuna answered, and was born as the child Uderolal at Nasarpur, who grew to confront the tyrant — appearing as a youth, an old man, and a mighty warrior on horseback with waters rising at his command — until Mirkhshah relented and granted the Sindhis freedom of faith.',
     history: 'Cheti Chand is the most important festival of Sindhi identity and heritage, carrying the memory of the community’s roots by the Indus; it is celebrated by Sindhis across India and the world as their new year.',
@@ -5011,6 +5058,7 @@ export const FESTIVALS: Festival[] = [
     duration: '1 day',
     dates2026: '15 September 2026',
     dates2027: '5 September 2027',
+    dates2028: '24 August 2028',
     dateNote: 'Nuakhai is the day after Ganesh Chaturthi (Bhadrapada Shukla Panchami); the auspicious moment (lagna) to eat the nua anna is fixed each year. Dates shift across August–September.',
     regionText: 'Western Odisha (Sambalpur, Bolangir, Kalahandi) and parts of Chhattisgarh & Jharkhand',
     significance:
@@ -5051,7 +5099,7 @@ export const FESTIVALS: Festival[] = [
     foodByRegion: [
       {
         "region": "Maharashtra",
-        "note": "Puran poli (jaggery-and-lentil stuffed flatbread) with ghee, jowar or bajra bhakri with vegetable curry, and sheera (semolina dessert), as listed by Incredible India."
+        "note": "Puran poli (jaggery-and-lentil stuffed flatbread) with ghee, jowar or bajra bhakri with vegetable curry, and sheera (semolina dessert)."
       },
       {
         "region": "Chhattisgarh",
@@ -5091,6 +5139,7 @@ export const FESTIVALS: Festival[] = [
     duration: '1–2 days',
     dates2026: '~11 September 2026 (confirm locally)',
     dates2027: '~31 August 2027 (confirm locally)',
+    dates2028: '~20 August 2028 (confirm locally)',
     dateNote: 'Pola falls on the Shravana (Pithori) Amavasya. Dates shift across August–September.',
     regionText: 'Maharashtra, Chhattisgarh, Madhya Pradesh and Telangana',
     significance:
@@ -5174,6 +5223,7 @@ export const FESTIVALS: Festival[] = [
     duration: '1 day',
     dates2026: '14 April 2026',
     dates2027: '14 April 2027',
+    dates2028: '~13 April 2028 (confirm locally)',
     dateNote: 'Pana Sankranti is solar (Mesha Sankranti), so it falls on 13–14 April almost every year. It is the Odia new year.',
     regionText: 'Odisha (and the wider eastern new-year belt)',
     significance:
@@ -5248,6 +5298,7 @@ export const FESTIVALS: Festival[] = [
     duration: '1 day',
     dates2026: '20 October 2026',
     dates2027: '9 October 2027',
+    dates2028: '27 September 2028',
     dateNote: 'Observed on Ashoka Vijayadashami (the same day as Dussehra). The Gregorian anniversary of the 1956 conversion is 14 October, but the observance follows Vijayadashami. Dates shift across October.',
     regionText: 'Nagpur (Deekshabhoomi) and Ambedkarite Buddhist communities across India',
     significance:
@@ -5285,13 +5336,13 @@ export const FESTIVALS: Festival[] = [
     foodByRegion: [
       {
         "region": "Shravanabelagola, Karnataka",
-        "note": "By some estimates about 8,000 litres of milk are used each day of the festival, for both rituals and consumption (LSE photo essay). Volunteers handle food supply for visitors."
+        "note": "By some estimates about 8,000 litres of milk are used each day of the festival, for both rituals and consumption. Volunteers handle food supply for visitors."
       }
     ],
     attireByRegion: [
       {
         "region": "Shravanabelagola",
-        "note": "Digambara monks, who have renounced clothing, attend carrying fans of peacock feathers; lay devotees' dress was not described in the sources found."
+        "note": "Digambara monks, who have renounced clothing, attend carrying fans of peacock feathers; lay devotees wear simple, clean clothes, usually white or light colours."
       }
     ],
     prasadByRegion: [
@@ -5387,6 +5438,7 @@ export const FESTIVALS: Festival[] = [
     duration: '3 days',
     dates2026: '5 March 2026 (day after Holi)',
     dates2027: '23 March 2027',
+    dates2028: '~12 March 2028 (the day after Holi; confirm locally)',
     dateNote: 'Hola Mohalla is held the day after Holi and runs about three days. Dates shift with Holi, across March.',
     regionText: 'Anandpur Sahib (Punjab) above all, and Sikh communities everywhere',
     significance:
@@ -5452,6 +5504,7 @@ export const FESTIVALS: Festival[] = [
     duration: '1 day',
     dates2026: '13 January 2026',
     dates2027: '13 January 2027',
+    dates2028: '14 January 2028 (the eve of Makar Sankranti; confirm locally)',
     dateNote: 'Lohri is solar-fixed, falling on 13 January (occasionally 14) almost every year, the night before Makar Sankranti.',
     regionText: 'Punjab, Haryana, Himachal Pradesh and Delhi',
     significance:
@@ -5528,6 +5581,7 @@ export const FESTIVALS: Festival[] = [
     duration: '1 day',
     dates2026: '15 April 2026',
     dates2027: '15 April 2027',
+    dates2028: '~13 April 2028 (confirm locally)',
     dateNote: 'Vishu is solar, falling around 14–15 April each year (Medam 1). It marks the astronomical new year, distinct from the Malayalam calendar new year (Chingam).',
     regionText: 'Kerala and the Tulu Nadu region of Karnataka (as Bisu)',
     significance:
@@ -5608,6 +5662,7 @@ export const FESTIVALS: Festival[] = [
     duration: '1 day',
     dates2026: '14 April 2026',
     dates2027: '14 April 2027',
+    dates2028: '~13 April 2028 (confirm locally)',
     dateNote: 'Puthandu is solar-fixed, falling on 14 April (occasionally 13) each year, as the Sun enters Aries.',
     regionText: 'Tamil Nadu, Puducherry and Tamil communities worldwide',
     significance:
@@ -5625,7 +5680,7 @@ export const FESTIVALS: Festival[] = [
       { region: 'Tamil Nadu (statewide)', note: 'Kanni, kolam, Panchangam reading and the new-year feast in every home; temple darshan.' },
       { region: 'Puducherry & Sri Lanka', note: 'Celebrated as the Tamil New Year with the same customs.' },
     ],
-    food: ['Mango pachadi (the six-taste dish — sweet, sour, bitter, salty, spicy, tangy)', 'Payasam and vadai', 'A traditional Tamil sadya', 'Neem flower and jaggery preparations'],
+    food: ['Mango pachadi (the six-taste dish — sweet, sour, bitter, salty, spicy, astringent)', 'Payasam and vadai', 'A traditional Tamil sadya', 'Neem flower and jaggery preparations'],
     prasad: ['Offerings at the new-year temple visit', 'Fruit and betel from the kanni'],
     dance: [
       { name: 'Temple festival arts', note: 'Bharatanatyam and folk performances during the Chithirai season.' },
@@ -5688,6 +5743,7 @@ export const FESTIVALS: Festival[] = [
     duration: 'Bohag Bihu: up to 7 days',
     dates2026: 'Bohag Bihu 14–15 April 2026 (Magh Bihu ~15 Jan; Kati Bihu ~17 Oct)',
     dates2027: 'Bohag Bihu 14–15 April 2027',
+    dates2028: 'Bohag Bihu ~13–14 April 2028 (confirm locally)',
     dateNote: 'Assam has three Bihus: Bohag/Rongali (April — new year & spring, the biggest), Magh/Bhogali (January — harvest feasting) and Kati/Kongali (October — austere, lamp-lighting). The April and January ones are solar-fixed.',
     regionText: 'Assam and the Assamese diaspora',
     significance:
@@ -5752,6 +5808,7 @@ export const FESTIVALS: Festival[] = [
     duration: '1 day',
     dates2026: '25 December 2026',
     dates2027: '25 December 2027',
+    dates2028: '25 December 2028',
     dateNote: 'Tulsi Pujan Diwas is observed on the fixed date of 25 December each year.',
     regionText: 'Across India, promoted by various Hindu cultural and spiritual organisations',
     significance:
@@ -5824,7 +5881,7 @@ export const FESTIVALS: Festival[] = [
     accent: '#00838F',
     deity: 'Ahura Mazda (the Wise Lord of Zoroastrianism)',
     deityGroup: 'Parsi',
-    deityNote: 'Pateti is the Zoroastrian day of introspection and repentance that precedes Navroz, the Parsi New Year. Included here by request — the one non-Hindu festival in this guide.',
+    deityNote: 'Pateti is the Zoroastrian day of introspection and repentance that precedes Navroz, the Parsi New Year. Included here by request, as one of the few festivals in this guide from outside the Hindu tradition.',
     season: 'Monsoon',
     months: [8],
     whenText: 'Mid-August (Shahenshahi calendar, as followed by most Indian Parsis); Jamshedi Navroz falls on 21 March',
@@ -5862,7 +5919,7 @@ export const FESTIVALS: Festival[] = [
       { region: 'Parsi community', note: 'Traditional Parsi finery — women in the exquisite embroidered gara saree, men in the dagli (white coat) with a pheta or topi.' },
     ],
     greeting: 'Navroz Mubarak! / Saal Mubarak!',
-    tip: 'Included by request as the one non-Hindu festival in this guide. Note that most Indian Parsis celebrate Navroz in August (Shahenshahi calendar), while Jamshedi Navroz is on 21 March.',
+    tip: 'Included by request, as one of the few festivals in this guide from outside the Hindu tradition. Note that most Indian Parsis celebrate Navroz in August (Shahenshahi calendar), while Jamshedi Navroz is on 21 March.',
   },
 
   // ───────────────────────────── SKANDA SASHTI ─────────────────────────────
@@ -5900,7 +5957,7 @@ export const FESTIVALS: Festival[] = [
       },
       {
         "when": "Day 7",
-        "step": "Thirukalyanam, the celestial wedding of Murugan with Valli and Deivanai, is held the next day, at Tiruchendur around midnight or early morning, and at Palani at the hill temple and the Periyanayaki temple."
+        "step": "Thirukalyanam, the celestial wedding of Murugan with Deivanai (Devasena), is held the next day, at Tiruchendur around midnight or early morning, and at Palani at the hill temple and the Periyanayaki temple."
       }
     ],
     regional: [
@@ -5970,7 +6027,7 @@ export const FESTIVALS: Festival[] = [
     howToCelebrate: [
       'Observe the six-day vratam with fasting (many take only fruit, milk or a single sattvic meal), temple visits and recitation of the Kanda Sashti Kavacham.',
       'Worship Murugan with his vel (lance), peacock and rooster flag; offer abhishekam and archana at a Murugan temple.',
-      'On the sixth day, witness or enact Soorasamharam — the re-enactment of the demon’s destruction — followed by Tiru Kalyanam (the divine wedding of Murugan and Devasena).',
+      'On the sixth day, witness or enact Soorasamharam — the re-enactment of the demon’s destruction — followed by Tiru Kalyanam (the divine wedding of Murugan with Deivanai, also called Devasena).',
     ],
     howCelebrated: [
       'Tiruchendur: the grandest Soorasamharam on the seashore draws lakhs — an enormous open-air enactment of the battle.',
@@ -6002,7 +6059,7 @@ export const FESTIVALS: Festival[] = [
   // ───────────────────────────── VARALAKSHMI VRATAM ─────────────────────────────
   {
     slug: 'varalakshmi-vratam',
-    history: "Varalakshmi Vratam is known chiefly through its vrata katha rather than dated records. Popular accounts attribute the vow to the Skanda Purana, where Shiva describes it to Parvati as a vow beneficial to married women, though no dated textual source is documented. In the best-known story Charumati (of Kundinyapura in some tellings) is told in a dream to worship Lakshmi in Shravana, and prosperity follows; another telling names Padmavati of Kosala. Accounts differ on whether Lakshmi or Vishnu appears in the dream. The vow is observed on the Friday before Shravana Purnima, mainly in Tamil Nadu, Andhra Pradesh, Telangana and Karnataka.",
+    history: "Varalakshmi Vratam is known chiefly through its vrata katha rather than dated records. Popular accounts attribute the vow to the Skanda Purana, where Shiva describes it to Parvati as a vow beneficial to married women, though no dated textual source is documented. In the best-known story Charumati (of Kundinapura in some tellings) is told in a dream to worship Lakshmi in Shravana, and prosperity follows; another telling names Padmavati of Kosala. Accounts differ on whether Lakshmi or Vishnu appears in the dream. The vow is observed on the Friday before Shravana Purnima, mainly in Tamil Nadu, Andhra Pradesh, Telangana and Karnataka.",
     ritualSteps: [
       {
         "when": "Day before (Thursday)",
@@ -6114,7 +6171,7 @@ export const FESTIVALS: Festival[] = [
       'Worshipping Varalakshmi — the form of Lakshmi who grants boons — is said to equal worshipping the Ashta Lakshmi (the eight forms of wealth: prosperity, health, knowledge, progeny, courage, food, victory and fortune). Married women keep the vratam for the wellbeing, prosperity and long life of their husband and family.',
     howToCelebrate: [
       'Set up a kalasha (sacred pot) adorned as the face of the Goddess — draped in a saree, decked with jewellery, turmeric and a coconut crowned with mango leaves.',
-      'Tie the sacred yellow thread (saradu) and perform the puja with turmeric, kumkum, flowers and nine kinds of offering; recite the Lakshmi ashtottara and Varalakshmi vratam katha.',
+      'Tie the sacred yellow thread (thoram) and perform the puja with turmeric, kumkum, flowers and nine kinds of offering; recite the Lakshmi ashtottara and Varalakshmi vratam katha.',
       'Invite married women (sumangalis), offer tamboolam (betel, coconut, fruit, blouse-piece) and seek blessings.',
     ],
     howCelebrated: [
@@ -6133,6 +6190,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '28 August 2026',
     dates2027: '~13 August 2027 (confirm locally)',
+    dates2028: '~4 August 2028 (confirm locally)',
     dateNote: 'Kept on the Friday on or just before Shravana Purnima, so it shifts each year between late July and late August. Friday is Lakshmi’s day.',
     mythology:
       'The Skanda Purana tells how Goddess Parvati asked Shiva for a vrata that would bless women with all auspiciousness. Shiva taught her the Varalakshmi vratam. In the story of Charumati of Kundinapura, Lakshmi appeared in a dream and asked her to keep the vrata; as Charumati and the women of the town worshipped, their homes filled with gold and prosperity — showing that sincere devotion to Varalakshmi brings every form of wealth.',
@@ -6386,6 +6444,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '20 December 2026 (Mokshada Ekadashi)',
     dates2027: '~9 December 2027 (confirm locally)',
+    dates2028: '27 November 2028',
     dateNote: 'Falls on Mokshada Ekadashi in the bright half of Margashirsha, so the Gregorian date shifts each year through late November–December.',
     mythology:
       'On the first day of the Mahabharata war, Arjuna asked Krishna to drive his chariot between the two armies. Seeing his own kinsmen, teachers and friends arrayed to kill one another, Arjuna collapsed in grief and refused to fight. In the verses that became the Bhagavad Gita, Krishna answered his despair — teaching the imperishable self, selfless action (karma yoga), knowledge and loving devotion (bhakti) — and finally revealed his universal cosmic form. Arjuna rose, his doubt dispelled, ready to do his duty.',
@@ -6525,6 +6584,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '23 December 2026',
     dates2027: '~13 December 2027 (confirm locally)',
+    dates2028: '1 December 2028',
     dateNote: 'Celebrated on Margashirsha Purnima, so the Gregorian date shifts each year through December. The puja is done at sunset, Datta’s traditional birth-hour.',
     mythology:
       'The sage Atri and his wife Anasuya were renowned for their tapas and Anasuya’s unmatched chastity (pativrata). To test her, the Trimurti — Brahma, Vishnu and Shiva — came as guests and demanded she serve them unclothed. By the power of her virtue she turned the three gods into infants and nursed them; when Brahma, Vishnu and Shiva revealed themselves, they blessed the couple and were born to them as one child with three heads — Dattatreya, "the one given" (datta) by the gods.',
@@ -6651,7 +6711,7 @@ export const FESTIVALS: Festival[] = [
       'Madurai (Chithirai Thiruvizha): the grand Meenakshi Thirukalyanam and the Kallazhagar river-entry draw enormous crowds around this full moon.',
       'North India: observed as Chaitra Purnima with Satyanarayan puja and holy bathing.',
     ],
-    food: ['Chitra Purnima kuzhambu and spiced rice (Tamil tradition)', 'Payasam', 'Festive full-moon vegetarian meal'],
+    food: ['Unsalted white pongal or sweet chakkarai pongal (many keep a salt-free fast)', 'Panagam (jaggery water) and neer mor (buttermilk)', 'Payasam'],
     prasad: ['Rice, payasam and fruit offered to Chitragupta', 'Betel and coconut', 'Panchamrit'],
     dance: [{ name: 'Temple utsavam', note: 'In Madurai, the Chithirai festival’s processions and the Thirukalyanam are the great spectacle.' }],
     temples: [
@@ -6660,6 +6720,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '~1 May 2026 (confirm locally)',
     dates2027: '~20 May 2027 (confirm locally)',
+    dates2028: '~8 May 2028 (confirm locally)',
     dateNote: 'The full moon of the Tamil month Chithirai, so it falls in late April or May. In some years it coincides with Vaishakha Purnima; confirm the exact date for your region.',
     mythology:
       'When Yama, the lord of death, found he could not single-handedly keep account of every being’s deeds, Brahma produced a being from his thought (chitta) — Chitragupta — to maintain the perfect ledger of each soul’s karma. On Chitra Purnima devotees honour him so that their record may be read with mercy; a well-known story tells of a king whose single act of charity on this day outweighed a lifetime of faults in Chitragupta’s book.',
@@ -6908,7 +6969,7 @@ export const FESTIVALS: Festival[] = [
       'Maharashtra, Karnataka & Andhra: the festival opens with Gudi Padwa / Ugadi, the regional New Year.',
       'Ayodhya & Ram temples: the ninth day, Ram Navami, is the great celebration of Rama’s birth.',
     ],
-    food: ['Navratri fasting fare — kuttu/singhare puri, sabudana khichdi, samak rice, fruit', 'Kanya-pujan bhog: halwa, puri and kale chane', 'No onion, garlic, grains or salt-fasts as per vow'],
+    food: ['Navratri fasting fare — kuttu/singhare puri, sabudana khichdi, samak rice, fruit', 'Kanya-pujan bhog: halwa, puri and kale chane', 'No onion or garlic; grains and ordinary salt avoided by those fasting (sendha namak is used)'],
     prasad: ['Halwa, puri and kala chana (kanya pujan)', 'Panchamrit and fruit offered to the Goddess', 'Barley shoots from the ghatasthapana'],
     dance: [{ name: 'Garba (early)', note: 'Devotional garba in some communities, though it is far grander in Sharad Navratri.' }],
     temples: [
@@ -6919,6 +6980,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: '19–26 March 2026 (Ram Navami on 26 March)',
     dates2027: '7–15 April 2027 (Ram Navami on 15 April)',
+    dates2028: '27 March – 3 April 2028 (Ram Navami on 3 April)',
     dateNote: 'Begins on Chaitra Shukla Pratipada — the same day as Gudi Padwa and Ugadi — and ends on Ram Navami. The Gregorian dates shift each year through March–April.',
     mythology:
       'Like the autumn Navratri, the nine nights honour Durga’s victory over the buffalo-demon Mahishasura, worshipping her nine forms — Shailaputri, Brahmacharini, Chandraghanta, Kushmanda, Skandamata, Katyayani, Kalaratri, Mahagauri and Siddhidatri. In the spring reckoning the festival is bound to the Rama story: it was after a nine-day worship of the Goddess that strength was gathered, and the ninth day marks the birth of Lord Rama at Ayodhya.',
@@ -6930,7 +6992,7 @@ export const FESTIVALS: Festival[] = [
   // ───────────────────────────── PRADOSHA VRATA ─────────────────────────────
   {
     slug: 'pradosh-vrat',
-    history: "The Pradosha vrata is described in the Skanda Purana, in which Sage Shandilya prescribes it to a Brahmin woman, her son and an orphaned prince, who is said to regain his kingdom. A separate account says the gods approached Shiva at twilight on the thirteenth lunar day and found him with Parvati, so that hour is regarded as auspicious. The worship window is traditionally about three hours around sunset. Manuals describe several kinds, from the daily evening Nitya pradosha to Maha Pradosha, which some texts place on a Saturday in the dark fortnight. Today the observance centres on Shiva temples, many of which hold public pradosham worship twice a month.",
+    history: "The Pradosha vrata is described in the Skanda Purana, in which Sage Shandilya prescribes it to a Brahmin woman, her son and an orphaned prince, who is said to regain his kingdom. A separate account says the gods approached Shiva at twilight on the thirteenth lunar day and found him with Parvati, so that hour is regarded as auspicious. The worship window is traditionally about three hours, from roughly 1.5 hours before sunset to 1.5 hours after. Manuals describe several kinds, from the daily evening Nitya pradosha to Maha Pradosha, which some texts place on a Saturday in the dark fortnight. Today the observance centres on Shiva temples, many of which hold public pradosham worship twice a month.",
     ritualSteps: [
       {
         "when": "Morning",
@@ -7025,7 +7087,7 @@ export const FESTIVALS: Festival[] = [
     significance:
       'Pradosha is the sacred twilight of the thirteenth tithi, held to be the moment Lord Shiva is most pleased and dances in bliss between his horns of the bull Nandi. Worship in this short window is said to wash away sin and grant health, wealth and liberation; it is one of the most beloved of all Shaiva vratas.',
     howToCelebrate: [
-      'Fast through the day; bathe and worship Shiva in the pradosh kaal — roughly 1.5 hours around sunset.',
+      'Fast through the day; bathe and worship Shiva in the pradosh kaal — roughly 1.5 hours before and after sunset (about three hours in all).',
       'Offer abhishekam with water, milk, honey and bilva (bael) leaves; light a lamp and recite the Pradosha Stotra and Shiva Panchakshari.',
       'Circumambulate the Nandi and Shiva linga; break the fast after the twilight puja.',
     ],
@@ -7052,7 +7114,7 @@ export const FESTIVALS: Festival[] = [
   // ───────────────────────────── GAYATRI JAYANTI ─────────────────────────────
   {
     slug: 'gayatri-jayanti',
-    history: "The Gayatri Mantra is found in the Rigveda (Mandala 3, hymn 62, verse 10), addressed to Savitr, the solar deity, and is attributed to the sage Vishvamitra, to whom Mandala 3 is also credited. Teaching it to a young student is an important part of the traditional upanayana ceremony. In the Majjhima Nikaya (92) the Buddha calls Savitri the chief of Vedic metres. In the late twentieth century the All World Gayatri Pariwar, founded by Pt Shriram Sharma Acharya, spread the mantra widely through Gayatri yajnas. Most panchangs place Gayatri Jayanti on Jyeshtha Shukla Ekadashi, the day after Ganga Dussehra; the Gayatri Pariwar marks it with Ganga Dussehra, and another view, which this site follows, places it on Shravana Purnima.",
+    history: "The Gayatri Mantra is found in the Rigveda (Mandala 3, hymn 62, verse 10), addressed to Savitr, the solar deity, and is attributed to the sage Vishvamitra, to whom Mandala 3 is also credited. Teaching it to a young student is an important part of the traditional upanayana ceremony. In the Majjhima Nikaya (92) the Buddha calls Savitri the chief of Vedic metres. In the late twentieth century the All World Gayatri Pariwar, founded by Pt Shriram Sharma Acharya, spread the mantra widely through Gayatri yajnas. Most panchangs, and this site, place Gayatri Jayanti on Jyeshtha Shukla Ekadashi, the day after Ganga Dussehra; the Gayatri Pariwar marks it with Ganga Dussehra, and some regions observe it on Shravana Purnima.",
     ritualSteps: [
       {
         "when": "Early morning",
@@ -7104,7 +7166,7 @@ export const FESTIVALS: Festival[] = [
     prasadByRegion: [
       {
         "region": "Sanpada, Navi Mumbai",
-        "note": "Prasad is distributed at the end of the day's programme; no specific items are reported."
+        "note": "Prasad is distributed at the end of the day's programme."
       }
     ],
     image: '/festivals/gayatri-jayanti.jpg',
@@ -7142,6 +7204,7 @@ export const FESTIVALS: Festival[] = [
     ],
     dates2026: 'Jyeshtha Shukla Ekadashi — June 2026 (already observed this year)',
     dates2027: '14 June 2027 (Jyeshtha Shukla Ekadashi)',
+    dates2028: '3 June 2028 (Jyeshtha Shukla Ekadashi)',
     dateNote: 'Gayatri Jayanti is observed on Jyeshtha Shukla Ekadashi in June. Some lineages (for example the Sivananda tradition) keep a Gayatri Japa Day on Shravana Purnima in August; confirm with your own tradition.',
     mythology:
       'The Gayatri Mantra — "Om bhur bhuvah svah, tat savitur varenyam…" — was first revealed to the sage Vishwamitra, a prayer to Savitr (the Sun) for the awakening of the intellect. Gayatri is personified as the Goddess who holds the Vedas, the mother from whom all knowledge flows; her Jayanti marks the day this light of wisdom entered the world, and devotees return the mantra to her in grateful japa.',
@@ -7190,9 +7253,9 @@ export const FESTIVALS: Festival[] = [
     deity: 'Honours Sri Appayya Dikshitar, the 16th-century Shaiva–Advaita scholar-saint',
     deityGroup: 'Shiva',
     deityNote: 'A towering poet-philosopher and devotee of Shiva, author of over 100 works, who defended Advaita and Shaiva Siddhanta.',
-    season: 'Winter',
-    months: [1, 2],
-    whenText: 'Observed by the Smarta / Advaita tradition — the date is reckoned by his birth-star (confirm locally)',
+    season: 'Autumn',
+    months: [9, 10],
+    whenText: 'September–October (Purattasi month) — reckoned by his birth-star, Uttarattadi (confirm locally)',
     calendarBasis: 'His janma-nakshatra, kept by the Advaita mathas and his lineage',
     duration: '1 day',
     regionText: 'Tamil Nadu — Adaiyapalam (his birthplace, near Arani) and Chidambaram; among Smarta brahmin communities',

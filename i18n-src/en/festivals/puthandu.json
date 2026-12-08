@@ -45,6 +45,7 @@
  "duration": "1 day",
  "dates2026": "14 April 2026",
  "dates2027": "14 April 2027",
+ "dates2028": "~13 April 2028 (confirm locally)",
  "dateNote": "Puthandu is solar-fixed, falling on 14 April (occasionally 13) each year, as the Sun enters Aries.",
  "regionText": "Tamil Nadu, Puducherry and Tamil communities worldwide",
  "significance": "Puthandu is the Tamil New Year — a day of fresh starts, when homes are cleaned and decorated, the year’s almanac is read, and families seek an auspicious beginning to the twelve months ahead. Like Vishu in Kerala, it centres on the kanni, the carefully-arranged auspicious first sight of the new year, and a festive family meal balancing all of life’s tastes.",
@@ -83,7 +84,7 @@
   }
  ],
  "food": [
-  "Mango pachadi (the six-taste dish — sweet, sour, bitter, salty, spicy, tangy)",
+  "Mango pachadi (the six-taste dish — sweet, sour, bitter, salty, spicy, astringent)",
   "Payasam and vadai",
   "A traditional Tamil sadya",
   "Neem flower and jaggery preparations"

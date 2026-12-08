@@ -114,7 +114,7 @@ const recipe: PrasadRecipe = {
       ritual: [
         'Make the Gopalkala fresh, after a bath, in a clean kitchen. Do not taste it. Many families make it just before the offering time.',
         'Place the bowl on a clean plate or banana leaf in front of the picture or idol of Bal Gopal. If the idol is in a cradle, place the offering near the cradle.',
-        'Show a lit lamp and incense and ring a small bell. Sing the aarti your family usually sings on Janmashtami (for example “Govinda Ala Re Ala”).',
+        'Show a lit lamp and incense and ring a small bell. Sing the aarti your family usually sings on Janmashtami (for example “Aarti Kunj Bihari Ki”).',
         'Offer the Gopalkala with a tulsi leaf, and sprinkle a few drops of water around it. Keep it before the deity for a few minutes of silent prayer. Meanwhile family members say “Govinda, Govinda”.',
         'At temples and mandals, the Gopalkala is given out after the Dahi Handi is broken. People take it in the palm or on paper plates. At home, give the first portion to the youngest child. Then give it to elders and neighbours.',
       ],

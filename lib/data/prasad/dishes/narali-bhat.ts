@@ -159,7 +159,7 @@ const recipe: PrasadRecipe = {
         'Some families use sugar in place of jaggery for a lighter colour. They use 3/4 cup of sugar and a tablespoon of milk to bring out the taste.',
         'A little nutmeg and a few strands of cardamom husk in the ghee make the smell richer.',
         'For a fasting or vegan version, use coconut oil in place of ghee. The dish still tastes fully traditional.',
-        'Jain families who avoid certain spices leave out the cloves and cinnamon. They use only cardamom and saffron.',
+        'Some families who avoid strong spices leave out the cloves and cinnamon and use only cardamom and saffron.',
       ],
       tips: [
         'Use fresh coconut. The taste of the dish depends on it.',

@@ -136,7 +136,7 @@ export default function YatraManagePage() {
     setGenItinerary(false)
   }
 
-  async function savePlan() {
+  async function savePlan(publish = false) {
     setSaving(true)
     const res = await fetch('/api/group-yatra', {
       method: 'POST',
@@ -149,8 +149,14 @@ export default function YatraManagePage() {
       }),
     })
     const d = await res.json()
-    setPlans(prev => [d.plan, ...prev])
-    setSelected(d.plan)
+    if (!res.ok || !d.plan) { setSaving(false); alert(d.error || t('Could not save. Please try again.')); return }
+    let plan = d.plan
+    if (publish) {
+      const p = await fetch('/api/group-yatra', { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'publish', planId: plan._id }) })
+      if (p.ok) plan = { ...plan, status: 'published' }
+    }
+    setPlans(prev => [plan, ...prev])
+    setSelected(plan)
     setView('detail')
     setSaving(false)
   }
@@ -718,10 +724,10 @@ export default function YatraManagePage() {
 
               <div className="flex gap-3">
                 <button onClick={() => setStep(2)} className="btn btn-ghost">← {t('Back')}</button>
-                <button onClick={savePlan} disabled={saving} className="btn btn-secondary flex items-center gap-2">
+                <button onClick={() => savePlan(false)} disabled={saving} className="btn btn-secondary flex items-center gap-2">
                   {saving ? <><Loader2 size={14} className="animate-spin" /> {t('Saving…')}</> : <><Save size={14} /> {t('Save as Draft')}</>}
                 </button>
-                <button onClick={async () => { await savePlan() }} disabled={saving}
+                <button onClick={() => savePlan(true)} disabled={saving}
                   className="btn btn-primary flex items-center gap-2 flex-1 justify-center"
                   style={{ background: '#16A34A', borderColor: '#16A34A' }}>
                   {saving ? <><Loader2 size={14} className="animate-spin" /> {t('Publishing…')}</> : <><Send size={14} /> {t('Save & Publish')}</>}

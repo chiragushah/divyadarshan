@@ -195,7 +195,7 @@ const recipe: PrasadRecipe = {
       id: 'punjab-himachal',
       region: 'Punjab and Himachal Pradesh',
       culture: 'Punjabi and Pahadi households — Kanjak on Ashtami',
-      title: 'Kanjak: Meethe Chane, Halwa and Puri',
+      title: 'Kanjak: Kale Chane, Halwa and Puri',
       intro:
         'This is the version from Punjab and the hills. Some homes make a sweet-and-sour chana with jaggery and spices. There is a halwa made in desi ghee, and puri. The girls and the Langur boy are honoured in a special way.',
       story:

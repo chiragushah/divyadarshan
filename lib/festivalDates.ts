@@ -40,34 +40,24 @@ export interface NextOccurrence {
   daysAway: number
 }
 
-// The next real occurrence of a festival on/after `from`, preferring the 2026
-// date, else rolling to the 2027 date. Null when no clean date exists.
+// The next real occurrence of a festival on/after `from`, looking through the researched dates for 2026, 2027
+// and 2028 in turn. Null when no clean date exists.
+const YEARS = [2026, 2027, 2028] as const
+const srcFor = (f: Festival, y: number) => (y === 2026 ? f.dates2026 : y === 2027 ? f.dates2027 : y === 2028 ? f.dates2028 : undefined)
+
 export function nextOccurrence(f: Festival, from: Date = new Date()): NextOccurrence | null {
   const today = new Date(from.getFullYear(), from.getMonth(), from.getDate())
-  const src2026 = f.dates2026
-  const src2027 = f.dates2027
-
-  const d2026 = parseDateString(src2026, 2026)
-  const d2027 = parseDateString(src2027, 2027)
-
-  let date: Date | null = null
-  let year = 0
-  let display = ''
-  let approx = false
-
-  if (d2026 && d2026 >= today) {
-    date = d2026; year = 2026; display = cleanDisplay(src2026!); approx = isApprox(src2026!)
-  } else if (d2027 && d2027 >= today) {
-    date = d2027; year = 2027; display = cleanDisplay(src2027!); approx = isApprox(src2027!)
-  } else if (d2027) {
-    // 2026 already passed and no future 2027 parse >= today shouldn't happen,
-    // but keep 2027 as the forward-looking value.
-    date = d2027; year = 2027; display = cleanDisplay(src2027!); approx = isApprox(src2027!)
+  let last: { date: Date; year: number; src: string } | null = null
+  for (const y of YEARS) {
+    const src = srcFor(f, y)
+    const d = parseDateString(src, y)
+    if (!d || !src) continue
+    last = { date: d, year: y, src }
+    if (d >= today) return { date: d, year: y, display: cleanDisplay(src), approx: isApprox(src), daysAway: Math.round((d.getTime() - today.getTime()) / 86400000) }
   }
-
-  if (!date) return null
-  const daysAway = Math.round((date.getTime() - today.getTime()) / 86400000)
-  return { date, year, display, approx, daysAway }
+  // Every known date has passed: keep the latest one as the forward-looking value, as before.
+  if (!last) return null
+  return { date: last.date, year: last.year, display: cleanDisplay(last.src), approx: isApprox(last.src), daysAway: Math.round((last.date.getTime() - today.getTime()) / 86400000) }
 }
 
 function isApprox(s: string): boolean {
@@ -149,5 +139,5 @@ export function buildMultiICS(events: ICSEvent[]): string {
 
 // Exact calendar date a festival falls on in a given year (2026/2027 data), or null.
 export function festivalDateInYear(f: Festival, year: number): Date | null {
-  return parseDateString(year === 2026 ? f.dates2026 : year === 2027 ? f.dates2027 : undefined, year)
+  return parseDateString(srcFor(f, year), year)
 }

@@ -297,7 +297,7 @@ export const KULDEVI: KuldeviEntry[] = [
       "Meena",
       "Jeengar"
     ],
-    "summary": "Jeen Mata is regarded as an incarnation of Durga, worshipped at a hilltop shrine in the Aravalli hills of Sikar district. According to local legend she was the daughter of King Ghangh of Ghoghu and sister of Harsha, who is regarded as an incarnation of Bhairon. Several Rajasthani communities are named by published pages as holding her as kuldevi.",
+    "summary": "Jeen Mata is regarded as an incarnation of Durga, worshipped at a hilltop shrine in the Aravalli hills of Sikar district. According to local legend she was the daughter of King Ghangh of Ghanghu and sister of Harsha, who is regarded as an incarnation of Bhairon. Several Rajasthani communities are named by published pages as holding her as kuldevi.",
     "facts": [
       {
         "label": "Deity",
@@ -331,7 +331,7 @@ export const KULDEVI: KuldeviEntry[] = [
       }
     ],
     "confidence": "sourced",
-    "confidenceNote": "Legend, location and the first community list come from The Divine India; Navratri fair and the broader list from BhaktiBharat. Both are devotional/tourism sites, not scholarly. Families should confirm with their elders, especially for the broader communities, since the two lists conflict."
+    "confidenceNote": "Legend, location and the community list come from The Divine India; the Navratri fair from BhaktiBharat. Both are devotional/tourism sites, not scholarly. Families should confirm with their elders."
   },
   {
     "slug": "pavagadh-kalika-mata-temple",
@@ -362,7 +362,7 @@ export const KULDEVI: KuldeviEntry[] = [
       },
       {
         "label": "Main festivals",
-        "value": "Navratri; Chaitra Ashtami fair (Chitra sud 8)"
+        "value": "Navratri; Chaitra Ashtami fair (Chaitra sud 8)"
       }
     ],
     "sources": [
@@ -511,7 +511,7 @@ export const KULDEVI: KuldeviEntry[] = [
       },
       {
         "label": "History",
-        "value": "Wikipedia says built by Chalukya king Karnadeva in 634 CE (Hemadpanti style, 7th c.); ambabai.com gives conflicting dates and says the idol was re-established on 26 Sept 1715"
+        "value": "Wikipedia says built by Chalukya king Karnadeva in 634 CE (7th c.), with later additions in the 13th-century Hemadpanti style; ambabai.com gives conflicting dates and says the idol was re-established on 26 Sept 1715"
       },
       {
         "label": "Main festivals",
@@ -698,7 +698,7 @@ export const KULDEVI: KuldeviEntry[] = [
     "name": "Shri Mangesh (Manguesh), Mangeshi Temple",
     "kind": "Kuldevta",
     "place": "Mangeshi, Priol",
-    "district": "South Goa",
+    "district": "North Goa",
     "state": "Goa",
     "communities": [],
     "summary": "Mangesh is Shiva worshipped as a linga at Mangeshi village, Priol, in Ponda taluka. According to temple records cited by Wikipedia, the linga was moved from Kushasthali (Cortalim) in 1560 during Portuguese rule. Goud Saraswat Brahmin families, notably per Wikipedia of the Vatsa and Kaundinya gotras, trace their kuladevata tradition to him.",
@@ -743,7 +743,7 @@ export const KULDEVI: KuldeviEntry[] = [
     "name": "Shri Shantadurga (Santeri), Kavlem",
     "kind": "Kuldevi",
     "place": "Kavlem (Kavale)",
-    "district": "South Goa",
+    "district": "North Goa",
     "state": "Goa",
     "communities": [
       "Goud Saraswat Brahmin"

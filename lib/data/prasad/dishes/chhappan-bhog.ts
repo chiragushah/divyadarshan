@@ -224,7 +224,7 @@ const recipe: PrasadRecipe = {
         },
       ],
       offering:
-        'Offer it on Janmashtami at midnight, Radha Ashtami, Govardhan Puja and the day after Diwali. Offer it also whenever someone has taken a vow of Chhappan Bhog.',
+        'Offer it on Janmashtami at midnight, Radha Ashtami, and Govardhan Puja (the day after Diwali). Offer it also whenever someone has taken a vow of Chhappan Bhog.',
       ritual: [
         'Light a ghee lamp and incense before the deity. Offer a fresh tulsi leaf at the feet. Say the sankalp aloud: the occasion, the names of your family and the number of items.',
         'Place the thali before the deity on the clean chowki. Put one tulsi leaf on the rice, one on the sweets and one on the milk dishes. Sprinkle water in a circle around the thali.',
@@ -350,7 +350,7 @@ const recipe: PrasadRecipe = {
       ],
       mise: [
         'Plan the order of work. You can make the snacks and sweets one or two days ahead. Make the rice, sambar, rasam and vegetables on the day. Write the list so that you can tick off each item.',
-        'Wash the rice flour and urad flour for murukku and seedai, and dry them in the sun. Roast the flour lightly. Raw flour makes heavy, oily snacks.',
+        'For murukku and seedai, wash the rice and urad dal, dry them in the sun and grind them to flour. Roast the flour lightly. Raw flour makes heavy, oily snacks.',
         'Soak the dals: toor dal for sambar, moong dal for pongal and urad dal for vada. Grind the vada batter just before frying, so that it does not go flat.',
         'Get fresh coconut and grate it in the morning. Take out the coconut milk for the avial and payasam. Keep ghee and coconut oil ready in separate clean pots.',
         'Wash the banana leaves, wipe them dry and cut them into rectangles. An hour before the offering, draw the small rice-flour kolam footprints at the doorstep. This is a Tamil Gokulashtami custom.',
@@ -465,7 +465,7 @@ const recipe: PrasadRecipe = {
         'For a 21-item southern bhog, take four sweets (payasam, kesari, laddu, Mysore pak) and four snacks (seedai, murukku, thattai, vada). Add five rice and meal items (rice, puliyodarai, sambar, rasam, curd rice), three vegetables, and the finishing fruit and tambulam.',
         'Kerala households add palpayasam, ada pradhaman, unniyappam, banana chips and sharkara upperi, with a leaf meal in the sadya style.',
         'In Udupi-style bhogs, three things take a larger share of the sweets and snacks. They are avalakki (flattened rice) with jaggery and coconut, chakli, and many kinds of laddu.',
-        'For Jain or vegan households, use coconut milk for the payasam. Leave out items made with curd and ghee. In the murukku, use coconut oil in place of butter.',
+        'For vegan households, use coconut milk for the payasam, leave out items made with curd and ghee, and use coconut oil in place of butter in the murukku. Jain households eat curd and ghee, so they need only leave out root vegetables.',
       ],
       tips: [
         'Serve on fresh banana leaves to get the full taste.',

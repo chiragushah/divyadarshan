@@ -161,7 +161,7 @@ export default function PackageDetailPage() {
                 <h3 className="font-serif text-xl font-medium mb-2">{t('Enquiry Received!')}</h3>
                 <p className="text-sm" style={{ color: 'var(--muted)' }}>{t('We will call you within 24 hours. Check your email for confirmation.')}</p>
                 <div className="mt-4 p-3 rounded-lg text-sm flex items-center justify-center gap-1.5" style={{ background: 'var(--sandstone)', color: 'var(--muted)' }}>
-                  <Phone size={14} /> {t('For urgent queries:')} <strong>+91 98765 43210</strong>
+                  <Phone size={14} /> {t('For urgent queries:')} <a href="/contact" style={{ fontWeight: 700, color: 'var(--crimson)' }}>{t('Contact us')}</a>
                 </div>
               </div>
             ) : (
@@ -192,7 +192,7 @@ export default function PackageDetailPage() {
                     <label className="block text-xs font-semibold uppercase tracking-wider mb-1" style={{ color: 'var(--muted2)' }}>{t('Travel Month')}</label>
                     <select value={form.travel_date} onChange={e => setForm(p => ({ ...p, travel_date: e.target.value }))} className="input w-full">
                       <option value="">{t('Select month')}</option>
-                      {['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'].map(m => <option key={m} value={`${m} 2025`}>{t(m)} 2025</option>)}
+                      {Array.from({ length: 12 }, (_, i) => { const d = new Date(); d.setDate(1); d.setMonth(d.getMonth() + i); const m = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d.getMonth()]; return <option key={m + d.getFullYear()} value={`${m} ${d.getFullYear()}`}>{t(m)} {d.getFullYear()}</option> })}
                     </select>
                   </div>
                 </div>

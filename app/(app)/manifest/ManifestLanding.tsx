@@ -391,7 +391,7 @@ export default function ManifestLanding() {
         <div className="sk-actions">
           <Link href="/manifest/write" className="sk-btn sk-btn--primary">{t('Write my Sankalp')}</Link>
         </div>
-        <p style={{ marginTop: 16 }}><Link href="/manifest/my-sankalpas" className="sk-link">{t('Already written one? See my Sankalpas')}</Link></p>
+        <p style={{ marginTop: 16 }}><Link href="/manifest/my-sankalpas" className="sk-link">{t('Already written one? See my Sankalpas')}</Link> · <Link href="/manifest/wall" className="sk-link">{t('Read the Sankalp wall')}</Link></p>
 
         <details className="sk-disc" id="disclaimer">
           <summary>{t("Please read: what this is, and what it isn't")}</summary>

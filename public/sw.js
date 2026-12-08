@@ -1,23 +1,21 @@
-// DivyaDarshan Service Worker v2
+// DivyaDarshanam Service Worker v3 (December 2026: cache names fixed, sign-in redirects no longer cached)
 // Strategy: Cache-first for static, Network-first for pages, Offline fallback
 
-const CACHE_VERSION = 'divyadarshan-v2'
+const CACHE_VERSION = 'divyadarshanam-v3'
 const STATIC_CACHE  = CACHE_VERSION + '-static'
 const PAGE_CACHE    = CACHE_VERSION + '-pages'
 const IMG_CACHE     = CACHE_VERSION + '-images'
 
 // Pages to pre-cache on install
+// (pages behind sign-in are cached as the pilgrim visits them, never in advance)
 const PRECACHE_PAGES = [
   '/',
-  '/explore',
-  '/plan',
-  '/manifest',
   '/offline',
 ]
 
 // Static assets to pre-cache
 const PRECACHE_STATIC = [
-  '/divyadarshan-logo.png',
+  '/divyadarshanam-logo.png',
   '/icons/icon-192x192.png',
   '/icons/icon-512x512.png',
 ]
@@ -102,7 +100,9 @@ self.addEventListener('fetch', e => {
   e.respondWith(
     fetch(request)
       .then(res => {
-        if (res.ok) {
+        // Keep real pages only: not sign-in redirects or the sign-in page itself.
+        const finalPath = new URL(res.url || request.url).pathname
+        if (res.ok && !res.redirected && !finalPath.startsWith('/auth') && !finalPath.startsWith('/admin') && request.mode === 'navigate') {
           const clone = res.clone()
           caches.open(PAGE_CACHE).then(cache => cache.put(request, clone))
         }
@@ -111,11 +111,6 @@ self.addEventListener('fetch', e => {
       .catch(async () => {
         const cached = await caches.match(request)
         if (cached) return cached
-        // For temple pages, return the cached explore page
-        if (url.pathname.startsWith('/temple/')) {
-          const exploreCached = await caches.match('/explore')
-          if (exploreCached) return exploreCached
-        }
         return caches.match('/offline')
       })
   )
@@ -125,7 +120,7 @@ self.addEventListener('fetch', e => {
 self.addEventListener('push', e => {
   const data = e.data ? e.data.json() : {}
   e.waitUntil(
-    self.registration.showNotification(data.title || 'DivyaDarshan', {
+    self.registration.showNotification(data.title || 'DivyaDarshanam', {
       body:  data.body  || 'Your yatra awaits',
       icon:  '/icons/icon-192x192.png',
       badge: '/icons/icon-72x72.png',

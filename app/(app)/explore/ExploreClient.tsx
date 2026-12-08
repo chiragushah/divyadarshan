@@ -184,8 +184,8 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
     let list = nearbyTemples.map((t: any) => {
       let onWay = false
       let bearingDiff = 999
-      if (centerBearing !== null && userCoords && typeof t.lat === 'number' && typeof t.lon === 'number') {
-        const b = getBearing(userCoords.lat, userCoords.lon, t.lat, t.lon)
+      if (centerBearing !== null && userCoords && typeof t.lat === 'number' && typeof (t.lng ?? t.lon) === 'number') {
+        const b = getBearing(userCoords.lat, userCoords.lon, t.lat, t.lng ?? t.lon)
         bearingDiff = angleDiff(b, centerBearing)
         onWay = bearingDiff <= 45  // within a 90° cone toward the chosen direction
       }
@@ -402,7 +402,7 @@ export default function ExploreClient({ initialTemples, total, page, states, cit
                             )}
                             <div className="mt-auto flex items-center gap-3 pt-1">
                               {href && <span className="text-xs font-semibold" style={{ color:'var(--crimson)' }}>{t('View temple →')}</span>}
-                              <a href={`https://www.google.com/maps/search/?api=1&query=${temple.lat},${temple.lon}`}
+                              <a href={`https://www.google.com/maps/search/?api=1&query=${temple.lat},${temple.lng ?? temple.lon}`}
                                 target="_blank" rel="noopener"
                                 onClick={(e) => e.stopPropagation()}
                                 className="text-xs underline" style={{ color:'var(--muted)' }}>

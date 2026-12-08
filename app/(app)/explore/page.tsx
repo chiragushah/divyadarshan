@@ -1,3 +1,4 @@
+import { SITE_STATS } from '@/lib/siteStats'
 export const dynamic = 'force-dynamic'
 import { honestLive } from '@/lib/liveStatus'
 import type { Metadata } from 'next'
@@ -11,7 +12,7 @@ export function generateMetadata(): Metadata {
   const t = getT()
   return {
     title: t('Explore Temples — DivyaDarshanam'),
-    description: t('Browse 294+ sacred temples across India. Filter by deity, state and more.'),
+    description: t('Browse {n}+ sacred temples across India. Filter by deity, state and more.', { n: SITE_STATS.temples }),
   }
 }
 

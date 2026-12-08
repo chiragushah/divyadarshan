@@ -149,7 +149,7 @@ const recipe: PrasadRecipe = {
       ],
       variations: [
         'Some Rajasthani and Gujarati families add a spoon of khoya or thickened condensed milk to make it richer. The plain milk version given here is the more traditional temple style.',
-        'For a vrat (fasting) version, use 1/4 cup samak (barnyard millet) or soaked sabudana in place of the rice. Make it without rock salt. Leave out the raisins if your fast does not allow dried fruit.',
+        'For a vrat (fasting) version, use 1/4 cup samak (barnyard millet) or soaked sabudana in place of the rice. Leave out the raisins if your fast does not allow dried fruit.',
         'To use less sugar, replace half of it with grated jaggery. Add the jaggery after the kheer has cooled a little, so that the milk does not split.',
         'For a vegan household kheer, use thick coconut milk and add a little more rice. But this is not the traditional Sharad Purnima version.',
         'Jain households cook this without onion or garlic, as it is here. They usually finish the kheer before sunset on the next day.',
@@ -275,7 +275,7 @@ const recipe: PrasadRecipe = {
       troubleshooting: [
         {
           problem: 'The milk split into small grains after you added nolen gur.',
-          fix: 'The payesh was too hot, or the gur was sour (acidic). Strain what you can. Next time cool the payesh a little more and stir the gur in one spoonful at a time. Some cooks use a teaspoon of baking soda. But it changes the taste and is not traditional.',
+          fix: 'The payesh was too hot, or the gur was sour (acidic). Strain what you can. Next time cool the payesh a little more and stir the gur in one spoonful at a time. Some cooks add a pinch of baking soda. But it changes the taste and is not traditional.',
         },
         {
           problem: 'The payesh tastes dull and has very little smell.',

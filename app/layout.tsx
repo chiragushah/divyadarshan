@@ -28,21 +28,22 @@ const devaSans = Noto_Sans_Devanagari({ subsets: ['devanagari'], weight: ['400',
 const devaSerif = Noto_Serif_Devanagari({ subsets: ['devanagari'], weight: ['500', '600', '700'], variable: '--font-deva-serif', display: 'swap' })
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://divyadarshanam.org'),
   title: {
     default: 'DivyaDarshanam — India\'s Temple Explorer',
     template: '%s | DivyaDarshanam',
   },
-  description: 'Discover 350+ sacred temples across India. Plan your yatra with AI, track savings, log pilgrimages. Your complete pilgrimage companion.',
+  description: 'Discover 440+ sacred temples across India. Plan your yatra with AI, track savings, log pilgrimages. Your complete pilgrimage companion.',
   keywords: ['temples india', 'yatra planner', 'pilgrimage guide', 'hindu temples', 'temple darshan', 'divyadarshanam'],
   authors: [{ name: 'DivyaDarshanam' }],
   creator: 'DivyaDarshanam',
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: 'https://divyadarshanam.in',
+    url: 'https://divyadarshanam.org',
     siteName: 'DivyaDarshanam',
     title: 'DivyaDarshanam — India\'s Temple Explorer',
-    description: 'Discover 350+ sacred temples. Plan your yatra with AI.',
+    description: 'Discover 440+ sacred temples. Plan your yatra with AI.',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
   twitter: {
