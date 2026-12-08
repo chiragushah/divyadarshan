@@ -40,9 +40,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export async function generateStaticParams() {
-  await connectDB()
-  const temples = await Temple.find().select('slug').lean() as any[]
-  return temples.map((t: any) => ({ slug: t.slug }))
+  // Pages render per request (they depend on the reader's language), so nothing needs to be built ahead.
+  // If the list cannot be read at build time, every temple still renders on demand.
+  try {
+    await connectDB()
+    const temples = await Temple.find().select('slug').lean() as any[]
+    return temples.map((t: any) => ({ slug: t.slug }))
+  } catch { return [] }
 }
 
 const FACILITY_LABELS: Record<string, string> = {
