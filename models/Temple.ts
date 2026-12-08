@@ -1,3 +1,4 @@
+import { applyDataFix } from '@/lib/data/templeDataFixes'
 import mongoose, { Schema, model, models, Document } from 'mongoose'
 import { applyImageFix } from '@/lib/data/templeImageFixes'
 import { REMOVED_TEMPLE_SLUGS } from '@/lib/data/templeMerges'
@@ -185,10 +186,10 @@ for (const op of ['find', 'findOne', 'countDocuments'] as const) {
 // Only plain (lean) reads are overlaid, so a hydrated document is never made dirty and cannot save the overlay.
 // Admin tools that must see what is really stored pass .setOptions({ rawImages: true }).
 const overlayOn = (q: any) => !!q.mongooseOptions?.().lean && !q.getOptions?.().rawImages
-TempleSchema.post('find', function (this: any, docs: any) { if (overlayOn(this) && Array.isArray(docs)) docs.forEach(applyImageFix) })
+TempleSchema.post('find', function (this: any, docs: any) { if (overlayOn(this) && Array.isArray(docs)) docs.forEach(d => applyDataFix(applyImageFix(d))) })
 TempleSchema.post('findOne', function (this: any, doc: any) {
   if (!doc || !overlayOn(this)) return
-  if (typeof doc.slug === 'string') { applyImageFix(doc); return }
+  if (typeof doc.slug === 'string') { applyDataFix(applyImageFix(doc)); return }
   // A query that selects only image fields has no slug on the result; take it from the filter.
   const slug = this.getFilter?.().slug
   if (typeof slug === 'string') { const tmp = applyImageFix({ ...doc, slug }); doc.image_url = tmp.image_url; doc.image_credit = tmp.image_credit; doc.image_credit_url = tmp.image_credit_url }

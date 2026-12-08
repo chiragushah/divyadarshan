@@ -2,11 +2,8 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 export const metadata: Metadata = { title: 'Pilgrim Stories | DivyaDarshanam' }
 
-const STORIES = [
-  { name: 'Ramesh Kulkarni', loc: 'Pune', title: 'My Char Dham Yatra with AI Planning', quote: 'The AI planner gave me a complete Char Dham itinerary in 2 minutes. It knew which temple opens first in the season. My family had the most organised pilgrimage we have ever done.', deity: 'Vishnu', initial: 'R' },
-  { name: 'Sunita Joshi', loc: 'Mumbai', title: 'Sankalp for My Daughter’s Marriage', quote: 'I wrote my Sankalp for my daughter’s marriage, dedicated it to Parvati Mata, and kept faith. Eight months later she found the perfect match. Jai Mata Di.', deity: 'Parvati', initial: 'S' },
-  { name: 'Vikram Mehta', loc: 'Ahmedabad', title: 'Navagraha Shanti Changed My Life', quote: 'The Navagraha shlokas with YouTube links changed my daily morning routine. I now chant correctly with the right pronunciation every single day.', deity: 'Navagraha', initial: 'V' },
-]
+// Only real stories, shared with the pilgrim's permission, go here. Each needs name, loc, title, quote, deity, initial.
+const STORIES: { name: string; loc: string; title: string; quote: string; deity: string; initial: string }[] = []
 
 export default function StoriesPage() {
   return (
@@ -36,8 +33,9 @@ export default function StoriesPage() {
         <Link href="/" className="back">← Back to Home</Link>
         <div className="label">Community</div>
         <h1>Pilgrim Stories</h1>
-        <p className="sub">Real journeys, real faith, real transformation. Stories from pilgrims who planned their sacred yatras with DivyaDarshanam.</p>
+        <p className="sub">Stories from pilgrims who planned their yatras with DivyaDarshanam, shared in their own words and with their permission.</p>
 
+        {STORIES.length === 0 && <p className="card" style={{marginBottom:32,color:'#6B5B4E'}}>We are collecting the first stories now. If DivyaDarshanam helped you plan a darshan, a yatra or a festival at home, we would love to hear about it.</p>}
         <div style={{display:'flex',flexDirection:'column',gap:20,marginBottom:48}}>
           {STORIES.map(s => (
             <div key={s.name} className="story-card">
@@ -56,7 +54,7 @@ export default function StoriesPage() {
 
         <div style={{background:'#FFF5F0',border:'1.5px solid #FFD4B8',borderRadius:16,padding:28,textAlign:'center'}}>
           <h3 style={{fontFamily:"'Playfair Display',serif",fontSize:'1.3rem',color:'#8B1A1A',marginBottom:8}}>Share Your Story</h3>
-          <p style={{color:'#6B5B4E',marginBottom:16}}>Have a pilgrimage story to share? Write to us and inspire thousands of pilgrims.</p>
+          <p style={{color:'#6B5B4E',marginBottom:16}}>Have a pilgrimage story to share? Write to us and it may help another pilgrim plan theirs.</p>
           <Link href="/contact" style={{display:'inline-flex',alignItems:'center',gap:8,padding:'12px 28px',borderRadius:100,background:'#8B1A1A',color:'white',textDecoration:'none',fontWeight:700,fontSize:14}}>
             Share Your Story →
           </Link>

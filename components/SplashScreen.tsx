@@ -149,7 +149,7 @@ export default function SplashScreen() {
           {/* 4 pillars */}
           <div style={{display:'flex',gap:24,marginBottom:24,flexWrap:'wrap',justifyContent:'center',maxWidth:640}}>
             {[
-              {icon:<Landmark size={24}/>,label:'422 Temples'},
+              {icon:<Landmark size={24}/>,label:'445 Temples'},
               ...(LIVE_DARSHAN ? [{icon:<Tv size={24}/>,label:'Live Darshan'}] : []),
               {icon:<CalendarDays size={24}/>,label:'Panchang & Muhurat'},
               {icon:<ChefHat size={24}/>,label:'Festivals & Prasad'},

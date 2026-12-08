@@ -28,14 +28,12 @@ export async function GET(req: NextRequest) {
   try {
     await connectDB()
 
-    const allTemples = await Temple.find({
-      lat: { $exists: true, $ne: 0 },
-      lng: { $exists: true, $ne: 0 },
-    })
+    const allTemples = await Temple.find({})
       .select('name slug city state deity type image_url blob_image_url lat lng has_live live_status rating_avg categories')
       .lean()
 
     const places = (allTemples as any[])
+      .filter((t: any) => t.lat && t.lng) // coordinates may come from lib/data/templeDataFixes.ts
       .map(honestLive)
       .map((t: any) => {
         const distance = haversine(lat, lon, t.lat, t.lng)

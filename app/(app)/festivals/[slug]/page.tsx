@@ -15,6 +15,8 @@ import BasketLink from '@/components/prasad/BasketLink'
 import connectDB from '@/lib/mongodb/connect'
 import { Temple } from '@/models'
 import KarmaPing from '@/components/karma/KarmaPing'
+import RemindMe from '@/components/festival/RemindMe'
+import AddToCalendar from '@/components/festival/AddToCalendar'
 
 export const dynamic = 'force-dynamic'
 
@@ -127,6 +129,15 @@ export default async function FestivalDetailPage({ params }: Props) {
               </div>
             ))}
           </div>
+          {occ && (
+            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginTop: 16, paddingTop: 16, borderTop: '1px solid var(--ivory3)' }}>
+              <span style={{ fontSize: 13.5, color: 'var(--muted)', marginRight: 'auto' }}>
+                Next: <strong style={{ color: 'var(--ink)' }}>{occ.display}</strong>{occ.daysAway === 0 ? ' (today)' : occ.daysAway === 1 ? ' (tomorrow)' : ` (in ${occ.daysAway} days)`}{occ.approx ? ', approximate' : ''}
+              </span>
+              <RemindMe slug={f.slug} name={f.name} />
+              <AddToCalendar title={`${f.name} — DivyaDarshanam`} dateISO={occ.date.toISOString()} description={f.significance.slice(0, 180)} url={`https://divyadarshanam.org/festivals/${f.slug}`} />
+            </div>
+          )}
           {f.deityNote && (
             <p style={{ fontSize: 13.5, color: 'var(--muted)', marginTop: 16, paddingTop: 16, borderTop: '1px solid var(--ivory3)', lineHeight: 1.65 }}>
               {f.deityNote}

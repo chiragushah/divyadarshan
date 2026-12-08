@@ -51,6 +51,10 @@
     {
       "path": "/api/cron/cleanup-unverified",
       "schedule": "45 2 * * *"
+    },
+    {
+      "path": "/api/cron/festival-reminders",
+      "schedule": "35 2 * * *"
     }
   ]
 }

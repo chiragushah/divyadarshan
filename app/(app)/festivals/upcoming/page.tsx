@@ -3,6 +3,8 @@ import Link from 'next/link'
 import { FESTIVALS } from '@/lib/data/festivals'
 import { nextOccurrence } from '@/lib/festivalDates'
 import AddToCalendar from '@/components/festival/AddToCalendar'
+import RemindMe from '@/components/festival/RemindMe'
+import AllToCalendar from '@/components/festival/AllToCalendar'
 import TodayPanchangStrip from '@/components/panchang/TodayPanchangStrip'
 import { CalendarDays, ArrowLeft } from 'lucide-react'
 
@@ -39,8 +41,9 @@ export default function UpcomingFestivalsPage() {
           </h1>
           <p style={{ fontSize: 15.5, maxWidth: 640, lineHeight: 1.7, color: 'rgba(255,255,255,0.92)' }}>
             The next festivals and vrats, in order, with a countdown. Tap &ldquo;Add reminder&rdquo; to drop any one into your
-            own calendar — it&rsquo;ll remind you the day before.
+            own calendar, or get an email reminder from us before the day.
           </p>
+          <AllToCalendar events={items.filter(x => !x.occ.approx).map(({ f, occ }) => ({ title: `${f.name} — DivyaDarshanam`, iso: occ.date.toISOString(), url: `https://divyadarshanam.org/festivals/${f.slug}`, note: f.significance.slice(0, 180) }))} />
         </div>
       </div>
 
@@ -84,9 +87,10 @@ export default function UpcomingFestivalsPage() {
                     title={`${f.name} — DivyaDarshanam`}
                     dateISO={d.toISOString()}
                     description={f.significance.slice(0, 180)}
-                    url={`https://divyadarshan-psi.vercel.app/festivals/${f.slug}`}
+                    url={`https://divyadarshanam.org/festivals/${f.slug}`}
                     compact
                   />
+                  <RemindMe slug={f.slug} name={f.name} compact />
                   <Link href={`/festivals/${f.slug}`} style={{ fontSize: 12, fontWeight: 600, color: 'var(--crimson)', textDecoration: 'none' }}>Read guide →</Link>
                 </div>
               </div>

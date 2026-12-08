@@ -21,7 +21,7 @@ export async function GET(req: NextRequest) {
     const radius = parseFloat(searchParams.get('radius') || '50')
 
     if (lat && lon) {
-      const allTemples = await Temple.find({ lat: { $exists: true, $ne: 0 }, lng: { $exists: true, $ne: 0 } })
+      const allTemples = await Temple.find({})
         .select('name slug city state deity type image_url lat lng has_live live_status rating_avg categories')
         .lean()
 
@@ -34,6 +34,8 @@ export async function GET(req: NextRequest) {
       }
 
       const results = (allTemples as any[])
+        // coordinates may come from lib/data/templeDataFixes.ts, so filter after the read
+        .filter((t: any) => t.lat && t.lng)
         .map(t => ({ ...honestLive(t), distance: haversine(lat, lon, t.lat, t.lng) }))
         .filter(t => t.distance <= radius)
         .sort((a, b) => a.distance - b.distance)

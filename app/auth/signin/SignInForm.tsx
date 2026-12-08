@@ -186,7 +186,7 @@ export default function SignInForm() {
             </Link>
 
             <div className="hero">
-              <div className="eyebrow"><span className="ldot" /> 422 Temples · Daily Panchang · Festival Guide</div>
+              <div className="eyebrow"><span className="ldot" /> 445 Temples · Daily Panchang · Festival Guide</div>
               <h1>Every sacred temple.<br /><em>One companion.</em></h1>
               <p className="hero-body">India has over 2 million temples. Planning a pilgrimage means dozens of scattered tabs, outdated blogs, and guesswork on auspicious dates. DivyaDarshanam brings AI-powered planning, savings tools, and a pilgrim community — into one platform.</p>
             </div>

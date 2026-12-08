@@ -9,6 +9,9 @@ import { buildPlan, bestSlots, dayCautions, abhijitClear } from '@/lib/panchang/
 import { CHOG_GUIDE, TITHI_NATURE, TITHI_NATURE_GUIDE, TITHI_DEITY, VARA_FOCUS, yogaQuality, nakshatraGuide, SPECIAL_DAY_NOTE } from '@/lib/panchang/guidance'
 import WhatsAppSubscribe from '@/components/panchang/WhatsAppSubscribe'
 import KarmaPing from '@/components/karma/KarmaPing'
+import PersonalPanchang from '@/components/panchang/PersonalPanchang'
+import { moonRashiSpans } from '@/lib/panchang/personal'
+import { NAKSHATRAS, RASHIS } from '@/lib/panchang/engine'
 import SharePanel from '@/components/panchang/SharePanel'
 import { buildDigest, buildHourly } from '@/lib/panchang/message'
 import { resolveCity, addDays, key, first, QUALITY_COLOR } from '@/components/panchang/panchangUi'
@@ -128,6 +131,13 @@ export default function PanchangPage({ searchParams }: { searchParams: SP }) {
         )}
 
         <KarmaPing action="panchang_daily" />
+        <PersonalPanchang
+          dayLabel={longDate}
+          nakNames={[...NAKSHATRAS]}
+          rashiNames={[...RASHIS]}
+          naks={p.nakshatras.map((s, i, a) => ({ index: s.index, name: s.name, endLabel: fmtEnd(s.end, dateKey), last: i === a.length - 1 }))}
+          rashis={moonRashiSpans(p.sunrise, p.nextSunrise).map((s, i, a) => ({ index: s.rashi, name: s.name, endLabel: fmtEnd(s.end, dateKey), last: i === a.length - 1 }))}
+        />
         <SharePanel
           digest={buildDigest(p, `https://divyadarshanam.org/panchang?date=${p.dateKey}&city=${encodeURIComponent(loc.name)}`)}
           hourly={buildHourly(p, `https://divyadarshanam.org/panchang?date=${p.dateKey}&city=${encodeURIComponent(loc.name)}`)}

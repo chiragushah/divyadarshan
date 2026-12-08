@@ -26,6 +26,8 @@ const UserSchema = new Schema<IUser>(
     provider:        { type: String, default: 'credentials' },
     temples_visited: { type: Number, default: 0 },
     yatra_count:     { type: Number, default: 0 },
+    // Birth star and Moon sign for the personal panchang. Only these two numbers are kept, never the birth date or time.
+    janma:           { nak: { type: Number, min: 0, max: 26 }, rashi: { type: Number, min: 0, max: 11 } },
   },
   { timestamps: true }
 )
