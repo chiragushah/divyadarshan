@@ -1,0 +1,13 @@
+name: Export temple text for translation
+on: workflow_dispatch
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download temple text
+        run: curl -fsS -m 120 -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" "${{ secrets.APP_URL }}/api/cron/i18n-temple-export" -o temples-en.json && ls -l temples-en.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: temples-en
+          path: temples-en.json
+          retention-days: 3
