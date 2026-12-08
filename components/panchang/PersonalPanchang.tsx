@@ -1,5 +1,6 @@
 'use client'
 import { useEffect, useMemo, useState } from 'react'
+import UpgradeNote from '@/components/membership/UpgradeNote'
 import { Sparkles, Pencil } from 'lucide-react'
 import { useT } from '@/lib/i18n/client'
 
@@ -31,7 +32,8 @@ export default function PersonalPanchang({ naks, rashis, nakNames, rashiNames, d
   const [f, setF] = useState({ date: '', time: '', off: 330, nak: 0, rashi: 0 })
   const [err, setErr] = useState('')
   const [busy, setBusy] = useState(false)
-  useEffect(() => { fetch('/api/me/janma').then(r => r.json()).then(x => setJ(x.janma)).catch(() => setJ(null)) }, [])
+  const [locked, setLocked] = useState(false)
+  useEffect(() => { fetch('/api/me/janma').then(r => r.json()).then(x => { setJ(x.janma); setLocked(!!x.locked) }).catch(() => setJ(null)) }, [])
   const rOpts = useMemo(() => rashisForNak(f.nak), [f.nak])
 
   async function save(e: React.FormEvent) {
@@ -50,6 +52,13 @@ export default function PersonalPanchang({ naks, rashis, nakNames, rashiNames, d
   const input: React.CSSProperties = { padding: '8px 10px', border: '1px solid #00000025', borderRadius: 8, fontSize: 14, background: 'white' }
   const tab = (on: boolean): React.CSSProperties => ({ padding: '6px 12px', borderRadius: 8, fontSize: 13, fontWeight: 600, cursor: 'pointer', border: `1px solid ${on ? 'var(--crimson)' : '#00000020'}`, background: on ? 'var(--crimson)' : 'white', color: on ? 'white' : 'var(--muted)' })
 
+  if (locked) return (
+    <section className="card card-p" style={{ marginBottom: 20, borderLeft: '4px solid var(--saffron, #C0570A)' }}>
+      <h2 className="font-serif" style={{ fontSize: 20, fontWeight: 600, display: 'flex', alignItems: 'center', gap: 8 }}><Sparkles size={18} color="#C0570A" /> {tr('Your personal panchang')}</h2>
+      <p style={{ fontSize: 14, color: 'var(--muted)', margin: '6px 0 12px', lineHeight: 1.6 }}>{tr('See, every day, whether the day’s star and Moon are favourable for you (Tarabalam and Chandrabalam), with a warning on Chandrashtama days.')}</p>
+      <UpgradeNote message={tr('The personal panchang is a member benefit.')} />
+    </section>
+  )
   if (!j || edit) return (
     <section className="card card-p" style={{ marginBottom: 20, borderLeft: '4px solid var(--saffron, #C0570A)' }}>
       <h2 className="font-serif" style={{ fontSize: 20, fontWeight: 600, display: 'flex', alignItems: 'center', gap: 8 }}><Sparkles size={18} color="#C0570A" /> {tr('Your personal panchang')}</h2>

@@ -5,6 +5,7 @@ import { routeAI, SYSTEM_PROMPTS } from '@/lib/ai/router'
 import connectDB from '@/lib/mongodb/connect'
 import { AIUsageLog } from '@/models'
 import { getT, getLang } from '@/lib/i18n/server'
+import { aiPlanAllowance } from '@/lib/membershipServer'
 export const dynamic = 'force-dynamic'
 
 export async function POST(req: NextRequest) {
@@ -16,6 +17,14 @@ export async function POST(req: NextRequest) {
 
   // Fixed: match exact field names sent by the planner form
   const { from, to, mode, days, pilgrims, deity, notes } = body
+
+  // Free accounts get a few AI plans a month; members get more (lib/membership.ts). Off until membership is on sale.
+  const allowance = await aiPlanAllowance(session?.user?.email)
+  if (!session?.user?.email) return NextResponse.json({ error: t('Please sign in') }, { status: 401 })
+  if (!allowance.ok) return NextResponse.json({
+    error: allowance.member ? t('You have used this month’s {n} AI plans. They reset on the 1st.', { n: allowance.limit }) : t('You have used your {n} free AI plans this month. Members plan without limits.', { n: allowance.limit }),
+    upgrade: !allowance.member, used: allowance.used, limit: allowance.limit,
+  }, { status: 402 })
 
   const userMessage = `Plan a ${days || 3}-day pilgrimage to ${to} for ${pilgrims || 2} pilgrim(s).
 Starting from: ${from}.

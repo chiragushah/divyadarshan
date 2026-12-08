@@ -3,6 +3,8 @@ import { useState } from 'react'
 import { Check, FileText, HandHeart, Landmark, Pencil, Phone, Plane, Smartphone, User, X } from 'lucide-react'
 import { downloadPlanAsPDF, downloadPlanAsWord } from '@/lib/export/planExport'
 import { useT } from '@/lib/i18n/client'
+import { useMembership } from '@/components/membership/useMembership'
+import UpgradeNote from '@/components/membership/UpgradeNote'
 
 interface PlanActionBarProps {
   itinerary: string
@@ -151,13 +153,17 @@ export default function PlanActionBar({ itinerary, form }: PlanActionBarProps) {
   const [shareResult, setShareResult] = useState('')
   const t = useT()
 
+  const { perk } = useMembership()
+  const [needMember, setNeedMember] = useState(false)
   const handlePDF = async () => {
+    if (!perk) { setNeedMember(true); return }
     setLoadingPDF(true)
     try { await downloadPlanAsPDF(itinerary, form) } catch(e) { console.error('PDF error:', e) }
     setLoadingPDF(false)
   }
 
   const handleWord = async () => {
+    if (!perk) { setNeedMember(true); return }
     setLoadingWord(true)
     try { await downloadPlanAsWord(itinerary, form) } catch(e) { console.error('Word error:', e) }
     setLoadingWord(false)
@@ -188,6 +194,7 @@ export default function PlanActionBar({ itinerary, form }: PlanActionBarProps) {
 
   return (
     <div style={{ marginTop: 24 }}>
+      {needMember && <div style={{ marginBottom: 10 }}><UpgradeNote message={t('Downloading plans as PDF or Word is a member benefit.')} /></div>}
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, alignItems: 'center', padding: '16px 0', borderTop: '1.5px solid var(--border)', borderBottom: '1.5px solid var(--border)' }}>
         <span style={{ fontSize: 12, fontWeight: 600, color: 'var(--muted2)', textTransform: 'uppercase', letterSpacing: '0.06em' }}>{t('Export & Share:')}</span>
 

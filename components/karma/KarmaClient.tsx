@@ -92,10 +92,11 @@ export default function KarmaClient({ ways, levels, dailyCap }: { ways: { key: s
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: 18 }}>
         <div className="card card-p">
           <h2 className="font-serif" style={{ fontSize: 22, fontWeight: 600, marginBottom: 10 }}>{t('Ways to earn')}</h2>
+          <p style={{ fontSize: 13.5, marginBottom: 10 }}><Link href="/challenges" style={{ color: 'var(--crimson)', fontWeight: 600 }}>{t('Festival challenges')}</Link> · <Link href="/invite" style={{ color: 'var(--crimson)', fontWeight: 600 }}>{t('Invite friends')}</Link></p>
           {ways.filter(w => !w.key.startsWith('streak') && w.how && (SHOW_STORE || w.key !== 'shop_purchase')).map(w => (
             <div key={w.key} style={{ display: 'flex', justifyContent: 'space-between', gap: 12, padding: '9px 0', borderTop: '1px solid #00000010', fontSize: 14 }}>
               <Link href={WHERE[w.key] ?? '/'} style={{ color: 'var(--ink)', textDecoration: 'none' }}>{t(w.how)}</Link>
-              <strong style={{ color: '#8B1A1A', whiteSpace: 'nowrap' }}>{w.key === 'shop_purchase' ? t('+1 per ₹10') : '+' + w.points}</strong>
+              <strong style={{ color: '#8B1A1A', whiteSpace: 'nowrap' }}>{w.key === 'shop_purchase' ? t('+1 per ₹10') : w.points ? '+' + w.points : t('Bonus')}</strong>
             </div>
           ))}
           <p style={{ fontSize: 12.5, color: 'var(--muted)', marginTop: 10 }}>{t('Each thing counts once (a temple once, a festival guide once, the panchang once a day). Up to {n} points a day.', { n: dailyCap })}</p>

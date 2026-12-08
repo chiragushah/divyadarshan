@@ -7,6 +7,7 @@ export type KarmaAction =
   | 'temple_visit' | 'temple_verify' | 'temple_review'
   | 'journal_entry' | 'sankalp' | 'whatsapp_join'
   | 'shop_purchase' | 'shop_redeem' | 'shop_refund'
+  | 'referral_join' | 'referral_welcome' | 'referral_member' | 'challenge' | 'membership_redeem'
 
 interface ActionDef { points: number; label: string; how: string; client?: boolean }
 
@@ -26,10 +27,16 @@ export const KARMA_ACTIONS: Record<KarmaAction, ActionDef> = {
   shop_purchase:  { points: 0,  label: 'Bought from the Pooja Store',    how: 'Earn 1 point for every ₹10 you spend in the Pooja Store' },
   shop_redeem:    { points: 0,  label: 'Used points in the Pooja Store',  how: '' },
   shop_refund:    { points: 0,  label: 'Points returned from an order',   how: '' },
+  // Referrals and challenges are given outside the daily cap (see grantKarma in lib/membershipServer.ts).
+  referral_join:    { points: 100, label: 'A friend joined with your invite', how: 'Invite a friend; earn 100 points when they join (up to 10 friends a month)' },
+  referral_welcome: { points: 50,  label: 'Welcome gift for joining by invite', how: '' },
+  referral_member:  { points: 300, label: 'A friend you invited became a member', how: '' },
+  challenge:        { points: 0,   label: 'Completed a festival challenge',    how: 'Finish a festival challenge for bonus points' },
+  membership_redeem:{ points: 0,   label: 'Used points for membership',         how: '' },
 }
 
 /** Actions that are not earnings: they do not count toward levels or the daily cap. */
-export const NOT_EARNING: KarmaAction[] = ['shop_redeem', 'shop_refund']
+export const NOT_EARNING: KarmaAction[] = ['shop_redeem', 'shop_refund', 'membership_redeem']
 
 export const DAILY_CAP = 150   // most points one person can earn in a day
 

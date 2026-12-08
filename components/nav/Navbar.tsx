@@ -45,6 +45,9 @@ const NAV: Group[] = [
   { label: "Kuldevi",  href: "/kuldevi",  also: ["/kuldevi"] },
   { label: "My Yatra", items: [
     { href: "/karma",         label: "Karma points",    desc: "Your streak, level and good habits" },
+    { href: "/challenges",    label: "Festival challenges", desc: "Short festival goals with bonus points" },
+    { href: "/invite",        label: "Invite friends",  desc: "Earn points when friends join" },
+    { href: "/membership",    label: "Membership",      desc: "₹499 a year: unlimited plans and more" },
     { href: "/yatra/journal", label: "Journal",         desc: "Record the temples you visit" },
     { href: "/yatra/inbox",   label: "Shared with me",  desc: "Yatra plans other pilgrims sent you" },
     { href: "/yatra/goals",   label: "Savings goals",   desc: "Save towards your next yatra" },
