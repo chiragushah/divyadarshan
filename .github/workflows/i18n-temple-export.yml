@@ -1,5 +1,9 @@
 name: Export temple text for translation
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['i18n-src/temples-export.trigger']
 jobs:
   export:
     runs-on: ubuntu-latest
