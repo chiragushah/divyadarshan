@@ -3,6 +3,8 @@ import { useEffect, useMemo, useState } from 'react'
 import UpgradeNote from '@/components/membership/UpgradeNote'
 import { Sparkles, Pencil } from 'lucide-react'
 import { useT } from '@/lib/i18n/client'
+import { CITIES } from '@/lib/cityCoords'
+import { BIRTH_COUNTRIES, offsetAt, fmtOffset } from '@/lib/panchang/birthPlaces'
 
 type Seg = { index: number; name: string; endLabel: string; last: boolean }
 type Props = { naks: Seg[]; rashis: Seg[]; nakNames: string[]; rashiNames: string[]; dayLabel: string }
@@ -22,15 +24,28 @@ const tara = (b: number, d: number) => TARAS[(((d - b + 27) % 27)) % 9]
 const house = (b: number, d: number) => ((d - b + 12) % 12) + 1
 const rashisForNak = (n: number) => { const a = Math.floor(n * 360 / 27 / 30), b = Math.floor(((n + 1) * 360 / 27 - 1e-9) / 30); return a === b ? [a] : [a, b] }
 const tone = (g: boolean | null) => g === true ? { bg: '#E8F5EC', fg: '#166534', t: 'Good' } : g === false ? { bg: '#FDECEC', fg: '#9B1C1C', t: 'Take care' } : { bg: '#FFF6E0', fg: '#8A5A00', t: 'Mixed' }
-const ZONES = [['India (IST)', 330], ['Nepal', 345], ['Sri Lanka', 330], ['UAE / Oman', 240], ['Saudi / Qatar / Kuwait', 180], ['UK (GMT)', 0], ['UK summer (BST)', 60], ['Singapore / Malaysia', 480], ['US Eastern (EST)', -300], ['US Pacific (PST)', -480], ['Australia Sydney (AEST)', 600]] as const
 
 export default function PersonalPanchang({ naks, rashis, nakNames, rashiNames, dayLabel }: Props) {
   const tr = useT()
   const [j, setJ] = useState<{ nak: number; rashi: number } | null | undefined>(undefined)
   const [edit, setEdit] = useState(false)
   const [mode, setMode] = useState<'birth' | 'star'>('birth')
-  const [f, setF] = useState({ date: '', time: '', off: 330, nak: 0, rashi: 0 })
+  const [f, setF] = useState({ date: '', time: '', country: 'India', tz: 'Asia/Kolkata', city: '', nak: 0, rashi: 0 })
   const [err, setErr] = useState('')
+  const [fe, setFe] = useState<Record<string, string>>({})
+  const country = BIRTH_COUNTRIES.find(c => c.name === f.country) ?? BIRTH_COUNTRIES[0]
+  const off = f.date && f.time && f.tz ? offsetAt(f.tz, f.date, f.time) : null
+  useEffect(() => {
+    setFe(prev => {
+      const n = { ...prev }
+      if (f.date) delete n.date
+      if (f.time) delete n.time
+      if (f.city.trim().length >= 2) delete n.city
+      if (f.tz) delete n.tz
+      if (Object.keys(n).length === 0 && Object.keys(prev).length) setErr('')
+      return Object.keys(n).length === Object.keys(prev).length ? prev : n
+    })
+  }, [f.date, f.time, f.city, f.tz])
   const [busy, setBusy] = useState(false)
   const [locked, setLocked] = useState(false)
   useEffect(() => { fetch('/api/me/janma').then(r => r.json()).then(x => { setJ(x.janma); setLocked(!!x.locked) }).catch(() => setJ(null)) }, [])
@@ -38,9 +53,17 @@ export default function PersonalPanchang({ naks, rashis, nakNames, rashiNames, d
 
   async function save(e: React.FormEvent) {
     e.preventDefault(); setErr('')
-    if (mode === 'birth' && (!f.date || !f.time)) { setErr(tr('Enter both your birth date and time.')); return }
+    if (mode === 'birth') {
+      const er: Record<string, string> = {}
+      if (!f.date) er.date = tr('Enter your birth date.')
+      if (!f.time) er.time = tr('Enter your birth time. If you know it only roughly, give your best guess.')
+      if (f.city.trim().length < 2) er.city = tr('Enter the city, town or village where you were born.')
+      if (country.zones.length > 1 && !f.tz) er.tz = tr('Choose the time zone of your birth place.')
+      setFe(er)
+      if (Object.keys(er).length) { setErr(tr('Please check the highlighted fields.')); return }
+    }
     setBusy(true)
-    const body = mode === 'birth' ? { date: f.date, time: f.time, utcOffsetMin: f.off } : { nak: f.nak, rashi: rOpts.includes(f.rashi) ? f.rashi : rOpts[0] }
+    const body = mode === 'birth' ? { date: f.date, time: f.time, utcOffsetMin: off ?? 330 } : { nak: f.nak, rashi: rOpts.includes(f.rashi) ? f.rashi : rOpts[0] }
     const r = await fetch('/api/me/janma', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
     const x = await r.json().catch(() => ({})); setBusy(false)
     if (!r.ok) { setErr(x.error ? tr(x.error) : tr('Could not save. Please try again.')); return }
@@ -50,6 +73,9 @@ export default function PersonalPanchang({ naks, rashis, nakNames, rashiNames, d
 
   if (j === undefined) return null
   const input: React.CSSProperties = { padding: '8px 10px', border: '1px solid #00000025', borderRadius: 8, fontSize: 14, background: 'white' }
+  const inp = (bad?: string): React.CSSProperties => ({ ...input, borderColor: bad ? '#C62828' : '#00000025', width: '100%' })
+  const lbl: React.CSSProperties = { fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4, minWidth: 0 }
+  const fErr: React.CSSProperties = { fontSize: 12, color: '#C62828' }
   const tab = (on: boolean): React.CSSProperties => ({ padding: '6px 12px', borderRadius: 8, fontSize: 13, fontWeight: 600, cursor: 'pointer', border: `1px solid ${on ? 'var(--crimson)' : '#00000020'}`, background: on ? 'var(--crimson)' : 'white', color: on ? 'white' : 'var(--muted)' })
 
   if (locked) return (
@@ -69,20 +95,26 @@ export default function PersonalPanchang({ naks, rashis, nakNames, rashiNames, d
         <button type="button" style={tab(mode === 'birth')} onClick={() => setMode('birth')}>{tr('I know my birth date and time')}</button>
         <button type="button" style={tab(mode === 'star')} onClick={() => setMode('star')}>{tr('I know my nakshatra')}</button>
       </div>
-      <form onSubmit={save} style={{ display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'flex-end' }}>
+      <form onSubmit={save} noValidate style={mode === 'birth' ? { display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(190px, 1fr))', gap: 12, alignItems: 'start' } : { display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'flex-end' }}>
         {mode === 'birth' ? (<>
-          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>{tr('Birth date')}<input style={input} type="date" required min="1900-01-01" max="2100-12-31" value={f.date} onChange={e => setF({ ...f, date: e.target.value })} /></label>
-          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>{tr('Birth time')}<input style={input} type="time" required value={f.time} onChange={e => setF({ ...f, time: e.target.value })} /></label>
-          <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>{tr('Born in')}<select style={input} value={f.off} onChange={e => setF({ ...f, off: +e.target.value })}>{ZONES.map(([n, o]) => <option key={n} value={o}>{tr(n)}</option>)}</select></label>
+          <label style={lbl}>{tr('Birth date')} *<input style={inp(fe.date)} type="date" min="1900-01-01" max="2100-12-31" value={f.date} onChange={e => setF({ ...f, date: e.target.value })} />{fe.date && <span style={fErr}>{fe.date}</span>}</label>
+          <label style={lbl}>{tr('Birth time')} *<input style={inp(fe.time)} type="time" value={f.time} onChange={e => setF({ ...f, time: e.target.value })} />{fe.time && <span style={fErr}>{fe.time}</span>}</label>
+          <label style={lbl}>{tr('Country of birth')} *<select style={inp()} value={f.country} onChange={e => { const c = BIRTH_COUNTRIES.find(x => x.name === e.target.value)!; setF({ ...f, country: c.name, tz: c.zones.length === 1 ? c.zones[0].tz : '', city: '' }) }}>{BIRTH_COUNTRIES.map(c => <option key={c.name} value={c.name}>{tr(c.name)}</option>)}</select></label>
+          <label style={lbl}>{tr('City, town or village of birth')} *<input style={inp(fe.city)} list={f.country === 'India' ? 'dd-birth-cities' : undefined} value={f.city} placeholder={f.country === 'India' ? tr('e.g. Mumbai') : ''} autoComplete="off" onChange={e => setF({ ...f, city: e.target.value })} />{fe.city && <span style={fErr}>{fe.city}</span>}</label>
+          {f.country === 'India' && <datalist id="dd-birth-cities">{CITIES.map(c => <option key={c.name} value={c.name} />)}</datalist>}
+          {country.zones.length > 1 && <label style={lbl}>{tr('Time zone of that city')} *<select style={inp(fe.tz)} value={f.tz} onChange={e => setF({ ...f, tz: e.target.value })}><option value="">{tr('Choose…')}</option>{country.zones.map(z => <option key={z.tz} value={z.tz}>{tr(z.label)}</option>)}</select>{fe.tz && <span style={fErr}>{fe.tz}</span>}</label>}
+          {off != null && f.city.trim().length >= 2 && <p style={{ flexBasis: '100%', fontSize: 12.5, color: 'var(--muted)', margin: 0 }}>{tr('Born at {time} local time in {city} ({offset}).', { time: f.time, city: f.city.trim(), offset: fmtOffset(off) })}</p>}
         </>) : (<>
           <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>{tr('Nakshatra')}<select style={input} value={f.nak} onChange={e => { const n = +e.target.value; setF({ ...f, nak: n, rashi: rashisForNak(n)[0] }) }}>{nakNames.map((n, i) => <option key={n} value={i}>{tr(n)}</option>)}</select></label>
           <label style={{ fontSize: 12.5, color: 'var(--muted)', display: 'grid', gap: 4 }}>{tr('Rashi (Moon sign)')}<select style={input} value={rOpts.includes(f.rashi) ? f.rashi : rOpts[0]} onChange={e => setF({ ...f, rashi: +e.target.value })}>{rOpts.map(r => <option key={r} value={r}>{tr(rashiNames[r])}</option>)}</select></label>
         </>)}
-        <button className="btn btn-primary" disabled={busy} style={{ padding: '8px 18px' }}>{tr(busy ? 'Saving…' : 'Show my day')}</button>
-        {j && <button type="button" className="btn btn-ghost" onClick={() => setEdit(false)}>{tr('Cancel')}</button>}
+        <div style={{ display: 'flex', gap: 8, alignItems: 'flex-end', flexBasis: '100%', gridColumn: '1 / -1' }}>
+          <button className="btn btn-primary" disabled={busy} style={{ padding: '8px 18px' }}>{tr(busy ? 'Saving…' : 'Show my day')}</button>
+          {j && <button type="button" className="btn btn-ghost" onClick={() => setEdit(false)}>{tr('Cancel')}</button>}
+        </div>
       </form>
       {err && <p role="alert" style={{ color: '#9B1C1C', fontSize: 13.5, marginTop: 10 }}>{err}</p>}
-      <p style={{ fontSize: 12, color: 'var(--muted2)', marginTop: 12 }}>{tr('We keep only your nakshatra and rashi, not your birth date or time.')}</p>
+      <p style={{ fontSize: 12, color: 'var(--muted2)', marginTop: 12 }}>{tr('Your birth place sets the local clock at the time of birth, including daylight saving abroad. We keep only your nakshatra and rashi, not your birth date, time or place.')}</p>
     </section>
   )
 

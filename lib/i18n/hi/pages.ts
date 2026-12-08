@@ -19,8 +19,8 @@ const hi: Record<string, string> = {
   'Authentic, accurate, free forever. We serve pilgrims — not advertisers. Every feature is built around what a real pilgrim needs.':
     'प्रामाणिक, सटीक और हमेशा मुफ़्त। हम तीर्थयात्रियों की सेवा करते हैं — विज्ञापन देने वालों की नहीं। हर सुविधा असली तीर्थयात्री की ज़रूरत को ध्यान में रखकर बनी है।',
   'What We Built': 'हमने क्या बनाया',
-  '445 temples, AI yatra planner, daily panchang and muhurat, festival guide with prasad recipes, Navagraha shanti guide, pilgrimage journal, group yatra tools and savings goals.':
-    '445 मंदिर, AI यात्रा योजनाकार, रोज़ का पंचांग और मुहूर्त, प्रसाद की विधियों के साथ त्योहार मार्गदर्शिका, नवग्रह शांति मार्गदर्शिका, तीर्थ यात्रा डायरी, सामूहिक यात्रा के साधन और बचत लक्ष्य।',
+  '444 temples, AI yatra planner, daily panchang and muhurat, festival guide with prasad recipes, Navagraha shanti guide, pilgrimage journal, group yatra tools and savings goals.':
+    '444 मंदिर, AI यात्रा योजनाकार, रोज़ का पंचांग और मुहूर्त, प्रसाद की विधियों के साथ त्योहार मार्गदर्शिका, नवग्रह शांति मार्गदर्शिका, तीर्थ यात्रा डायरी, सामूहिक यात्रा के साधन और बचत लक्ष्य।',
   'Made in India': 'भारत में बना',
   'Conceived, designed and built in Pune by Dynaimers Consulting — a team passionate about Indian culture, technology and spirituality.':
     'पुणे में Dynaimers Consulting ने इसकी परिकल्पना की, डिज़ाइन किया और बनाया — एक ऐसी टीम जिसे भारतीय संस्कृति, तकनीक और अध्यात्म से गहरा लगाव है।',

@@ -47,7 +47,7 @@ export default function AboutPage() {
           </div>
           <div className="card">
             <h3 style={{display:'flex',alignItems:'center',gap:8}}><Landmark size={20} color="#C0570A"/> {t('What We Built')}</h3>
-            <p>{t('445 temples, AI yatra planner, daily panchang and muhurat, festival guide with prasad recipes, Navagraha shanti guide, pilgrimage journal, group yatra tools and savings goals.')}</p>
+            <p>{t('444 temples, AI yatra planner, daily panchang and muhurat, festival guide with prasad recipes, Navagraha shanti guide, pilgrimage journal, group yatra tools and savings goals.')}</p>
           </div>
           <div className="card">
             <h3 style={{display:'flex',alignItems:'center',gap:8}}><Flag size={20} color="#C0570A"/> {t('Made in India')}</h3>

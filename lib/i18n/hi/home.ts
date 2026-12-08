@@ -104,7 +104,7 @@ const hi: Record<string, string> = {
   'Sacred music will play • Click anywhere to enter': 'भक्ति संगीत बजेगा • अंदर जाने के लिए कहीं भी क्लिक करें',
   'When your Sankalp is pure and your heart is true,': 'जब आपका संकल्प शुद्ध हो और मन सच्चा हो,',
   'the universe conspires to make it happen.': 'तो पूरी सृष्टि उसे पूरा करने में जुट जाती है।',
-  '445 Temples': '445 मंदिर',
+  '444 Temples': '444 मंदिर',
   'Live Darshan': 'लाइव दर्शन',
   'Panchang & Muhurat': 'पंचांग और मुहूर्त',
   'Festivals & Prasad': 'त्योहार और प्रसाद',

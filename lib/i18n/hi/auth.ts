@@ -2,7 +2,7 @@
 // Use {name} placeholders for variables, e.g. 'Up to {n} points a day': 'दिन में अधिकतम {n} अंक'.
 const hi: Record<string, string> = {
   // Sign-in page: left panel
-  '445 Temples · Daily Panchang · Festival Guide': '445 मंदिर · रोज़ का पंचांग · त्योहार मार्गदर्शिका',
+  '444 Temples · Daily Panchang · Festival Guide': '444 मंदिर · रोज़ का पंचांग · त्योहार मार्गदर्शिका',
   'Every sacred temple.': 'हर पवित्र मंदिर।',
   'One companion.': 'एक साथी।',
   'India has over 2 million temples. Planning a pilgrimage means dozens of scattered tabs, outdated blogs, and guesswork on auspicious dates. DivyaDarshanam brings AI-powered planning, savings tools, and a pilgrim community — into one platform.':
