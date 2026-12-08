@@ -10,6 +10,7 @@ import ItineraryRenderer from '@/components/ItineraryRenderer'
 import PlanActionBar from '@/components/PlanActionBar'
 import PlanMyTripModal from '@/components/PlanMyTripModal'
 import { useT, useLang } from '@/lib/i18n/client'
+import UpgradeNote from '@/components/membership/UpgradeNote'
 
 function PlannerForm() {
   const searchParams = useSearchParams()
@@ -39,6 +40,7 @@ function PlannerForm() {
   const [loading,  setLoading]  = useState(false)
   const [provider, setProvider] = useState('')
   const [error,    setError]    = useState('')
+  const [upgrade,  setUpgrade]  = useState(false)
   const [showPlanModal, setShowPlanModal] = useState(false)
 
   useEffect(() => {
@@ -91,7 +93,8 @@ function PlannerForm() {
         }),
       })
       const data = await res.json()
-      if (data.error) { setError(data.error); return }
+      if (data.error) { setError(data.error); setUpgrade(!!data.upgrade); return }
+      setUpgrade(false)
       setResult(data.itinerary)
       setProvider(data.provider)
     } catch {
@@ -223,7 +226,8 @@ function PlannerForm() {
       </div>
 
       {/* Error */}
-      {error && (
+      {error && upgrade && <div className="mb-4"><UpgradeNote message={error} /></div>}
+      {error && !upgrade && (
         <div className="card card-p mb-4 text-sm"
           style={{ background: '#FFF0F0', color: 'var(--live)', borderColor: '#FFCDD2' }}>
           {error}

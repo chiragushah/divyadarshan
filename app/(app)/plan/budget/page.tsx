@@ -4,6 +4,7 @@ import { useState, useRef } from 'react'
 import Link from 'next/link'
 import { Bus, Car, Check, Flame, Flower2, HandHeart, Hotel, Lightbulb, Package, Plane, Ticket, TrainFront, UtensilsCrossed, Zap } from 'lucide-react'
 import { formatINR, finverseLink } from '@/lib/utils'
+import UpgradeNote from '@/components/membership/UpgradeNote'
 import { useT, useLang } from '@/lib/i18n/client'
 
 // ── Base fallback costs (used before AI fetch) ────────────────────────────
@@ -48,6 +49,7 @@ export default function BudgetPage() {
   const [costs, setCosts]         = useState<CostData>(BASE)
   const [fetching, setFetching]   = useState(false)
   const [fetchMsg, setFetchMsg]   = useState('')
+  const [upgradeMsg, setUpgradeMsg] = useState('')
   const [isLive, setIsLive]       = useState(false)
   const debounceRef = useRef<any>(null)
 
@@ -74,7 +76,8 @@ export default function BudgetPage() {
         }),
       })
       const data = await res.json()
-      setCosts(data.costs)
+      if (data.upgrade) { setFetchMsg(''); setUpgradeMsg(data.error); return }
+      if (data.costs) setCosts(data.costs)
       setIsLive(data.success)
       setFetchMsg(data.success
         ? t('Live prices updated for {place}', { place: form.destination })
@@ -126,6 +129,7 @@ export default function BudgetPage() {
         {t('Estimate the complete cost of your pilgrimage — transport, stay, meals, and temple expenses.')}
       </p>
 
+      {upgradeMsg && <div className="mb-4"><UpgradeNote message={upgradeMsg} /></div>}
       {/* Live price engine banner */}
       <div className="flex items-center gap-3 px-4 py-3 rounded-xl mb-8"
         style={{ background: isLive ? 'rgba(22,163,74,.08)' : 'rgba(192,87,10,.07)', border: `1.5px solid ${isLive ? 'rgba(22,163,74,.25)' : 'rgba(192,87,10,.2)'}` }}>
@@ -135,7 +139,7 @@ export default function BudgetPage() {
             {isLive ? t('Live prices active') : t('Dynamic Cost Engine')}
           </div>
           <div className="text-xs mt-0.5" style={{ color: 'var(--muted)' }}>
-            {fetchMsg || t('Enter your destination and click "Get Live Prices" to fetch current 2025 rates via AI + web search.')}
+            {fetchMsg || t('Enter your destination and click "Get Live Prices" to fetch current rates via AI + web search.')}
           </div>
           {costs.last_updated && isLive && (
             <div className="text-xs mt-0.5" style={{ color: 'var(--muted2)' }}>

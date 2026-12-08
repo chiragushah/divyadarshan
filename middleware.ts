@@ -29,6 +29,14 @@ export async function middleware(request: NextRequest) {
     res.cookies.set('dd_lang', langParam, { path: '/', maxAge: 31536000, sameSite: 'lax' })
     return res
   }
+  // ?ref=CODE is an invite link: remember the code for 30 days (credited after sign-up) and drop it from the address.
+  const refParam = request.nextUrl.searchParams.get('ref')
+  if (refParam && /^[A-Za-z0-9]{4,12}$/.test(refParam)) {
+    const url = request.nextUrl.clone(); url.searchParams.delete('ref')
+    const res = NextResponse.redirect(url)
+    res.cookies.set('dd_ref', refParam.toUpperCase(), { path: '/', maxAge: 30 * 86400, sameSite: 'lax' })
+    return res
+  }
   const ip = request.headers.get('x-forwarded-for')?.split(',')[0].trim() || 'unknown'
 
   // Block path traversal attacks

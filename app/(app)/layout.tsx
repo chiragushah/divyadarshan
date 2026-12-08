@@ -5,6 +5,7 @@ import FilterBar from '@/components/filters/FilterBar'
 import PageTracker from '@/components/analytics/PageTracker'
 import PWAInstaller from "@/components/PWAInstaller"
 import AnnouncementBanner from '@/components/layout/AnnouncementBanner'
+import ReferralClaimer from '@/components/membership/ReferralClaimer'
 
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -20,6 +21,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       </main>
     <ContributionBanner />
     <PWAInstaller />
+    <ReferralClaimer />
     </>
   )
 }

@@ -1,6 +1,9 @@
 import { NextRequest, NextResponse } from 'next/server'
 import Anthropic from '@anthropic-ai/sdk'
 import { getT, getLang } from '@/lib/i18n/server'
+import { getServerSession } from 'next-auth'
+import { authOptions } from '@/lib/auth/options'
+import { hasPerk } from '@/lib/membershipServer'
 export const dynamic = 'force-dynamic'
 
 const client = new Anthropic()
@@ -10,6 +13,8 @@ export async function POST(req: NextRequest) {
   const lang = getLang()
   const t = getT()
 
+  const session = await getServerSession(authOptions)
+  if (!(await hasPerk(session?.user?.email))) return NextResponse.json({ error: t('Live prices are a member benefit.'), upgrade: true }, { status: 402 })
   if (!destination) {
     return NextResponse.json({ error: t('Destination required') }, { status: 400 })
   }

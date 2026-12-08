@@ -5,6 +5,7 @@ import connectDB from '@/lib/mongodb/connect'
 import { FestivalReminder } from '@/models/FestivalReminder'
 import { getFestival } from '@/lib/data/festivals'
 import { getT } from '@/lib/i18n/server'
+import { reminderAllowance } from '@/lib/membershipServer'
 
 export const dynamic = 'force-dynamic'
 
@@ -34,6 +35,11 @@ export async function POST(req: NextRequest) {
   const days = Math.round(Number(b.days))
   if (![0, 1, 3, 7, 14].includes(days)) return NextResponse.json({ error: t('Choose the day itself, or 1, 3, 7 or 14 days before') }, { status: 400 })
   await connectDB()
+  const allowed = await reminderAllowance(u.email)
+  if (Number.isFinite(allowed)) {
+    const others = await (FestivalReminder as any).countDocuments({ user_email: u.email, festival_slug: { $ne: slug } })
+    if (others >= allowed) return NextResponse.json({ error: t('Free accounts can set reminders for {n} festivals. Members can set as many as they like.', { n: allowed }), upgrade: true }, { status: 402 })
+  }
   await (FestivalReminder as any).findOneAndUpdate(
     { user_email: u.email, festival_slug: slug },
     { user_email: u.email, user_id: u.id, festival_slug: slug, days_before: days, last_sent_for: '' },

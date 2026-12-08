@@ -30,7 +30,12 @@ export default function RemindMe({ slug, name, compact }: { slug: string; name: 
     setBusy(true)
     const r = await fetch('/api/festival-reminders', { method: d == null ? 'DELETE' : 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ slug, days: d }) })
     setBusy(false); setOpen(false)
-    if (!r.ok) { toast.error((await r.json().catch(() => ({}))).error || t('Could not save the reminder')); return }
+    if (!r.ok) {
+      const j = await r.json().catch(() => ({}))
+      if (j.upgrade) toast.error(<span>{j.error} <a href="/membership" style={{ fontWeight: 700, color: '#8B1A1A' }}>{t('Become a member')}</a></span>, { duration: 7000 })
+      else toast.error(j.error || t('Could not save the reminder'))
+      return
+    }
     setDays(d); cache = null
     toast.success(d == null ? t('Reminder for {name} removed', { name })
       : d === 0 ? t('We will email you on the day of {name}', { name })
