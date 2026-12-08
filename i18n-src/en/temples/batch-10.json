@@ -1,0 +1,1123 @@
+{
+ "govind-dev-ji-temple-vrindavan": {
+  "_h": "1a845h5",
+  "name": "Govind Dev Ji Temple Vrindavan",
+  "city": "Vrindavan",
+  "state": "Uttar Pradesh",
+  "deity": "Krishna",
+  "type": "Vaishnava",
+  "description": "The Govind Dev Ji temple in Vrindavan was built in red sandstone and is dated by Wikipedia and a Rana Safvi essay to 1590, when Raja Man Singh I of Amber completed it with the Vrindavan Goswamis during Akbar's reign, after roughly 14 years of work. Wikipedia says Rupa Goswami built the first permanent temple around 1535 and that Akbar donated the sandstone, and it also records a consecration in 1570; Safvi describes a turtle-shaped plan facing east with a vaulted hall on a Greek cross layout and a lotus frieze, echoing Fatehpur Sikri. Wikipedia describes the building as seven-storeyed. The Govindadeva image was removed from Vrindavan for safety in 1670, when Wikipedia says the town was sacked on Aurangzeb's orders, and was later installed in Jaipur, where it is worshipped today in Jaipur's Govind Dev Ji temple. The Vrindavan building survives, although Wikipedia, citing a historian, says its sanctuary was dismantled at that time. A 19th-century repair by F. S. Growse is mentioned by Safvi.",
+  "extended_description": "One of the most important Vrindavan temples. Red sandstone built by Raja Man Singh of Amber. Beautiful medieval architecture.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional attire",
+  "festivals": "Janmashtami, Holi",
+  "timing": "4:30AM-12PM, 5PM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Varanasi (LBS Airport) / Lucknow (CSAI Airport) (50-200km from Vrindavan). Taxi from airport to Vrindavan: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Vrindavan Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Uttar Pradesh SRTC) connect Vrindavan with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Vrindavan railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Banke Bihari Temple",
+    "type": "temple",
+    "distance": "1.5 km",
+    "description": "A famous temple dedicated to Lord Krishna, known for its unique darshan system."
+   },
+   {
+    "name": "Iskcon Vrindavan",
+    "type": "temple",
+    "distance": "2.5 km",
+    "description": "A beautiful temple complex dedicated to Lord Krishna, featuring stunning architecture and gardens."
+   },
+   {
+    "name": "Kesi Ghat",
+    "type": "ghat",
+    "distance": "2 km",
+    "description": "A historic ghat on the banks of the Yamuna River, known for its spiritual significance and stunning views."
+   },
+   {
+    "name": "Madan Mohan Temple",
+    "type": "temple",
+    "distance": "1 km",
+    "description": "An ancient temple dedicated to Lord Krishna, featuring intricate carvings and stunning architecture."
+   },
+   {
+    "name": "Seva Kunj",
+    "type": "garden",
+    "distance": "1.2 km",
+    "description": "A beautiful garden dedicated to the divine love of Radha and Krishna, featuring stunning landscaping and tranquil atmosphere."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Panchamrit Abhishek",
+    "description": "Bathing the deity with five sacred substances — milk, curd, honey, ghee and sugar — amidst Vedic chanting and bhajans.",
+    "price": "₹501 – ₹3,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Love, devotion, blessings"
+   },
+   {
+    "name": "Janmashtami Pooja",
+    "description": "Special midnight pooja on Krishna's birthday. Highly auspicious throughout the year as a special pooja.",
+    "price": "₹251 – ₹1,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "Devotion, joy, children's wellbeing"
+   },
+   {
+    "name": "Madhura Bhog Seva",
+    "description": "Offering of 56 food items (Chhappan Bhog) or a smaller sweet offering to Lord Krishna.",
+    "price": "₹301 – ₹2,100",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Gratitude, abundance"
+   }
+  ]
+ },
+ "grishneshwar-temple": {
+  "_h": "ena0rt",
+  "name": "Grishneshwar Temple",
+  "city": "Aurangabad",
+  "state": "Maharashtra",
+  "deity": "Shiva",
+  "type": "Jyotirlinga",
+  "description": "Grishneshwar, also spelled Ghrishneshwar, is a Shiva temple in the village of Verul, close to the Ellora caves in Maharashtra. Devotees count it among the twelve Jyotirlingas, and traditional lists place it last. The building is in the Hemadpanthi style, with a large Nandi figure in front of the sanctum entrance. Historical accounts describe damage during the medieval period, rebuilding in the 16th century by Maloji Bhosale, grandfather of Shivaji, and a later restoration in the 18th century linked to the Holkar family of Indore. Mahashivratri is the principal festival.",
+  "extended_description": "Last of 12 Jyotirlingas. Near Ellora Caves. Men must enter bare-chested.",
+  "best_time": "Year-round",
+  "dress_code": "Men must enter bare-chested; dhoti worn",
+  "festivals": "Mahashivratri, Shravan",
+  "timing": "5:30AM-9:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: CSIA Mumbai / Pune Airport / Aurangabad Airport (50-300km from Aurangabad). Taxi from airport to Aurangabad: ₹1,500-8,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Aurangabad Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Maharashtra SRTC) connect Aurangabad with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Aurangabad railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Ellora Caves",
+    "type": "unesco world heritage site",
+    "distance": "0.5 km",
+    "description": "A stunning complex of rock-cut caves featuring Hindu, Buddhist, and Jain monuments and art dating from 600-1000 CE."
+   },
+   {
+    "name": "Bhadra Maruti Temple",
+    "type": "temple",
+    "distance": "0.5 km",
+    "description": "A revered Hindu temple dedicated to Lord Hanuman, known for its idol in a sleeping posture."
+   },
+   {
+    "name": "Daulatabad Fort",
+    "type": "fort",
+    "distance": "15 km",
+    "description": "An impressive 12th-century fortress renowned for its intricate defense mechanisms and panoramic views."
+   },
+   {
+    "name": "Bibi Ka Maqbara",
+    "type": "mausoleum",
+    "distance": "28 km",
+    "description": "Often called the 'Deccan Taj,' this mausoleum was built by Prince Azam Shah in memory of his mother, Dilras Banu Begum."
+   },
+   {
+    "name": "Aurangabad Caves",
+    "type": "buddhist caves",
+    "distance": "30 km",
+    "description": "A group of twelve rock-cut Buddhist shrines from the 6th to 8th century, showcasing intricate carvings and sculptures."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "gurudwara-anandpur-sahib": {
+  "_h": "gu43p1",
+  "name": "Gurudwara Anandpur Sahib",
+  "city": "Anandpur Sahib",
+  "state": "Punjab",
+  "deity": "Guru Granth Sahib",
+  "type": "Sikh",
+  "description": "Anandpur Sahib is a town in Rupnagar district, Punjab, at the edge of the Shivalik foothills near the Sutlej. According to Wikipedia, Guru Tegh Bahadur, the ninth Guru, founded it in June 1665 and named it Chak Nanaki after his mother; it is now known as Anandpur, the City of Bliss; Wikipedia ties the renaming to his martyrdom in 1675, while the Sikh Encyclopedia says Guru Gobind Singh renamed it after 1688. His son Guru Gobind Singh lived here for long periods, built a ring of forts, and on Vaisakhi 1699 initiated the Panj Pyare and founded the Khalsa at the site now marked by Takht Sri Kesgarh Sahib, one of the five Takhts of Sikhism. The Sikh Encyclopedia notes that the present white marble Kesgarh complex was built in 1936-44. Other shrines in the town include Gurdwara Sisganj Sahib, Bhora Sahib and Damdama Sahib. The annual Hola Mohalla festival, said by the Sikh Encyclopedia to have been introduced by Guru Gobind Singh in 1701, draws large crowds, and the Virasat-e-Khalsa museum opened in 2011.",
+  "best_time": "Hola Mohalla (March), Baisakhi (April)",
+  "dress_code": "Cover head. Remove footwear.",
+  "festivals": "Hola Mohalla, Baisakhi, Guru Gobind Singh Jayanti",
+  "timing": "4:00 AM - 10:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest airport is Chandigarh Airport (IXC), 75 km away",
+   "by_train": "🚆 Nearest railway station is Anandpur Sahib Railway Station, 1 km away",
+   "by_bus": "🚌 Regular bus services from Chandigarh, Amritsar, and other major cities",
+   "by_taxi": "🚕 Taxis available from Chandigarh, Amritsar, and other nearby cities",
+   "local_tips": "💡 Auto-rickshaws and cycle-rickshaws available for local transportation"
+  },
+  "facilities": {
+   "toilets": "✅ Available",
+   "parking": "✅ Available — Large parking area for vehicles",
+   "drinking_water": "✅ Available — Clean drinking water available",
+   "prasad": "✅ Yes — Karah Parshad (sweet halwa) distributed free to all visitors",
+   "cloak_room": "✅ Available",
+   "accommodation": "✅ Available — Free accommodation for pilgrims in the Gurudwara's sarai",
+   "wheelchair": "✅ Available — Wheelchair access and ramps for the disabled",
+   "atm": "✅ Available — ATMs and money changers nearby",
+   "medical": "✅ Available — First aid and medical facilities available",
+   "free_meals": "✅ Yes — Free langar served to all. Daily — Continuous langar. Massive community meals during festivals."
+  },
+  "nearby_places": [
+   {
+    "name": "Virasat-e-Khalsa",
+    "type": "heritage",
+    "distance": "1 km"
+   },
+   {
+    "name": "Bhakra Nangal Dam",
+    "type": "nature",
+    "distance": "15 km"
+   },
+   {
+    "name": "Gurudwara Takht Sri Keshgarh Sahib",
+    "type": "temple",
+    "distance": "2 km"
+   }
+  ]
+ },
+ "gurudwara-bangla-sahib-delhi": {
+  "_h": "j90qrg",
+  "name": "Gurudwara Bangla Sahib Delhi",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "deity": "Guru Granth Sahib",
+  "type": "Sikh",
+  "description": "Gurdwara Bangla Sahib is a major Sikh house of worship near Connaught Place in New Delhi, remembered for its association with Guru Har Krishan, the eighth Sikh Guru. The site was originally a bungalow of Raja Jai Singh of Amber, where the young Guru is said to have stayed during his visit to Delhi at a time when smallpox was spreading in the city. The Delhi Sikh Gurdwara Management Committee records that he sanctified water that people drank and bathed in, and the gurdwara's sarovar, or holy pond, is associated with this account, and Wikipedia reports that devotees take its water home as amrit. According to Wikipedia, Sikh general Baghel Singh built a small shrine here in 1783, and most of the present complex dates from after 1947. It is recognised by its golden dome and tall flagpole. The complex also houses a hospital and diagnostic centre run by the committee, a girls' school, and a museum named after Baghel Singh.",
+  "best_time": "Year-round. Early morning Amrit Vela most serene.",
+  "dress_code": "Cover head (scarves provided). Remove footwear. No smoking.",
+  "festivals": "Guru Har Krishan Jayanti, Guru Nanak Jayanti, Baisakhi, Gurpurabs",
+  "timing": "Open 24 hours, 365 days",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest airport is Indira Gandhi International Airport, 15 km from Gurudwara Bangla Sahib",
+   "by_train": "🚆 Nearest railway station is New Delhi Railway Station, 2 km from Gurudwara Bangla Sahib",
+   "by_bus": "🚌 Delhi Transport Corporation (DTC) buses and metro feeder buses available",
+   "by_taxi": "🚕 Taxis and auto-rickshaws available from all parts of the city",
+   "local_tips": "💡 Nearest metro station is Shivaji Stadium, 1 km from Gurudwara Bangla Sahib. Take the yellow line or blue line to reach"
+  },
+  "facilities": {
+   "toilets": "✅ Available, clean and well-maintained",
+   "parking": "✅ Available for cars and two-wheelers",
+   "drinking_water": "✅ Available, clean and cold",
+   "prasad": "✅ Yes — Karah Parshad (sweet halwa) distributed free to all visitors",
+   "cloak_room": "✅ Available for storing luggage and shoes",
+   "accommodation": "✅ Available, Yatri Niwas and Sarai for pilgrims",
+   "wheelchair": "✅ Available for disabled visitors",
+   "atm": "✅ Available, multiple ATMs inside the complex",
+   "medical": "✅ Available, first aid and medical facilities",
+   "free_meals": "✅ Yes — Free langar served to all. 9:00 AM - 3:00 PM and 7:00 PM - 10:00 PM. Free for all."
+  },
+  "nearby_places": [
+   {
+    "name": "Connaught Place",
+    "type": "default",
+    "distance": "1 km"
+   },
+   {
+    "name": "India Gate",
+    "type": "heritage",
+    "distance": "2 km"
+   },
+   {
+    "name": "Rashtrapati Bhavan",
+    "type": "heritage",
+    "distance": "3 km"
+   }
+  ]
+ },
+ "gurudwara-fatehgarh-sahib": {
+  "_h": "oxtj0q",
+  "name": "Gurudwara Fatehgarh Sahib",
+  "city": "Fatehgarh Sahib",
+  "state": "Punjab",
+  "deity": "Guru Granth Sahib",
+  "type": "Sikh",
+  "description": "Gurdwara Fatehgarh Sahib stands in Sirhind, in Punjab; the district takes its name from Sahibzada Fateh Singh. It commemorates Sahibzada Zorawar Singh and Sahibzada Fateh Singh, the two youngest sons of Guru Gobind Singh, who were executed at Sirhind in December 1705 after refusing to give up their faith. According to Wikipedia, the main gurdwara was built in the mid-19th century under the Patiala rulers, and the complex includes a sarovar and several related shrines. Gurdwara Bhora Sahib marks the underground site associated with their martyrdom, Gurdwara Thanda Burj recalls where they and their grandmother Mata Gujri were held, and Gurdwara Jyoti Sarup, to the south-east, marks the cremation site. A Todar Mal hall honours the merchant who is remembered for paying for the cremation land. The annual Shaheedi Jor Mela is held here each December in their memory. The Guru Granth Sahib is the focus of worship.",
+  "best_time": "December (Shaheedi Jor Mela festival)",
+  "dress_code": "Cover head. Remove footwear.",
+  "festivals": "Shaheedi Jor Mela (December) — major annual fair",
+  "timing": "4:00 AM - 10:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest airport is Chandigarh Airport (IXC), approximately 60 km away",
+   "by_train": "🚆 Nearest railway station is Sirhind Junction, approximately 5 km away",
+   "by_bus": "🚌 Regular bus services from Chandigarh, Patiala, and other nearby cities",
+   "by_taxi": "🚕 Taxis and cabs available from Chandigarh and other nearby cities",
+   "local_tips": "💡 Auto-rickshaws and cycle-rickshaws available for local transport"
+  },
+  "facilities": {
+   "toilets": "✅ Available",
+   "parking": "✅ Available",
+   "drinking_water": "✅ Available",
+   "prasad": "✅ Yes — Karah Parshad (sweet halwa) distributed free to all visitors",
+   "cloak_room": "✅ Available",
+   "accommodation": "✅ Available — Sarai for pilgrims",
+   "wheelchair": "✅ Available",
+   "atm": "✅ Available — Nearby banks and ATMs",
+   "medical": "✅ Available — First aid and medical facilities",
+   "free_meals": "✅ Yes — Free langar served to all. Daily langar. Massive langar during Shaheedi Jor Mela."
+  },
+  "nearby_places": [
+   {
+    "name": "Gurudwara Jyoti Sarup",
+    "type": "temple",
+    "distance": "5 km"
+   },
+   {
+    "name": "Rauza Sharif",
+    "type": "heritage",
+    "distance": "10 km"
+   },
+   {
+    "name": "Qila Fatehgarh",
+    "type": "heritage",
+    "distance": "2 km"
+   }
+  ]
+ },
+ "gurudwara-guru-singh-sabha-pune": {
+  "_h": "hgib1o",
+  "name": "Gurudwara Shri Guru Singh Sabha Pune",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "deity": "Guru Granth Sahib",
+  "type": "Sikh",
+  "description": "The main Gurudwara in Pune serving the growing Sikh community. Regular morning and evening prayers, kirtan and langar. An important spiritual center for Sikhs living in Pune and surrounding areas.",
+  "best_time": "Year-round",
+  "dress_code": "Cover head. Remove footwear.",
+  "festivals": "Guru Nanak Jayanti, Baisakhi, Gurpurabs",
+  "timing": "5:00 AM - 9:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Pune Airport (PNQ) - 12 km from the gurudwara, approx. 30-40 minutes by taxi",
+   "by_train": "🚆 Pune Railway Station - 6 km from the gurudwara, approx. 20-30 minutes by taxi or auto-rickshaw",
+   "by_bus": "🚌 Pune Bus Stand - 5 km from the gurudwara, approx. 15-30 minutes by taxi or auto-rickshaw",
+   "by_taxi": "🚕 Available from the airport, railway station, and bus stand",
+   "local_tips": "💡 Auto-rickshaws and taxis available from the gurudwara to nearby areas. Local buses also connect to major parts of the city."
+  },
+  "facilities": {
+   "toilets": "✅ Available, clean and well-maintained",
+   "parking": "✅ Ample parking space available",
+   "drinking_water": "✅ Clean drinking water available",
+   "prasad": "✅ Yes — Karah Parshad (sweet halwa) distributed free to all visitors",
+   "cloak_room": "✅ Available for storing belongings",
+   "accommodation": "❌ Not available within the gurudwara premises",
+   "wheelchair": "✅ Ramps and wheelchair accessibility available",
+   "atm": "⚠️ Nearby ATMs available, but not within the gurudwara premises",
+   "medical": "⚠️ Basic first-aid available, nearby hospitals for emergencies",
+   "free_meals": "✅ Yes — Free langar served to all. Sunday langar open to all. Daily langar for regular sangat."
+  },
+  "nearby_places": [
+   {
+    "name": "Shaniwar Wada",
+    "type": "heritage",
+    "distance": "6 km, approx. 20-30 minutes by taxi"
+   },
+   {
+    "name": "Bund Garden",
+    "type": "nature",
+    "distance": "4 km, approx. 15-20 minutes by taxi"
+   },
+   {
+    "name": "Dagadusheth Halwai Ganapati Temple",
+    "type": "temple",
+    "distance": "5 km, approx. 15-30 minutes by taxi"
+   }
+  ]
+ },
+ "gurudwara-manikaran-sahib": {
+  "_h": "wcwub9",
+  "name": "Gurudwara Manikaran Sahib",
+  "city": "Manikaran",
+  "state": "Himachal Pradesh",
+  "deity": "Guru Granth Sahib",
+  "type": "Sikh",
+  "description": "Gurdwara Manikaran Sahib, formally Gurdwara Shri Guru Nanak Dev Ji, is at Manikaran on the right bank of the Parvati river in Kullu district, Himachal Pradesh, at an altitude of roughly 1,740 to 1,760 m and roughly 45 km from Kullu. Sikh tradition, drawing on Janamsakhi accounts, says Guru Nanak Dev Ji came here with Bhai Mardana and Bhai Bala during his third udasi, and that hot water appeared when he lifted a rock so food could be cooked. According to SikhiWiki, Saint Narayan Hari settled at Manikaran in 1940 and died in 1991, and the gurdwara is run by his daughter and son-in-law. The complex can seat more than 4,000 people for free langar. The village is a shared pilgrimage site, since Hindu tradition links the springs to Shiva and Parvati, and nearby stands a Ram temple.",
+  "best_time": "May to October (avoid monsoon landslides)",
+  "dress_code": "Cover head. Remove footwear.",
+  "festivals": "Baisakhi, Guru Nanak Jayanti, Gurpurabs",
+  "timing": "5:00 AM - 10:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest airport: Bhuntar Airport (KUU) — 35 km",
+   "by_train": "🚆 Nearest railway station: Joginder Nagar Railway Station — 125 km",
+   "by_bus": "🚌 Regular bus services from major cities like Delhi, Chandigarh, and Shimla",
+   "by_taxi": "🚕 Taxis available from nearby cities and airports",
+   "local_tips": "💡 Shared taxis and local buses are also available from Bhuntar and Kullu"
+  },
+  "facilities": {
+   "toilets": "✅ Available",
+   "parking": "✅ Available",
+   "drinking_water": "✅ Available",
+   "prasad": "✅ Yes — Karah Parshad (sweet halwa) distributed free to all visitors",
+   "cloak_room": "✅ Available",
+   "accommodation": "✅ Available — Free and paid options",
+   "wheelchair": "⚠️ Limited accessibility",
+   "atm": "✅ Available — Multiple ATMs nearby",
+   "medical": "✅ Basic first aid available",
+   "free_meals": "✅ Yes — Free langar served to all. Daily — Langar cooked in natural hot springs. Open all day."
+  },
+  "nearby_places": [
+   {
+    "name": "Shri Shiva Temple",
+    "type": "temple",
+    "distance": "0.5 km"
+   },
+   {
+    "name": "Hot Springs",
+    "type": "nature",
+    "distance": "0.5 km"
+   },
+   {
+    "name": "Kasol Valley",
+    "type": "nature",
+    "distance": "4 km"
+   }
+  ]
+ },
+ "gurudwara-paonta-sahib": {
+  "_h": "134vhcl",
+  "name": "Gurudwara Paonta Sahib",
+  "city": "Paonta Sahib",
+  "state": "Himachal Pradesh",
+  "deity": "Guru Granth Sahib",
+  "type": "Sikh",
+  "description": "Gurdwara Paonta Sahib stands on the bank of the Yamuna river at Paonta Sahib, a town in Sirmaur district, Himachal Pradesh, near the boundary with Uttarakhand. It commemorates Guru Gobind Singh Ji, who came here at the invitation of Raja Medini Prakash of Sirmaur and stayed for about four years, a period Wikipedia gives as four and a half. SikhiWiki records that he kept a court of poets who translated classical texts, and that the first battle he fought, at Bhangani, took place in this period. Sikh tradition explains the name Paonta, meaning foot, either as the place where he first stepped or from a lost ankle ornament. Gobind Ghat leads to the river and a separate Gurdwara Sri Kavi Darbar marks the poetry gatherings. According to SikhiWiki, an eleven-member committee with the SGPC president as ex-officio chairman administers the shrine (check current arrangements with the gurdwara), and a museum holds items linked to the Guru.",
+  "best_time": "October to March",
+  "dress_code": "Cover head. Remove footwear.",
+  "festivals": "Hola Mohalla, Gurpurabs, Baisakhi",
+  "timing": "4:00 AM - 10:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest airport: Dehradun's Jolly Grant Airport (70 km, 2 hours)",
+   "by_train": "🚆 Nearest railway station: Dehradun Railway Station (60 km, 2 hours) or Ambala Railway Station (120 km, 3.5 hours)",
+   "by_bus": "🚌 Regular bus services from Dehradun, Chandigarh, and other nearby cities",
+   "by_taxi": "🚕 Taxis available from Dehradun, Chandigarh, and other nearby cities",
+   "local_tips": "💡 Hire a taxi or take a bus from Dehradun or Chandigarh for a convenient journey"
+  },
+  "facilities": {
+   "toilets": "✅ Available",
+   "parking": "✅ Available for cars and buses",
+   "drinking_water": "✅ Available",
+   "prasad": "✅ Yes — Karah Parshad (sweet halwa) distributed free to all visitors",
+   "cloak_room": "✅ Available",
+   "accommodation": "✅ Available — Yatri Niwas and Sarai for pilgrims",
+   "wheelchair": "⚠️ Limited availability",
+   "atm": "✅ Available — Multiple ATMs nearby",
+   "medical": "✅ Basic first aid available",
+   "free_meals": "✅ Yes — Free langar served to all. Daily — Morning 6 AM - 12 PM, Evening 6 PM - 9 PM."
+  },
+  "nearby_places": [
+   {
+    "name": "Yamuna River",
+    "type": "nature",
+    "distance": "1 km"
+   },
+   {
+    "name": "Tibetan Market",
+    "type": "default",
+    "distance": "2 km"
+   },
+   {
+    "name": "Paonta Sahib City",
+    "type": "default",
+    "distance": "0 km"
+   }
+  ]
+ },
+ "gurudwara-rakab-ganj-sahib-delhi": {
+  "_h": "1kzsj7g",
+  "name": "Gurudwara Rakab Ganj Sahib Delhi",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "deity": "Guru Granth Sahib",
+  "type": "Sikh",
+  "description": "Gurdwara Rakab Ganj Sahib stands near Parliament House in New Delhi, on the site Sikh tradition identifies with the cremation of Guru Tegh Bahadur, the ninth Sikh Guru, who was executed in Chandni Chowk in 1675. According to the account usually told, his disciple Lakhi Shah Vanjara carried the Guru's body away and burned his own house so the cremation would go unnoticed; the gurdwara marks that spot, some four kilometres from Gurdwara Sis Ganj Sahib. Deccan Herald reports that the name probably derives from the Persian word for stirrup, since the Vanjara family lived in a colony of stirrup-makers, and that a memorial gurdwara was established here after the Sikh entry into Delhi in 1783. Deccan Herald has listed it among Delhi's notified heritage structures; the present building is of marble, and the office of the Delhi Sikh Gurdwara Management Committee has been housed within the complex.",
+  "best_time": "Year-round",
+  "dress_code": "Cover head. Remove footwear.",
+  "festivals": "Guru Tegh Bahadur martyrdom, Gurpurabs, Baisakhi",
+  "timing": "Open 24 hours",
+  "how_to_reach": {
+   "by_air": "✈️ Indira Gandhi International Airport (DEL) - 15 km, approximately 30-40 minutes by taxi or metro",
+   "by_train": "🚆 New Delhi Railway Station - 2 km, approximately 10-15 minutes by taxi or auto-rickshaw",
+   "by_bus": "🚌 Interstate bus terminal - 5 km, approximately 20-30 minutes by taxi or auto-rickshaw",
+   "by_taxi": "🚕 Easily accessible by taxi or auto-rickshaw from anywhere in Delhi",
+   "local_tips": "💡 Metro: Patel Chowk or Central Secretariat stations are nearby. Bus: DTC buses available from various parts of the city."
+  },
+  "facilities": {
+   "toilets": "✅ Available",
+   "parking": "✅ Available",
+   "drinking_water": "✅ Available",
+   "prasad": "✅ Yes — Karah Parshad (sweet halwa) distributed free to all visitors",
+   "cloak_room": "✅ Available",
+   "accommodation": "⚠️ Limited availability, recommend booking in advance",
+   "wheelchair": "✅ Available, with ramps and elevators for easy access",
+   "atm": "✅ Available, multiple ATMs nearby",
+   "medical": "⚠️ Basic first aid available, nearby hospitals for emergencies",
+   "free_meals": "✅ Yes — Free langar served to all. Daily — Morning and evening langar."
+  },
+  "nearby_places": [
+   {
+    "name": "Connaught Place",
+    "type": "default",
+    "distance": "2 km"
+   },
+   {
+    "name": "India Gate",
+    "type": "heritage",
+    "distance": "3 km"
+   },
+   {
+    "name": "Rashtrapati Bhavan",
+    "type": "heritage",
+    "distance": "4 km"
+   }
+  ]
+ },
+ "gurudwara-singh-sabha-bangalore": {
+  "_h": "iatwfy",
+  "name": "Gurudwara Singh Sabha Bangalore",
+  "city": "Bengaluru",
+  "state": "Karnataka",
+  "deity": "Guru Granth Sahib",
+  "type": "Sikh",
+  "description": "Gurdwara Sri Guru Singh Sabha stands on the bank of Ulsoor (Halasuru) Lake in Bengaluru, roughly 7 km from the Majestic area, with Halasuru the nearest metro station according to Karnataka Tourism. A 2004 Deccan Herald feature, reproduced on a blog, reports that the building was constructed in 1943, inaugurated in 1945 and extended with a first floor in 1975, with the Jolly and Sahni families and wider community donations credited for its construction. Both that article and Karnataka Tourism describe it as the largest Sikh shrine in the city. Karnataka Tourism notes a large prayer hall housing the Guru's seat and a marble palanquin, Guru ka Langar (community meal) served on Sundays, and a convention hall and school run by the management. The gurdwara serves Bengaluru's Sikh community.",
+  "best_time": "Year-round",
+  "dress_code": "Cover head. Remove footwear.",
+  "festivals": "Guru Nanak Jayanti, Baisakhi, Gurpurabs",
+  "timing": "5:00 AM - 9:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Kempegowda International Airport (30 km, 1 hour)",
+   "by_train": "🚆 Bangalore City Railway Station (10 km, 30 minutes) and Yesvantpur Junction (15 km, 45 minutes)",
+   "by_bus": "🚌 Bangalore Metropolitan Transport Corporation (BMTC) buses available from various parts of the city",
+   "by_taxi": "🚕 Ola, Uber, and auto-rickshaws available",
+   "local_tips": "💡 The gurudwara is located on Ulsoor Road, near the Ulsoor Lake. It's easily accessible by public transport or ride-hailing services."
+  },
+  "facilities": {
+   "toilets": "✅ Available",
+   "parking": "✅ Available",
+   "drinking_water": "✅ Available",
+   "prasad": "✅ Yes — Karah Parshad (sweet halwa) distributed free to all visitors",
+   "cloak_room": "✅ Available",
+   "accommodation": "❌ Not available",
+   "wheelchair": "⚠️ Limited accessibility",
+   "atm": "⚠️ Nearby",
+   "medical": "⚠️ First aid available",
+   "free_meals": "✅ Yes — Free langar served to all. Sunday langar open to all. Special langar on festivals."
+  },
+  "nearby_places": [
+   {
+    "name": "Ulsoor Lake",
+    "type": "nature",
+    "distance": "1 km"
+   },
+   {
+    "name": "MG Road",
+    "type": "default",
+    "distance": "4 km"
+   },
+   {
+    "name": "Bull Temple",
+    "type": "temple",
+    "distance": "6 km"
+   }
+  ]
+ },
+ "gurudwara-sis-ganj-sahib-delhi": {
+  "_h": "1cy070o",
+  "name": "Gurudwara Sis Ganj Sahib Delhi",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "deity": "Guru Granth Sahib",
+  "type": "Sikh",
+  "description": "Gurdwara Sis Ganj Sahib is a historic Sikh shrine on Chandni Chowk in Old Delhi, marking the place where Guru Tegh Bahadur, the ninth Sikh Guru, was beheaded in 1675 on the orders of Emperor Aurangzeb. The site once held the Mughal Kotwali, a police post and jail, where the Guru is said to have been held. The gurdwara preserves the trunk of the tree beneath which the execution is said to have occurred, and the well he used while imprisoned. Sikh leader Baghel Singh built a shrine here in 1783 after entering Delhi; the site later became the subject of a long legal dispute between the Sikh and Muslim communities during British rule, which the Privy Council decided in favour of the Sikh claimants. The present structure dates from 1930, with the gilding of the domes added in later years. The Sikh Regiment is reported to salute the gurdwara at the Republic Day parade, a custom said to date from 1979.",
+  "best_time": "Year-round",
+  "dress_code": "Cover head. Remove footwear. No smoking or alcohol.",
+  "festivals": "Guru Tegh Bahadur martyrdom day, Gurpurabs",
+  "timing": "Open 24 hours",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest airport is Indira Gandhi International Airport (DEL), approximately 20 km away",
+   "by_train": "🚆 Nearest railway station is New Delhi Railway Station, approximately 2 km away",
+   "by_bus": "🚌 Regular bus services available from ISBT Kashmiri Gate and Anand Vihar",
+   "by_taxi": "🚕 Taxis and auto-rickshaws available from all parts of the city",
+   "local_tips": "💡 The gurudwara is located in the heart of Chandni Chowk, Old Delhi. It's recommended to visit early in the morning or late in the evening to avoid traffic and crowds."
+  },
+  "facilities": {
+   "toilets": "✅ Available",
+   "parking": "⚠️ Limited parking available near the gurudwara",
+   "drinking_water": "✅ Available",
+   "prasad": "✅ Yes — Karah Parshad (sweet halwa) distributed free to all visitors",
+   "cloak_room": "✅ Available",
+   "accommodation": "⚠️ Limited accommodation available for pilgrims",
+   "wheelchair": "✅ Available",
+   "atm": "⚠️ Nearby ATMs available",
+   "medical": "⚠️ Basic first aid available",
+   "free_meals": "✅ Yes — Free langar served to all. Daily — Morning and evening langar."
+  },
+  "nearby_places": [
+   {
+    "name": "Red Fort",
+    "type": "heritage",
+    "distance": "1.5 km"
+   },
+   {
+    "name": "Jama Masjid",
+    "type": "temple",
+    "distance": "1 km"
+   },
+   {
+    "name": "Chandni Chowk Market",
+    "type": "default",
+    "distance": "0.5 km"
+   }
+  ]
+ },
+ "guruvayur-krishna-temple": {
+  "_h": "1sbrg4w",
+  "name": "Guruvayur Krishna Temple",
+  "city": "Thrissur",
+  "state": "Kerala",
+  "deity": "Krishna",
+  "type": "Divya Desam",
+  "description": "The Guruvayur Temple, in Guruvayur town, Thrissur district, Kerala, is dedicated to Guruvayurappan, a four-armed standing form of Vishnu worshipped as Krishna. According to Wikipedia, the roughly 1.2 m image is carved from shaligram stone and holds a conch, discus, mace and lotus. Tradition, drawing on the Gurupavanapura Mahatmya of the Narada Purana, holds that Vishnu created the idol, that Uddhava later retrieved it, and that Brihaspati and Vayu installed it at the present site. The temple is built in Kerala style, with a roof of copper sheets plated with gold. Its ritual system follows a framework formalised by Chennas Ravinarayanan Nambudiri (1427-1527), whose family holds the hereditary post of thantri. It was opened to all Hindus on 2 June 1947 following a temple-entry campaign led by K. Kelappan and A. K. Gopalan. The Guruvayur Devaswom, a statutory body, administers it under the Government of Kerala. Melpathur Narayana Bhattathiri's 16th-century Sanskrit work Narayaneeyam is associated with the temple.",
+  "extended_description": "Most important Krishna temple in Kerala. Famous captive elephants. Strict entry rules. Lord Guruvayurappan.",
+  "best_time": "Year-round",
+  "dress_code": "Dhoti mandatory for men; mundu/saree for women",
+  "festivals": "Guruvayur Ekadashi, Janmashtami",
+  "timing": "3AM-1PM, 5PM-9:15PM",
+  "how_to_reach": {
+   "by_air": "✈️ Calicut Airport (93km, ~2hr) or Cochin Airport (80km, ~2hr). Taxi from Cochin airport: ₹2,500-3,000.",
+   "by_train": "🚆 Guruvayur Station (1km) — trains from Thrissur (30min), Ernakulam/Kochi (2hr), Chennai (10hr), Coimbatore (4hr). Auto from station: ₹30-40.",
+   "by_bus": "🚌 KSRTC buses from Thrissur (1hr, ₹35), Ernakulam (2.5hr, ₹80), Coimbatore (3hr), Chennai (10hr). Guruvayur Bus Stand (500m from temple).",
+   "by_taxi": "🚕 From Thrissur: ₹800-1,000. From Ernakulam/Kochi: ₹2,000-2,500. From Guruvayur station: Auto ₹30-40.",
+   "local_tips": "💡 Strictly only Hindus allowed inside. Men MUST wear dhoti — no pants allowed; dhoti available for rent ₹20. Women must wear saree or salwar (no jeans). Online darshan booking at guruvayurdevaswom.org. The elephant pageant (Keshavan elephant family) visible at Punnathur Kotta (5km)."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Kerala Tourism KTDC hotels nearby. Private homestays in the area.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Punnathur Kotta (Anakkotta)",
+    "type": "elephant sanctuary",
+    "distance": "3 km",
+    "description": "This elephant sanctuary houses over 50 elephants belonging to the Guruvayur Temple, offering a unique opportunity to observe them."
+   },
+   {
+    "name": "Chavakkad Beach",
+    "type": "beach",
+    "distance": "5 km",
+    "description": "A tranquil and less crowded beach perfect for enjoying sunsets and relaxing by the Arabian Sea."
+   },
+   {
+    "name": "St. Thomas Syro-Malabar Church, Palayoor",
+    "type": "historical church",
+    "distance": "2 km",
+    "description": "Believed to be established by St. Thomas the Apostle in 52 AD, making it one of the oldest churches in India."
+   },
+   {
+    "name": "Vadakkunnathan Temple",
+    "type": "temple",
+    "distance": "28 km",
+    "description": "An ancient Shiva temple in Thrissur city, famous for its Kerala style architecture and as the venue for the Thrissur Pooram festival."
+   },
+   {
+    "name": "Sakthan Thampuran Palace",
+    "type": "palace museum",
+    "distance": "28 km",
+    "description": "A historic palace in Thrissur showcasing traditional Kerala architecture and housing a museum with various artifacts."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Panchamrit Abhishek",
+    "description": "Bathing the deity with five sacred substances — milk, curd, honey, ghee and sugar — amidst Vedic chanting and bhajans.",
+    "price": "₹501 – ₹3,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Love, devotion, blessings"
+   },
+   {
+    "name": "Janmashtami Pooja",
+    "description": "Special midnight pooja on Krishna's birthday. Highly auspicious throughout the year as a special pooja.",
+    "price": "₹251 – ₹1,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "Devotion, joy, children's wellbeing"
+   },
+   {
+    "name": "Madhura Bhog Seva",
+    "description": "Offering of 56 food items (Chhappan Bhog) or a smaller sweet offering to Lord Krishna.",
+    "price": "₹301 – ₹2,100",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Gratitude, abundance"
+   }
+  ]
+ },
+ "haldeshwar-mahadev-temple": {
+  "_h": "bqq1po",
+  "name": "Haldeshwar Mahadev Temple",
+  "city": "Siwana",
+  "state": "Rajasthan",
+  "deity": "Shiva",
+  "type": "Temple",
+  "description": "Haldeshwar Mahadev is a Shiva shrine in the Chhappan hills of the Aravalli range, at the foot of Piploon village near Siwana in Balotra district, Rajasthan. According to the legend recorded on Wikipedia, a demon named Haldia troubled the hills until Shiva appeared beneath a peepal tree and killed him, giving the place its name. The same source mentions a cave and sacred fire (dhuni) associated with the saint Gorakhnath on a hill at the site, a tradition that the Pandavas spent part of their exile here, and a Bhawani temple on a higher nearby hill. Reaching the temple is described as a trek across seven hills, and crowds gather especially in the month of Saavan.",
+  "best_time": "October to March",
+  "dress_code": "Traditional attire, remove footwear",
+  "festivals": "Mahashivratri, Navratri, Diwali",
+  "timing": "6:00 AM - 12:00 PM, 4:00 PM - 9:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Check nearest airport to Rajasthan",
+   "by_train": "🚆 Nearest railway station to Rajasthan",
+   "by_bus": "🚌 State transport buses available to Rajasthan",
+   "by_taxi": "🚕 Taxis and autos available from nearest town",
+   "local_tips": "💡 Visit during morning or evening darshan hours for best experience"
+  },
+  "facilities": {
+   "toilets": "⚠️ Basic facilities available at temple premises",
+   "parking": "✅ Parking available nearby",
+   "drinking_water": "✅ Drinking water available at temple",
+   "prasad": "✅ Prasad available at temple",
+   "cloak_room": "⚠️ Check with temple management",
+   "accommodation": "✅ Accommodation available in nearby town",
+   "wheelchair": "⚠️ Partial accessibility — contact temple for details",
+   "atm": "✅ ATM available in nearby market",
+   "medical": "✅ Medical facilities in nearby town",
+   "free_meals": "❌ No free meals — food available nearby"
+  },
+  "nearby_places": [
+   {
+    "name": "Kumbhalgarh Fort",
+    "type": "historical fort",
+    "distance": "35 km",
+    "description": "Kumbhalgarh Fort is a UNESCO World Heritage Site and the second most important fort in Rajasthan after Chittorgarh Fort."
+   },
+   {
+    "name": "Ranakpur Jain Temple",
+    "type": "religious temple",
+    "distance": "50 km",
+    "description": "Ranakpur Jain Temple is a renowned Jain temple dedicated to Adinatha and is famous for its intricate carvings and beautiful architecture."
+   },
+   {
+    "name": "Nathdwara Temple",
+    "type": "hindu temple",
+    "distance": "45 km",
+    "description": "Nathdwara Temple is a sacred Hindu temple dedicated to Lord Krishna and is known for its beautiful idol and stunning architecture."
+   },
+   {
+    "name": "Haldi Ghati",
+    "type": "mountain pass",
+    "distance": "40 km",
+    "description": "Haldi Ghati is a historic mountain pass where the famous Battle of Haldighati took place between Maharana Pratap and the Mughal Empire."
+   },
+   {
+    "name": "Eklingji Temple",
+    "type": "hindu temple",
+    "distance": "30 km",
+    "description": "Eklingji Temple is a sacred Hindu temple dedicated to Lord Shiva and is known for its beautiful architecture and stunning surroundings."
+   }
+  ]
+ },
+ "hampi-virupaksha-temple": {
+  "_h": "460foc",
+  "name": "Hampi Virupaksha Temple",
+  "city": "Vijayanagara",
+  "state": "Karnataka",
+  "deity": "Shiva",
+  "type": "UNESCO",
+  "description": "The Virupaksha Temple at Hampi, in Karnataka's Vijayanagara district on the Tungabhadra River, is dedicated to Shiva as Virupaksha, with shrines to Pampa and Bhuvaneshwari nearby. Tourism sources describe it as beginning as a modest shrine around the 7th century, and Wikipedia notes inscriptions of the 9th and 10th centuries; it expanded greatly under the Vijayanagara rulers. According to Wikipedia, Lakkana Dandesha, a nayaka of Deva Raya II, enlarged it, and Krishnadevaraya added a pillared hall in 1510 and the eastern gopuram; India Tourism credits Krishnadevaraya with much of the complex's design. The nine-tier eastern gateway rises about 50 metres. Wikipedia describes the sanctum linga as bearing a brass face. Worship is said to have continued after the city's destruction in 1565, and it is one of the main sacred places for pilgrims at Hampi. It forms part of the Group of Monuments at Hampi, inscribed as a UNESCO World Heritage Site in 1986. Annual observances include the Virupaksha-Pampa wedding festivities and a chariot festival.",
+  "extended_description": "One of Indias oldest functioning temples in Hampi World Heritage Site. Vijayanagara empires tutelary deity.",
+  "best_time": "Oct-Feb",
+  "dress_code": "Traditional preferred",
+  "festivals": "Shivratri, Hampi Utsav",
+  "timing": "6AM-1PM, 5PM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Hubli Airport (160km, ~3hr) or Bangalore Kempegowda Airport (360km, ~6hr). Taxi from Hubli: ₹3,500-4,000.",
+   "by_train": "🚆 Hospet Junction (13km) — trains from Bangalore (9hr), Hyderabad (10hr), Goa (5hr). Taxi from Hospet: ₹300-400.",
+   "by_bus": "🚌 KSRTC buses from Bangalore to Hampi (9hr, ₹400). From Hubli (3hr). From Goa (5hr Anjuna-Hampi). Hospet to Hampi: local bus (₹30) or auto (₹200).",
+   "by_taxi": "🚕 From Hospet: ₹300-400. From Bangalore: ₹8,000-10,000 (360km). From Goa: ₹5,000-6,000.",
+   "local_tips": "💡 Hampi is a UNESCO World Heritage Site — full day minimum, ideally 2 nights. Rent bicycle (₹100/day) or motorbike (₹300/day) to explore the 4,000+ monuments. Coracle (round boat) rides on Tungabhadra river. Vittala Temple (stone chariot, musical pillars) is must-see addition."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean ASI-maintained toilet blocks at entry. Free or ₹5 token.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Hampi Bazaar",
+    "type": "historic market",
+    "distance": "0 km",
+    "description": "A historic marketplace stretching for nearly a kilometer, lined with ancient pavilions, leading up to the Monolith Bull."
+   },
+   {
+    "name": "Hemakuta Hill",
+    "type": "hill/temple complex",
+    "distance": "0.5 km",
+    "description": "This hill offers panoramic views of Hampi and is dotted with numerous pre-Vijayanagara temples and shrines."
+   },
+   {
+    "name": "Kadale Kalu Ganesha",
+    "type": "temple/sculpture",
+    "distance": "0.7 km",
+    "description": "A massive monolithic statue of Ganesha, carved out of a single boulder, known for its resemblance to a Bengal gram seed."
+   },
+   {
+    "name": "Sasivekalu Ganesha",
+    "type": "temple/sculpture",
+    "distance": "0.8 km",
+    "description": "Another large monolithic Ganesha statue, sheltered by an open-air pavilion and notable for its mustard seed-like belly."
+   },
+   {
+    "name": "Badavilinga Temple",
+    "type": "temple",
+    "distance": "0.9 km",
+    "description": "This temple houses the largest monolithic Shiva Linga in Hampi, continuously bathed by a small stream of water."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "hanuman-garhi-temple": {
+  "_h": "c27gge",
+  "name": "Hanuman Garhi Temple",
+  "city": "Ayodhya",
+  "state": "Uttar Pradesh",
+  "deity": "Hanuman",
+  "type": "Vaishnava",
+  "description": "Hanuman Garhi is a fort-like Hanuman temple in Ayodhya, reached by a flight of 76 steps. Wikipedia describes it as shaped like a four-sided fort with circular ramparts at each corner, with silver carvings adorning the sanctum, and a roughly six-inch image of the child Hanuman seated on his mother Anjani's lap. Local tradition holds that this is where Hanuman stayed while guarding Ramkot. Wikipedia notes a Skanda Purana attribution of the first shrine to King Vikramaditya, and a travel guide places the present structure in the 18th century under the Nawabs of Awadh; accounts of the site's early history differ. Management rests with Ramanandi Bairagi mahants of the Nirvani Akhara. Festivals include Hanuman Jayanti, Ram Navami, Dussehra and Diwali, and Bada Mangal.",
+  "extended_description": "Sacred Hanuman temple atop a hillock with 76 steps. Must-visit in the Ayodhya pilgrimage circuit.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional attire",
+  "festivals": "Hanuman Jayanti, Ram Navami",
+  "timing": "5AM-10PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Varanasi (LBS Airport) / Lucknow (CSAI Airport) (50-200km from Ayodhya). Taxi from airport to Ayodhya: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Ayodhya Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Uttar Pradesh SRTC) connect Ayodhya with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Ayodhya railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Shri Ram Janmabhoomi Temple",
+    "type": "temple",
+    "distance": "0.8 km",
+    "description": "This is the revered birthplace of Lord Rama, now home to a grand new temple complex."
+   },
+   {
+    "name": "Kanak Bhawan",
+    "type": "temple",
+    "distance": "0.5 km",
+    "description": "Adorned with gold, this beautiful temple is dedicated to Lord Rama and Sita."
+   },
+   {
+    "name": "Dashrath Mahal",
+    "type": "temple",
+    "distance": "0.7 km",
+    "description": "This sacred palace is believed to be the original residence of King Dashrath, father of Lord Rama."
+   },
+   {
+    "name": "Sita ki Rasoi",
+    "type": "historical/temple",
+    "distance": "0.8 km",
+    "description": "Believed to be the ancient kitchen used by Sita, this site now houses a temple dedicated to her."
+   },
+   {
+    "name": "Nageshwarnath Temple",
+    "type": "temple",
+    "distance": "1.2 km",
+    "description": "This ancient temple dedicated to Lord Shiva is believed to have been established by Lord Rama's son, Kush."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Hanuman Chalisa Path",
+    "description": "Recitation of Hanuman Chalisa 11 or 108 times with sindoor and jasmine oil offering. Most powerful on Tuesdays and Saturdays.",
+    "price": "₹101 – ₹501",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "Courage, protection, removing fear"
+   },
+   {
+    "name": "Sundarkand Path",
+    "description": "Reading of the Sundarkand chapter from Ramayan — a complete prayer to Hanuman.",
+    "price": "₹501 – ₹2,100",
+    "duration": "2 hours",
+    "is_famous": false,
+    "best_for": "Overcoming difficulties, family protection"
+   }
+  ]
+ },
+ "haridwar-har-ki-pauri": {
+  "_h": "3on40q",
+  "name": "Haridwar Har Ki Pauri",
+  "city": "Haridwar",
+  "state": "Uttarakhand",
+  "deity": "Shiva",
+  "type": "Sacred Ghat",
+  "description": "Har Ki Pauri is a major ghat of Haridwar, in Uttarakhand, on the west bank of the Ganga Canal where the river is diverted after leaving the hills. Its name is usually rendered 'steps of Hari' or 'feet of Vishnu', and tradition holds that Vishnu visited the adjoining Brahmakund in Vedic times. Wikipedia reports a story that King Vikramaditya built the ghat in the first century BCE in memory of his brother Bhartrihari, though it notes no source for this. After a crowd crush at the 1819 Kumbh Mela that reportedly killed 430 people, the British administration widened the ghat and added steps. Wikipedia reports that the zamindar Hargyan Singh Katara extended the ghats in 1938, the year the clock tower was built, and that they were extended again in 1986. A fire-lamp Ganga Aarti is performed at sunset, and devotees float lamps on the water. The ghat is central to the Kumbh Mela, held every twelve years, and the Ardh Kumbh every six.",
+  "extended_description": "Sacred Ganga ghat. Evening Ganga Aarti is one of Indias most spiritual experiences. Kumbh Mela.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional attire",
+  "festivals": "Kumbh Mela, Ganga Dussehra",
+  "timing": "Aarti: 6AM and 6PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Jolly Grant Airport, Dehradun (150-300km from Haridwar). Taxi from airport to Haridwar: ₹4,000-8,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Haridwar Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Uttarakhand SRTC) connect Haridwar with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Haridwar railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Mansa Devi Temple",
+    "type": "temple",
+    "distance": "1.5 km",
+    "description": "A famous Hindu temple dedicated to Goddess Mansa Devi, located on top of Bilwa Parvat in Haridwar."
+   },
+   {
+    "name": "Chandi Devi Temple",
+    "type": "temple",
+    "distance": "4 km",
+    "description": "A Hindu temple dedicated to Goddess Chandi Devi, situated on the top of the Neel Parvat in Haridwar."
+   },
+   {
+    "name": "Ganga Aarti at Har Ki Pauri",
+    "type": "ghat",
+    "distance": "0 km",
+    "description": "A sacred ghat where thousands of devotees gather to witness the mesmerizing Ganga Aarti ceremony every evening."
+   },
+   {
+    "name": "Bharat Mata Mandir",
+    "type": "temple",
+    "distance": "2 km",
+    "description": "A unique temple dedicated to Mother India, featuring a massive map of India and showcasing the country's diverse culture and heritage."
+   },
+   {
+    "name": "Rajaji National Park",
+    "type": "national park",
+    "distance": "10 km",
+    "description": "A protected area and home to various wildlife species, including elephants, tigers, and monkeys, offering a chance to explore the natural beauty of the Himalayas."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "harihar-dham": {
+  "_h": "qud0ky",
+  "name": "Harihar Dham",
+  "city": "Bagodar",
+  "state": "Jharkhand",
+  "deity": "Shiva",
+  "type": "Temple",
+  "description": "Harihar Dham is a Shiva temple at Bagodar in Giridih district, Jharkhand, near the Grand Trunk Road, roughly 60 km from the district headquarters. It is known for a very large Shivalinga about 65 feet (20 m) high, which Wikipedia describes as the tallest in the world and a Jharkhand tourism page describes as the largest in the country; neither claim is independently verified here. Wikipedia says the linga took around 30 years to construct, while the tourism page says the temple was built in 1987 by Pandit Amarnath Mukhopadhyay, described there as a former high court chief justice (not independently verified). The complex is said to cover about 25 acres and also includes a Radha-Krishna temple and a large marriage hall, and it is a popular venue for weddings. Crowds are heaviest in the month of Sawan, when devotees bring water from the nearby Jamunia river, and Shravan Poornima and Maha Shivaratri are the main festival occasions.",
+  "best_time": "October to March",
+  "dress_code": "Traditional attire, remove footwear",
+  "festivals": "Mahashivratri, Navratri, Diwali",
+  "timing": "5:00 AM - 12:00 PM, 4:00 PM - 10:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Ranchi Airport (65 km, ₹1,500 - ₹2,500 by taxi, 2 hours), connected to major cities like Delhi, Mumbai, and Kolkata",
+   "by_train": "🚆 Giridih Railway Station (5 km, ₹50 - ₹100 by auto, 15 minutes), connected to major cities like Kolkata, Delhi, and Mumbai",
+   "by_bus": "🚌 Regular bus services from Giridih Bus Stand (5 km, ₹20 - ₹50 by auto, 15 minutes), connected to nearby cities like Ranchi, Jamshedpur, and Dhanbad",
+   "by_taxi": "🚕 Taxis and autos are available from Giridih town (5 km, ₹50 - ₹100, 15 minutes)",
+   "local_tips": "💡 Best time to visit is from October to March, avoid visiting during peak summer months, parking is available but may be crowded on weekends and festivals"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean and well-maintained toilets available within the temple premises",
+   "parking": "✅ Yes — Ample parking space available for cars, buses, and two-wheelers",
+   "drinking_water": "✅ Yes — Free drinking water facilities available for devotees",
+   "prasad": "✅ Yes — Prasad is available at the temple, including laddus and other sweet offerings",
+   "cloak_room": "✅ Yes — Cloak rooms are available for devotees to store their belongings",
+   "accommodation": "✅ Nearby options — Several dharmashalas and hotels are available in the nearby town of Giridih",
+   "wheelchair": "⚠️ Partial — The temple has some ramps and accessible pathways, but may not be fully wheelchair accessible",
+   "atm": "✅ Yes — An ATM is available within the temple premises, and several others in the nearby town",
+   "medical": "✅ Yes — Basic medical facilities are available at the temple, with a nearby hospital in Giridih (5 km)",
+   "free_meals": "✅ Yes — Free meals are available for devotees, especially during special occasions and festivals"
+  },
+  "nearby_places": [
+   {
+    "name": "Hazaribagh National Park",
+    "type": "national park",
+    "distance": "65 km",
+    "description": "Hazaribagh National Park is a popular tourist destination known for its rich wildlife and natural beauty."
+   },
+   {
+    "name": "Tilaiya Dam",
+    "type": "dam",
+    "distance": "45 km",
+    "description": "Tilaiya Dam is a scenic spot that offers boating and fishing facilities amidst picturesque surroundings."
+   },
+   {
+    "name": "Surajkund Hot Spring",
+    "type": "hot spring",
+    "distance": "70 km",
+    "description": "Surajkund Hot Spring is a natural hot water spring that attracts tourists for its therapeutic properties and serene ambiance."
+   },
+   {
+    "name": "Rajrappa Waterfall",
+    "type": "waterfall",
+    "distance": "80 km",
+    "description": "Rajrappa Waterfall is a breathtaking waterfall that cascades down a rocky cliff, creating a misty veil that surrounds the area."
+   },
+   {
+    "name": "Itkhori",
+    "type": "pilgrimage site",
+    "distance": "20 km",
+    "description": "Itkhori is a sacred site that houses several ancient temples and is considered a significant pilgrimage center in the region."
+   }
+  ]
+ },
+ "harihareshwar-temple": {
+  "_h": "a82kmm",
+  "name": "Harihareshwar Temple",
+  "city": "Harihareshwar",
+  "state": "Maharashtra",
+  "deity": "Shiva (Harihareshwar); Kalbhairav shrine adjoining",
+  "type": "Shaiva",
+  "description": "Harihareshwar is a coastal town in Shrivardhan taluka of Raigad district, sometimes called Dakshin Kashi and Dev-ghar, the house of God. Its Shiva temple, dedicated to Harihareshwar, houses a Shiva linga, and visitors are expected to see the smaller Kalbhairav temple first. The Maharashtra Tourism Development Corporation describes the temple as medieval, states that Chhatrapati Shivaji Maharaj visited in 1674 and that Peshwa Bajirao I renovated it in 1723 after a fire, and names four surrounding hills: Harshinachal, Harihar, Pushpadri and Brahmadri. Wikipedia notes that the pradakshina path around the temple runs along the seashore and advises against using it at high tide. According to Wikipedia, Yashawant Balawant Nagle, a sardar serving the Queen of Janjira, donated much of his property toward temple management and began the Kalbhairav Jayanti festival.",
+  "how_to_reach": {
+   "by_air": "Nearest listed airports are Pune (about 181 km) and Mumbai (about 207 km).",
+   "by_train": "Mangaon is described as the nearest railhead, about 60 km away (single private source). The Raigad district site lists Pen, Roha and Veer as nearby Konkan Railway stations without distances.",
+   "by_road": "Harihareshwar is in Shrivardhan taluka, Raigad district; about 190 km from Pune and about 210 km from Mumbai. Bus connections are listed to Mumbai, Pune, Alibag, Ratnagiri and Srivardhan. The temple is about 0.5 km from the Harihareshwar bus stand."
+  }
+ }
+}

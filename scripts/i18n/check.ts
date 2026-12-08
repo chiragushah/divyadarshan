@@ -4,7 +4,7 @@ import { readFileSync, readdirSync, existsSync, statSync } from 'fs'
 import { join } from 'path'
 
 export const KEEP = new Set(['id', 'slug', 'temple_slug', 'q', 'category', 'deityGroup', 'season', 'months', 'accent', 'emoji', 'image', 'kind',
-  'confidence', 'related', 'url', 'dish', 'variant', 'lat', 'lng', 'image_url', 'blob_image_url'])
+  'confidence', 'related', 'url', 'dish', 'variant', 'lat', 'lng', 'image_url', 'blob_image_url', '_h'])
 const DEVA = /[ऀ-ॿ]/
 
 function cmp(en: any, hi: any, path: string, errs: string[], stats: { str: number; deva: number }) {

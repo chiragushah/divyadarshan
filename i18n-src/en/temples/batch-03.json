@@ -1,0 +1,951 @@
+{
+ "bahucharaji-temple": {
+  "_h": "u6lcoo",
+  "name": "Bahucharaji Temple",
+  "city": "Mehsana",
+  "state": "Gujarat",
+  "deity": "Durga/Shakti",
+  "type": "Shakti Peetha",
+  "description": "The Bahucharaji temple at Becharaji in Mehsana district is dedicated to Bahuchara Mata, a form of the Mother Goddess worshipped here as Bala. Gujarat Tourism describes it as one of the state's three Shakti Peethas, alongside Ambaji and Pavagadh, while the central government's Utsav portal places it among the 52 Shakti Peethas. The goddess is regarded as a protector of women, who pray to her for relief from domestic and family troubles, and the temple is also a major pilgrimage site for the transgender community. The present stone temple is attributed to Manajirao Gaekwad of Baroda, built in the late 18th century (the year 1839 given on the Utsav portal corresponds to Samvat 1839, about 1783 CE). Devotees come to offer vows and seek blessings, with a folk fair held on Chaitra Purnima, and the Shree Bahucharaji Mataji Temple Trust organises events.",
+  "extended_description": "Goddess Bahuchara Mata — protector goddess. Sacred to hijra (transgender) community. Unique social dimension.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Navratri, Chaitra Navratri",
+  "timing": "5AM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Ahmedabad Airport / Surat Airport / Rajkot Airport (50-250km from Mehsana). Taxi from airport to Mehsana: ₹1,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Mehsana Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Gujarat SRTC) connect Mehsana with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Mehsana railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Modhera Sun Temple",
+    "type": "historical temple",
+    "distance": "26 km",
+    "description": "A historic temple dedicated to the Sun God, featuring intricate carvings and stunning architecture."
+   },
+   {
+    "name": "Rani Ki Vav",
+    "type": "historical stepwell",
+    "distance": "30 km",
+    "description": "A UNESCO World Heritage Site and one of the oldest and most beautiful stepwells in India, showcasing exceptional craftsmanship."
+   },
+   {
+    "name": "Patan City",
+    "type": "historical city",
+    "distance": "32 km",
+    "description": "A historic city filled with ancient temples, monuments, and traditional Gujarati architecture, offering a glimpse into the region's rich past."
+   },
+   {
+    "name": "Sankhalpur Lake",
+    "type": "natural lake",
+    "distance": "20 km",
+    "description": "A serene and picturesque lake surrounded by lush greenery, perfect for boating, birdwatching, and relaxation."
+   },
+   {
+    "name": "Mehsana Jain Temple",
+    "type": "religious temple",
+    "distance": "15 km",
+    "description": "A beautiful Jain temple featuring stunning architecture, intricate carvings, and a peaceful atmosphere, ideal for spiritual reflection."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "baidyanath-temple-deoghar": {
+  "_h": "8cjimb",
+  "name": "Baidyanath Temple, Deoghar",
+  "city": "Deoghar",
+  "state": "Jharkhand",
+  "deity": "Shiva",
+  "type": "Jyotirlinga",
+  "description": "Baidyanath Temple, also called Baba Baidyanath Dham, is a Shiva temple in Deoghar, in the Santhal Parganas region of Jharkhand. It is counted among the twelve Jyotirlingas, and the Deoghar district website adds that it is regarded as a Shakti Peetha as well. The east-facing Nagara-style temple rises about 22 metres (72 feet) and is topped with three gold vessels said to have been donated by the Maharaja of Gidhaur; the complex includes a central shrine and 21 smaller temples. The district site attributes parts of the front section to Puran Mal, an ancestor of the Gidhaur rulers, in 1596, and says the temple's origins are unknown. According to a well-known legend, Ravana, carrying a Shiva lingam towards Lanka, was made by the gods to set it down here, after which it could not be lifted. Each Shravan month, pilgrims carry Ganga water from Sultanganj, over 100 km away, to offer at the shrine during the Shravani Mela. The temple is managed by a committee constituted under a 2015 Jharkhand state law.",
+  "extended_description": "Jyotirlinga. Shravan Mela — millions carry Ganga water 110km on foot. One of Indias grandest pilgrimages.",
+  "best_time": "Jul-Aug (Shravan), Oct-Mar",
+  "dress_code": "Traditional attire",
+  "festivals": "Shravan Mela, Mahashivratri",
+  "timing": "Door opens 4:00 AM (Kancha Jal 4:10 AM), closes 4:00 PM; reopens 6:00 PM (Shringar Puja 6:10 PM), closes 8:00 PM. Extended hours during Shravani Mela (Jul-Aug) and Mahashivratri.",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Birsa Munda Airport, Ranchi (80-150km from Deoghar). Taxi from airport to Deoghar: ₹2,000-3,500. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Deoghar Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Jharkhand SRTC) connect Deoghar with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Deoghar railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Naulakha Mandir",
+    "type": "temple",
+    "distance": "1.5 km",
+    "description": "This beautiful temple, resembling Belur Math, is dedicated to Radha-Krishna and features intricate carvings."
+   },
+   {
+    "name": "Nandan Pahar",
+    "type": "park",
+    "distance": "3 km",
+    "description": "A small hill offering panoramic views of Deoghar, housing a Nandi temple, an amusement park, and a garden."
+   },
+   {
+    "name": "Tapovan",
+    "type": "spiritual_site",
+    "distance": "10 km",
+    "description": "A sacred hill with a Shiva temple and a cave where Sage Taponath is believed to have performed penance."
+   },
+   {
+    "name": "Trikut Pahar",
+    "type": "pilgrimage_site",
+    "distance": "20 km",
+    "description": "This three-peaked mountain offers scenic beauty, trekking opportunities, and houses temples dedicated to Shiva and Hanuman."
+   },
+   {
+    "name": "Ramakrishna Mission Vidyapith",
+    "type": "spiritual_center",
+    "distance": "4 km",
+    "description": "A serene campus known for its educational and spiritual activities, featuring a prayer hall and a peaceful environment."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "banashankari-amma-temple": {
+  "_h": "1pi2atc",
+  "name": "Banashankari Amma Temple",
+  "city": "Bagalkot",
+  "state": "Karnataka",
+  "deity": "Durga/Shakti",
+  "type": "Shakti",
+  "description": "The Banashankari Amma Temple is at Cholachagudda in Badami taluk, Bagalkot district, Karnataka, a short distance from Badami. It is dedicated to Banashankari, a form of Parvati also called Shakambhari and Vanadurge. According to Wikipedia, she was the tutelary deity of the Chalukyas and is especially revered by the Devanga community. Historians cited there date the original temple to the 7th century CE, while the present rebuilt structure is attributed to a Maratha chieftain, Parusharam Agale, in 1750. The walled complex has a mukha mantapa, an ardha mantapa and a sanctum crowned by a vimana, in a style Wikipedia describes as Vijayanagara. The black stone image shows the goddess seated on a lioness with eight arms. A large square tank, Haridra Tirtha, lies at the entrance. The annual Banashankari jatre, held in January or February around the Rath Yatra, includes a chariot procession, the Teppotsava boat festival and a cattle fair.",
+  "extended_description": "Ancient Shakti temple in Badami area. Goddess Banashankari (Durga). Famous Shivaratri chariot procession.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Shivaratri Chariot Festival, Navratri",
+  "timing": "6AM-12PM, 4PM-8:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Kempegowda International Airport, Bangalore / Mangalore Airport (80-250km from Bagalkot). Taxi from airport to Bagalkot: ₹2,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Bagalkot Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Karnataka SRTC) connect Bagalkot with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Bagalkot railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Badami Cave Temples",
+    "type": "historical site",
+    "distance": "35 km",
+    "description": "A complex of four cave temples dedicated to Hindu and Jain deities, showcasing ancient Indian rock-cut architecture."
+   },
+   {
+    "name": "Pattadakal",
+    "type": "archaeological site",
+    "distance": "37 km",
+    "description": "A UNESCO World Heritage site featuring a collection of ancient Hindu and Jain temples, known for their intricate carvings and sculptures."
+   },
+   {
+    "name": "Aihole",
+    "type": "historical site",
+    "distance": "40 km",
+    "description": "A historic village with numerous ancient temples, including the famous Durga Temple, showcasing the region's rich cultural heritage."
+   },
+   {
+    "name": "Mahakuta",
+    "type": "pilgrimage site",
+    "distance": "45 km",
+    "description": "A sacred site featuring several ancient temples, including the Mahakuteshwara Temple, dedicated to Lord Shiva and surrounded by lush green forests."
+   },
+   {
+    "name": "Bagalkot Museum",
+    "type": "museum",
+    "distance": "2 km",
+    "description": "A museum showcasing the region's history, art, and culture, with a collection of artifacts, sculptures, and exhibits from the ancient and medieval periods."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "banke-bihari-temple": {
+  "_h": "gza0kl",
+  "name": "Banke Bihari Temple",
+  "city": "Vrindavan",
+  "state": "Uttar Pradesh",
+  "deity": "Krishna",
+  "type": "Vaishnava",
+  "description": "Banke Bihari Temple is a Krishna temple in Vrindavan, in Mathura district, Uttar Pradesh. According to Wikipedia, the deity was first worshipped at Nidhivan by the devotional singer Swami Haridas, who called it Kunj Bihari, and his disciples later named it Banke Bihari for its tribhanga, or three-bend, stance. The image is regarded as the joint form of Radha and Krishna and is worshipped as a child. A website maintained by the temple's sewa adhikaris (servitors) says the image was granted to Haridas by the divine couple at Nidhivan. The present building, raised by the goswami families who serve the deity, dates from the 1860s according to Wikipedia, after the image moved from Nidhivan in the nineteenth century. The temple is known for its darshan custom: a curtain is drawn across the deity every few minutes, so that viewing is intermittent. Tradition says an unbroken gaze would draw the deity away with the devotee. Bihar Panchami marks the appearance of the image, and Janmashtami is also observed. The temple's administration has been the subject of Supreme Court proceedings since 2025.",
+  "extended_description": "The curtain is briefly raised to reveal the deity — unique darshan style. Most beloved Krishna temple in Vrindavan.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional attire",
+  "festivals": "Janmashtami, Holi, Radhashtami",
+  "timing": "7:45AM-12PM, 5:30PM-9:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Varanasi (LBS Airport) / Lucknow (CSAI Airport) (50-200km from Vrindavan). Taxi from airport to Vrindavan: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Vrindavan Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Uttar Pradesh SRTC) connect Vrindavan with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Vrindavan railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Radha Raman Temple",
+    "type": "temple",
+    "distance": "0.5 km",
+    "description": "This ancient temple is revered for its self-manifested deity of Krishna, who smiles gently."
+   },
+   {
+    "name": "Nidhivan",
+    "type": "sacred grove",
+    "distance": "0.8 km",
+    "description": "A mysterious forest believed to be the nightly playground of Radha and Krishna, where trees are said to transform into gopis."
+   },
+   {
+    "name": "ISKCON Vrindavan (Sri Krishna Balaram Mandir)",
+    "type": "temple complex",
+    "distance": "1.8 km",
+    "description": "A vibrant temple complex dedicated to Krishna and Balarama, known for its devotional atmosphere and international community."
+   },
+   {
+    "name": "Keshi Ghat",
+    "type": "sacred ghat",
+    "distance": "1.5 km",
+    "description": "A revered bathing ghat on the Yamuna River, where Krishna is said to have slain the demon Keshi."
+   },
+   {
+    "name": "Prem Mandir",
+    "type": "temple",
+    "distance": "3.5 km",
+    "description": "A magnificent white marble temple showcasing intricate carvings and vibrant light displays depicting the pastimes of Radha Krishna and Sita Ram."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Panchamrit Abhishek",
+    "description": "Bathing the deity with five sacred substances — milk, curd, honey, ghee and sugar — amidst Vedic chanting and bhajans.",
+    "price": "₹501 – ₹3,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Love, devotion, blessings"
+   },
+   {
+    "name": "Janmashtami Pooja",
+    "description": "Special midnight pooja on Krishna's birthday. Highly auspicious throughout the year as a special pooja.",
+    "price": "₹251 – ₹1,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "Devotion, joy, children's wellbeing"
+   },
+   {
+    "name": "Madhura Bhog Seva",
+    "description": "Offering of 56 food items (Chhappan Bhog) or a smaller sweet offering to Lord Krishna.",
+    "price": "₹301 – ₹2,100",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Gratitude, abundance"
+   }
+  ]
+ },
+ "baps-akshardham-gandhinagar": {
+  "_h": "1tfjdot",
+  "name": "BAPS Swaminarayan Akshardham Gandhinagar",
+  "city": "Gandhinagar",
+  "state": "Gujarat",
+  "deity": "Swaminarayan / Akshar Purushottam",
+  "type": "Swaminarayan",
+  "description": "Swaminarayan Akshardham is a large mandir complex in Sector 20 of Gandhinagar, Gujarat, built by the Bochasanwasi Shri Akshar Purushottam Swaminarayan Sanstha (BAPS). Its official site describes it as a tribute to Bhagwan Swaminarayan and to the avatars, devas and sages of Hinduism, and says the carved sandstone mandir holds over 200 murtis. According to the same site it opened on 30 October 1992, was inspired by Yogiji Maharaj and was created under Pramukh Swami Maharaj. Besides the mandir, the campus has exhibitions, an Abhishek Mandapam where visitors may offer abhishek, Nilkanth Vatika, themed gardens and an evening Sat-Chit-Anand water show. The visitor page lists the complex as closed on Mondays.",
+  "extended_description": "The first Akshardham temple built by BAPS, inaugurated in 1992. Spread over 23 acres with a central gold-plated mandir, Sahajanand Van garden, and Trimandir. Features 97 carved pillars, stunning architecture and spiritual exhibitions. Precursor to the famous Delhi Akshardham.",
+  "best_time": "October to March",
+  "dress_code": "Modest traditional attire. No mobile phones inside mandir.",
+  "festivals": "Annakut, Swaminarayan Jayanti, Diwali",
+  "timing": "Open Tue-Sun, first entry 10:00 AM, last entry 7:30 PM; Mandir darshan 10:00 AM-7:30 PM; Arti 10:00 AM and 6:30 PM; Exhibitions ticket window 10:30 AM-5:30 PM; Water Show after sunset (currently 7:30 PM); CLOSED every Monday",
+  "how_to_reach": {
+   "by_air": "The nearest airport is Sardar Vallabhbhai Patel International Airport, Ahmedabad, which is approximately 18 km from the temple",
+   "by_train": "The nearest railway station is Gandhinagar Railway Station, which is approximately 5 km from the temple",
+   "by_bus": "Regular bus services are available from Ahmedabad, Gandhinagar, and other nearby cities",
+   "by_taxi": "Taxis and auto-rickshaws are available from the airport, railway station, and nearby cities",
+   "local_tips": "The temple is located on the Gandhinagar-Ahmedabad highway, and can be easily reached by following the signboards"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean toilet facilities at temple premises. Separate for men and women.",
+   "parking": "✅ Yes — Parking available near temple for cars and buses. Free for devotees.",
+   "drinking_water": "✅ Yes — Free drinking water dispensers available at temple entry.",
+   "prasad": "✅ Yes — Temple prasad available — sweets, flowers and coconut offered to deity.",
+   "cloak_room": "✅ Yes — Footwear must be removed before entering. Cloak room at entry gate.",
+   "accommodation": "✅ Dharamshalas available near temple premises. Contact temple office for bookings.",
+   "wheelchair": "⚠️ Partial access — ground floor accessible. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m in nearby market area.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5km in town.",
+   "free_meals": "✅ Yes — Free meals (annakut/bhandara) on Swaminarayan Jayanti, Annakut and major festivals."
+  },
+  "nearby_places": [
+   {
+    "name": "Mahatma Mandir",
+    "type": "heritage",
+    "distance": "2 km"
+   },
+   {
+    "name": "Sarita Udyan",
+    "type": "nature",
+    "distance": "3 km"
+   },
+   {
+    "name": "Capital Complex",
+    "type": "default",
+    "distance": "5 km"
+   }
+  ]
+ },
+ "baps-sarangpur-hanuman-temple": {
+  "_h": "1xkfqqh",
+  "name": "Sarangpur Hanuman Temple BAPS",
+  "city": "Sarangpur",
+  "state": "Gujarat",
+  "deity": "Hanuman / Kastabhanjan Dev",
+  "type": "Swaminarayan",
+  "description": "At Sarangpur (also spelled Salangpur) in Gujarat's Botad area stands a Hanuman shrine where the deity is worshipped as Kashtabhanjan Dev, the remover of sorrows. According to Wikipedia and Gujarat Tourism, the image was installed by Gopalanand Swami, and it belongs to the Vadtal Gadi of the Swaminarayan Sampradaya, unusually for a Swaminarayan site with Hanuman as the main deity. Devotees believe the image drives away evil spirits, and Saturdays are set aside for a healing ritual for people troubled by mental illness or similar afflictions. Wikipedia describes the idol as a stout figure with a moustache, Shani beneath its foot. A separate mandir beside it holds relics associated with Swaminarayan. A large Hanuman statue was unveiled on the grounds in 2023, as reported by Wikipedia.",
+  "extended_description": "Famous BAPS temple known for Kastabhanjan Hanumanji — the demon-destroying Hanuman. Thousands of devotees visit seeking relief from negative energies and mental afflictions. The Hanuman murti here is believed to be especially powerful. A unique Swaminarayan tradition temple where Hanuman is the central deity.",
+  "best_time": "October to March, Hanuman Jayanti",
+  "dress_code": "Traditional attire.",
+  "festivals": "Hanuman Jayanti, Annakut, Swaminarayan Jayanti, Saturday special darshan",
+  "timing": "6:00 AM - 12:00 PM, 3:30 PM - 8:30 PM",
+  "how_to_reach": {
+   "by_air": "Nearest airport is Sardar Vallabhbhai Patel International Airport, Ahmedabad (140 km, 3 hours)",
+   "by_train": "Nearest railway station is Botad Railway Station (35 km, 45 minutes) or Bhavnagar Railway Station (60 km, 1 hour 15 minutes)",
+   "by_bus": "Regular bus services from Ahmedabad, Bhavnagar, and other nearby cities",
+   "by_taxi": "Taxis available from Ahmedabad, Bhavnagar, and other nearby cities",
+   "local_tips": "Auto-rickshaws and local buses available from Botad or Bhavnagar to Sarangpur"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean toilet facilities at temple premises. Separate for men and women.",
+   "parking": "✅ Yes — Parking available near temple for cars and buses. Free for devotees.",
+   "drinking_water": "✅ Yes — Free drinking water dispensers available at temple entry.",
+   "prasad": "✅ Yes — Temple prasad available — sweets, flowers and coconut offered to deity.",
+   "cloak_room": "✅ Yes — Footwear must be removed before entering. Cloak room at entry gate.",
+   "accommodation": "✅ Dharamshalas available near temple premises. Contact temple office for bookings.",
+   "wheelchair": "⚠️ Partial access — ground floor accessible. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m in nearby market area.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5km in town.",
+   "free_meals": "✅ Yes — Free meals (annakut/bhandara) on Swaminarayan Jayanti, Annakut and major festivals."
+  },
+  "nearby_places": [
+   {
+    "name": "Bhavnagar",
+    "type": "default",
+    "distance": "60 km, 1 hour 15 minutes"
+   },
+   {
+    "name": "Ahmedabad",
+    "type": "default",
+    "distance": "140 km, 3 hours"
+   },
+   {
+    "name": "Gadhada Swaminarayan Temple",
+    "type": "temple",
+    "distance": "60 km, 1 hour 15 minutes"
+   }
+  ]
+ },
+ "baps-swaminarayan-mandir-gondal": {
+  "_h": "14dbt0b",
+  "name": "BAPS Swaminarayan Mandir Gondal",
+  "city": "Gondal",
+  "state": "Gujarat",
+  "deity": "Swaminarayan / Akshar Purushottam",
+  "type": "Swaminarayan",
+  "description": "The BAPS Swaminarayan Mandir in Gondal, in Rajkot district of Gujarat, is a temple of the Swaminarayan tradition run by BAPS. It is best known for the Akshar Deri, a shrine marking the cremation place of Gunatitanand Swami, who BAPS followers regard as the first spiritual successor of Swaminarayan. According to Wikipedia, the shrine was built in 1867-68, and a larger temple was later raised around it, with murtis installed in 1934. The complex has several shrines, including Akshar Purushottam in the central sanctum, and Yogi Smruti Mandir, a memorial and museum on the life of Yogiji Maharaj. Devotees perform a daily morning mahapuja at the Akshar Deri, and the shrine was renovated for its 150th anniversary.",
+  "extended_description": "A major BAPS mandir in Gondal, Rajkot district. Known for its beautiful architecture and as a centre of spiritual activity for Saurashtra region.",
+  "best_time": "October to March",
+  "dress_code": "Traditional attire.",
+  "festivals": "Swaminarayan Jayanti, Annakut, Janmashtami",
+  "timing": "6:00 AM - 12:00 PM, 4:00 PM - 8:30 PM",
+  "how_to_reach": {
+   "by_air": "Nearest airport is Rajkot Airport, approximately 35 km away",
+   "by_train": "Nearest railway station is Gondal Railway Station, approximately 2 km away",
+   "by_bus": "Regular bus services available from Rajkot, Jamnagar, and other major cities",
+   "by_taxi": "Taxis available from Rajkot Airport and Gondal Railway Station",
+   "local_tips": "Auto-rickshaws and local buses also available from Gondal city"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean toilet facilities at temple premises. Separate for men and women.",
+   "parking": "✅ Yes — Parking available near temple for cars and buses. Free for devotees.",
+   "drinking_water": "✅ Yes — Free drinking water dispensers available at temple entry.",
+   "prasad": "✅ Yes — Temple prasad available — sweets, flowers and coconut offered to deity.",
+   "cloak_room": "✅ Yes — Footwear must be removed before entering. Cloak room at entry gate.",
+   "accommodation": "✅ Dharamshalas available near temple premises. Contact temple office for bookings.",
+   "wheelchair": "⚠️ Partial access — ground floor accessible. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m in nearby market area.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5km in town.",
+   "free_meals": "✅ Yes — Free meals (annakut/bhandara) on Swaminarayan Jayanti, Annakut and major festivals."
+  },
+  "nearby_places": [
+   {
+    "name": "Gondal Palace",
+    "type": "heritage",
+    "distance": "2 km"
+   },
+   {
+    "name": "Naulakha Palace",
+    "type": "heritage",
+    "distance": "2 km"
+   },
+   {
+    "name": "Rajkot City",
+    "type": "default",
+    "distance": "35 km"
+   }
+  ]
+ },
+ "baps-swaminarayan-mandir-mumbai": {
+  "_h": "ogic2j",
+  "name": "BAPS Shri Swaminarayan Mandir Mumbai",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "deity": "Swaminarayan / Akshar Purushottam",
+  "type": "Swaminarayan",
+  "description": "This is the BAPS Shri Swaminarayan Mandir at Swaminarayan Chowk, Swami Gnanjivandas Marg, opposite Dadar Central Railway station in Dadar East, Mumbai. It belongs to the Swaminarayan tradition and the BAPS Swaminarayan Sanstha, which runs the temple website. According to a swaminarayan.org page, the foundation stone was laid on 22 November 1979 and Pramukh Swami Maharaj opened the three-spired pink stone mandir in December 1983, beside Akshar Bhuvan, a centre Yogiji Maharaj set up in 1961. That page lists five shrines, including Harikrishna Maharaj with Radha-Krishna, the guru parampara, and Ghanshyam Maharaj. The temple site describes it as a place of worship open to all and sets a modest dress code covering shoulders and knees; visitors are asked to leave bags in their vehicles.",
+  "extended_description": "BAPS's grand mandir in Dadar, Mumbai. A prominent spiritual centre for the large Gujarati community in Mumbai. Regular sabhas, spiritual discourses and festivals throughout the year.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire. Men and women worship separately.",
+  "festivals": "Swaminarayan Jayanti, Diwali Annakut, Janmashtami",
+  "timing": "6:00 AM - 12:00 PM, 4:30 PM - 9:00 PM",
+  "how_to_reach": {
+   "by_air": "Nearest airport is Chhatrapati Shivaji Maharaj International Airport, approximately 10 km away",
+   "by_train": "Nearest railway station is Andheri Railway Station, approximately 2 km away",
+   "by_bus": "Regular bus services available from various parts of Mumbai to Andheri",
+   "by_taxi": "Taxis and auto-rickshaws available from airport, railway station, and other parts of Mumbai",
+   "local_tips": "Temple is located near Andheri Sports Complex, Andheri West, and can be reached by walking or taking a short auto-rickshaw ride"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean toilet facilities at temple premises. Separate for men and women.",
+   "parking": "✅ Yes — Parking available near temple for cars and buses. Free for devotees.",
+   "drinking_water": "✅ Yes — Free drinking water dispensers available at temple entry.",
+   "prasad": "✅ Yes — Temple prasad available — sweets, flowers and coconut offered to deity.",
+   "cloak_room": "✅ Yes — Footwear must be removed before entering. Cloak room at entry gate.",
+   "accommodation": "✅ Dharamshalas available near temple premises. Contact temple office for bookings.",
+   "wheelchair": "⚠️ Partial access — ground floor accessible. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m in nearby market area.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5km in town.",
+   "free_meals": "✅ Yes — Free meals (annakut/bhandara) on Swaminarayan Jayanti, Annakut and major festivals."
+  },
+  "nearby_places": [
+   {
+    "name": "Juhu Beach",
+    "type": "nature",
+    "distance": "4 km"
+   },
+   {
+    "name": "Iskcon Temple",
+    "type": "temple",
+    "distance": "6 km"
+   },
+   {
+    "name": "Andheri Sports Complex",
+    "type": "default",
+    "distance": "0.5 km"
+   }
+  ]
+ },
+ "baps-swaminarayan-mandir-surat": {
+  "_h": "1g2tcg2",
+  "name": "BAPS Swaminarayan Mandir Surat",
+  "city": "Surat",
+  "state": "Gujarat",
+  "deity": "Swaminarayan / Akshar Purushottam",
+  "type": "Swaminarayan",
+  "description": "The BAPS Shri Swaminarayan Mandir in Surat, Gujarat, belongs to the Swaminarayan tradition and is administered by BAPS. According to an older BAPS page about the Surat mandir (which gives a Tapi-bank location near Sardar Bridge, whereas the current BAPS site lists an address at Kanad), its foundation stone was laid on 27 April 1985 by Pramukh Swami Maharaj and the murtis were consecrated on 16 December 1996, after an earlier smaller mandir in the city's Nanavati area, which held murtis brought from the closed Kampala temple in Uganda. The main building has three shrines: Harikrishna Maharaj with Radha-Krishna Dev; Swaminarayan with Gunatitanand Swami and Gopalanand Swami; and Ghanshyam Maharaj. A hostel and weekly devotional gatherings for different age groups operate on site. BAPS describes its mandirs as open to everyone, with modest dress and quiet expected of visitors.",
+  "extended_description": "A major BAPS mandir in Surat serving the large Gujarati community. Known for its beautiful architecture, regular spiritual activities and Annakut festival celebrations.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire.",
+  "festivals": "Swaminarayan Jayanti, Annakut, Janmashtami, Diwali",
+  "timing": "6:00 AM - 12:00 PM, 4:30 PM - 9:00 PM",
+  "how_to_reach": {
+   "by_air": "Surat Airport (STV) is 15 km away, take a taxi or bus from the airport",
+   "by_train": "Surat Railway Station is 5 km away, take a taxi, auto-rickshaw or bus from the station",
+   "by_bus": "Surat Central Bus Station is 6 km away, take a taxi, auto-rickshaw or bus from the station",
+   "by_taxi": "Taxis available from Surat Airport, Railway Station and Central Bus Station",
+   "local_tips": "Auto-rickshaws and city buses are also available, but may not be as convenient"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean toilet facilities at temple premises. Separate for men and women.",
+   "parking": "✅ Yes — Parking available near temple for cars and buses. Free for devotees.",
+   "drinking_water": "✅ Yes — Free drinking water dispensers available at temple entry.",
+   "prasad": "✅ Yes — Temple prasad available — sweets, flowers and coconut offered to deity.",
+   "cloak_room": "✅ Yes — Footwear must be removed before entering. Cloak room at entry gate.",
+   "accommodation": "✅ Dharamshalas available near temple premises. Contact temple office for bookings.",
+   "wheelchair": "⚠️ Partial access — ground floor accessible. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m in nearby market area.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5km in town.",
+   "free_meals": "✅ Yes — Free meals (annakut/bhandara) on Swaminarayan Jayanti, Annakut and major festivals."
+  },
+  "nearby_places": [
+   {
+    "name": "Surat Castle",
+    "type": "heritage",
+    "distance": "5 km"
+   },
+   {
+    "name": "Dutch Garden",
+    "type": "nature",
+    "distance": "10 km"
+   },
+   {
+    "name": "Dumas Beach",
+    "type": "nature",
+    "distance": "20 km"
+   }
+  ]
+ },
+ "baps-swaminarayan-mandir-vadodara": {
+  "_h": "co4uyd",
+  "name": "BAPS Swaminarayan Mandir Atladra Vadodara",
+  "city": "Vadodara",
+  "state": "Gujarat",
+  "deity": "Swaminarayan / Akshar Purushottam",
+  "type": "Swaminarayan",
+  "description": "The BAPS Swaminarayan Mandir at Atladra stands on Shastri Yagnapurushdas Marg on the outskirts of Vadodara, Gujarat. It belongs to the Swaminarayan tradition and is run by the Bochasanwasi Akshar Purushottam Swaminarayan Sanstha (BAPS). According to the sanstha's own pages, Shastriji Maharaj opened it in July 1945 after a devotee from the village gave him land that Swaminarayan is said to have visited. The sanctum area has three shrines: Harikrishna Maharaj with Narayan and Lakshmi, the central shrine of Akshar and Purushottam (Dham, Dhami, Mukta), and a shrine for the Guru Parampara and Sukh Shayya. The mandir hosts weekly assemblies for different age groups and festivals such as Vasant Panchami and Janmashtami.",
+  "extended_description": "The BAPS Swaminarayan mandir in Atladra, Vadodara — one of the major spiritual centres in Gujarat. Regular sabhas, yoga, and cultural programs throughout the year.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire.",
+  "festivals": "Swaminarayan Jayanti, Annakut, Diwali, Janmashtami",
+  "timing": "6:00 AM - 12:00 PM, 4:30 PM - 9:00 PM",
+  "how_to_reach": {
+   "by_air": "Vadodara Airport (BDQ), 6 km from the temple",
+   "by_train": "Vadodara Railway Station, 7 km from the temple",
+   "by_bus": "Vadodara Bus Station, 8 km from the temple, regular bus services",
+   "by_taxi": "Available, from airport, railway station, and bus station",
+   "local_tips": "Auto-rickshaws and city buses also available, temple is near Atladra area"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean toilet facilities at temple premises. Separate for men and women.",
+   "parking": "✅ Yes — Parking available near temple for cars and buses. Free for devotees.",
+   "drinking_water": "✅ Yes — Free drinking water dispensers available at temple entry.",
+   "prasad": "✅ Yes — Temple prasad available — sweets, flowers and coconut offered to deity.",
+   "cloak_room": "✅ Yes — Footwear must be removed before entering. Cloak room at entry gate.",
+   "accommodation": "✅ Dharamshalas available near temple premises. Contact temple office for bookings.",
+   "wheelchair": "⚠️ Partial access — ground floor accessible. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m in nearby market area.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5km in town.",
+   "free_meals": "✅ Yes — Free meals (annakut/bhandara) on Swaminarayan Jayanti, Annakut and major festivals."
+  },
+  "nearby_places": [
+   {
+    "name": "Laxmi Vilas Palace",
+    "type": "heritage",
+    "distance": "10 km"
+   },
+   {
+    "name": "Sayaji Baug",
+    "type": "nature",
+    "distance": "9 km"
+   },
+   {
+    "name": "Maharaja Fateh Singh Museum",
+    "type": "heritage",
+    "distance": "11 km"
+   }
+  ]
+ },
+ "baroli-temples": {
+  "_h": "184pouk",
+  "name": "Baroli Temples (Badoli)",
+  "city": "Baroli (Rawatbhata)",
+  "state": "Rajasthan",
+  "deity": "Shiva (Ghateshwara Mahadeva is the principal shrine); also Durga, Vishnu, Ganesha, Trimurti",
+  "type": "Shaiva",
+  "description": "The Baroli (Badoli) temple complex lies near Rawatbhata in Chittorgarh district, close to the Chambal river and about 45 km southeast of Kota. It is a group of early medieval stone temples, usually dated to the 10th century and attributed to the Pratihara period, though some sources give the 10th to 11th centuries. Wikipedia counts eight temples within a walled enclosure and a ninth roughly a kilometre away, dedicated to forms of Shiva, Durga, Vishnu and Ganesha. The Ghateshwara Mahadeva temple is the largest and best preserved, with a finely carved tower, a lotus-patterned ceiling in the sanctum, a Nandi before the shrine and five lingas; its name is linked to one resembling an inverted pot. Other shrines are partly ruined. The Archaeological Survey of India lists eight of the temples as a monument of national significance. The complex is set among peepal, mango and jamun trees.",
+  "how_to_reach": {
+   "by_road": "Complex is on the edge of Rawatbhata, Chittorgarh district, near the Chambal River, about 45 km from Kota."
+  }
+ },
+ "batuk-bhairav-temple-varanasi": {
+  "_h": "153ku3a",
+  "name": "Batuk Bhairav Temple Varanasi",
+  "city": "Varanasi",
+  "state": "Uttar Pradesh",
+  "deity": "Shiva",
+  "type": "Shaiva",
+  "description": "Batuk Bhairav is worshipped in Varanasi as the child form of Kaal Bhairav, himself a fierce manifestation of Shiva and traditionally regarded as a guardian of Kashi. A local temple listing places the shrine in the Kamachha area, and describes the deity as the one who, as a child, is said to have protected the city and slain the demon Andhakasur. The Kashi Khand, as summarised by a Varanasi temples site, describes eight Bhairavs stationed around Kashi to shield devotees; Batuk Bhairav is a separate, widely visited Bhairav shrine in the city, reported to lie close to the Krodhan (Adi) Bhairav temple. Visitor guides describe an Akhand Deep, a lamp said to have burned continuously for ages, whose oil devotees believe has healing properties; the temple is also associated with Aghori and Tantric worship. Typical offerings mentioned are coconut, black sesame seeds, red flowers and mustard oil, and a dog is honoured on the premises as the deity's attendant. Devotees perform mantra recitation, havan and lamp offerings here, with morning and evening aarti.",
+  "extended_description": "Child form of Bhairav (Shiva). Important Shaiva temple in Varanasi circuit. Strong tantric tradition.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Mahashivratri, Bhairav Ashtami",
+  "timing": "6AM-10PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Varanasi (LBS Airport) / Lucknow (CSAI Airport) (50-200km from Varanasi). Taxi from airport to Varanasi: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Varanasi Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Uttar Pradesh SRTC) connect Varanasi with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Varanasi railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Kashi Vishwanath Temple",
+    "type": "temple",
+    "distance": "3 km",
+    "description": "One of the twelve Jyotirlingas in India, this temple is dedicated to Lord Shiva and is a major pilgrimage site."
+   },
+   {
+    "name": "Assi Ghat",
+    "type": "ghat",
+    "distance": "4 km",
+    "description": "A sacred ghat where pilgrims take a holy dip in the Ganges River and offer prayers to Lord Shiva."
+   },
+   {
+    "name": "Banaras Hindu University",
+    "type": "university",
+    "distance": "6 km",
+    "description": "A prestigious university founded in 1916, known for its academic excellence and beautiful campus."
+   },
+   {
+    "name": "Sarnath",
+    "type": "archaeological site",
+    "distance": "10 km",
+    "description": "A historic site where Buddha delivered his first sermon, featuring ancient ruins and a museum."
+   },
+   {
+    "name": "Ramnagar Fort",
+    "type": "fort",
+    "distance": "5 km",
+    "description": "A 18th-century fort built by the King of Kashi, now serving as a museum showcasing the region's history and culture."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "belbag-temple-pune": {
+  "_h": "3ikc39",
+  "name": "Belbag Temple (Lakshmi-Narayan)",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "deity": "Vishnu",
+  "type": "Vaishnava",
+  "description": "Belbaug (Belbag) is a Vishnu temple complex in Budhwar Peth, in the old part of Pune, at Belbaug Chowk off Laxmi Road. The Pune Municipal Corporation's Grade I heritage list includes it as the Belbaug Temple Complex and Garden and describes it as an 18th century Vishnu temple. Wikipedia's list of Hindu temples in Pune says Nana Fadnavis built it in the late 1700s. Shrines to Shiva and Ganesh are reported beside the main temple, which has Peshwa-era woodwork.",
+  "best_time": "Vaikuntha Ekadashi; Ekadashi days",
+  "dress_code": "Modest attire",
+  "festivals": "Vaikuntha Ekadashi, Gokulashtami",
+  "timing": "6:00 AM – 9:00 PM",
+  "how_to_reach": {
+   "air": "Pune Airport ~10 km",
+   "rail": "Pune Junction ~2.5 km",
+   "road": "Budhwar Peth, old city",
+   "nearest": "Pune Junction ~2.5 km"
+  },
+  "facilities": {
+   "parking": "Limited street parking",
+   "footwear": "Stand outside",
+   "prasad": "Prasad counter"
+  },
+  "nearby_places": [
+   "Tulshibaug Ram Mandir",
+   "Dagdusheth Ganpati",
+   "Kasba Ganpati"
+  ],
+  "poojas": [
+   {
+    "name": "Vishnu Sahasranama",
+    "description": "Recitation of the thousand names of Vishnu with archana.",
+    "is_famous": false,
+    "best_for": "prosperity"
+   }
+  ]
+ },
+ "belur-math-temple": {
+  "_h": "1v80okr",
+  "name": "Belur Math Temple",
+  "city": "Howrah",
+  "state": "West Bengal",
+  "deity": "Multiple/Other",
+  "type": "Ramakrishna",
+  "description": "Belur Math stands on the west bank of the Hooghly River in Belur, Howrah district, and serves as the headquarters of the Ramakrishna Math and Ramakrishna Mission. According to Wikipedia, land for the campus was bought in March 1897, and Swami Vivekananda installed relics of Sri Ramakrishna there on 9 December 1898. The main Sri Ramakrishna Temple was built by Martin Burn & Co., whose architect Herald Brown is named on Belur Math's own site; Wikipedia credits Swami Vijnanananda, a monastic disciple of Ramakrishna, with the design. It was consecrated on 14 January 1938. According to Belur Math, its architecture draws on Hindu, Buddhist, Christian and Islamic building traditions, and its interior plan resembles a church nave. Inside, a white marble image of Ramakrishna is placed on a marble lotus platform that holds his relics. The campus also has temples associated with Sarada Devi, Swami Vivekananda and Swami Brahmananda, along with a museum and the order's administrative offices.",
+  "extended_description": "Headquarters of Ramakrishna Mission. Architecture blends Hindu, Christian and Islamic elements.",
+  "best_time": "Year-round",
+  "dress_code": "Modest attire",
+  "festivals": "Durga Puja, Swami Vivekananda Birthday",
+  "timing": "Open 6:30 AM - 11:30 AM, 3:30 PM - 8:30 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Netaji Subhas Bose Airport, Kolkata (20-80km from Howrah). Taxi from airport to Howrah: ₹400-2,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Howrah Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (West Bengal SRTC) connect Howrah with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Howrah railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Belur Math Museum",
+    "type": "heritage",
+    "distance": "0.2 km",
+    "description": "A museum showcasing the history and philosophy of the Ramakrishna Mission"
+   },
+   {
+    "name": "Ramakrishna Temple",
+    "type": "temple",
+    "distance": "0.5 km",
+    "description": "A temple dedicated to Ramakrishna Paramahamsa, the founder of the Ramakrishna Mission"
+   },
+   {
+    "name": "Ganga River",
+    "type": "nature",
+    "distance": "0.5 km",
+    "description": "A scenic spot to take a stroll along the riverbank and enjoy the sunset"
+   },
+   {
+    "name": "Belur Math Market",
+    "type": "market",
+    "distance": "1 km",
+    "description": "A local market selling souvenirs, snacks, and other essentials"
+   },
+   {
+    "name": "Sarada Devi Temple",
+    "type": "temple",
+    "distance": "1.5 km",
+    "description": "A temple dedicated to Sarada Devi, the wife and spiritual companion of Ramakrishna Paramahamsa"
+   },
+   {
+    "name": "Nirmala Dham",
+    "type": "ashram",
+    "distance": "2 km",
+    "description": "A spiritual retreat and ashram for women, affiliated with the Ramakrishna Mission"
+   },
+   {
+    "name": "Belle Vue Clinic",
+    "type": "heritage",
+    "distance": "2.5 km",
+    "description": "A historic hospital founded by Swami Vivekananda, now a part of the Ramakrishna Mission"
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "bet-dwarka-temple": {
+  "_h": "126akpb",
+  "name": "Bet Dwarka Temple (Beyt Dwarka)",
+  "city": "Bet Dwarka (Beyt Dwarka island, near Okha)",
+  "state": "Gujarat",
+  "deity": "Krishna (Keshavraiji / Dwarkadhish)",
+  "type": "Vaishnava",
+  "description": "Bet Dwarka, also written Beyt Dwarka, is an inhabited island at the mouth of the Gulf of Kutch in Devbhumi Dwarka district, about 2 km across the water from Okha and roughly 25 km from Dwarka town. It is a Krishna pilgrimage centre. According to Wikipedia, the island's two main shrines are the Dwarkadhish Temple and the Shri Keshavraiji Temple, and its temples date from around the end of the 18th century. Gujarat Tourism credits the founding of the principal temple to Vallabhacharya and records the belief that Krishna stayed here, reading the name as 'bet', meaning gift. Another source describes Keshavraiji as the ishtdev (chosen deity) of the Pushkarna community. Wikipedia also notes that underwater and onshore finds point to settlement from the Late Harappan period onward. Pilgrims cross by ferry from Okha, and since February 2024 the Sudarshan Setu sea bridge has linked the island to the mainland.",
+  "how_to_reach": {
+   "by_air": "Nearest airport is Jamnagar, about 150 km from Okha port.",
+   "by_train": "Okha railway station is about 1 km from Okha port; Dwarka station is about 33 km from Okha.",
+   "by_road": "Okha is about 33 km from Dwarka by road; the island is reached by boat from Okha jetty, and the Sudarshan Setu cable-stayed bridge (about 2.32 km, inaugurated Feb 2024) now links Okha with the island."
+  }
+ },
+ "bhadrakali-temple-ahmedabad": {
+  "_h": "1ldur3a",
+  "name": "Bhadrakali Temple, Ahmedabad",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "deity": "Bhadrakali",
+  "type": "Shakta",
+  "description": "Bhadrakali Temple stands within the Bhadra Fort precinct in the old walled city of Ahmedabad, in the Manek Chowk area. Its goddess, Bhadrakali, is honoured as a guardian of the city; Wikipedia describes the black four-armed image as a form of Lakshmi. Accounts of the temple's origin differ. The Ahmedabad Municipal Corporation's city website links it with King Karnadev of the Solanki dynasty, founder of Karnavati. Wikipedia instead says the shrine occupies a room in the north wing of the Azam Khan Sarai, built in 1637, and was converted during Maratha rule. Gujarat Tourism says Bhadra Fort, raised by Ahmad Shah I in 1411, took its name from the temple, while a plaque cited by Wikipedia ties the name to a Rajput citadel at Anhilwada-Patan. Navratri draws large numbers of visitors, with Garba and Raas. A newspaper reported that the temple trust organised a procession of the goddess's footprints on Ahmedabad's 614th foundation anniversary.",
+  "how_to_reach": {
+   "by_air": "Sardar Vallabhbhai Patel International Airport, about 11 km.",
+   "by_train": "Kalupur (Ahmedabad Junction) Railway Station, a short drive of about 5 minutes.",
+   "by_road": "Located at Bhadra Chowk, Bhadra Fort, in the old city of Ahmedabad; reachable by city bus, auto or taxi."
+  }
+ },
+ "bhadreshwar-jain-temple": {
+  "_h": "1s4xxml",
+  "name": "Bhadreshwar Jain Temple (Vasai Jain Tirth)",
+  "city": "Bhadreshwar (Bhadresar)",
+  "state": "Gujarat",
+  "deity": "Ajitanatha (main image); Parshvanatha traditionally associated",
+  "type": "Jain",
+  "description": "Bhadreshwar, in Mundra taluka of Kutch, is a Shvetambar Jain pilgrimage site, also called Vasai Jain Tirth. According to Wikipedia, the main shrine holds three white marble images: Ajitanatha, dated 1565 CE, flanked by Shantinatha and a seven-hooded Parshvanatha, both dated 1175 CE. The complex follows the plan of the Dilwara temples at Mount Abu, with a main shrine of about 15 by 26 metres ringed by 52 subsidiary shrines. Tradition recorded in the nineteenth-century Bantvijaya chronicles places its origins in 516 BCE, though Gujarat Tourism calls such early dates unreliable and unverified. Wikipedia reports that the merchant Jagdusha extensively renovated it in the thirteenth century. Earthquakes damaged it repeatedly, most severely in January 2001, after which it was rebuilt. The temple is administered by the Seth Vardhaman Kalyanji Trust.",
+  "how_to_reach": {
+   "by_air": "Nearest airport is Bhuj Airport (about 3 km north of Bhuj); Bhadreshwar is about 75 km by road from Bhuj.",
+   "by_train": "Bhuj railway station is the rail link cited by Gujarat Tourism (daily Bhuj-Ahmedabad services); Bhadreshwar is about 75 km by road from Bhuj.",
+   "by_road": "About 75 km from Bhuj and about 69 km east of Mandvi via Mundra, close to the coast; state buses and jeeps run from Bhuj."
+  }
+ }
+}

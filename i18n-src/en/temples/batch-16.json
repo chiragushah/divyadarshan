@@ -1,0 +1,1029 @@
+{
+ "kukke-subramanya-temple": {
+  "_h": "1kbtowd",
+  "name": "Kukke Subramanya Temple",
+  "city": "Dakshina Kannada",
+  "state": "Karnataka",
+  "deity": "Murugan",
+  "type": "Murugan",
+  "description": "Kukke Subramanya Temple stands at Subramanya (formerly Kukke Pattana) in Kadaba taluk, Dakshina Kannada district, Karnataka, on the banks of the Kumaradhara river amid forest and Western Ghats hills. The presiding deity is Subramanya (Kartikeya), worshipped in the form of a serpent; the sanctum is described as holding the Subramanya image with Vasuki and Shesha idols below it. According to Wikipedia, tradition counts the temple among seven sacred sites linked to Parashurama and associates it with the serpent Vasuki taking refuge here and with Subramanya's victory over the demon Tharaka. Tradition, citing the Shankara Vijaya, holds that Adi Shankara stayed here, and his Subrahmanya Bhujangam is said to refer to the shrine. The temple is managed by the Karnataka Endowment (Muzrai) Department, and its priesthood is held by Shivalli Brahmins. Pilgrims commonly seek serpent-related rites such as Naga Pratishtha, and a large dining hall serves meals to devotees. Shasti and Nagara Panchami are among its festivals.",
+  "extended_description": "Most important Subramanya temple. Snake worship tradition. Sarpa dosha remedy pilgrimage. Forest setting.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Skanda Sashti, Nagapanchami",
+  "timing": "7AM-8:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Kempegowda International Airport, Bangalore / Mangalore Airport (80-250km from Dakshina Kannada). Taxi from airport to Dakshina Kannada: ₹2,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Dakshina Kannada Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Karnataka SRTC) connect Dakshina Kannada with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Dakshina Kannada railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Kumaradhara River",
+    "type": "sacred river",
+    "distance": "0.5 km",
+    "description": "Pilgrims take a holy dip in this sacred river before visiting the main temple to cleanse themselves of sins."
+   },
+   {
+    "name": "Adi Subrahmanya Temple",
+    "type": "temple",
+    "distance": "0.3 km",
+    "description": "Located very close to the main temple, it is considered the original shrine and is also dedicated to Lord Subrahmanya."
+   },
+   {
+    "name": "Biladwara Cave",
+    "type": "cave",
+    "distance": "0.1 km",
+    "description": "This small cave is believed to be the place where Vasuki, the King of Serpents, took refuge while fleeing from Garuda."
+   },
+   {
+    "name": "Southadka Sri Mahaganapathi Temple",
+    "type": "temple",
+    "distance": "35 km",
+    "description": "This unique open-air temple is dedicated to Lord Ganesha, where the idol is installed without a traditional gopuram or roof."
+   },
+   {
+    "name": "Dharmasthala Manjunatha Temple",
+    "type": "temple",
+    "distance": "60 km",
+    "description": "A renowned pilgrimage center dedicated to Lord Shiva, known for its unique blend of Jain and Hindu traditions and extensive social service."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Kavadi Pooja",
+    "description": "Sacred offering ritual involving carrying a kavadi (decorative arch) as a form of devotion to Lord Murugan.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Vow fulfilment, blessings, healing"
+   },
+   {
+    "name": "Vel Pooja",
+    "description": "Worship of Lord Murugan's divine weapon, the Vel — symbolising the destruction of ego and ignorance.",
+    "price": "₹251 – ₹1,100",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Victory, knowledge, spiritual progress"
+   }
+  ]
+ },
+ "kumbakonam-temples": {
+  "_h": "1bfkn62",
+  "name": "Kumbakonam Temples",
+  "city": "Thanjavur",
+  "state": "Tamil Nadu",
+  "deity": "Shiva",
+  "type": "Shaiva",
+  "description": "Kumbakonam, in Thanjavur district of Tamil Nadu, is often called a temple town, and Wikipedia counts about 188 Hindu temples within its municipal limits. The cluster includes Shaiva and Vaishnava shrines. Among the best known are the Adi Kumbeswarar temple, described by Wikipedia as the city's oldest Shaivite shrine, with origins traced to about the 7th century; the Nageswaraswamy temple, which has a separate Surya shrine; the Sarangapani temple, the largest Vaishnavite temple in the city with a twelve-tiered gopuram; and the Ramaswamy temple, noted for its Ramayana depictions and built under Govinda Dikshitar. Many of these temples are linked to the Mahamaham festival, held once every 12 years at the Mahamaham tank, which Wikipedia says drew over four million pilgrims in 2016. Two Shiva shrines on the outskirts, Kottaiyur Kodeeswarar and Sakkottai Amirthakadeswarar, are listed as Padal Petra Sthalams, sites praised in the Tevaram hymns.",
+  "extended_description": "City of temples — Adi Kumbeswarar, Sarangapani, Ramaswamy and more. Mahamaham tank festival every 12 years.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Mahamaham, Mahashivratri",
+  "timing": "6AM-12PM, 4PM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Chennai Airport / Madurai Airport / Trichy Airport (40-200km from Thanjavur). Taxi from airport to Thanjavur: ₹1,000-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Thanjavur Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Tamil Nadu SRTC) connect Thanjavur with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Thanjavur railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Tamil Nadu Tourism (TTDC) hotels nearby. Many private pilgrim lodges.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Mahalingeswarar Temple",
+    "type": "temple",
+    "distance": "1 km",
+    "description": "A historic Shiva temple known for its intricate carvings and beautiful architecture."
+   },
+   {
+    "name": "Thirunageswaram Temple",
+    "type": "temple",
+    "distance": "5 km",
+    "description": "A famous temple dedicated to Lord Rahu, attracting many devotees and tourists alike."
+   },
+   {
+    "name": "Darasuram Airavateshwara Temple",
+    "type": "temple",
+    "distance": "4 km",
+    "description": "A UNESCO World Heritage Site and one of the most impressive examples of Chola architecture in the region."
+   },
+   {
+    "name": "Kumbakonam River",
+    "type": "river",
+    "distance": "2 km",
+    "description": "A scenic river that flows through the town, offering beautiful views and a tranquil atmosphere."
+   },
+   {
+    "name": "Swamimalai Murugan Temple",
+    "type": "temple",
+    "distance": "3 km",
+    "description": "One of the six sacred abodes of Lord Murugan, attracting many pilgrims and devotees from across the region."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "kumbharia-jain-temples": {
+  "_h": "7chkxv",
+  "name": "Kumbharia Jain Temples",
+  "city": "Banaskantha",
+  "state": "Gujarat",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Kumbhariya, in Banaskantha district of northern Gujarat, holds a group of five Svetambara Jain temples carved in marble. According to Wikipedia, they were raised between 1062 and 1231 CE under the Chaulukya rulers, and now dedicated to Mahavira, Shantinatha, Parshvanatha, Neminatha and Sambhavanatha; many other temples once stood here but are lost. The complex is cited as a fine example of the Maru-Gurjara style. Features noted include a ceiling in the Mahavira shrine showing scenes from Bahubali's life, a Samavasarana in its porch, and an Ashtapad image in the Shantinatha shrine. Each temple sits in a walled courtyard with a porched gateway. Wikipedia names the Anandji Kalyanji Trust as the managing body, and Mahavir Jayanti as the main festival.",
+  "extended_description": "Five white marble Jain temples — Neminatha, Mahavira, Parshwanatha, Shantinatha, Ambika. 11th century. Outstanding art.",
+  "best_time": "Year-round",
+  "dress_code": "White attire; leather banned",
+  "festivals": "Paryushan, Mahavir Jayanti",
+  "timing": "9AM-5PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Ahmedabad Airport / Surat Airport / Rajkot Airport (50-250km from Banaskantha). Taxi from airport to Banaskantha: ₹1,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Banaskantha Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Gujarat SRTC) connect Banaskantha with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Banaskantha railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean, maintained toilets at temple entrance complex. Free for pilgrims.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Ambaji Temple",
+    "type": "temple",
+    "distance": "2 km",
+    "description": "One of the 51 Shakti Peeths, a major pilgrimage destination dedicated to the goddess Amba."
+   },
+   {
+    "name": "Gabbar Hill",
+    "type": "pilgrimage site",
+    "distance": "3 km",
+    "description": "A sacred hill believed to be the original seat of Goddess Amba, accessible by ropeway or steps."
+   },
+   {
+    "name": "Koteshwar Mahadev Temple",
+    "type": "temple",
+    "distance": "6 km",
+    "description": "An ancient Shiva temple located at the source of the mythological Saraswati River."
+   },
+   {
+    "name": "Kailash Tekari",
+    "type": "viewpoint",
+    "distance": "2 km",
+    "description": "A scenic viewpoint with a small Shiva temple, offering panoramic views of Ambaji town."
+   },
+   {
+    "name": "Mansarovar Lake",
+    "type": "sacred lake",
+    "distance": "2.5 km",
+    "description": "A holy lake near the Ambaji Temple, believed to be created by Lord Krishna for his hair-cutting ceremony."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "kundalpur-jain-temple": {
+  "_h": "e2rb3e",
+  "name": "Kundalpur Jain Temple",
+  "city": "Damoh",
+  "state": "Madhya Pradesh",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Kundalpur, in Damoh district of Madhya Pradesh and about 37 km from Damoh city, is a major Digambar Jain pilgrimage centre, also called Kundalgiri. The principal image is a seated Rishabhanatha, the first Tirthankara, known as Bade Baba or Adinath, about 15 feet tall. Nineteenth-century surveyors misidentified it as Neminatha and Mahavira; later work established it as Rishabhanatha. The old temple is estimated to date from the 6th to 8th century by different accounts, and an inscription of 1700 CE records renovation by disciples of Bhattaraka Surendrakirti with help from the Bundela ruler Chhatrasal. Alexander Cunningham counted about 20 temples on the hill and 30 at its foot in 1884, while a Jain pilgrimage site lists 64 temples. Tradition links the hill with the liberation of Shridhar Kevali, the last Kevali. In 2006 the main image was shifted into a large new temple built under the inspiration of Acharya Vidyasagar.",
+  "extended_description": "63 Jain temples in a valley setting. Kundanpur Digambara pilgrimage. Ancient site with important Jain icons.",
+  "best_time": "Year-round",
+  "dress_code": "White attire; leather not allowed",
+  "festivals": "Mahavir Jayanti",
+  "timing": "6AM-7PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Indore Airport / Bhopal Airport (50-200km from Damoh). Taxi from airport to Damoh: ₹1,200-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Damoh Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Madhya Pradesh SRTC) connect Damoh with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Damoh railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean, maintained toilets at temple entrance complex. Free for pilgrims.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Bandakpur Tirth",
+    "type": "temple",
+    "distance": "30 km",
+    "description": "A renowned Shiva temple and pilgrimage site, famous for its large Shivlinga and vibrant annual fair."
+   },
+   {
+    "name": "Narsinghgarh Fort",
+    "type": "fort",
+    "distance": "35 km",
+    "description": "An ancient fort with historical significance, providing panoramic views of the surrounding landscape."
+   },
+   {
+    "name": "Nohta Temples",
+    "type": "historical site",
+    "distance": "45 km",
+    "description": "A cluster of ancient Hindu temples, including a Shiva temple, showcasing rich historical and architectural heritage."
+   },
+   {
+    "name": "Singorgarh Fort",
+    "type": "fort",
+    "distance": "55 km",
+    "description": "The ruins of a historic fort, once a stronghold of the Gond kingdom, offering glimpses into medieval architecture and history."
+   },
+   {
+    "name": "Rani Durgavati Wildlife Sanctuary",
+    "type": "wildlife sanctuary",
+    "distance": "75 km",
+    "description": "A protected area known for its diverse flora and fauna, including chinkara, sambar, and various bird species."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "kushinagar-mahaparinirvana-temple": {
+  "_h": "1av99qv",
+  "name": "Kushinagar Mahaparinirvana Temple",
+  "city": "Kushinagar",
+  "state": "Uttar Pradesh",
+  "deity": "Multiple/Other",
+  "type": "UNESCO",
+  "description": "The Mahaparinirvana Temple, also called the Parinirvana Stupa, stands in Kushinagar in Kushinagar district of Uttar Pradesh. Buddhist tradition holds that Gautama Buddha passed into parinirvana here, and his cremation is traditionally placed at the nearby Ramabhar stupa. The shrine houses a reclining Buddha about 6.1 metres long, carved from a single block of sandstone, lying on his right side with the head to the north. Accounts say Ashoka is reported to have raised stupas at the site and that in the Gupta period the stupa was enlarged, the temple rebuilt and the large reclining image added. The broken image was excavated in the nineteenth century and restored by the Archaeological Survey of India, and the present temple was built by the Government of India in 1956 to mark 2,500 years of the Mahaparinirvana. A copper plate found in the excavations is reported to record that a donor named Haribala deposited it at the stupa. Today the site, with its lawns, excavated monastery ruins and circumambulation path, draws Buddhist pilgrims from many countries.",
+  "extended_description": "Where the Buddha attained Mahaparinirvana. UNESCO site. Reclining Buddha statue. International pilgrimage.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Modest attire",
+  "festivals": "Buddha Purnima",
+  "timing": "6AM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Varanasi (LBS Airport) / Lucknow (CSAI Airport) (50-200km from Kushinagar). Taxi from airport to Kushinagar: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Kushinagar Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Uttar Pradesh SRTC) connect Kushinagar with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Kushinagar railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean ASI-maintained toilet blocks at entry. Free or ₹5 token.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Kushinagar Museum",
+    "type": "museum",
+    "distance": "1 km",
+    "description": "The Kushinagar Museum houses a collection of ancient artifacts and sculptures related to the history of Kushinagar."
+   },
+   {
+    "name": "Ramabhar Stupa",
+    "type": "stupa",
+    "distance": "2 km",
+    "description": "The Ramabhar Stupa is a large Buddhist stupa that marks the site where the Buddha's body was cremated after his death."
+   },
+   {
+    "name": "Matha Kuar Shrine",
+    "type": "shrine",
+    "distance": "1.5 km",
+    "description": "The Matha Kuar Shrine is a sacred site that commemorates the spot where the Buddha's relics were divided among his followers."
+   },
+   {
+    "name": "Kushinagar Japanese Temple",
+    "type": "temple",
+    "distance": "3 km",
+    "description": "The Kushinagar Japanese Temple is a modern Buddhist temple built by Japanese monks to honor the Buddha's legacy."
+   },
+   {
+    "name": "Wat Thai Temple",
+    "type": "temple",
+    "distance": "4 km",
+    "description": "The Wat Thai Temple is a stunning Thai-style Buddhist temple that showcases the cultural and spiritual ties between Thailand and India."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "lal-mandir-delhi": {
+  "_h": "13bb2ty",
+  "name": "Lal Mandir Delhi",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Sri Digambar Jain Lal Mandir stands opposite the Red Fort in Chandni Chowk, Old Delhi. The temple is traditionally dated to 1656, in Shah Jahan's reign (some sources say 1658), when Jain officers of the Mughal army gathered around a tirthankara image kept in a tent; the present buildings date from 1878. Accounts differ on the principal icon, naming Parshvanatha or Mahavira, and an image of Rishabhanatha is also enshrined here. A manastambha column fronts the temple, and the first-floor prayer hall is topped by three red sandstone spires. Mahavir Jayanti is among the festivals observed. Behind the temple, the Jain Bird Hospital (Charity Birds Hospital) treats injured birds free of charge, reflecting the Jain principle of compassion for all living beings. It is reported to have begun in 1930 and to have moved into its present building in 1957, and its own figure is around 15,000 birds treated a year. The nearest metro station is Lal Qila.",
+  "extended_description": "Red sandstone Jain temple opposite Red Fort. Shri Digambar Jain Lal Mandir. Bird hospital (charity) in the complex. Old Delhi landmark.",
+  "best_time": "Year-round",
+  "dress_code": "Remove shoes; white/light attire",
+  "festivals": "Mahavir Jayanti, Paryushan",
+  "timing": "5:30AM-12PM, 5:30PM-9:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Indira Gandhi International Airport, Delhi (15-35km from New Delhi). Taxi from airport to New Delhi: ₹400-800. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: New Delhi Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Delhi SRTC) connect New Delhi with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From New Delhi railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean, maintained toilets at temple entrance complex. Free for pilgrims.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Red Fort",
+    "type": "fort",
+    "distance": "0.1 km",
+    "description": "A UNESCO World Heritage site, this magnificent red sandstone fort served as the principal residence of the Mughal emperors."
+   },
+   {
+    "name": "Jama Masjid",
+    "type": "mosque",
+    "distance": "0.6 km",
+    "description": "India's largest mosque, built by Mughal Emperor Shah Jahan, offering stunning architecture and panoramic city views."
+   },
+   {
+    "name": "Gurudwara Sis Ganj Sahib",
+    "type": "gurudwara",
+    "distance": "0.2 km",
+    "description": "A revered Sikh gurudwara marking the martyrdom site of Guru Tegh Bahadur, offering peace and community service in Chandni Chowk."
+   },
+   {
+    "name": "Chandni Chowk Market",
+    "type": "market",
+    "distance": "0.1 km",
+    "description": "A bustling historic market renowned for its street food, traditional sweets, textiles, and intricate jewelry, surrounding the temple."
+   },
+   {
+    "name": "Gauri Shankar Temple",
+    "type": "temple",
+    "distance": "0.05 km",
+    "description": "An ancient Hindu temple dedicated to Lord Shiva and Parvati, known for its sacred lingam and serene atmosphere, located adjacent to Lal Mandir."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "lenyadri": {
+  "_h": "hdhmv2",
+  "name": "Lenyadri",
+  "city": "Junnar",
+  "state": "Maharashtra",
+  "deity": "Buddha",
+  "type": "Buddhist",
+  "description": "Lenyadri is a group of rock-cut Buddhist caves on a hill about five kilometres north of Junnar in Pune district, Maharashtra. According to Wikipedia, roughly thirty caves, mostly viharas (monastic dwellings) with two chaityagrihas (chapels), were excavated between the 1st and 3rd centuries CE, and inscriptions record donations such as water cisterns. Cave 7, a large vihara hall with twenty cells, was later adapted as the Ganesha shrine. Two central cells at the rear were joined to hold a Ganesha image carved from the rock and covered in sindoor, worshipped as Girijatmaj, meaning son of Girija (Parvati). Local tradition holds that Parvati performed penance in the cave for twelve years to obtain a son. The shrine is counted among the eight Ashtavinayak Ganesha temples of Maharashtra, and it is described as the only one set within a rock-cut cave. The caves are reported to be under the care of the Archaeological Survey of India; Ganesh Jayanti and Ganesh Chaturthi are noted as the main festivals.",
+  "best_time": "October to March",
+  "dress_code": "Traditional attire, remove footwear",
+  "festivals": "Buddha Purnima, Navratri, Diwali",
+  "timing": "6:00 AM - 12:00 PM, 4:00 PM - 9:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Check nearest airport to Maharashtra",
+   "by_train": "🚆 Nearest railway station to Maharashtra",
+   "by_bus": "🚌 State transport buses available to Maharashtra",
+   "by_taxi": "🚕 Taxis and autos available from nearest town",
+   "local_tips": "💡 Visit during morning or evening darshan hours for best experience"
+  },
+  "facilities": {
+   "toilets": "⚠️ Basic facilities available at temple premises",
+   "parking": "✅ Parking available nearby",
+   "drinking_water": "✅ Drinking water available at temple",
+   "prasad": "✅ Prasad available at temple",
+   "cloak_room": "⚠️ Check with temple management",
+   "accommodation": "✅ Accommodation available in nearby town",
+   "wheelchair": "⚠️ Partial accessibility — contact temple for details",
+   "atm": "✅ ATM available in nearby market",
+   "medical": "✅ Medical facilities in nearby town",
+   "free_meals": "❌ No free meals — food available nearby"
+  },
+  "nearby_places": [
+   {
+    "name": "Bhaja Caves",
+    "type": "historical site",
+    "distance": "2 km",
+    "description": "Bhaja Caves are a group of 22 rock-cut caves dating back to the 2nd century BCE, featuring intricate carvings and sculptures."
+   },
+   {
+    "name": "Karla Caves",
+    "type": "buddhist site",
+    "distance": "11 km",
+    "description": "Karla Caves are a complex of ancient Buddhist rock-cut caves, known for their stunning architecture and beautiful sculptures."
+   },
+   {
+    "name": "Lohagad Fort",
+    "type": "fortress",
+    "distance": "15 km",
+    "description": "Lohagad Fort is a historic fort situated atop a hill, offering breathtaking views of the surrounding landscape and a glimpse into India's rich history."
+   },
+   {
+    "name": "Bhushi Dam",
+    "type": "dam",
+    "distance": "10 km",
+    "description": "Bhushi Dam is a picturesque dam built on the Indrayani River, popular for its scenic views and as a spot for picnics and relaxation."
+   },
+   {
+    "name": "Tung Fort",
+    "type": "fortress",
+    "distance": "25 km",
+    "description": "Tung Fort is a hill fort that offers panoramic views of the surrounding landscape, and is a popular destination for trekking and hiking enthusiasts."
+   }
+  ]
+ },
+ "lenyadri-ashtavinayak": {
+  "_h": "1114oam",
+  "name": "Lenyadri Ashtavinayak",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "deity": "Ganesha",
+  "type": "Ashtavinayak",
+  "description": "Lenyadri is a hill about five kilometres from Junnar in Pune district, Maharashtra, on which around thirty rock-cut caves were excavated. Most are Buddhist monastic dwellings, with two prayer halls. Cave 7 is dated to about the first century CE and was later adapted into a Hindu shrine to Ganesha, worshipped here as Girijatmaja, meaning son of Girija (Parvati). The cave is a pillarless hall lined with about twenty cells; two rear cells were joined to hold the Ganesha image, which is carved directly into the rock and covered in vermilion. Visitors climb a stone stairway of roughly 280 steps to reach it. According to the Ganesha Purana tradition, Parvati performed penance at Lenyadri and Ganesha appeared there as her son. The shrine is counted among the eight Ashtavinayak temples of Maharashtra, and the caves are protected by the Archaeological Survey of India. Ganesh Chaturthi and Ganesh Jayanti are the main festivals.",
+  "extended_description": "Unique Ganesha in a cave temple carved into rock. One of Ashtavinayak. 283 steps to reach.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Ganesh Chaturthi",
+  "timing": "5AM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: CSIA Mumbai / Pune Airport / Aurangabad Airport (50-300km from Pune). Taxi from airport to Pune: ₹1,500-8,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Pune Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Maharashtra SRTC) connect Pune with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Pune railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities near cave entry. Basic but available.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Limited or No — Hilltop/cave location requires physical ability. Assistance available.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Bhaja Caves",
+    "type": "historical site",
+    "distance": "5 km",
+    "description": "Bhaja Caves are a group of 22 rock-cut caves dating back to the 2nd century BCE, featuring ancient Buddhist carvings and sculptures."
+   },
+   {
+    "name": "Karla Caves",
+    "type": "historical site",
+    "distance": "11 km",
+    "description": "Karla Caves are a set of ancient Indian rock-cut caves that are a notable example of early Buddhist rock-cut architecture in India."
+   },
+   {
+    "name": "Lohagad Fort",
+    "type": "fort",
+    "distance": "15 km",
+    "description": "Lohagad Fort is a historic fort located at an elevation of 1,033 meters above sea level, offering stunning views of the surrounding landscape."
+   },
+   {
+    "name": "Pavana Lake",
+    "type": "lake",
+    "distance": "10 km",
+    "description": "Pavana Lake is a tranquil artificial lake that offers boating and other water activities, surrounded by lush green hills and scenic views."
+   },
+   {
+    "name": "Tung Fort",
+    "type": "fort",
+    "distance": "20 km",
+    "description": "Tung Fort is a hill fort located at an elevation of 1,075 meters above sea level, offering breathtaking views of the surrounding valleys and hills."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Modak Naivedyam",
+    "description": "Offering of 21 modaks (sweet dumplings) — Ganesha's favourite. Done before any new beginning or important endeavour.",
+    "price": "₹251 – ₹1,100",
+    "duration": "30 minutes",
+    "is_famous": true,
+    "best_for": "New beginnings, success in ventures, obstacle removal"
+   },
+   {
+    "name": "Ganapati Atharvashirsha Path",
+    "description": "Recitation of the sacred Ganapati Atharvashirsha — the Upanishad dedicated to Ganesha.",
+    "price": "₹501 – ₹1,500",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Intelligence, education, career"
+   },
+   {
+    "name": "Durva Archana",
+    "description": "Offering of 21 or 108 durva grass blades — the most beloved offering to Ganesha.",
+    "price": "₹101 – ₹301",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "General blessings and wellbeing"
+   }
+  ]
+ },
+ "lingaraj-temple-bhubaneswar": {
+  "_h": "1sqfvv4",
+  "name": "Lingaraj Temple Bhubaneswar",
+  "city": "Bhubaneswar",
+  "state": "Odisha",
+  "deity": "Shiva",
+  "type": "Shaiva",
+  "description": "Lingaraj Temple stands in the old town of Bhubaneswar, Odisha, and is dedicated to Shiva as Lingaraja, the lord of the lingam. Bhubaneswar's older name, Ekamra Kshetra, is explained through the Ekamra Purana, which places the deity beneath a mango tree. Historians generally assign the present structure to the 11th century, crediting the Somavamshi dynasty, with the Ganga rulers later adding to it and introducing Vaishnava elements, so the sanctum is also associated with Hari-Hara. It is a Kalinga-style deula with four aligned parts: the sanctum tower, an assembly hall, a festival hall and an offering hall. The tower is commonly given as about 55 metres (180 ft), and the walled compound holds dozens of smaller shrines. Shivaratri is the major annual festival. Only Hindus may enter; visitors of other faiths can view the exterior from a platform outside the compound wall. The Archaeological Survey of India and a temple trust board are named as its custodians.",
+  "extended_description": "11th century Kalinga masterpiece. Tribhuvaneswar. One of greatest Shaiva temples in all of India.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Non-Hindus not allowed inside; traditional mandatory",
+  "festivals": "Mahashivratri, Ashokashtami",
+  "timing": "6AM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Biju Patnaik Airport, Bhubaneswar (50-150km from Bhubaneswar). Taxi from airport to Bhubaneswar: ₹1,200-3,500. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Bhubaneswar Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Odisha SRTC) connect Bhubaneswar with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Bhubaneswar railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Mukteshwar Temple",
+    "type": "temple",
+    "distance": "0.5 km",
+    "description": "Famous for its intricate carvings and a unique torana (archway), often called the 'gem of Odishan architecture'."
+   },
+   {
+    "name": "Parsurameswara Temple",
+    "type": "temple",
+    "distance": "0.7 km",
+    "description": "One of the oldest surviving temples in Bhubaneswar, showcasing early Kalinga architectural style and rich sculptural details."
+   },
+   {
+    "name": "Bindu Sagar Lake",
+    "type": "lake",
+    "distance": "0.1 km",
+    "description": "A large sacred tank adjacent to Lingaraj Temple, believed to contain water from all holy rivers and springs."
+   },
+   {
+    "name": "Kedar Gauri Temple",
+    "type": "temple",
+    "distance": "0.3 km",
+    "description": "A pair of ancient temples dedicated to Lord Shiva (Kedareswar) and Goddess Parvati (Gauri), known for their perennial hot spring."
+   },
+   {
+    "name": "Rajarani Temple",
+    "type": "temple",
+    "distance": "1.5 km",
+    "description": "Renowned for its exquisite sculptures and distinctive architectural style, often referred to as a 'love temple' due to its erotic carvings."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "lodurva-jain-temple": {
+  "_h": "1v59ln8",
+  "name": "Lodurva Jain Temple",
+  "city": "Jaisalmer",
+  "state": "Rajasthan",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Lodurva, also spelled Lodhruva, is a village in Jaisalmer district, Rajasthan, whose Jain temple is the one surviving structure of an older ruined town. According to Wikipedia, the Bhati ruler Deoraj made Lodhruva his capital in the 8th to 9th century, and the temple is said to date from that time; it was reportedly plundered, then repaired in 1615 and largely rebuilt in the late 1970s, with more restoration since. It is a Svetambara temple whose main image is Parshvanatha in black marble under a thousand-hooded canopy, with a shrine to Sambhavanatha in the complex. Built of yellow Jaisalmer stone, it is noted for its ornate gateway arch, lattice screens and kalpavriksha carvings. Wikipedia names the Sri Jaisalmer Lodravpur Parshwanath Jain Shwetamber Trust as its manager.",
+  "extended_description": "Rebuilt 12th century Jain temple near Jaisalmer. Parsvanath enshrined. Beautiful carving in desert setting.",
+  "best_time": "Oct-Mar",
+  "dress_code": "White attire; leather banned",
+  "festivals": "Mahavir Jayanti",
+  "timing": "8AM-12PM, 3PM-7PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Jaipur Airport / Udaipur Airport / Jodhpur Airport (80-250km from Jaisalmer). Taxi from airport to Jaisalmer: ₹2,000-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Jaisalmer Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Rajasthan SRTC) connect Jaisalmer with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Jaisalmer railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean, maintained toilets at temple entrance complex. Free for pilgrims.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Rajasthan Tourism RTDC and private hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Bada Bagh",
+    "type": "heritage",
+    "distance": "6 km",
+    "description": "A historic garden with several cenotaphs of the royal family of Jaisalmer"
+   },
+   {
+    "name": "Jaisalmer Fort",
+    "type": "heritage",
+    "distance": "10 km",
+    "description": "A massive sandstone fort with intricate architecture and stunning views of the city"
+   },
+   {
+    "name": "Gadsisar Lake",
+    "type": "nature",
+    "distance": "11 km",
+    "description": "A scenic lake with a variety of birdlife and a popular spot for boating"
+   },
+   {
+    "name": "Patwon Ki Haveli",
+    "type": "heritage",
+    "distance": "11 km",
+    "description": "An intricately carved haveli built in the 19th century with stunning architecture"
+   },
+   {
+    "name": "Thar Heritage Museum",
+    "type": "heritage",
+    "distance": "12 km",
+    "description": "A museum showcasing the history and culture of Jaisalmer and the Thar Desert"
+   },
+   {
+    "name": "Vyas Chhatri",
+    "type": "heritage",
+    "distance": "12 km",
+    "description": "A historic memorial dedicated to the sage Vyas, with stunning views of the city"
+   },
+   {
+    "name": "Desert National Park",
+    "type": "nature",
+    "distance": "20 km",
+    "description": "A protected area with diverse wildlife, including the Indian bustard and the blackbuck"
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "luna-vasahi-temple-mount-abu": {
+  "_h": "g5km9n",
+  "name": "Luna Vasahi Temple Mount Abu",
+  "city": "Mount Abu",
+  "state": "Rajasthan",
+  "deity": "Neminatha",
+  "type": "Jain",
+  "description": "Luna Vasahi is a Jain temple in the Dilwara group near Mount Abu in Sirohi district, Rajasthan, dedicated to Neminatha, the 22nd Tirthankara. According to Wikipedia, the brothers Vastupal and Tejpal, ministers of the Vaghela ruler Virdhaval, completed it in 1230 in memory of their brother Lunig; it is structurally similar to the earlier Vimal Vasahi, with finer carving. Its marble work includes a domed hall with a hanging pendant, a band of 72 seated Tirthankaras, a hathishala with ten elephants and about 47 sub-shrines. A black marble image of Neminatha stands in the sanctum. The Dilwara temples are managed by the Seth Kalyanji Parmanandji Pedhi of Sirohi.",
+  "best_time": "October to March",
+  "dress_code": "White clothes mandatory. No photography inside.",
+  "festivals": "Mahavir Jayanti, Paryushana",
+  "timing": "12:00 PM - 6:00 PM (Non-Jains), 6:00 AM - 6:00 PM (Jains)",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest airport: Maharana Pratap Airport (UDR) in Udaipur, 175 km from Mount Abu",
+   "by_train": "🚆 Nearest railway station: Abu Road Railway Station, 27 km from Mount Abu",
+   "by_bus": "🚌 Regular bus services from major cities like Udaipur, Ahmedabad, and Jaipur",
+   "by_taxi": "🚕 Taxis and cabs available from Abu Road and Udaipur",
+   "local_tips": "💡 Hire a local taxi or take a bus from Abu Road to reach Mount Abu, be prepared for steep roads and hills"
+  },
+  "facilities": {
+   "toilets": "✅ Available",
+   "parking": "✅ Available",
+   "drinking_water": "✅ Available",
+   "prasad": "✅ Available",
+   "cloak_room": "⚠️ Limited",
+   "accommodation": "✅ Available, nearby dharmashalas and hotels",
+   "wheelchair": "⚠️ Limited accessibility",
+   "atm": "✅ Available, nearby banks and ATMs",
+   "medical": "⚠️ Basic first aid available, nearby hospitals for emergencies",
+   "free_meals": "✅ Available, for devotees and pilgrims"
+  },
+  "nearby_places": [
+   {
+    "name": "Dilwara Jain Temples",
+    "type": "temple",
+    "distance": "2.5 km"
+   },
+   {
+    "name": "Nakki Lake",
+    "type": "nature",
+    "distance": "1 km"
+   },
+   {
+    "name": "Brahma Kumaris Spiritual University",
+    "type": "heritage",
+    "distance": "5 km"
+   }
+  ]
+ },
+ "mahabodhi-temple-bodh-gaya": {
+  "_h": "1ao1thf",
+  "name": "Mahabodhi Temple, Bodh Gaya",
+  "city": "Gaya",
+  "state": "Bihar",
+  "deity": "Multiple/Other",
+  "type": "UNESCO",
+  "description": "The Mahabodhi Temple Complex at Bodh Gaya in Gaya district, Bihar, marks the place where, in Buddhist tradition, Siddhartha Gautama attained supreme enlightenment and became the Buddha. UNESCO records that Emperor Ashoka raised the first shrine here and that the brick temple standing today dates to the 5th-6th centuries, the late Gupta period, making it one of the earliest large brick temples in the subcontinent; its carved stone balustrades are an early example of relief sculpture. The complex was inscribed on the World Heritage List in 2002. It remains a living place of pilgrimage. According to the Bodhgaya Temple Management Committee, Buddhists held the site until the early 13th century; from 1590 a Shaiva mahant settled there and claimed to be its heir. In 1949 the Government of Bihar passed the Bodhgaya Temple Act, which created the Bodhgaya Temple Management Committee, and the mahant handed over management to it in 1953. UNESCO records that the committee manages the property under that Act. The arrangement of the committee has been debated by some Buddhist groups; the current position should be checked before adding detail.",
+  "extended_description": "UNESCO Heritage. Where Buddha attained Enlightenment under the Bodhi tree. International pilgrimage.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Modest attire; shoes removed",
+  "festivals": "Buddha Purnima, Karthika Purnima",
+  "timing": "Open daily; Mahabodhi Mahavihara opens 5:00 AM, closes 9:00 PM (Sutta chanting/meditation 5:30-6:00 AM; Kheer offering 10:00 AM; chanting 6:00-7:00 PM)",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Jay Prakash Narayan Airport, Patna (50-150km from Gaya). Taxi from airport to Gaya: ₹1,500-3,500. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Gaya Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Bihar SRTC) connect Gaya with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Gaya railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean ASI-maintained toilet blocks at entry. Free or ₹5 token.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Bodhi Tree",
+    "type": "sacred tree",
+    "distance": "0.05 km",
+    "description": "The direct descendant of the original sacred fig tree under which Siddhartha Gautama attained enlightenment."
+   },
+   {
+    "name": "Great Buddha Statue",
+    "type": "monument",
+    "distance": "1 km",
+    "description": "An impressive 80-foot statue of Lord Buddha, inaugurated by the Dalai Lama, surrounded by ten statues of his disciples."
+   },
+   {
+    "name": "Muchalinda Lake",
+    "type": "sacred pond",
+    "distance": "1 km",
+    "description": "A tranquil pond where, according to legend, the Naga king Muchalinda protected Buddha from a storm during his meditation."
+   },
+   {
+    "name": "Sujata Kuti (Sujata Stupa)",
+    "type": "stupa",
+    "distance": "2.5 km",
+    "description": "Marks the spot where the village woman Sujata offered milk-rice to Siddhartha Gautama, providing him strength before his enlightenment."
+   },
+   {
+    "name": "Thai Monastery",
+    "type": "monastery",
+    "distance": "1.5 km",
+    "description": "A beautiful and serene Buddhist monastery featuring traditional Thai architecture and a large golden Buddha statue."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ }
+}

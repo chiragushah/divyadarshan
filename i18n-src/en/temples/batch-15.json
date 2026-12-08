@@ -1,0 +1,1021 @@
+{
+ "kesariyaji-temple": {
+  "_h": "1hyk4e5",
+  "name": "Kesariyaji Temple",
+  "city": "Rajsamand",
+  "state": "Rajasthan",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Kesariyaji, also called Rishabhdev or Kesariyanath, is a temple at Rishabhdeo (Dhulev) in Udaipur district. Its black stone image of Rishabhanatha, the first Jain Tirthankara, is about 3.5 feet tall and seated in padmasana. The name Kesariya comes from the large quantity of saffron offered to the deity. Jains of both Shvetambara and Digambara traditions visit, and local Bhil and Meena communities also revere the image, with Bhils calling it Kalaji or Kalababa. According to tradition, a Bhil man named Dhula found the idol. The complex has 52 shrines. Its origins are not firmly established; sources give a date around the 9th century, and the site is often described as about 1,200 years old.",
+  "extended_description": "Rishabhadeva (Adinath) enshrined. One of the five main Jain pilgrimage sites in India. Massive annual fair.",
+  "best_time": "Year-round",
+  "dress_code": "White attire; leather banned",
+  "festivals": "Paryushan, Kartik Purnima",
+  "timing": "6AM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Jaipur Airport / Udaipur Airport / Jodhpur Airport (80-250km from Rajsamand). Taxi from airport to Rajsamand: ₹2,000-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Rajsamand Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Rajasthan SRTC) connect Rajsamand with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Rajsamand railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean, maintained toilets at temple entrance complex. Free for pilgrims.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Rajasthan Tourism RTDC and private hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Ghoghra Jain Temple",
+    "type": "temple",
+    "distance": "10 km",
+    "description": "A revered Digambar Jain temple known for its ancient idols and a peaceful ambiance, often visited alongside Kesariyaji."
+   },
+   {
+    "name": "Dhebar Lake (Jaisamand Lake)",
+    "type": "lake",
+    "distance": "25 km",
+    "description": "One of India's largest artificial lakes, featuring scenic islands and a tranquil environment ideal for nature lovers and boating."
+   },
+   {
+    "name": "Kamalnath Mahadev Temple",
+    "type": "temple",
+    "distance": "35 km",
+    "description": "An ancient Shiva temple nestled amidst the Aravalli hills, offering spiritual solace and picturesque surroundings near Jhadol."
+   },
+   {
+    "name": "Galiakot Dargah",
+    "type": "shrine",
+    "distance": "45 km",
+    "description": "A significant pilgrimage site for the Dawoodi Bohra community, housing the sacred mausoleum of Syedi Fakhruddin Shaheed."
+   },
+   {
+    "name": "Som-Kamla-Amba Dam",
+    "type": "dam",
+    "distance": "40 km",
+    "description": "A picturesque dam offering beautiful views of the Som river, popular as a local picnic spot and for its natural beauty."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "ketakeshwar-dewal": {
+  "_h": "5wkugu",
+  "name": "Ketakeshwar Dewal",
+  "city": "Tezpur",
+  "state": "Assam",
+  "deity": "Shiva",
+  "type": "Temple",
+  "description": "Ketakeshwar Dewal is a Shiva shrine in the Ketakibari area of Tezpur, in Sonitpur district, Assam. Its central object of worship is a large Shivalinga, which both Wikipedia and a temple-listing site describe as reputed to be one of the largest in the world, although neither gives dimensions. According to local tradition, a great earthquake once dislodged the linga from its pedestal and set it down at its present spot; the original base lies a few metres away, so the site has two parts. The shrine was once surrounded by bamboo groves reached by a narrow footpath, and a shelter has since been built for devotees. One temple-listing site explains the name as combining Ketaki, the screwpine flower, with Ishwar. One listing reports that Shri Shri Ketakeshwar Dewal Trust helps coordinate larger festivals, with Maha Shivaratri and Kartik Purnima among the occasions marked, while a local committee oversees development of the surrounding area.",
+  "best_time": "October to March",
+  "dress_code": "Traditional attire, remove footwear",
+  "festivals": "Shivratri, Navratri, Diwali",
+  "timing": "6:00 AM - 12:00 PM, 4:00 PM - 9:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Tezpur Airport (TEZ), 10 km, taxi/auto available, approximate cost ₹200-₹300",
+   "by_train": "🚆 Rangia Railway Station, 55 km, regular trains from Guwahati and other major cities",
+   "by_bus": "🚌 Regular bus services from Guwahati, Jorhat, and other major cities in Assam, journey time from Guwahati is about 4-5 hours",
+   "by_taxi": "🚕 Taxi/auto available from Tezpur town and Rangia Railway Station, approximate cost ₹1,500-₹2,500 from Guwahati",
+   "local_tips": "💡 Best time to visit is from October to March, parking is available near the temple, and special access is available for senior citizens and differently-abled devotees"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean and well-maintained toilets available within the temple premises",
+   "parking": "✅ Yes — Ample parking space available for two-wheelers and four-wheelers near the temple",
+   "drinking_water": "✅ Yes — Free drinking water available near the temple entrance",
+   "prasad": "✅ Yes — Prasad is available at the temple counter, which includes laddus and other sweet offerings",
+   "cloak_room": "✅ Yes — A cloak room is available near the temple entrance where devotees can keep their belongings",
+   "accommodation": "✅ Nearby options like hotels and lodges are available in Tezpur town, which is about 8 km from the temple",
+   "wheelchair": "⚠️ Partial — The temple has a few steps, but a ramp is available for wheelchair access up to the main hall",
+   "atm": "✅ Yes — An ATM is available near the temple, and several banks have their branches in Tezpur town",
+   "medical": "❌ Nearest hospital is about 10 km away in Tezpur town, but a first-aid kit is available at the temple",
+   "free_meals": "❌ No — However, several eateries and restaurants are available near the temple and in Tezpur town"
+  },
+  "nearby_places": [
+   {
+    "name": "Ketakeshwar Dewal Temple",
+    "type": "temple",
+    "distance": "0 km",
+    "description": "A sacred temple dedicated to Lord Shiva, located in the heart of Tezpur, Assam."
+   },
+   {
+    "name": "Bamuni Hills",
+    "type": "hill",
+    "distance": "5 km",
+    "description": "A scenic hill offering breathtaking views of the surrounding landscape and the Brahmaputra River."
+   },
+   {
+    "name": "Aganagar Shiva Temple",
+    "type": "temple",
+    "distance": "3 km",
+    "description": "A beautiful temple dedicated to Lord Shiva, known for its stunning architecture and peaceful atmosphere."
+   },
+   {
+    "name": "Cole Park",
+    "type": "park",
+    "distance": "2 km",
+    "description": "A picturesque park with lush greenery, walking trails, and a tranquil lake, perfect for relaxation and recreation."
+   },
+   {
+    "name": "Mahabhairab Temple",
+    "type": "temple",
+    "distance": "1 km",
+    "description": "An ancient temple dedicated to Lord Shiva, famous for its intricate carvings, sculptures, and historical significance."
+   }
+  ]
+ },
+ "khajuraho-jain-temples": {
+  "_h": "19us8h8",
+  "name": "Khajuraho Jain Temples",
+  "city": "Khajuraho",
+  "state": "Madhya Pradesh",
+  "deity": "Parshvanatha / Adinath / Shantinatha",
+  "type": "Jain",
+  "description": "The Jain temples of Khajuraho lie in the eastern part of the town, an area where Jains appear to have lived during the Chandela period. The three best-known shrines, Parshvanatha, Adinatha and Shantinatha, stand inside a compound wall dated to the early twelfth century. An inscription dates the Parshvanatha temple to 954 CE, naming its builder Pahila and the Chandela king Dhanga. The same temple holds an early magic square, the Chautisa Yantra, a 4x4 magic square in which every row, column and diagonal sums to 34. The Adinatha idol carries an inscription of 1027, during Madanavarman's reign. The Shantinatha temple is a later composite built partly from older temple remains; its main idol of the sixteenth Tirthankara is described as about 15 feet tall in one source and 14 feet in another, and bears an inscription equivalent to 1028 CE. Incredible India also lists a Ghantai temple in the group. The Khajuraho complex is a UNESCO World Heritage Site covering both Hindu and Jain monuments.",
+  "best_time": "October to March",
+  "dress_code": "Modest attire. Remove footwear.",
+  "festivals": "Mahavir Jayanti, Paryushana, Khajuraho Dance Festival (Feb-Mar)",
+  "timing": "8:00 AM - 6:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Khajuraho Airport (HJR) is the nearest airport, approximately 5 km from the temple",
+   "by_train": "🚆 Khajuraho Railway Station is the nearest railway station, approximately 6 km from the temple",
+   "by_bus": "🚌 Regular bus services are available from major cities like Jhansi, Satna, and Chhatarpur",
+   "by_taxi": "🚕 Taxis and auto-rickshaws are available from the airport, railway station, and nearby cities",
+   "local_tips": "💡 Hire a local guide or take a taxi/auto-rickshaw to reach the temple, as the roads can be narrow and crowded"
+  },
+  "facilities": {
+   "toilets": "✅ available",
+   "parking": "✅ available",
+   "drinking_water": "✅ available",
+   "prasad": "✅ available",
+   "cloak_room": "⚠️ limited",
+   "accommodation": "✅ available in nearby hotels and dharmashalas",
+   "wheelchair": "⚠️ limited accessibility",
+   "atm": "✅ available in nearby market",
+   "medical": "⚠️ basic first aid available",
+   "free_meals": "✅ available for devotees"
+  },
+  "nearby_places": [
+   {
+    "name": "Kandariya Mahadeva Temple",
+    "type": "temple",
+    "distance": "1 km"
+   },
+   {
+    "name": "Lakshmi Narayan Temple",
+    "type": "temple",
+    "distance": "2 km"
+   },
+   {
+    "name": "Raneh Falls",
+    "type": "nature",
+    "distance": "20 km"
+   }
+  ]
+ },
+ "khajuraho-temples": {
+  "_h": "1mt785t",
+  "name": "Khajuraho Temples",
+  "city": "Chhatarpur",
+  "state": "Madhya Pradesh",
+  "deity": "Shiva",
+  "type": "UNESCO",
+  "description": "Khajuraho, in Chhatarpur district of Madhya Pradesh, was a capital of the Chandela dynasty between roughly the ninth and twelfth centuries. Historical accounts suggest about 85 temples were built by the twelfth century; roughly 20 survive (counts vary, UNESCO notes 23) across some six square kilometres, in Western, Eastern and Southern groups. Most were built between about 950 and 1050 CE. The Kandariya Mahadeva, dedicated to Shiva and credited to King Ganda between 1017 and 1029, has a spire about 116 feet high and over 870 sculptures. The Lakshmana temple is dedicated to Vishnu and the Vishvanatha to Shiva, completed in 999. Alongside Hindu shrines, the Eastern Group has Jain temples. Erotic scenes form roughly ten percent of the carvings; most depict daily life, mythology and symbolic themes. Scholars differ on their meaning: some connect them to Tantric practice, while others see them as expressing the place of kama in Hindu life. UNESCO inscribes the Khajuraho Group of Monuments as a World Heritage Site.",
+  "extended_description": "UNESCO Heritage. Chandela dynasty 10th-12th century. Erotic exterior sculptures represent Tantric cosmology. Inner sanctums purely devotional.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional preferred",
+  "festivals": "Mahashivratri, Khajuraho Dance Festival",
+  "timing": "Sunrise-Sunset",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Indore Airport / Bhopal Airport (50-200km from Chhatarpur). Taxi from airport to Chhatarpur: ₹1,200-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Chhatarpur Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Madhya Pradesh SRTC) connect Chhatarpur with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Chhatarpur railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean ASI-maintained toilet blocks at entry. Free or ₹5 token.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Raneh Falls",
+    "type": "natural",
+    "distance": "20 km",
+    "description": "Witness a magnificent natural canyon formed by the Ken River, showcasing unique igneous rock formations."
+   },
+   {
+    "name": "Ken Gharial Sanctuary",
+    "type": "wildlife",
+    "distance": "20 km",
+    "description": "A protected riverside sanctuary dedicated to conserving the critically endangered gharial, a unique species of crocodile."
+   },
+   {
+    "name": "Panna National Park",
+    "type": "wildlife",
+    "distance": "35 km",
+    "description": "Embark on a thrilling safari through this renowned tiger reserve, home to diverse wildlife including tigers, leopards, and numerous bird species."
+   },
+   {
+    "name": "Dhubela Museum (Maharaja Chhatrasal Museum)",
+    "type": "historical",
+    "distance": "60 km",
+    "description": "Explore a fascinating collection of artifacts, sculptures, and weaponry from the Bundelkhand region's rich princely past."
+   },
+   {
+    "name": "Pandav Falls",
+    "type": "natural",
+    "distance": "35 km",
+    "description": "Visit a serene waterfall cascading into a tranquil pool, believed to have been a retreat for the Pandavas during their exile."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "khatu-shyamji-temple": {
+  "_h": "bcrha1",
+  "name": "Khatu Shyamji Temple",
+  "city": "Khatu",
+  "state": "Rajasthan",
+  "deity": "Khatu Shyam (Barbarika, Krishna worshipped as Shyam)",
+  "type": "Vaishnava",
+  "description": "Khatu Shyamji Temple is in the town of Khatu in Sikar district, about 17 km from Reengus railway station. The deity, Khatu Shyam, is identified by devotees with Barbarika, the grandson of Bhima in the Mahabharata. In the traditional account, Barbarika offered his head to Krishna, who blessed him to be worshipped in the Kali age under the name Shyam, and the temple is believed to house that head. Local legend, as reported by Wikipedia, credits a ruler named Roop Singh Chauhan with building the first temple in 1027 CE after a dream led to the image being found at a nearby pond; the present white marble building is in Rajasthani style. The annual Falgun fair, held in February to March, draws very large crowds, and many pilgrims walk the Nishaan Yatra from Reengus carrying flags. A Shyam Mandir Committee is said to oversee temple administration.",
+  "how_to_reach": {
+   "by_air": "Jaipur International Airport, roughly 80-100 km by road.",
+   "by_train": "Ringas Junction, about 17 km from the temple.",
+   "by_road": "About 80 km from Jaipur via the Jaipur-Sikar highway; about 300 km from Delhi."
+  }
+ },
+ "khunya-murlidhar-pune": {
+  "_h": "1mw63nj",
+  "name": "Khunya Murlidhar Temple",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "deity": "Krishna",
+  "type": "Vaishnava",
+  "description": "Khunya Murlidhar is an old Krishna temple in Pune, with images of Krishna as Murlidhar, the flute-bearer, together with Radha. According to the Wikipedia list of Hindu temples in Pune, it was built in 1797 by Sadashiv Raghunath, known as Dada Gadre. The same list says the name Khunya, which suggests bloodshed, comes from a violent episode in which Dada Gadre fought the army of Peshwa Bajirao II over the idol and sixty men were killed. This account is traditional and is given here only as Wikipedia reports it.",
+  "best_time": "Janmashtami (Aug–Sep)",
+  "dress_code": "Modest attire",
+  "festivals": "Janmashtami, Gokulashtami",
+  "timing": "6:00 AM – 9:30 PM",
+  "how_to_reach": {
+   "air": "Pune Airport ~11 km",
+   "rail": "Pune Junction ~3.5 km",
+   "road": "Sadashiv Peth, old city",
+   "nearest": "Pune Junction ~3.5 km"
+  },
+  "facilities": {
+   "parking": "On-street",
+   "footwear": "Stand outside"
+  },
+  "nearby_places": [
+   "Sarasbaug",
+   "Vishrambaug Wada",
+   "Shanipar"
+  ],
+  "poojas": [
+   {
+    "name": "Janmashtami Utsav",
+    "description": "Midnight celebration of Krishna's birth with kirtan.",
+    "is_famous": true,
+    "best_for": "devotion"
+   }
+  ]
+ },
+ "kilimarathukavu-temple": {
+  "_h": "yhq4k9",
+  "name": "Kilimarathukavu Temple",
+  "city": "Kadakkal",
+  "state": "Kerala",
+  "deity": "Shiva",
+  "type": "Temple",
+  "description": "Kilimarathukavu Temple is at Kadakkal in Kollam district, Kerala. The temple is known as the Shiva Parvathy temple, and the temple's own website lists Mahanadan, Ganapati, Murugan, Sastha, Hanuman, Navagraha and Naga shrines; the Hanuman shrine stands in the middle of the temple pond. According to local legend, Arjuna received the Pashupatastra from Shiva at this spot during the Pandavas' exile, and Shiva is said to have left a Shivalingam at the spot. A Kerala temples directory tells a version in which a mystical bird led Arjuna to a kilimaram tree beside a stream, a story that matches the temple's name. Wikipedia states that an earlier temple was destroyed, leaving only the idols, and that a new temple in traditional Kerala style was built in the twenty-first century. The Travancore Devaswom Board took over the temple in 2011. Observances named include Maha Shivaratri, Navaratri with Vidyarambham for young children, Skanda Shashti, Mandalapooja and Hanuman Jayanti.",
+  "best_time": "October to February",
+  "dress_code": "Traditional attire, remove footwear",
+  "festivals": "Maha Shivaratri, Navratri, Vishu",
+  "timing": "5:00 AM - 12:00 PM, 4:00 PM - 8:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Coimbatore International Airport (45 km, ₹800-1000 by taxi, 1-2 hours), with flights connecting to major Indian cities",
+   "by_train": "🚆 Palakkad Junction Railway Station (30 km, ₹500-700 by taxi, 45 minutes to 1 hour), with trains connecting to major cities like Chennai, Bangalore, and Mumbai",
+   "by_bus": "🚌 Regular bus services from Palakkad, Thrissur, and Coimbatore, operated by KSRTC, with journey time from Palakkad being around 45 minutes to 1 hour",
+   "by_taxi": "🚕 Taxis and autos available from Palakkad and Coimbatore, with approximate cost from Palakkad being ₹500-700",
+   "local_tips": "💡 Best time to visit is during the early morning or late evening, when the temple is less crowded. Parking can be challenging during peak hours, so it's recommended to arrive early. The temple is famous for its annual festival, which takes place in February-March, and is a great time to experience the local culture"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean and well-maintained toilets available within the temple premises",
+   "parking": "✅ Yes — Ample parking space available for cars, buses, and two-wheelers",
+   "drinking_water": "✅ Yes — Free drinking water facilities available for devotees",
+   "prasad": "✅ Yes — Prasad is available at the temple, including traditional Kerala offerings like payasam and vadapappu",
+   "cloak_room": "✅ Yes — Cloak rooms and locker facilities available for storing belongings",
+   "accommodation": "✅ Nearby options like hotels, lodges, and homestays available in Palakkad town, which is about 30 km from the temple",
+   "wheelchair": "⚠️ Partial — The temple has ramps and accessible pathways, but some areas may be difficult to navigate for wheelchair users",
+   "atm": "❌ Nearest ATM 5 km away in the nearby town of Kollengode",
+   "medical": "❌ Nearest hospital 10 km away in Palakkad town, with basic first-aid facilities available at the temple",
+   "free_meals": "✅ Yes — Free meals (annadanam) are provided to devotees, especially during special occasions and festivals"
+  },
+  "nearby_places": [
+   {
+    "name": "Thiruvilwamala Temple",
+    "type": "temple",
+    "distance": "5 km",
+    "description": "A sacred temple dedicated to Lord Vishnu, situated on a hilltop with stunning views of the surrounding landscape."
+   },
+   {
+    "name": "Nelliyampathy Hills",
+    "type": "hill station",
+    "distance": "10 km",
+    "description": "A picturesque hill station with lush green forests, rolling hills, and breathtaking scenery, perfect for trekking and relaxation."
+   },
+   {
+    "name": "Pothundi Dam",
+    "type": "dam",
+    "distance": "15 km",
+    "description": "A scenic dam built across the Bhavani River, offering boating facilities and a tranquil atmosphere surrounded by nature."
+   },
+   {
+    "name": "Kollengode Palace",
+    "type": "palace",
+    "distance": "20 km",
+    "description": "A historic palace that showcases the rich cultural heritage of the region, with its stunning architecture and beautiful gardens."
+   },
+   {
+    "name": "Seethakundu Viewpoint",
+    "type": "viewpoint",
+    "distance": "12 km",
+    "description": "A popular viewpoint that offers panoramic views of the surrounding valleys and hills, especially during sunrise and sunset."
+   }
+  ]
+ },
+ "kodungallur-bhagavathy-temple": {
+  "_h": "g855sl",
+  "name": "Kodungallur Bhagavathy Temple",
+  "city": "Thrissur",
+  "state": "Kerala",
+  "deity": "Durga/Shakti",
+  "type": "Shakti Peetha",
+  "description": "Sree Kurumba Bhagavathy Temple in Kodungallur, Thrissur district, Kerala, is dedicated to Bhadrakali, a fierce form of the Mother Goddess, locally called Kodungallur Amma. According to Wikipedia, the image faces north and has eight arms; the temple is regarded as head of 64 Bhadrakali kavus of Malabar. Traditions about its origin differ: one links the installation to Parasurama and the slaying of the demon Darika, while another identifies the goddess with Kannagi, whom the Chera king Senguttuvan is said to have enshrined in the Sangam period. Its best-known observances are the Bharani festival in the Malayalam months of Kumbham and Meenam, which features the Kavutheendal rite, and the four-day Thalappoli in Makaram. According to Wikipedia, ritual chicken sacrifice at the temple has been banned under Kerala law since 1978. The Cochin Devaswom Board took over administration in 1950, after earlier management by the Kodungallur royal family.",
+  "extended_description": "Kurumba Bhagavathy. Bharani festival with unique procession tradition. Ancient powerful Shakti site.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional Kerala attire",
+  "festivals": "Bharani Festival, Navratri",
+  "timing": "4AM-12PM, 4PM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Cochin International Airport / Thiruvananthapuram Airport / Calicut Airport (50-150km from Thrissur). Taxi from airport to Thrissur: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Thrissur Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Kerala SRTC) connect Thrissur with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Thrissur railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Kerala Tourism KTDC hotels nearby. Private homestays in the area.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Kodungallur Beach",
+    "type": "beach",
+    "distance": "1 km",
+    "description": "A scenic beach with calm waters and stunning sunsets, perfect for relaxation and water activities."
+   },
+   {
+    "name": "Cranganore Fort",
+    "type": "historical site",
+    "distance": "2 km",
+    "description": "A 16th-century fort built by the Portuguese, showcasing the region's rich history and architectural heritage."
+   },
+   {
+    "name": "Tipu Sultan's Fort",
+    "type": "historical site",
+    "distance": "3 km",
+    "description": "A historic fort built by Tipu Sultan, featuring impressive architecture and offering insights into the region's past."
+   },
+   {
+    "name": "Kottappuram Market",
+    "type": "market",
+    "distance": "4 km",
+    "description": "A bustling marketplace where visitors can find a variety of local goods, including fresh produce, handicrafts, and souvenirs."
+   },
+   {
+    "name": "Cherai Beach",
+    "type": "beach",
+    "distance": "5 km",
+    "description": "A popular beach known for its pristine waters, golden sand, and stunning views, ideal for swimming, sunbathing, and water sports."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "kollur-mookambika-temple": {
+  "_h": "sp7lu4",
+  "name": "Kollur Mookambika Temple",
+  "city": "Udupi",
+  "state": "Karnataka",
+  "deity": "Durga/Shakti",
+  "type": "Shakti Peetha",
+  "description": "Kollur Mookambika Temple stands in Kollur, Byndoor taluk, Udupi district, Karnataka, at the foot of the Kodachadri hills on the bank of the Sauparnika river. It is dedicated to the goddess Mookambika, worshipped as a union of Shakti and Shiva. According to Wikipedia, the central object of worship is a swayambhu (self-manifested) linga divided by a golden line, whose halves are said to represent the goddess triad and the male triad; a four-armed panchaloha image of the goddess seated in padmasana is also worshipped. According to tradition, Adi Shankara established the present form of worship. Wikipedia lists the Phalguna rathotsava and Navaratri, concluding with Vijayadashami, among the festivals, and notes that many visitors come from Kerala.",
+  "extended_description": "Powerful Shakti in Kodachadri hills. Adi Shankaracharya established idol here. Jyoti (light) worshipped.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Navratri, Karthika",
+  "timing": "5AM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Kempegowda International Airport, Bangalore / Mangalore Airport (80-250km from Udupi). Taxi from airport to Udupi: ₹2,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Udupi Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Karnataka SRTC) connect Udupi with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Udupi railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Kodachadri Hills",
+    "type": "hill station/nature",
+    "distance": "20 km",
+    "description": "A scenic peak in the Western Ghats known for trekking trails, lush greenery, and breathtaking sunset views."
+   },
+   {
+    "name": "Mookambika Wildlife Sanctuary",
+    "type": "wildlife sanctuary",
+    "distance": "Adjacent",
+    "description": "A biodiverse protected area surrounding the temple, home to various species of flora and fauna, offering nature walks and birdwatching."
+   },
+   {
+    "name": "Maravanthe Beach",
+    "type": "beach",
+    "distance": "45 km",
+    "description": "A unique and picturesque beach where the Arabian Sea is on one side and the Souparnika River on the other, creating a stunning landscape."
+   },
+   {
+    "name": "Anegudde Vinayaka Temple",
+    "type": "temple",
+    "distance": "40 km",
+    "description": "A revered ancient temple dedicated to Lord Ganesha, known for its massive idol and spiritual ambiance."
+   },
+   {
+    "name": "Murudeshwar Temple",
+    "type": "temple/beach",
+    "distance": "70 km",
+    "description": "Famous for its towering Shiva statue and gopura, offering panoramic views of the Arabian Sea and a serene beach environment."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "kolvi-caves": {
+  "_h": "1my79tu",
+  "name": "Kolvi Caves",
+  "city": "Kolvi",
+  "state": "Rajasthan",
+  "deity": "Buddha",
+  "type": "Buddhist",
+  "description": "The Kolvi Caves lie near Kolvi village in Jhalawar district, southeastern Rajasthan, cut into a laterite hill. They are a Buddhist rock-cut site, not a Hindu temple. Wikipedia counts about fifty caves and reports that, of 64 monk cells once recorded, the Archaeological Survey of India has verified 45 similar structures. The site includes stupas and chaitya halls with Buddha figures in meditation and standing poses, some with circumambulation paths, and a standing Buddha about twelve feet tall showing the dharmachakra gesture. Wikipedia, citing Cunningham's observations, places the site at about 700 to 900 CE, with the style roughly 8th to 9th century CE,, later than the Bagh and Dhamnar caves, and describes a predominantly Mahayana character. Many figures are weathered, with their faces lost to natural decay.",
+  "best_time": "October to February",
+  "dress_code": "Modest attire, remove footwear",
+  "festivals": "Buddha Purnima, Navratri, Diwali",
+  "timing": "6:00 AM - 12:00 PM, 4:00 PM - 7:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Check nearest airport to Rajasthan",
+   "by_train": "🚆 Nearest railway station to Rajasthan",
+   "by_bus": "🚌 State transport buses available to Rajasthan",
+   "by_taxi": "🚕 Taxis and autos available from nearest town",
+   "local_tips": "💡 Visit during morning or evening darshan hours for best experience"
+  },
+  "facilities": {
+   "toilets": "⚠️ Basic facilities available at temple premises",
+   "parking": "✅ Parking available nearby",
+   "drinking_water": "✅ Drinking water available at temple",
+   "prasad": "✅ Prasad available at temple",
+   "cloak_room": "⚠️ Check with temple management",
+   "accommodation": "✅ Accommodation available in nearby town",
+   "wheelchair": "⚠️ Partial accessibility — contact temple for details",
+   "atm": "✅ ATM available in nearby market",
+   "medical": "✅ Medical facilities in nearby town",
+   "free_meals": "❌ No free meals — food available nearby"
+  },
+  "nearby_places": [
+   {
+    "name": "Jhalawar Fort",
+    "type": "historical monument",
+    "distance": "25 km",
+    "description": "Jhalawar Fort is a historic monument showcasing the architectural grandeur of the region."
+   },
+   {
+    "name": "Gagron Fort",
+    "type": "fort",
+    "distance": "12 km",
+    "description": "Gagron Fort is a 12th-century fort situated on the banks of the Kali Sindh River."
+   },
+   {
+    "name": "Chandrabhaga Temple",
+    "type": "temple",
+    "distance": "30 km",
+    "description": "Chandrabhaga Temple is an ancient temple dedicated to the worship of Lord Shiva."
+   },
+   {
+    "name": "Jhalawar City",
+    "type": "city",
+    "distance": "25 km",
+    "description": "Jhalawar City is the administrative headquarters of the Jhalawar district, known for its rich cultural heritage."
+   },
+   {
+    "name": "Bhawani Mandi",
+    "type": "town",
+    "distance": "45 km",
+    "description": "Bhawani Mandi is a town and a major railway junction in the Jhalawar district of Rajasthan."
+   }
+  ]
+ },
+ "konark-sun-temple": {
+  "_h": "1uojvue",
+  "name": "Konark Sun Temple",
+  "city": "Puri",
+  "state": "Odisha",
+  "deity": "Surya",
+  "type": "UNESCO",
+  "description": "The Konark Sun Temple, in Konark on the Bay of Bengal coast in Puri district, Odisha, is dedicated to Surya, the sun god. Wikipedia attributes it to King Narasimhadeva I of the Eastern Ganga dynasty and dates it to about 1250 CE, noting that an earlier sun shrine may have stood here. Built in the Kalinga style, the temple is conceived as a colossal stone chariot with 24 carved wheels, some of which can be used as sundials, drawn by seven horses. The main tower has long since collapsed, but the assembly hall (jagamohana) and the dance hall (nata mandira) survive. UNESCO inscribed the monument as a World Heritage Site in 1984. The Archaeological Survey of India maintains the site and a museum holding fallen sculptures. Incredible India also describes a gate flanked by lions crushing elephants.",
+  "extended_description": "UNESCO Heritage. 13th century temple shaped as Suryas chariot with 12 wheel pairs and 7 horses.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional preferred",
+  "festivals": "Magha Saptami, Chandrabhaga Mela",
+  "timing": "6AM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Biju Patnaik Airport, Bhubaneswar (65km, ~1.5hr). Taxi from Bhubaneswar: ₹1,500-2,000.",
+   "by_train": "🚆 Puri Station (35km) or Bhubaneswar (65km). Trains from Kolkata, Chennai, Delhi. Taxi from Puri: ₹800-1,000.",
+   "by_bus": "🚌 OSRTC buses from Bhubaneswar (2hr), Puri (45min, ₹50). Auto/tempo from Puri bus stand to Konark: ₹150-200.",
+   "by_taxi": "🚕 From Puri: ₹800-1,000 (35km). From Bhubaneswar: ₹1,500-2,000. Puri-Konark-Bhubaneswar golden triangle: ₹3,000-3,500.",
+   "local_tips": "💡 ASI monument — ₹40 Indian, ₹600 foreign entry. Best photographed at sunrise. Dance Festival in December is spectacular. Combine with Puri Jagannath and Bhubaneswar temples for the Golden Triangle. Evening light-and-sound show."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean ASI-maintained toilet blocks at entry. Free or ₹5 token.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Chandrabhaga Beach",
+    "type": "beach",
+    "distance": "3 km",
+    "description": "A sacred beach known for its beautiful sunrises and a holy dip during Magha Saptami."
+   },
+   {
+    "name": "Ramachandi Temple",
+    "type": "temple",
+    "distance": "7 km",
+    "description": "A picturesque coastal temple dedicated to Goddess Ramachandi, situated at the confluence of the Kushabhadra River and the Bay of Bengal."
+   },
+   {
+    "name": "Puri Beach",
+    "type": "beach",
+    "distance": "35 km",
+    "description": "A popular sandy beach on the Bay of Bengal, famous for its golden sands, vibrant atmosphere, and religious significance."
+   },
+   {
+    "name": "Jagannath Temple, Puri",
+    "type": "temple",
+    "distance": "35 km",
+    "description": "A revered Hindu temple dedicated to Lord Jagannath, an incarnation of Vishnu, and a significant pilgrimage site."
+   },
+   {
+    "name": "Pipili Applique Village",
+    "type": "village/crafts",
+    "distance": "25 km",
+    "description": "A vibrant village famous for its traditional Pattachitra paintings and appliqué craftwork, offering unique souvenirs."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "kopeshwar-temple-khidrapur": {
+  "_h": "1rbscf1",
+  "name": "Kopeshwar Temple, Khidrapur",
+  "city": "Khidrapur",
+  "state": "Maharashtra",
+  "deity": "Shiva (Kopeshwar)",
+  "type": "Shaiva",
+  "description": "Kopeshwar Temple is a Shiva temple in Khidrapur village on the Krishna river, in Kolhapur district, Maharashtra, about 60 km east of Kolhapur city. Wikipedia attributes its construction to the Shilahara king Gandaraditya and dates it to the 11th or 12th century, noting an inscription that records a renovation in 1136 under the Yadava ruler Singhadev; another account suggests construction may have begun earlier under the Chalukyas, so the dating is not settled. The plan has four parts: the open-roofed Swargamandapa with 48 carved pillars, a sabha mandapa, an antechamber and the sanctum. The exterior and interior carry sculptures of deities, dancers and scenes from the epics, and the base is described as a platform of carved elephants. Unusually for a Shiva temple, a Vishnu image known as Dhopeshwar is described alongside the Kopeshwar linga, and there is no Nandi shrine; a local legend connects this to Shiva and Daksha. Many sculptures are damaged, and, according to Live History India, the site is under the care of the Archaeological Survey of India.",
+  "how_to_reach": {
+   "by_train": "Sangli railway station is the nearest major station, about 36 km per Wikipedia (road distance may be somewhat longer).",
+   "by_road": "About 60 km east of Kolhapur; also reached from Sangli."
+  }
+ },
+ "koteshwar-mahadev-temple": {
+  "_h": "xxm44a",
+  "name": "Koteshwar Mahadev Temple",
+  "city": "Koteshwar",
+  "state": "Gujarat",
+  "deity": "Shiva (Koteshwar Mahadev, Kotilingeshwar)",
+  "type": "Shaiva",
+  "description": "Koteshwar is a small village near the mouth of Kori Creek in western Kutch, and its Shiva temple stands close to the sea where the desert meets the coast. Wikipedia says the present fort and temples were built in 1820 (Samvat 1877) by the merchants Sundarji and Jetha Shivji, and that Rao Pragmalji I ordered a silver canopy over the linga in 1863. Local tradition holds that Ravana received a Shiva linga as a boon but dropped it here; as a penalty it multiplied into many identical lingas, and Ravana carried off one, leaving the original, around which the temple rose. Accounts differ on how many lingas appeared, and the name is explained as ten million forms of the deity. Gujarat Tourism describes the site as the westernmost outpost of construction in India, open from sunrise to sunset, and a short distance from Narayan Sarovar.",
+  "how_to_reach": {
+   "by_air": "Bhuj Airport is the nearest airport with domestic flights, about 4 km from Bhuj city; the temple is about 154 km from Bhuj by road.",
+   "by_train": "Bhuj is the railhead for long-distance trains (about 154 km by road from the temple). Naliya, about 60 km from Narayan Sarovar, is on the Bhuj-Naliya line.",
+   "by_road": "About 154 km from Bhuj; the temple is about 2-4 km from Narayan Sarovar, in western Kutch. Public buses to Narayan Sarovar run twice daily (Gujarat Tourism); a private vehicle is needed beyond."
+  }
+ },
+ "kottarakkara-mahadeva-temple": {
+  "_h": "i34tbx",
+  "name": "Kottarakkara Mahadeva Temple",
+  "city": "Kollam",
+  "state": "Kerala",
+  "deity": "Shiva",
+  "type": "Shaiva",
+  "description": "The Kottarakkara Sree Mahaganapathi Kshethram is in Kottarakkara town, Kollam district, Kerala. Wikipedia and Kerala Tourism describe Shiva as the central deity, with a Ganesha shrine that gives the temple its popular name; Parvati, Murugan, Ayyappan and Nagaraja are also enshrined. A traditional account says the temple was originally a Shiva shrine, and that the master carpenter Perumthachan carved the Ganapathi image from jackfruit wood and installed it at the Shiva shrine. The temple is best known for unniyappam, a sweet fried offering made with rice and banana in ghee, which Wikipedia lists among the temple's main offerings. One aggregator site links the temple to Ramanattam, a Ramayana-based dance form, and to a legend of the Kottarakkara Thampuran. One source reports that the temple belonged to the Kottarakkara royal family and is now under the Travancore Devaswom Board.",
+  "extended_description": "Ancient Shiva temple with unique Kathakali tradition — Kathakali originated in this temple compound.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional Kerala attire",
+  "festivals": "Mahashivratri, Vishu",
+  "timing": "5AM-12PM, 4PM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Cochin International Airport / Thiruvananthapuram Airport / Calicut Airport (50-150km from Kollam). Taxi from airport to Kollam: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Kollam Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Kerala SRTC) connect Kollam with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Kollam railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Kerala Tourism KTDC hotels nearby. Private homestays in the area.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Kottarakkara Sree Mahaganapathy Temple",
+    "type": "temple",
+    "distance": "0.5 km",
+    "description": "A revered temple dedicated to Lord Ganesha, famous for its unique Unniyappam prasadam."
+   },
+   {
+    "name": "Jatayu Earth's Center",
+    "type": "tourism park",
+    "distance": "17 km",
+    "description": "An iconic rock-themed park featuring the world's largest bird sculpture of Jatayu, and adventure activities."
+   },
+   {
+    "name": "Thenmala Ecotourism Project",
+    "type": "ecotourism",
+    "distance": "27 km",
+    "description": "India's first planned ecotourism destination offering diverse activities like boating, trekking, and adventure zone."
+   },
+   {
+    "name": "Punalur Suspension Bridge",
+    "type": "historical landmark",
+    "distance": "20 km",
+    "description": "A historic 19th-century suspension bridge over the Kallada River, a marvel of colonial engineering."
+   },
+   {
+    "name": "Kallada River",
+    "type": "natural attraction",
+    "distance": "3 km",
+    "description": "A scenic river offering serene views and opportunities for peaceful walks along its banks."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "krishna-janmabhoomi-temple": {
+  "_h": "1qzxrod",
+  "name": "Krishna Janmabhoomi Temple",
+  "city": "Mathura",
+  "state": "Uttar Pradesh",
+  "deity": "Krishna",
+  "type": "Vaishnava",
+  "description": "The Krishna Janmasthan temple complex in Mathura, Uttar Pradesh, marks the place that Hindu tradition holds as the birthplace of Krishna, said to be the prison cell of Devaki and Vasudeva. Excavations at the site have found pottery and terracotta from about the 6th century BCE, and an inscription dated 1150 records a Vishnu temple there. Accounts say the Keshavdeva temple was destroyed in 1670 and the Shahi Idgah mosque built on its plinth, and the mosque still stands beside the complex. The land passed through British auction in the early 19th century to Raja Patnimal's family. In 1944 Madan Mohan Malaviya bought it, with funds from Jugal Kishore Birla. A trust, now the Shri Krishna Janmasthan Seva Sansthan, was registered in 1951. The present Keshavdeva temple and Bhagavata Bhavan were built between 1953 and 1982. The 1968 agreement between the trust and the Idgah committee, and the ownership of the Idgah land, are disputed in suits pending before the Allahabad High Court and the Supreme Court; as of late 2026 no final ruling has been reported, and the mosque's side contests the temple-side claims.",
+  "extended_description": "Sacred birthplace of Lord Krishna. Main shrine marks the prison cell where Krishna was born to Devaki and Vasudeva.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional attire",
+  "festivals": "Janmashtami, Holi, Krishna Pushkarni",
+  "timing": "5AM-1PM, 3PM-9:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Varanasi (LBS Airport) / Lucknow (CSAI Airport) (50-200km from Mathura). Taxi from airport to Mathura: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Mathura Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Uttar Pradesh SRTC) connect Mathura with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Mathura railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Potra Kund",
+    "type": "kund",
+    "distance": "0.5 km",
+    "description": "This sacred pond is believed to be where Devaki, Lord Krishna's mother, washed her clothes after his birth."
+   },
+   {
+    "name": "Dwarkadhish Temple",
+    "type": "temple",
+    "distance": "3.5 km",
+    "description": "This grand and ornate temple is one of Mathura's most revered shrines dedicated to Lord Krishna."
+   },
+   {
+    "name": "Vishram Ghat",
+    "type": "ghat",
+    "distance": "3.8 km",
+    "description": "The central and most sacred ghat on the Yamuna River, where Lord Krishna is believed to have rested after defeating Kansa."
+   },
+   {
+    "name": "Kans Qila",
+    "type": "historical site",
+    "distance": "4 km",
+    "description": "These ancient ruins along the Yamuna river are believed to be the remnants of King Kansa's fort."
+   },
+   {
+    "name": "Gita Mandir (Birla Temple)",
+    "type": "temple",
+    "distance": "5.5 km",
+    "description": "This beautiful modern temple features inscriptions of the entire Bhagavad Gita on its walls."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Panchamrit Abhishek",
+    "description": "Bathing the deity with five sacred substances — milk, curd, honey, ghee and sugar — amidst Vedic chanting and bhajans.",
+    "price": "₹501 – ₹3,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Love, devotion, blessings"
+   },
+   {
+    "name": "Janmashtami Pooja",
+    "description": "Special midnight pooja on Krishna's birthday. Highly auspicious throughout the year as a special pooja.",
+    "price": "₹251 – ₹1,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "Devotion, joy, children's wellbeing"
+   },
+   {
+    "name": "Madhura Bhog Seva",
+    "description": "Offering of 56 food items (Chhappan Bhog) or a smaller sweet offering to Lord Krishna.",
+    "price": "₹301 – ₹2,100",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Gratitude, abundance"
+   }
+  ]
+ },
+ "kuda-caves": {
+  "_h": "855lv",
+  "name": "Kuda Caves",
+  "city": "Kuda",
+  "state": "Maharashtra",
+  "deity": "Buddha",
+  "type": "Buddhist",
+  "description": "The Kuda Caves are a group of rock-cut Buddhist monastic caves cut into a hill above Kuda village in Mangaon taluka of Raigad district, Maharashtra, near the Murud-Janjira coast. According to Wikipedia, the fifteen caves were excavated in the 1st century BCE and are arranged on two levels joined by a narrow path. Cave 6 is among the more elaborate: a flat-roofed chaitya whose veranda is flanked by two elephants, with a sanctum holding a stupa and carved donor figures. Buddha reliefs with lotus, wheel and naga motifs were added later; Wikipedia attributes these to Mahayana Buddhists of the 5th to 6th centuries CE. Roughly thirty inscriptions in Pali and Sanskrit record gifts from rulers, officials and tradespeople, including a physician, a gardener and a flower seller. Some researchers propose that nearby Mandad was the port of Mandagora named in Roman-era sources, though excavation is still needed to confirm this.",
+  "best_time": "October to February",
+  "dress_code": "Modest clothing, remove footwear",
+  "festivals": "Buddha Purnima, Mahabodhi Day",
+  "timing": "8:00 AM - 5:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Check nearest airport to India",
+   "by_train": "🚆 Nearest railway station to India",
+   "by_bus": "🚌 State transport buses available to India",
+   "by_taxi": "🚕 Taxis and autos available from nearest town",
+   "local_tips": "💡 Visit during morning or evening darshan hours for best experience"
+  },
+  "facilities": {
+   "toilets": "⚠️ Basic facilities available at temple premises",
+   "parking": "✅ Parking available nearby",
+   "drinking_water": "✅ Drinking water available at temple",
+   "prasad": "✅ Prasad available at temple",
+   "cloak_room": "⚠️ Check with temple management",
+   "accommodation": "✅ Accommodation available in nearby town",
+   "wheelchair": "⚠️ Partial accessibility — contact temple for details",
+   "atm": "✅ ATM available in nearby market",
+   "medical": "✅ Medical facilities in nearby town",
+   "free_meals": "❌ No free meals — food available nearby"
+  },
+  "nearby_places": [
+   {
+    "name": "Murud Janjira Fort",
+    "type": "historical fort",
+    "distance": "10 km",
+    "description": "Murud Janjira Fort is a 16th-century fort located on an island off the coast of Murud."
+   },
+   {
+    "name": "Nagaon Beach",
+    "type": "beach",
+    "distance": "15 km",
+    "description": "Nagaon Beach is a popular tourist destination known for its serene and picturesque surroundings."
+   },
+   {
+    "name": "Diveagar Beach",
+    "type": "beach",
+    "distance": "20 km",
+    "description": "Diveagar Beach is a tranquil and scenic beach with a historic temple and stunning sunsets."
+   },
+   {
+    "name": "Phansad Wildlife Sanctuary",
+    "type": "wildlife sanctuary",
+    "distance": "25 km",
+    "description": "Phansad Wildlife Sanctuary is a protected area that provides a habitat for various flora and fauna species."
+   },
+   {
+    "name": "Revdanda Beach",
+    "type": "beach",
+    "distance": "12 km",
+    "description": "Revdanda Beach is a secluded and peaceful beach with a historic fort and stunning views of the Arabian Sea."
+   }
+  ]
+ }
+}

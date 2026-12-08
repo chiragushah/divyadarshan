@@ -1,0 +1,1032 @@
+{
+ "hastinapur-jain-tirth": {
+  "_h": "1dn67ck",
+  "name": "Hastinapur Jain Tirth",
+  "city": "Hastinapur",
+  "state": "Uttar Pradesh",
+  "deity": "Shantinatha / Multiple Tirthankaras",
+  "type": "Jain",
+  "description": "Hastinapur, in Meerut district of Uttar Pradesh, is a Jain pilgrimage centre regarded as the birthplace of three Tirthankaras: Shantinatha, Kunthunatha and Aranatha. Jain tradition also holds that Rishabhanatha ended a long fast here by accepting sugarcane juice from King Shreyans, an event Jains link to Akshaya Tritiya. The Digambar Bada Mandir, dedicated to Shantinatha and built on a small hillock, dates in its present form to 1801 according to Wikipedia, with consecration around 1806. The Bada Mandir has a 31-foot manastambha at its entrance and a Trimurti shrine with a Shantinatha image Wikipedia describes as 12th-century. Elsewhere in the town are the Jambudweep complex, founded by Gyanmati in 1972, a 131-foot Kailash Parvat dedicated to Rishabhanatha, the Ashtapad structure built by the Shwetambar teerth trust, and a Shwetambar Shantinatha temple. A Jain heritage site describes the tirth as served by both Shwetambar and Digambar committees, with dharamshalas and fairs on Kartik and Falgun Purnima and Vaishakh Sud 3.",
+  "best_time": "October to March",
+  "dress_code": "White clothes preferred. Remove footwear and leather items.",
+  "festivals": "Mahavir Jayanti, Paryushana, Kartik Purnima (major fair)",
+  "timing": "5:30 AM - 8:30 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest airport is Indira Gandhi International Airport, Delhi (120 km)",
+   "by_train": "🚆 Nearest railway station is Meerut City Railway Station (35 km)",
+   "by_bus": "🚌 Regular bus services from Meerut, Delhi, and other nearby cities",
+   "by_taxi": "🚕 Taxis available from Meerut, Delhi, and other nearby cities",
+   "local_tips": "💡 Hire a local guide or take a shared auto-rickshaw from Meerut to reach the temple"
+  },
+  "facilities": {
+   "toilets": "✅ Available",
+   "parking": "✅ Available for cars and buses",
+   "drinking_water": "✅ Free RO water",
+   "prasad": "✅ Available at the temple counter",
+   "cloak_room": "✅ Available for devotees",
+   "accommodation": "✅ Dharmshala with basic amenities",
+   "wheelchair": "⚠️ Limited accessibility",
+   "atm": "❌ Not available within the temple premises",
+   "medical": "⚠️ Basic first aid available",
+   "free_meals": "✅ Available for devotees"
+  },
+  "nearby_places": [
+   {
+    "name": "Digambar Jain Bada Mandir",
+    "type": "temple",
+    "distance": "0.5 km"
+   },
+   {
+    "name": "Jambudweep",
+    "type": "heritage",
+    "distance": "1 km"
+   },
+   {
+    "name": "Ashtapad Jain Temple",
+    "type": "temple",
+    "distance": "2 km"
+   }
+  ]
+ },
+ "hastinapur-temples": {
+  "_h": "1366tsy",
+  "name": "Hastinapur Temples",
+  "city": "Meerut",
+  "state": "Uttar Pradesh",
+  "deity": "Multiple/Other",
+  "type": "Mahabharata",
+  "description": "Hastinapur is a town in Meerut district, Uttar Pradesh, on the right bank of the Ganga, roughly 37 km from Meerut city. The Mahabharata and Puranas present it as the capital of the Kuru kingdom. Archaeologist B.B. Lal excavated the site in the early 1950s, work that examined the Painted Grey Ware sequence and was linked by some to Mahabharata traditions. Today the name covers a cluster of shrines rather than a single temple. Pandeshwar Temple, a Shiva shrine, is traditionally associated with the education of the Kauravas and Pandavas, and local tradition holds that Yudhishthira installed its linga. The nearby Karna Temple has a Shivling traditionally credited to Karna; the present temple building is new. Hastinapur is also a significant Jain pilgrimage centre, with the Digambar Jain Bada Mandir, the Ashtapad Teerth, Kailash Parvat and Jambudweep complexes, and Sikhs honour it as the birthplace of Bhai Dharam Singh, one of the Panj Pyare, with a gurdwara nearby at Saifpur Karamchandpur.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional attire",
+  "festivals": "Karthik Purnima, Navratri",
+  "timing": "6AM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Check nearest airport to Meerut",
+   "by_train": "🚆 Nearest railway station to Meerut",
+   "by_bus": "🚌 State transport buses available to Meerut",
+   "by_taxi": "🚕 Taxis and autos available from nearest town",
+   "local_tips": "💡 Visit during morning or evening darshan hours for best experience"
+  },
+  "facilities": {
+   "toilets": "⚠️ Basic facilities available at temple premises",
+   "parking": "✅ Parking available nearby",
+   "drinking_water": "✅ Drinking water available at temple",
+   "prasad": "✅ Prasad available at temple",
+   "cloak_room": "⚠️ Check with temple management",
+   "accommodation": "✅ Accommodation available in nearby town",
+   "wheelchair": "⚠️ Partial accessibility — contact temple for details",
+   "atm": "✅ ATM available in nearby market",
+   "medical": "✅ Medical facilities in nearby town",
+   "free_meals": "❌ No free meals — food available nearby"
+  },
+  "nearby_places": [
+   {
+    "name": "Jain Temple",
+    "type": "temple",
+    "distance": "1 km",
+    "description": "A beautiful Jain temple with intricate carvings and stunning architecture."
+   },
+   {
+    "name": "Bhainsali Temple",
+    "type": "temple",
+    "distance": "2 km",
+    "description": "A historic temple dedicated to Lord Shiva, known for its serene atmosphere and beautiful surroundings."
+   },
+   {
+    "name": "Meerut Cantonment",
+    "type": "neighborhood",
+    "distance": "3 km",
+    "description": "A large and well-planned neighborhood with a mix of residential and commercial areas."
+   },
+   {
+    "name": "Augarnath Temple",
+    "type": "temple",
+    "distance": "4 km",
+    "description": "A sacred temple dedicated to Lord Shiva, famous for its stunning architecture and beautiful gardens."
+   },
+   {
+    "name": "Suraj Kund Park",
+    "type": "park",
+    "distance": "5 km",
+    "description": "A scenic park with a large pond, walking trails, and plenty of greenery, perfect for a relaxing outing."
+   }
+  ]
+ },
+ "hatkeshwar-temple-vadodara": {
+  "_h": "1tz8ub9",
+  "name": "Hatkeshwar Temple Vadodara",
+  "city": "Vadnagar",
+  "state": "Gujarat",
+  "deity": "Shiva",
+  "type": "Shaiva",
+  "description": "Hatkeshwar Mahadev Temple stands just outside Vadnagar in Mehsana district, northern Gujarat, and is dedicated to Shiva as Hatkeshwar, the family deity of the Nagar Brahmin community. Gujarat Tourism describes it as a profusely carved 17th-century structure, whereas Wikipedia's Vadnagar article dates it to the 15th century; neither names a builder. The sanctum holds a Shiva linga said to be self-emerged (swayambhu). A large shikhara rises over the sanctum, approached through a spacious congregation hall, and the east-facing complex is enclosed by a high wall with three circular domes, a feature linked to Indo-Saracenic influence. The outer walls carry dense sculpture including the nine planets, regent deities, major Hindu gods, musicians, apsaras and episodes from the Ramayana and Mahabharata. The premises also include a Kashivishveshvara Shiva shrine described as ancient, a Swaminarayan temple and two Jain temples.",
+  "extended_description": "Citys most ancient Shiva temple. Hatkeshwar Mahadev on the Vishwamitri river bank. Revered for centuries.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Mahashivratri, Shravan",
+  "timing": "6AM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Ahmedabad Airport / Surat Airport / Rajkot Airport (50-250km from Vadodara). Taxi from airport to Vadodara: ₹1,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Vadodara Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Gujarat SRTC) connect Vadodara with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Vadodara railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Sursagar Lake",
+    "type": "lake/landmark",
+    "distance": "0.5 km",
+    "description": "A historic lake in the heart of Vadodara featuring a large statue of Lord Shiva in its center."
+   },
+   {
+    "name": "Khanderao Market",
+    "type": "market/architecture",
+    "distance": "1 km",
+    "description": "A grand, ornate market building known for its historical significance and bustling atmosphere."
+   },
+   {
+    "name": "Laxmi Vilas Palace",
+    "type": "palace/historical site",
+    "distance": "2.5 km",
+    "description": "An colossal Indo-Saracenic palace, four times the size of Buckingham Palace, serving as the residence of the Vadodara royal family."
+   },
+   {
+    "name": "Sayaji Baug (Kamati Baug)",
+    "type": "park/recreational",
+    "distance": "3 km",
+    "description": "A sprawling public park housing a zoo, museum, planetarium, and a floral clock, offering diverse attractions."
+   },
+   {
+    "name": "EME Temple (Dakshinamurty Temple)",
+    "type": "temple/architecture",
+    "distance": "4 km",
+    "description": "A unique temple managed by the Indian Army, renowned for its futuristic aluminum structure representing various religions."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "hayagriva-madhaba-temple-hajo": {
+  "_h": "tuwy8p",
+  "name": "Hayagriva Madhaba Temple Hajo",
+  "city": "Hajo",
+  "state": "Assam",
+  "deity": "Vishnu",
+  "type": "Vaishnava",
+  "description": "The Hayagriva Madhava Temple stands on Manikut (Monikut) hill at Hajo in Kamrup district, Assam, roughly 30 km west of Guwahati. It is dedicated to Vishnu in his horse-headed Hayagriva form. According to Wikipedia, the present stone structure was completed in 1583 under the Koch king Raghudeva Narayan, while local tradition holds that an earlier temple dated to the 10th century. A row of carved elephants runs along the base of the walls, and the outer walls carry reliefs of Vishnu's ten avatars and scenes from the Ramayana and Mahabharata. Doul, Bihu and Janmashtami are among the festivals observed. According to Wikipedia, some Buddhists from Bhutan and Tibet hold a belief that the Buddha died in Assam and regard the temple as part of their sacred geography; this is a regional belief, as the Buddha's parinirvana is traditionally placed at Kushinagar. Hajo also has the Powa Mecca shrine on Garurachal hill, a place of pilgrimage for Muslims.",
+  "extended_description": "Vishnu as horse-headed Hayagriva. Also a Buddhist pilgrimage — unique multi-faith site.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Buddha Purnima, Doul Utsav",
+  "timing": "7AM-6PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Lokpriya Gopinath Bordoloi Airport, Guwahati (15-50km from Hajo). Taxi from airport to Hajo: ₹400-1,500. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Hajo Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Assam SRTC) connect Hajo with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Hajo railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Hayagriva Madhaba Temple Pond",
+    "type": "nature",
+    "distance": "0.1 km",
+    "description": "A serene pond surrounded by the temple complex, ideal for a peaceful walk"
+   },
+   {
+    "name": "Manikarneswar Temple",
+    "type": "temple",
+    "distance": "0.5 km",
+    "description": "A ancient Shiva temple located near the Hayagriva Madhaba Temple, featuring beautiful architecture"
+   },
+   {
+    "name": "Joy Durga Temple",
+    "type": "temple",
+    "distance": "1 km",
+    "description": "A sacred temple dedicated to Goddess Durga, attracting devotees from across the region"
+   },
+   {
+    "name": "Hajo Market",
+    "type": "market",
+    "distance": "1.5 km",
+    "description": "A bustling marketplace where visitors can buy local handicrafts, souvenirs, and try street food"
+   },
+   {
+    "name": "Brahmaputa River",
+    "type": "nature",
+    "distance": "2 km",
+    "description": "The mighty river that flows near Hajo, offering stunning views and boat rides"
+   },
+   {
+    "name": "Poa Mecca Masjid",
+    "type": "heritage",
+    "distance": "2.5 km",
+    "description": "A historic mosque and pilgrimage site for Muslims, showcasing the region's diverse cultural heritage"
+   },
+   {
+    "name": "Kedarnath Temple",
+    "type": "temple",
+    "distance": "3 km",
+    "description": "A revered temple dedicated to Lord Shiva, situated on a hilltop with breathtaking views"
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Sahasranamarchana",
+    "description": "Recitation of the 1000 names of Lord Vishnu with flower offerings. One of the most auspicious Vaishnava rituals.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Wealth, prosperity, peace"
+   },
+   {
+    "name": "Ekadashi Pooja",
+    "description": "Special pooja performed on Ekadashi tithi dedicated to Vishnu. Fasting and special abhishek with tulsi.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Spiritual merit, liberation"
+   },
+   {
+    "name": "Tulsi Archana",
+    "description": "Offering of 108 tulsi leaves to Lord Vishnu — the most beloved offering to Vishnu.",
+    "price": "₹101 – ₹301",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and blessings"
+   }
+  ]
+ },
+ "hemkund-sahib": {
+  "_h": "1i1d5bg",
+  "name": "Hemkund Sahib",
+  "city": "Chamoli",
+  "state": "Uttarakhand",
+  "deity": "Guru Granth Sahib",
+  "type": "Sikh",
+  "description": "Hemkund Sahib is a Sikh gurdwara beside the glacial Hemkund (Lokpal) lake in Chamoli district, Uttarakhand, at about 4,329 metres, ringed by seven peaks. Sikh tradition connects it with Guru Gobind Singh, whose Bachittar Natak (1700) refers to a place of meditation called Hemkunt; some Sikh scholars read the term spiritually rather than as a physical site. Local villagers revered the lake as Lokpal before Sikh pilgrims came, and a Lakshman temple stands near the gurdwara. After research by Pandit Tara Singh Narotam and Bhai Vir Singh, Sant Sohan Singh identified the lake in the mid-1930s, and a small shrine was completed by about 1935 to 1936. Pilgrims usually travel from Govindghat on the Rishikesh-Badrinath road, walking to Ghangaria, the last settlement, and then climbing about 5 km to the lake. Snow closes the shrine in winter, so it receives pilgrims only from about late May or June to October.",
+  "best_time": "July to September",
+  "dress_code": "Cover head. Remove footwear. Warm clothing essential.",
+  "festivals": "Opening day (June), Closing day (October)",
+  "timing": "June to October only (closed in winter due to snow)",
+  "how_to_reach": {
+   "by_air": "✈️ Jolly Grant Airport, Dehradun (approximately 307 km from Hemkund Sahib)",
+   "by_train": "🚆 Rishikesh Railway Station (approximately 273 km from Hemkund Sahib) or Haridwar Railway Station (approximately 292 km from Hemkund Sahib)",
+   "by_bus": "🚌 Regular bus services available from Rishikesh, Haridwar, and Dehradun to Joshimath, from where one can take a taxi or trek to Hemkund Sahib",
+   "by_taxi": "🚕 Taxis available from Joshimath to Gobindghat, from where the trek begins",
+   "local_tips": "💡 The trek to Hemkund Sahib is approximately 19 km from Gobindghat and takes around 2 days to complete, with an overnight stay at Ghangaria. It is recommended to hire a guide or join a trekking group for a safe and enjoyable journey."
+  },
+  "facilities": {
+   "toilets": "✅ Available, but limited and basic",
+   "parking": "⚠️ Limited parking available at Gobindghat, from where the trek begins",
+   "drinking_water": "✅ Natural water sources and water pipes along the trek",
+   "prasad": "✅ Yes — Karah Parshad (sweet halwa) distributed free to all visitors",
+   "cloak_room": "⚠️ Limited cloak room facilities available",
+   "accommodation": "✅ Basic accommodation available at Gobindghat and Ghangaria in the form of lodges and dharamshalas",
+   "wheelchair": "❌ Not suitable for wheelchairs due to the high-altitude trek",
+   "atm": "⚠️ Limited ATM facilities available at Joshimath, before the trek begins",
+   "medical": "⚠️ Basic medical facilities available, but limited",
+   "free_meals": "✅ Yes — Free langar served to all. Daily during season — Hot khichdi and sabzi served to trekkers."
+  },
+  "nearby_places": [
+   {
+    "name": "Valley of Flowers",
+    "type": "nature",
+    "distance": "Approximately 3 km from Ghangaria"
+   },
+   {
+    "name": "Ghangaria",
+    "type": "default",
+    "distance": "Approximately 14 km from Hemkund Sahib"
+   },
+   {
+    "name": "Joshimath",
+    "type": "temple",
+    "distance": "Approximately 47 km from Hemkund Sahib"
+   }
+  ]
+ },
+ "hoysaleswara-temple": {
+  "_h": "141rb10",
+  "name": "Hoysaleswara Temple",
+  "city": "Hassan",
+  "state": "Karnataka",
+  "deity": "Shiva",
+  "type": "UNESCO",
+  "description": "The Hoysaleswara Temple stands at Halebidu in Hassan district, Karnataka, and is dedicated to Shiva. The Archaeological Survey of India describes it as an ornate dvikuta (twin-shrine) temple, built in 1121 CE and founded by Ketamalla Dandanayaka. Each shrine has a sanctum, vestibule, hall and porch, and the two are joined through a shared dance hall. The complex once had an enclosing wall with a grand southern gateway bearing a royal emblem. Wikipedia gives the work as begun around 1121 and completed in 1160, and says the twin sanctums are named Hoysaleswara, after the king, and Shantaleswara, after Queen Shantala Devi, so the chronology varies by source. According to Wikipedia, the temple was inscribed on the UNESCO World Heritage List in 2023 as part of the Sacred Ensembles of the Hoysalas, under cultural criteria i, ii and iv. The Archaeological Survey of India lists it among the monuments on its Must See pages.",
+  "extended_description": "12th century Hoysala masterpiece with most intricate sculptural work of any Indian temple. Called Louvre of India.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional preferred",
+  "festivals": "Mahashivratri",
+  "timing": "6AM-6PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Kempegowda International Airport, Bangalore / Mangalore Airport (80-250km from Hassan). Taxi from airport to Hassan: ₹2,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Hassan Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Karnataka SRTC) connect Hassan with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Hassan railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean ASI-maintained toilet blocks at entry. Free or ₹5 token.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Kedareshwara Temple, Halebidu",
+    "type": "temple",
+    "distance": "0.1 km",
+    "description": "Located adjacent to Hoysaleswara Temple, this smaller temple is also dedicated to Lord Shiva and showcases similar intricate Hoysala craftsmanship."
+   },
+   {
+    "name": "Jain Basadi Complex, Halebidu",
+    "type": "temple complex",
+    "distance": "1 km",
+    "description": "A group of three beautiful Jain temples, including the Parsvanatha Basadi, known for their polished black stone idols and exquisite carvings."
+   },
+   {
+    "name": "Archaeological Museum, Halebidu",
+    "type": "museum",
+    "distance": "0.5 km",
+    "description": "Situated near the main temples, this museum houses a collection of sculptures, inscriptions, and artifacts from the Hoysala period."
+   },
+   {
+    "name": "Chennakesava Temple, Belur",
+    "type": "temple",
+    "distance": "16 km",
+    "description": "A UNESCO World Heritage site candidate, this grand temple is famous for its elaborate carvings and architectural brilliance, dedicated to Lord Vishnu."
+   },
+   {
+    "name": "Yagachi Dam",
+    "type": "dam",
+    "distance": "28 km",
+    "description": "A serene reservoir ideal for water sports and picnics, offering picturesque views, especially during sunset."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "humcha-jain-temple": {
+  "_h": "1a0rhcw",
+  "name": "Humcha Jain Temple",
+  "city": "Shivamogga",
+  "state": "Karnataka",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Humcha, also spelled Hombuja, in Shivamogga district, Karnataka, is a Digambara Jain centre with several basadis (temples). According to Wikipedia, tradition credits Jinadatta Raya, founder of the Santara dynasty, with establishing it, and the place was a pilgrimage site from about the 8th century, enjoying royal patronage for a long period. Worship centres on the goddess Padmavati; her present temple was built by Vira Santara in 1061 CE and stands beside the lakki tree regarded as her abode. The Panchakuta Basadi, commissioned in 1077 CE by Chattaladevi, takes its name from five sanctums sharing a hall; three of its original images survive, of Neminatha, Shantinatha and Parshvanatha. Guddada Basadi is dedicated to Bahubali, and its date is given as 897 or 898 CE depending on the source. The complex is overseen by the Humcha Matha, whose Bhattaraka seat is one of the surviving seats of the tradition, and is protected by the Archaeological Survey of India.",
+  "extended_description": "Goddess Padmavathi Devi temple — one of Karnatakas most important Jain sites. Beautiful temple in forested hills.",
+  "best_time": "Year-round",
+  "dress_code": "White attire; leather banned",
+  "festivals": "Paryushan, Mahavir Jayanti",
+  "timing": "8AM-6PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Kempegowda International Airport, Bangalore / Mangalore Airport (80-250km from Shivamogga). Taxi from airport to Shivamogga: ₹2,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Shivamogga Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Karnataka SRTC) connect Shivamogga with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Shivamogga railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean, maintained toilets at temple entrance complex. Free for pilgrims.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Kundadri Hill",
+    "type": "jain temple / hill",
+    "distance": "20 km",
+    "description": "A scenic monolithic rock hill featuring a 17th-century Jain temple dedicated to Tirthankara Parshwanatha, offering panoramic views."
+   },
+   {
+    "name": "Kavaledurga Fort",
+    "type": "fort / hill",
+    "distance": "25 km",
+    "description": "Explore the ruins of a historic 9th-century hill fort, which requires a trek and rewards visitors with breathtaking vistas of the Western Ghats."
+   },
+   {
+    "name": "Thirthahalli",
+    "type": "town / river",
+    "distance": "30 km",
+    "description": "A picturesque riverside town on the banks of the Tunga River, known for its lush green landscapes and cultural heritage."
+   },
+   {
+    "name": "Agumbe",
+    "type": "hill station / nature",
+    "distance": "35 km",
+    "description": "Often called the 'Cherrapunji of the South,' Agumbe is famous for its dense rainforests, stunning sunsets, and rich biodiversity."
+   },
+   {
+    "name": "Achakanya Falls",
+    "type": "waterfall",
+    "distance": "35 km",
+    "description": "A beautiful and relatively secluded waterfall formed by the Tunga River near Thirthahalli, perfect for a peaceful natural escape."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "hutheesing-jain-temple-ahmedabad": {
+  "_h": "1sfsof4",
+  "name": "Hutheesing Jain Temple Ahmedabad",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "The Hutheesing Jain Temple, also called Hathisingh Derasar, is a white marble Shvetambara Jain temple outside Delhi Darwaza in Shahibaug, Ahmedabad. Its main sanctuary is dedicated to Dharmanatha, the 15th Tirthankara. It was completed in 1848. Hathisinh Kesarisinh, an Ahmedabad businessman, began it partly to give work to artisans in a famine; he died during construction and his wife, Harkunvar, completed it. The work is attributed to Premchand Salat. A pillared cloister around the courtyard holds 52 subsidiary shrines with marble images, and a Manastambha tower with a Mahavira statue stands in front. The temple is known for its rainwater harvesting arrangement, and Ahmedabad's municipal heritage page describes it as the largest Jain temple in the city.",
+  "extended_description": "Magnificent 19th century white marble temple. Dharmanath (15th Tirthankara) enshrined. 52 shrines within complex.",
+  "best_time": "Year-round",
+  "dress_code": "White attire; no leather; no photography",
+  "festivals": "Mahavir Jayanti, Paryushan",
+  "timing": "6AM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Ahmedabad Airport / Surat Airport / Rajkot Airport (50-250km from Ahmedabad). Taxi from airport to Ahmedabad: ₹1,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Ahmedabad Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Gujarat SRTC) connect Ahmedabad with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Ahmedabad railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean, maintained toilets at temple entrance complex. Free for pilgrims.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Swaminarayan Temple",
+    "type": "temple",
+    "distance": "1.5 km",
+    "description": "A beautiful temple dedicated to Lord Swaminarayan with intricate carvings and architecture"
+   },
+   {
+    "name": "Lal Darwaza",
+    "type": "heritage",
+    "distance": "2.5 km",
+    "description": "A historic gateway built in 1411 by Sultan Ahmad Shah, marking the eastern entrance to the old city"
+   },
+   {
+    "name": "Parimal Garden",
+    "type": "nature",
+    "distance": "2 km",
+    "description": "A picturesque garden with walking trails, lakes, and lush greenery, ideal for relaxation"
+   },
+   {
+    "name": "Law Garden",
+    "type": "market",
+    "distance": "1 km",
+    "description": "A popular marketplace for handicrafts, clothing, and street food, surrounded by beautiful gardens"
+   },
+   {
+    "name": "Hridaya Kunj",
+    "type": "ashram",
+    "distance": "3 km",
+    "description": "The ashram of Mahatma Gandhi, showcasing his life and teachings through exhibits and a peaceful atmosphere"
+   },
+   {
+    "name": "Agasiye Pipe Restaurant",
+    "type": "food",
+    "distance": "2 km",
+    "description": "A popular restaurant serving traditional Gujarati cuisine, especially known for its thalis and snacks"
+   },
+   {
+    "name": "Vaishnodevi Temple",
+    "type": "temple",
+    "distance": "4 km",
+    "description": "A temple dedicated to Goddess Vaishnodevi, attracting devotees from all over the city"
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "indraprastha-purana-qila": {
+  "_h": "1scy7m8",
+  "name": "Indraprastha (Purana Qila)",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "deity": "Multiple/Other",
+  "type": "Mahabharata",
+  "description": "Purana Qila, the Old Fort, in central Delhi is a 16th-century citadel that tradition links with Indraprastha, the Pandava capital of the Mahabharata. The fort itself is historically documented: the Delhi government's heritage portal says Humayun founded it in 1533 as the inner citadel of his city Din-Panah, and Sher Shah Suri, who took it in 1540, renamed it Shergarh and built the Qila-i-Kuhna mosque and Sher Mandal. Archaeological Survey of India excavations, first led by B.B. Lal in 1954-55, found Painted Grey Ware in deeper levels of the mound. Lal and some ASI officials connect this pottery with the Mahabharata period, though Vasant Swarnkar, superintending archaeologist of the ASI's Delhi Circle, has said that the pottery from the 1954 dig was not found in a stratified deposit, so the identification with Indraprastha remains a hypothesis rather than an established fact. Excavations also revealed a long sequence of occupation from the Mauryan to Mughal periods.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Comfortable heritage site attire",
+  "festivals": "Navratri, Heritage walks",
+  "timing": "Sunrise to Sunset",
+  "how_to_reach": {
+   "by_air": "✈️ Check nearest airport to New Delhi",
+   "by_train": "🚆 Nearest railway station to New Delhi",
+   "by_bus": "🚌 State transport buses available to New Delhi",
+   "by_taxi": "🚕 Taxis and autos available from nearest town",
+   "local_tips": "💡 Visit during morning or evening darshan hours for best experience"
+  },
+  "facilities": {
+   "toilets": "⚠️ Basic facilities available at temple premises",
+   "parking": "✅ Parking available nearby",
+   "drinking_water": "✅ Drinking water available at temple",
+   "prasad": "✅ Prasad available at temple",
+   "cloak_room": "⚠️ Check with temple management",
+   "accommodation": "✅ Accommodation available in nearby town",
+   "wheelchair": "⚠️ Partial accessibility — contact temple for details",
+   "atm": "✅ ATM available in nearby market",
+   "medical": "✅ Medical facilities in nearby town",
+   "free_meals": "❌ No free meals — food available nearby"
+  },
+  "nearby_places": [
+   {
+    "name": "India Gate",
+    "type": "war memorial",
+    "distance": "3 km",
+    "description": "India Gate is a war memorial that commemorates the soldiers of the British Indian Army who died in World War I."
+   },
+   {
+    "name": "National Zoological Park",
+    "type": "zoo",
+    "distance": "2 km",
+    "description": "National Zoological Park is a zoo that houses over 1,700 animals from around the world, including rare and endangered species."
+   },
+   {
+    "name": "Humayun's Tomb",
+    "type": "historical monument",
+    "distance": "4 km",
+    "description": "Humayun's Tomb is a UNESCO World Heritage Site and the tomb of Mughal Emperor Humayun, known for its stunning architecture and beautiful gardens."
+   },
+   {
+    "name": "Siri Fort",
+    "type": "historical fort",
+    "distance": "5 km",
+    "description": "Siri Fort is a 14th-century fort that was built by Alauddin Khalji, and now serves as a popular spot for cultural events and performances."
+   },
+   {
+    "name": "Pragati Maidan",
+    "type": "exhibition ground",
+    "distance": "2 km",
+    "description": "Pragati Maidan is a large exhibition ground that hosts various trade fairs, exhibitions, and events throughout the year, showcasing Indian culture and industry."
+   }
+  ]
+ },
+ "irinjalakuda-koodalmanikyam-temple": {
+  "_h": "1jzmkpa",
+  "name": "Irinjalakuda Koodalmanikyam Temple",
+  "city": "Thrissur",
+  "state": "Kerala",
+  "deity": "Multiple/Other",
+  "type": "Unusual",
+  "description": "Koodalmanikyam Temple is in Irinjalakuda, Thrissur district, Kerala. The presiding image is a four-armed form of Vishnu, generally believed to represent Bharata, brother of Rama, and worshipped as Sangameswara; the temple's own website explains the name Koodalmanikyam as the Malayalam rendering of that title. By tradition it belongs to the four-temple Nalambalam circuit, with Rama at Thriprayar, Lakshmana at Moozhikulam and Shatrughna at Payammal, which devotees visit together, especially in the month of Karkidakam. The earliest record is a stone inscription of the Chera king Sthanu Ravi, dated 854/55 CE, noting a land grant. The ten-acre walled complex has an eastern gopuram, a circular sanctum with a copper-plated roof and a Koothambalam, the temple theatre. According to Wikipedia, its customs differ from most Kerala temples, with three daily pujas and offerings limited to lotus, tulasi and thechi. The main annual festival is held in the month of Medam (April-May). Since 1971 a Government of Kerala-appointed committee, chaired by the Thrissur District Collector, has managed the temple through the Koodalmanikyam Devaswom.",
+  "extended_description": "Only temple in Kerala dedicated to Bharata (Rams brother). Unique in all of India. Ancient lineage.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional Kerala attire",
+  "festivals": "Karkidaka Ramayana",
+  "timing": "5AM-11:30AM, 5PM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Cochin International Airport / Thiruvananthapuram Airport / Calicut Airport (50-150km from Thrissur). Taxi from airport to Thrissur: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Thrissur Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Kerala SRTC) connect Thrissur with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Thrissur railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Kerala Tourism KTDC hotels nearby. Private homestays in the area.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Irinjalakuda Railway Station",
+    "type": "railway station",
+    "distance": "2 km",
+    "description": "A major railway station in Thrissur district, providing easy access to the temple."
+   },
+   {
+    "name": "Koodalmanikyam Temple Tank",
+    "type": "temple tank",
+    "distance": "0.5 km",
+    "description": "A sacred tank located near the temple, considered holy by devotees."
+   },
+   {
+    "name": "Nellikunnu Village",
+    "type": "village",
+    "distance": "4 km",
+    "description": "A small village surrounded by lush green fields and coconut groves, offering a serene atmosphere."
+   },
+   {
+    "name": "Irinjalakuda Town",
+    "type": "town",
+    "distance": "3 km",
+    "description": "A bustling town with shops, restaurants, and other amenities, catering to the needs of locals and tourists."
+   },
+   {
+    "name": "Chettiyangadi Bridge",
+    "type": "bridge",
+    "distance": "6 km",
+    "description": "A bridge over the Chalakudy River, connecting Irinjalakuda to other parts of Thrissur district."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "iskcon-juhu-mumbai": {
+  "_h": "g4u0op",
+  "name": "ISKCON Sri Sri Radha Rasabihari Temple, Juhu",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "deity": "Krishna",
+  "type": "Vaishnava",
+  "description": "ISKCON Juhu, also known as Hare Krishna Land, is a Krishna temple complex near Juhu beach in Mumbai. Its principal deities are Sri Sri Radha Rasabihari, Sri Sri Gaura-Nitai and Sri Sri Sita Rama Laxman Hanuman, which the temple says A.C. Bhaktivedanta Swami Prabhupada installed himself. The site says Prabhupada acquired the land in the early 1970s, when the area was remote, and that the Radha Rasabihari deities were first kept in a modest shed before the complex opened in 1978. The four-acre grounds have a marble temple, an auditorium, a restaurant and a guest house. The temple's website also hosts daily darshan and live-stream pages, and offers donation and seva options.",
+  "best_time": "Janmashtami (Aug–Sep)",
+  "dress_code": "Modest attire",
+  "festivals": "Janmashtami, Radhashtami, Govardhan Puja",
+  "timing": "4:30 AM – 1:00 PM, 4:00 PM – 9:00 PM",
+  "how_to_reach": {
+   "air": "CSMI Airport ~5 km",
+   "rail": "Vile Parle / Andheri ~3 km",
+   "road": "Hare Krishna Land, Juhu",
+   "nearest": "Vile Parle station"
+  },
+  "facilities": {
+   "restaurant": "Govinda's vegetarian restaurant",
+   "parking": "Available",
+   "prasad": "Prasad counter",
+   "footwear": "Cloakroom"
+  },
+  "nearby_places": [
+   "Juhu Beach",
+   "Prithvi Theatre",
+   "Vile Parle"
+  ],
+  "poojas": [
+   {
+    "name": "Sandhya Aarti",
+    "description": "Evening kirtan and aarti before the deities of Radha-Rasabihari.",
+    "is_famous": true,
+    "best_for": "devotion"
+   }
+  ]
+ },
+ "iskcon-temple-bangalore": {
+  "_h": "u92e9q",
+  "name": "Iskcon Temple Bangalore",
+  "city": "Bangalore",
+  "state": "Karnataka",
+  "deity": "Krishna",
+  "type": "Vaishnava",
+  "description": "ISKCON Bangalore, formally the ISKCON Sri Radha Krishna Temple, stands on Hare Krishna Hill, Chord Road, Rajajinagar, north Bengaluru. It follows the Gaudiya Vaishnava tradition associated with A. C. Bhaktivedanta Swami Prabhupada, and its principal deities are Sri Sri Radha Krishnachandra. According to Wikipedia, the temple was inaugurated in May 1997 by then President Shankar Dayal Sharma and has six shrines, among them Krishna-Balarama, Nitai-Gauranga, Srinivasa Govinda, Prahlada Narasimha and Srila Prabhupada. A gold-plated flagpost and kalash crown the Hindu-style complex. The society publishes daily darshan and temple schedules on its website, and festivals such as Janmashtami are marked with extended darshan. According to Wikipedia, the Akshaya Patra mid-day meal programme was set up in 2000 by people associated with the temple. The society also lists a second temple at Vaikuntha Hill on Kanakapura Road. In a judgment of 16 May 2025 the Supreme Court held that ISKCON Bangalore is a separate society registered in Karnataka and the owner of the Hare Krishna Hill temple, not a branch of ISKCON Mumbai; review petitions filed by ISKCON Mumbai were reported in November 2025 to have drawn a split decision and been referred to the Chief Justice of India.",
+  "extended_description": "Sri Radha Krishna Mandir — one of the worlds largest ISKCON temples. Glittering interiors. Govinda restaurant.",
+  "best_time": "Year-round",
+  "dress_code": "Modest attire",
+  "festivals": "Janmashtami, Ratha Yatra",
+  "timing": "Hare Krishna Hill: darshan opens 7:15 AM (Shringara Darshana Arati); Rajbhog Arati 12:30 PM; altar doors reopen 4:15 PM (Dhupa Arati); Sandhya Arati 7:00 PM; Shayana Arati 8:15 PM, darshan closes after it. Mangala Arati 4:30 AM. Exact closing clock time and midday closure not published.",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Kempegowda International Airport, Bangalore / Mangalore Airport (80-250km from Bangalore). Taxi from airport to Bangalore: ₹2,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Bangalore Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Karnataka SRTC) connect Bangalore with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Bangalore railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Lalbagh Botanical Garden",
+    "type": "park",
+    "distance": "4 km",
+    "description": "Lalbagh Botanical Garden is a beautiful garden with a stunning glasshouse and a variety of plant species."
+   },
+   {
+    "name": "Tipu Sultan's Summer Palace",
+    "type": "historic site",
+    "distance": "5 km",
+    "description": "Tipu Sultan's Summer Palace is a historic palace that showcases the architectural style of the 18th century."
+   },
+   {
+    "name": "Bangalore Fort",
+    "type": "historic site",
+    "distance": "6 km",
+    "description": "Bangalore Fort is a historic fort that dates back to the 16th century and offers a glimpse into the city's rich history."
+   },
+   {
+    "name": "Cubbon Park",
+    "type": "park",
+    "distance": "7 km",
+    "description": "Cubbon Park is a large public park that offers a peaceful escape from the city's chaos and features several walking trails and gardens."
+   },
+   {
+    "name": "Visvesvaraya Industrial and Technological Museum",
+    "type": "museum",
+    "distance": "8 km",
+    "description": "Visvesvaraya Industrial and Technological Museum is a museum that showcases the country's industrial and technological advancements."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Panchamrit Abhishek",
+    "description": "Bathing the deity with five sacred substances — milk, curd, honey, ghee and sugar — amidst Vedic chanting and bhajans.",
+    "price": "₹501 – ₹3,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Love, devotion, blessings"
+   },
+   {
+    "name": "Janmashtami Pooja",
+    "description": "Special midnight pooja on Krishna's birthday. Highly auspicious throughout the year as a special pooja.",
+    "price": "₹251 – ₹1,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "Devotion, joy, children's wellbeing"
+   },
+   {
+    "name": "Madhura Bhog Seva",
+    "description": "Offering of 56 food items (Chhappan Bhog) or a smaller sweet offering to Lord Krishna.",
+    "price": "₹301 – ₹2,100",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Gratitude, abundance"
+   }
+  ]
+ },
+ "iskcon-temple-delhi": {
+  "_h": "1y7e2tc",
+  "name": "ISKCON Temple Delhi",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "deity": "Krishna",
+  "type": "Vaishnava",
+  "description": "ISKCON Delhi, formally the Sri Sri Radha Parthasarathi Mandir, is a Vaishnava temple of the International Society for Krishna Consciousness on Hare Krishna Hills in East of Kailash, South Delhi, near Nehru Place. Its presiding deities are Sri Sri Radha Parthasarathi. Architect Achyut Kanvinde agreed in 1993 to design the complex, and it was inaugurated on 5 April 1998 by then Prime Minister Atal Bihari Vajpayee. Alongside the sanctum, the campus includes the Glory of India Vedic Cultural Centre, which uses multimedia presentations to retell the Bhagavad Gita, Mahabharata, Ramayana and Bhagavata Purana. According to Wikipedia, it also displays a very large printed edition of the Bhagavad Gita unveiled in 2019. The temple's website lists a daily schedule of aarti, beginning with Mangala Aarti before dawn, and a Srimad Bhagavatam class each morning.",
+  "extended_description": "Modern Hare Krishna temple on East of Kailash hills. Magnificent interiors. Daily kirtan and prasadam.",
+  "best_time": "Year-round",
+  "dress_code": "Modest attire",
+  "festivals": "Janmashtami, Radhashtami",
+  "timing": "Open daily 4:30 AM - 9:00 PM; sanctum closed for rest 1:00 PM - 4:00 PM; Mangala Aarti 4:30 AM, Sringar 7:15 AM, Raj Bhog 12:30 PM, Dhup 4:15 PM, Sandhya 7:00 PM, Shayana 8:30 PM. Mangala and Sandhya timings shift ~30 min between summer and winter; festival days follow a special schedule (temple office 011-2623-5133).",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Indira Gandhi International Airport, Delhi (15-35km from New Delhi). Taxi from airport to New Delhi: ₹400-800. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: New Delhi Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Delhi SRTC) connect New Delhi with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From New Delhi railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Lotus Temple",
+    "type": "temple",
+    "distance": "1.5 km",
+    "description": "A stunning modern architectural marvel shaped like a lotus flower, dedicated to the Baháʼí faith."
+   },
+   {
+    "name": "Kalkaji Mandir",
+    "type": "temple",
+    "distance": "0.8 km",
+    "description": "An ancient and revered Hindu temple dedicated to the Goddess Kali, attracting numerous devotees."
+   },
+   {
+    "name": "Nehru Place Market",
+    "type": "market",
+    "distance": "1.2 km",
+    "description": "A bustling commercial hub known as one of Asia's largest IT hardware markets, also offering food and other goods."
+   },
+   {
+    "name": "Greater Kailash M Block Market",
+    "type": "market",
+    "distance": "2.5 km",
+    "description": "A popular upscale market precinct in South Delhi, offering a wide array of fashion boutiques, cafes, and restaurants."
+   },
+   {
+    "name": "CR Park Market (Chittaranjan Park Market)",
+    "type": "market",
+    "distance": "3.5 km",
+    "description": "A vibrant Bengali cultural hub known for its authentic Bengali cuisine, sweets, and traditional shops."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Panchamrit Abhishek",
+    "description": "Bathing the deity with five sacred substances — milk, curd, honey, ghee and sugar — amidst Vedic chanting and bhajans.",
+    "price": "₹501 – ₹3,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Love, devotion, blessings"
+   },
+   {
+    "name": "Janmashtami Pooja",
+    "description": "Special midnight pooja on Krishna's birthday. Highly auspicious throughout the year as a special pooja.",
+    "price": "₹251 – ₹1,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "Devotion, joy, children's wellbeing"
+   },
+   {
+    "name": "Madhura Bhog Seva",
+    "description": "Offering of 56 food items (Chhappan Bhog) or a smaller sweet offering to Lord Krishna.",
+    "price": "₹301 – ₹2,100",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Gratitude, abundance"
+   }
+  ]
+ },
+ "jagannath-temple-ahmedabad": {
+  "_h": "dspxbp",
+  "name": "Jagannath Temple, Jamalpur, Ahmedabad",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "deity": "Jagannath (with Balarama and Subhadra)",
+  "type": "Vaishnava",
+  "description": "Shree Jagannathji Mandir stands at Jamalpur Darwaja in Ahmedabad and is dedicated to Jagannath, with Balarama and Subhadra. According to the temple's own history page, the site was once forest beside the Sabarmati where the ascetic Hanumandasji installed an image of Maruti. His successor Sarangdasji is said to have received a vision after visiting Puri, instructing him to install Jagannath, Baldevji and Subhadraji, and the shrine became a Jagannath temple. The history page places the site's origins about 460 years ago. The same page describes a gaushala and a renovation of the complex between 1996 and 2000. The temple is best known for Ahmedabad's Rath Yatra, which it says Mahant Narsinhdasji began in 1878 and which is held on Ashadha Shukla Dwitiya. The procession, preceded by a ritual route-cleaning by the Gujarat Chief Minister, covers about 14 km and is celebrated as a public festival of Gujarat.",
+  "how_to_reach": {
+   "by_air": "Ahmedabad airport, about 10 km away.",
+   "by_train": "Ahmedabad railway station, about 4 km away.",
+   "by_road": "In Jamalpur, Ahmedabad (address Jamalpur Darwaja, Ahmedabad 380022), beside the Sabarmati river; Ahmedabad bus stand about 2 km away."
+  }
+ }
+}

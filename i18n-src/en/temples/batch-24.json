@@ -1,0 +1,1157 @@
+{
+ "shankheshwar-parshwanath-temple": {
+  "_h": "pl4tsq",
+  "name": "Shankheshwar Parshwanath Temple",
+  "city": "Patan",
+  "state": "Gujarat",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Shankheshwar is a town in Patan district of Gujarat, and its Jain temple stands in the middle of the town on the bank of the Rupen river. It is a Shvetambara Jain pilgrimage site dedicated to Parshvanatha, whose main image is a white marble figure about 182 cm tall in the seated lotus posture. Wikipedia reports a tradition tying the site to the ancient settlement Shankhapur and records rebuilding and renovation episodes in the 11th to 13th centuries, with the present temple built in 1811. The complex has an assembly hall, several courtyards and many subsidiary shrines, plus facilities for pilgrims such as a dining hall. Large gatherings occur on the Posh Dashami day and at Diwali.",
+  "extended_description": "One of Gujarats most important Jain pilgrimages. Parshwanath (23rd Tirthankara) enshrined. Annual mela draws 10 lakh pilgrims.",
+  "best_time": "Year-round",
+  "dress_code": "White attire; leather banned",
+  "festivals": "Paryushan, Shravana Shukla Panchami",
+  "timing": "5AM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Ahmedabad Airport / Surat Airport / Rajkot Airport (50-250km from Patan). Taxi from airport to Patan: ₹1,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Patan Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Gujarat SRTC) connect Patan with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Patan railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean, maintained toilets at temple entrance complex. Free for pilgrims.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Rani ki Vav",
+    "type": "stepwell",
+    "distance": "48 km",
+    "description": "This intricately carved UNESCO World Heritage site is a magnificent 11th-century stepwell adorned with sculptures depicting gods and goddesses."
+   },
+   {
+    "name": "Modhera Sun Temple",
+    "type": "ancient temple",
+    "distance": "67 km",
+    "description": "Dedicated to the Sun God, this stunning 11th-century temple complex is renowned for its intricate carvings and unique architecture."
+   },
+   {
+    "name": "Bahucharaji Mata Temple",
+    "type": "hindu temple",
+    "distance": "42 km",
+    "description": "A prominent Hindu pilgrimage site, this temple is dedicated to Bahuchara Mata, a form of the Hindu goddess Durga."
+   },
+   {
+    "name": "Patan Patola House",
+    "type": "textile workshop & museum",
+    "distance": "48 km",
+    "description": "Witness the intricate process of creating the world-famous double ikat Patola sarees, known for their vibrant colors and complex patterns."
+   },
+   {
+    "name": "Sahastralinga Talav",
+    "type": "historical lake",
+    "distance": "47 km",
+    "description": "This ancient artificial lake, built by Sidhraj Jaisinh, was once an important water reservoir adorned with numerous Shiva shrines."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "shanta-durga-temple": {
+  "_h": "1d7ta67",
+  "name": "Shanta Durga Temple",
+  "city": "South Goa",
+  "state": "Goa",
+  "deity": "Durga/Shakti",
+  "type": "Shakti",
+  "description": "Shree Shantadurga Temple stands at the foot of a hill in Kavale (Kavlem) village, Ponda taluka, Goa, about 30 km from Panaji. The goddess Shantadurga, affectionately called Santeri, is worshipped as a peacemaker; local legend says she settled a fierce quarrel between Vishnu and Shiva, and she is shown holding a serpent in each hand for the two gods. She is the family deity of many Goud Saraswat Brahmin families. According to Wikipedia, the original shrine at Quelossim in Salcete was destroyed by the Portuguese in the 1560s, after which the image was moved to Kavlem, where a small laterite shrine was first built. The present temple was raised under Shahu of Satara, with a foundation laid in 1730 and completion in 1738, and it was renovated in 1966. The complex has a pyramidal roof with a dome, a lamp tower, a large tank and guest houses on its sides. The annual Jatrotsav is held in the month of Magh, and Navaratri is also observed.",
+  "extended_description": "Goddess who pacified Shiva-Vishnu war. Baroque-influenced architecture. Most important for Goan Saraswats.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional attire",
+  "festivals": "Navratri, Diwali",
+  "timing": "6AM-10PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Dabolim Airport (South Goa) / Mopa Airport (North Goa) (20-60km from South Goa). Taxi from airport to South Goa: ₹600-1,500. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: South Goa Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Goa SRTC) connect South Goa with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From South Goa railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Colva Beach",
+    "type": "beach",
+    "distance": "6 km",
+    "description": "Colva Beach is a popular destination known for its white sand and crystal-clear waters."
+   },
+   {
+    "name": "Benaulim Beach",
+    "type": "beach",
+    "distance": "7 km",
+    "description": "Benaulim Beach is a serene and tranquil destination with a picturesque landscape."
+   },
+   {
+    "name": "Madgaon Railway Station",
+    "type": "railway station",
+    "distance": "8 km",
+    "description": "Madgaon Railway Station is a major transportation hub connecting Goa to other parts of India."
+   },
+   {
+    "name": "Margao Market",
+    "type": "market",
+    "distance": "9 km",
+    "description": "Margao Market is a bustling marketplace where visitors can find a variety of local goods and souvenirs."
+   },
+   {
+    "name": "Bhagwan Mahaveer Sanctuary",
+    "type": "wildlife sanctuary",
+    "distance": "15 km",
+    "description": "Bhagwan Mahaveer Sanctuary is a protected area home to a diverse range of flora and fauna."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "shikari-devi-temple": {
+  "_h": "trsqg",
+  "name": "Shikari Devi Temple",
+  "city": "Mandi",
+  "state": "Himachal Pradesh",
+  "deity": "Durga/Shakti",
+  "type": "Shakti",
+  "description": "Shikari Devi Temple sits on Shikari Peak in the Shikari Devi Sanctuary above Janjehli and Karsog, in Mandi district, Himachal Pradesh. Wikipedia gives its elevation as about 3,330 m, while the Mandi district site says about 3,359 m. The goddess, identified with Durga, is known as Shikari Devi; local lore links the name to hunters who sought her blessing before entering the forest. The shrine is reached by a steep forest road of roughly 18 km from Janjehli, followed by a climb on steps; road condition varies, so check locally before travelling. The shrine has no roof. Local tradition holds that attempts to cover it have not lasted and that the goddess prefers the open sky; locals also say snow does not settle inside the enclosure in winter. Its origin is attributed by tradition to the Pandavas during their exile, and in another belief to the sage Markandeya, who is said to have meditated here. Large crowds gather during Navratri, in both spring and autumn.",
+  "extended_description": "Open-air shrine at 11,000 feet in Shikari forest. No roof — goddess prefers open sky. Ancient hunting goddess.",
+  "best_time": "Jun-Oct",
+  "dress_code": "Traditional attire; trekking gear",
+  "festivals": "Navratri",
+  "timing": "Seasonal Jun-Oct",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Gaggal Airport Dharamsala / Shimla Airport (small) (20-100km from Mandi). Taxi from airport to Mandi: ₹500-3,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Mandi Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Himachal Pradesh SRTC) connect Mandi with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Mandi railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at base and near summit. Charged ₹5-10. Carry your own tissue/water.",
+   "parking": "✅ Parking at base of hill. Take cable car or walk up. ₹20-50/vehicle.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Limited or No — Hilltop/cave location requires physical ability. Assistance available.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Jalori Pass",
+    "type": "mountain pass",
+    "distance": "12 km",
+    "description": "Jalori Pass is a high-altitude mountain pass that offers breathtaking views of the surrounding Himalayan landscape."
+   },
+   {
+    "name": "Seruvalsar Lake",
+    "type": "lake",
+    "distance": "8 km",
+    "description": "Seruvalsar Lake is a pristine and tranquil lake surrounded by lush green forests and towering mountains."
+   },
+   {
+    "name": "Tirthan Valley",
+    "type": "valley",
+    "distance": "20 km",
+    "description": "Tirthan Valley is a picturesque valley known for its stunning natural beauty, trekking trails, and serene atmosphere."
+   },
+   {
+    "name": "Shrikhand Mahadev",
+    "type": "mountain peak",
+    "distance": "35 km",
+    "description": "Shrikhand Mahadev is a sacred mountain peak that attracts pilgrims and adventure seekers with its challenging trek and breathtaking views."
+   },
+   {
+    "name": "Janjehli",
+    "type": "village",
+    "distance": "45 km",
+    "description": "Janjehli is a quaint and charming village that offers a glimpse into traditional Himachali culture and lifestyle."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "shila-devi-temple-amber": {
+  "_h": "1yvzaqd",
+  "name": "Shila Devi Temple Amber",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "deity": "Durga/Shakti",
+  "type": "Shakti",
+  "description": "Shila Devi is a form of the goddess Durga, worshipped in a Shakta temple at Amer Fort near Jaipur and counted among the region's prominent Shakti shrines. The image is carved from stone, which gives the deity her name. According to tradition, Maharaja Man Singh I was blessed by the goddess in a dream and brought a stone slab from eastern Bengal; the slab was then carved into the image. Sources disagree on the founding date, giving 1580 and 1604. The Devasthan Department describes carved pillars and panels, a sanctum with four verandahs, and regular recitation of the Durga Saptashati. Special worship is held during Navaratri in Ashwin and Chaitra, when the temple draws large numbers of devotees.",
+  "extended_description": "Goddess Shila Devi enshrined inside Amber Fort. Brought by Raja Man Singh from Bengal. Powerful Shakti site.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Navratri, Dussehra",
+  "timing": "6AM-12PM, 4PM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Jaipur Airport / Udaipur Airport / Jodhpur Airport (80-250km from Jaipur). Taxi from airport to Jaipur: ₹2,000-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Jaipur Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Rajasthan SRTC) connect Jaipur with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Jaipur railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Rajasthan Tourism RTDC and private hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Amer Fort (Amber Fort)",
+    "type": "fort",
+    "distance": "0 km",
+    "description": "A magnificent hill fort and palace complex, famous for its artistic Hindu style architecture and historical significance, where Shila Devi Temple is located."
+   },
+   {
+    "name": "Jaigarh Fort",
+    "type": "fort",
+    "distance": "~1.5 km",
+    "description": "Perched above Amer Fort, this fort is renowned for its well-preserved military architecture and houses the colossal Jaivana cannon."
+   },
+   {
+    "name": "Panna Meena ka Kund",
+    "type": "stepwell",
+    "distance": "~0.5 km",
+    "description": "An ancient, geometrically stunning stepwell offering a serene escape and a marvel of traditional Indian engineering near Amer Fort."
+   },
+   {
+    "name": "Kanak Vrindavan Garden",
+    "type": "garden",
+    "distance": "~2 km",
+    "description": "A picturesque royal garden complex with fountains and temples, situated at the base of Nahargarh Hill on the way to Amer Fort."
+   },
+   {
+    "name": "Nahargarh Fort",
+    "type": "fort",
+    "distance": "~7 km",
+    "description": "Known for its splendid panoramic views of Jaipur city, this fort was built for defense and served as a royal retreat."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "shirdi-sai-baba-samadhi": {
+  "_h": "1d3bxvr",
+  "name": "Shirdi Sai Baba Samadhi",
+  "city": "Shirdi",
+  "state": "Maharashtra",
+  "deity": "Multiple/Other",
+  "type": "Sai Dharma",
+  "description": "The Samadhi Mandir at Shirdi, in Maharashtra, is the central shrine devoted to Sai Baba, whose teaching the trust's site sums up as \"Sabka Malik Ek\" (one God is master of all). It stands within a temple complex that also includes Dwarkamai, Gurusthan and Chavadi, and the trust's programme includes a dhuni pooja at Dwarkamai. The programme published by the trust includes a morning aarti, an afternoon Pothi reading, evening devotional songs and a closing Shej Aarti at 10 PM. Shri Sai Baba Sansthan Trust, Shirdi describes itself as the governing and administrative body of the Samadhi temple and the other temples on the premises, and also runs a hospital, a blood bank, colleges and a prasadalaya (meal service) for visitors.",
+  "extended_description": "Shirdi Sai Baba Samadhi is the holiest shrine of Sai Baba — a saint revered equally by Hindus and Muslims. Sai Baba lived in Shirdi for 60 years before taking samadhi in 1918. The Samadhi Mandir houses his marble tomb (samadhi). Daily schedule: Kakad Aarti at 5:15AM, Madhyan Aarti at 12:00PM, Dhoop Aarti at 7PM, Shej Aarti at 10PM. Udi (sacred ash) prasad is distributed after each aarti. The shrine is managed by Shirdi Sai Baba Sansthan Trust which collects ₹1,100+ crore annually. The sacred complex includes Dwarkamai (where Sai lived), Chavadi and Lendi Garden — visit all three. Dress code is modest. The Sansthan runs schools, hospital and provides extraordinary free services.",
+  "best_time": "Year-round",
+  "dress_code": "Modest attire; footwear removed",
+  "festivals": "Ram Navami, Vijayadashami, Guru Purnima",
+  "timing": "Darshan queue opens 6:00 AM to 9:30 PM per Sansthan FAQ; Kakad Aarti 5:15 AM, Madhyan Aarti 12 noon, Dhoop Aarti at sunset, Shej Aarti 10:00 PM. Timings may change on festival days; check sai.org.in notices.",
+  "how_to_reach": {
+   "by_air": "✈️ Aurangabad Airport (120km, ~2.5hr) — flights from Mumbai, Delhi, Hyderabad. Shirdi Airport (15km) — dedicated airport with flights from Mumbai (55min), Delhi (2hr), Bangalore (1.5hr), Hyderabad. Taxi from Shirdi airport: ₹300-400.",
+   "by_train": "🚆 Sainagar Shirdi Station (3km) — trains from Mumbai CST (5.5hr), Pune (5hr), Nashik (2hr), Hyderabad (10hr). Manmad Junction (60km) has more trains. Taxi from station: ₹100-150.",
+   "by_bus": "🚌 MSRTC buses from Mumbai (6hr, ₹350), Pune (5hr, ₹280), Nashik (2hr, ₹120), Aurangabad (3hr). Shirdi Bus Stand near main temple. Very frequent service.",
+   "by_taxi": "🚕 From Mumbai: ₹4,500-5,500 (5-6hr). From Pune: ₹3,500-4,000. From Nashik: ₹1,500-2,000. From Shirdi station to temple: auto ₹50-70.",
+   "local_tips": "💡 Shirdi Airport is most convenient. Darshan tokens distributed at dawn. Early morning Kakad Aarti is the most special. Book accommodation on official Shirdi Sansthan website. Visit Shani Shingnapur (75km) on same trip."
+  },
+  "facilities": {
+   "toilets": "✅ Excellent — Modern, very clean toilet complex near all entry gates. Free. Open 24 hours. Maintained by Shirdi Sansthan.",
+   "parking": "✅ Large organized parking outside. Token system. ₹50/vehicle.",
+   "drinking_water": "✅ Free drinking water stalls throughout. Charanamrit (sacred water) distributed.",
+   "prasad": "✅ Udi (sacred ash) prasad — the most famous offering. Free distribution after aarti.",
+   "cloak_room": "✅ Well-organized locker system at entry gates. ₹20 per bag.",
+   "accommodation": "✅ Excellent — Shirdi Sansthan runs large dormitories, rooms, suites. Book at online.shrisaibabasansthan.org.",
+   "wheelchair": "✅ Fully accessible with designated queues for disabled, elderly, patients.",
+   "atm": "✅ Multiple ATMs near temple complex.",
+   "medical": "✅ Shri Sai Baba Hospital run by Sansthan — free OPD, medicines.",
+   "free_meals": "✅ Free prasadalaya (dining hall) serves 40,000 meals daily — simple meals for pilgrims."
+  },
+  "nearby_places": [
+   {
+    "name": "Dwarkamai Mosque",
+    "type": "mosque/shrine",
+    "distance": "0.1 km",
+    "description": "This sacred mosque was Sai Baba's humble abode for much of his life and houses his perpetually burning dhuni (sacred fire)."
+   },
+   {
+    "name": "Chavadi",
+    "type": "historical building",
+    "distance": "0.2 km",
+    "description": "Sai Baba used to sleep here every alternate night, especially during the last decade of his life, after leaving Dwarkamai."
+   },
+   {
+    "name": "Lendi Baug",
+    "type": "garden",
+    "distance": "0.3 km",
+    "description": "This peaceful garden was frequently visited by Sai Baba, who watered the plants and spent time near a perpetually lit lamp here."
+   },
+   {
+    "name": "Khandoba Temple",
+    "type": "temple",
+    "distance": "0.5 km",
+    "description": "Located at the entrance of Shirdi, this is where Mahalsapati first greeted Sai Baba as 'Sai' when he arrived in the village."
+   },
+   {
+    "name": "Gurusthan",
+    "type": "sacred tree/shrine",
+    "distance": "0.2 km",
+    "description": "Believed to be the spot where Sai Baba was first seen as a young lad sitting under a neem tree, and is considered the place of his Guru."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "shirwal-caves": {
+  "_h": "1vm9i32",
+  "name": "Shirwal Caves",
+  "city": "Shirwal",
+  "state": "Maharashtra",
+  "deity": "Buddha",
+  "type": "Buddhist",
+  "description": "\n\n\nShirwal Caves are a group of 15 Buddhist caves located in a small village called Shriwal, 48 km south of Pune, India.\nOne is Chaitya and 14 Caves represent Vihara. All caves are plain belonging to the early phase of Buddhism.\n",
+  "best_time": "October to February",
+  "dress_code": "Modest attire, remove footwear",
+  "festivals": "Buddha Purnima, Navratri, Diwali",
+  "timing": "6:00 AM - 12:00 PM, 4:00 PM - 9:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Check nearest airport to India",
+   "by_train": "🚆 Nearest railway station to India",
+   "by_bus": "🚌 State transport buses available to India",
+   "by_taxi": "🚕 Taxis and autos available from nearest town",
+   "local_tips": "💡 Visit during morning or evening darshan hours for best experience"
+  },
+  "facilities": {
+   "toilets": "⚠️ Basic facilities available at temple premises",
+   "parking": "✅ Parking available nearby",
+   "drinking_water": "✅ Drinking water available at temple",
+   "prasad": "✅ Prasad available at temple",
+   "cloak_room": "⚠️ Check with temple management",
+   "accommodation": "✅ Accommodation available in nearby town",
+   "wheelchair": "⚠️ Partial accessibility — contact temple for details",
+   "atm": "✅ ATM available in nearby market",
+   "medical": "✅ Medical facilities in nearby town",
+   "free_meals": "❌ No free meals — food available nearby"
+  },
+  "nearby_places": [
+   {
+    "name": "Shirwal",
+    "type": "village",
+    "distance": "0 km",
+    "description": "Shirwal is a small village in the Satara district of Maharashtra, known for its ancient caves and temples."
+   },
+   {
+    "name": "Sajjangad Fort",
+    "type": "fort",
+    "distance": "10 km",
+    "description": "Sajjangad Fort is a historic fort located near Shirwal, known for its stunning views and ancient temples."
+   },
+   {
+    "name": "Thoseghar Waterfall",
+    "type": "waterfall",
+    "distance": "20 km",
+    "description": "Thoseghar Waterfall is a picturesque waterfall located near Shirwal, known for its breathtaking views and serene surroundings."
+   },
+   {
+    "name": "Kaas Plateau",
+    "type": "plateau",
+    "distance": "30 km",
+    "description": "Kaas Plateau is a UNESCO World Heritage Site located near Shirwal, known for its unique biodiversity and stunning views."
+   },
+   {
+    "name": "Satara",
+    "type": "city",
+    "distance": "40 km",
+    "description": "Satara is a city located near Shirwal, known for its rich history, cultural heritage, and natural beauty."
+   }
+  ]
+ },
+ "shitaladevi-temple-mahim-mumbai": {
+  "_h": "1i1oexh",
+  "name": "Shitaladevi Temple, Mahim",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "deity": "Durga",
+  "type": "Shakti",
+  "description": "The Shitaladevi Temple is in Mahim, in western Mumbai, at the junction of Lady Jamshedji Road and Sitaladevi Temple Road. It honours Sitala, the goddess linked in Hindu tradition with fevers, rashes and smallpox, and described in the Sitala Mahatmya as a cooling, healing figure carrying a broom, a winnow and a pot of water. A Vithoba and Rakhumai shrine stands in front, with the goddess behind it, and the compound also has a shrine to Shantadurga. The temple's origins are unclear. One writer speculates that Raja Bimbadev brought the goddess to Mahim from Kelwe in the 13th century, but admits there is no firm evidence. A Mumbai Metro Line 3 station nearby is named after the temple.",
+  "best_time": "Navratri; Tuesdays & Fridays",
+  "dress_code": "Modest attire",
+  "festivals": "Navratri, Shitaladevi Jatra",
+  "timing": "5:30 AM – 10:00 PM",
+  "how_to_reach": {
+   "air": "CSMI Airport ~10 km",
+   "rail": "Mahim Junction ~1 km",
+   "road": "Mahim, near Mahim Church",
+   "nearest": "Mahim Junction station"
+  },
+  "facilities": {
+   "parking": "Limited",
+   "prasad": "Prasad stalls",
+   "footwear": "Stand outside"
+  },
+  "nearby_places": [
+   "Mahim Dargah",
+   "Mahim Beach",
+   "Shivaji Park"
+  ],
+  "poojas": [
+   {
+    "name": "Devi Archana",
+    "description": "Archana offered to Shitaladevi for health and protection.",
+    "is_famous": false,
+    "best_for": "health"
+   }
+  ]
+ },
+ "shivleni-caves": {
+  "_h": "1e3yrg3",
+  "name": "Shivleni Caves",
+  "city": "Ambajogai",
+  "state": "Maharashtra",
+  "deity": "Shiva",
+  "type": "Temple",
+  "description": "The Shivleni Caves, also called Jogai Mandap, are rock-cut cave temples at Ambajogai in Beed district, Maharashtra, about half a kilometre north-west of the Yogeshwari temple on the bank of the Jayvanti river. It is a Shaiva (Hindu) rock-cut complex. According to Wikipedia, the complex has a courtyard and mandap, a central Nandi mandap, and an inner hall with 32 pillars and sculptures of Shiva, the Saptamatrukas and Ganesha. Wikipedia dates the caves to the reign of the Paramara king Udayaditya, citing an inscription of Saka 1066. Local legend links the place to the wedding of Jogaidevi, a form of Amba, and its stone elephants. Wikipedia describes it as a state-protected monument.",
+  "best_time": "October to February",
+  "dress_code": "Moderate and respectful clothing",
+  "festivals": "Maha Shivaratri, Shravan month",
+  "timing": "6:00 AM to 8:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Aurangabad Airport, 220 km, taxi/auto available, approximate cost ₹4000",
+   "by_train": "🚆 Parli Vaijnath Railway Station, 25 km, trains from Mumbai, Pune, and Hyderabad",
+   "by_bus": "🚌 MSRTC buses connect Ambajogai to major cities like Mumbai, Pune, and Aurangabad, journey time from Aurangabad is 4 hours",
+   "by_taxi": "🚕 Taxi/auto available from Parli Vaijnath Railway Station, approximate cost ₹500",
+   "local_tips": "💡 Best time to visit is from October to February, parking is available near the cave entrance, special access for senior citizens and disabled visitors"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Basic toilets available near the cave entrance",
+   "parking": "✅ Yes — Ample parking space for two-wheelers and four-wheelers near the cave entrance",
+   "drinking_water": "✅ Yes — Drinking water facilities available near the cave entrance",
+   "prasad": "✅ Yes — Prasad is available at the temple counter",
+   "cloak_room": "✅ Yes — Basic cloak room facilities available near the cave entrance",
+   "accommodation": "✅ Nearby options in Ambajogai town, which is 5 km from the caves",
+   "wheelchair": "⚠️ Partial — The cave path is not entirely wheelchair accessible due to stairs and rocky terrain",
+   "atm": "❌ Nearest ATM 5 km away in Ambajogai town",
+   "medical": "❌ Nearest hospital 5 km away in Ambajogai town",
+   "free_meals": "❌ No — Nearest food options available in Ambajogai town"
+  },
+  "nearby_places": [
+   {
+    "name": "Ambajogai",
+    "type": "town",
+    "distance": "15 km",
+    "description": "Ambajogai is a town known for its historical temples and scenic surroundings."
+   },
+   {
+    "name": "Parli Vaijnath",
+    "type": "pilgrimage site",
+    "distance": "22 km",
+    "description": "Parli Vaijnath is a sacred pilgrimage site famous for the Vaijnath Temple, one of the twelve Jyotirlingas in India."
+   },
+   {
+    "name": "Mandhradevi Temple",
+    "type": "temple",
+    "distance": "30 km",
+    "description": "Mandhradevi Temple is an ancient temple situated on a hilltop, offering stunning views of the surrounding landscape."
+   },
+   {
+    "name": "Latur",
+    "type": "city",
+    "distance": "60 km",
+    "description": "Latur is a city with a rich history, known for its sugar production and historical landmarks like the Kharosa Caves."
+   },
+   {
+    "name": "Hattikhana Lake",
+    "type": "lake",
+    "distance": "20 km",
+    "description": "Hattikhana Lake is a serene and picturesque lake that attracts tourists and nature lovers alike."
+   }
+  ]
+ },
+ "shivneri-caves": {
+  "_h": "h2j03o",
+  "name": "Shivneri Caves",
+  "city": "Junnar",
+  "state": "Maharashtra",
+  "deity": "Buddha",
+  "type": "Buddhist",
+  "description": "\n\n\nThe Shivneri Caves are artificial caves dug for Buddhist monks circa the 1st century CE. These are now famous tourist attractions located on Shivneri Hill, about 2 km Southwest of Junnar, India. Other caves around the city of Junnar are: Manmodi Caves, Lenyadri, and the Tulja Caves.\n",
+  "best_time": "October to February",
+  "dress_code": "Modest and comfortable clothing, remove shoes before entering the cave temple",
+  "festivals": "Buddha Purnima, Makar Sankranti, Navratri",
+  "timing": "6:00 AM to 6:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Check nearest airport to India",
+   "by_train": "🚆 Nearest railway station to India",
+   "by_bus": "🚌 State transport buses available to India",
+   "by_taxi": "🚕 Taxis and autos available from nearest town",
+   "local_tips": "💡 Visit during morning or evening darshan hours for best experience"
+  },
+  "facilities": {
+   "toilets": "⚠️ Basic facilities available at temple premises",
+   "parking": "✅ Parking available nearby",
+   "drinking_water": "✅ Drinking water available at temple",
+   "prasad": "✅ Prasad available at temple",
+   "cloak_room": "⚠️ Check with temple management",
+   "accommodation": "✅ Accommodation available in nearby town",
+   "wheelchair": "⚠️ Partial accessibility — contact temple for details",
+   "atm": "✅ ATM available in nearby market",
+   "medical": "✅ Medical facilities in nearby town",
+   "free_meals": "❌ No free meals — food available nearby"
+  },
+  "nearby_places": [
+   {
+    "name": "Lenyadri",
+    "type": "caves",
+    "distance": "0.5 km",
+    "description": "Lenyadri is a Buddhist cave site with 26 rock-cut caves, located near the Shivneri Caves."
+   },
+   {
+    "name": "Bhaja Caves",
+    "type": "caves",
+    "distance": "5 km",
+    "description": "Bhaja Caves are a group of 22 rock-cut caves, featuring ancient Buddhist carvings and sculptures, located near the Shivneri Caves."
+   },
+   {
+    "name": "Karla Caves",
+    "type": "caves",
+    "distance": "11 km",
+    "description": "Karla Caves are a set of ancient Indian rock-cut caves, featuring intricate carvings and sculptures, located near the Shivneri Caves."
+   },
+   {
+    "name": "Lohagad Fort",
+    "type": "fort",
+    "distance": "15 km",
+    "description": "Lohagad Fort is a historic fort, situated near the Shivneri Caves, offering stunning views of the surrounding landscape."
+   },
+   {
+    "name": "Bhushi Dam",
+    "type": "dam",
+    "distance": "10 km",
+    "description": "Bhushi Dam is a scenic dam, located near the Shivneri Caves, popular for its picturesque surroundings and water sports."
+   }
+  ]
+ },
+ "shravanabelagola-bahubali-temple": {
+  "_h": "1kjyiwm",
+  "name": "Shravanabelagola Bahubali Temple",
+  "city": "Hassan",
+  "state": "Karnataka",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Shravanabelagola, in Channarayapatna taluk of Hassan district, Karnataka, is one of the major pilgrimage centres of Jainism, particularly in the Digambara tradition. Its best-known monument is the Gommateshwara, or Bahubali, statue on Vindhyagiri hill, a figure about 58 feet tall carved from a single granite block. According to Wikipedia it was commissioned by Chavundaraya, a minister and commander of the Western Ganga dynasty, in the late 10th century; an inscription and the traditional account give 981 CE, while Wikipedia notes an alternative date of about 983 CE. The Mahamastakabhisheka, a ceremonial anointing of the statue, is held once in twelve years, most recently in February 2018. On the nearby Chandragiri hill stand basadis such as the Chandragupta, Chamundaraya and Parshvanatha basadis. Tradition holds that the monk Bhadrabahu and his pupil Chandragupta Maurya meditated on these hills. The town is also the seat of an old Jain Bhattaraka matha. The Archaeological Survey of India lists the Shravanabelagola group, including the statue, as an Adarsh Smarak monument.",
+  "extended_description": "Colossal 58.8-foot Bahubali (Gomateshwara) statue — worlds largest monolithic statue. Mahamastakabhisheka every 12 years.",
+  "best_time": "Year-round",
+  "dress_code": "White attire; leather strictly banned; 614 steps",
+  "festivals": "Mahamastakabhisheka",
+  "timing": "6:30AM-5:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Kempegowda International Airport, Bangalore / Mangalore Airport (80-250km from Hassan). Taxi from airport to Hassan: ₹2,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Hassan Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Karnataka SRTC) connect Hassan with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Hassan railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at base and near summit. Charged ₹5-10. Carry your own tissue/water.",
+   "parking": "✅ Parking at base of hill. Take cable car or walk up. ₹20-50/vehicle.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Limited or No — Hilltop/cave location requires physical ability. Assistance available.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Chandragiri Hill",
+    "type": "heritage",
+    "distance": "1 km",
+    "description": "A historic hill with inscriptions and sculptures of the Jain dynasty"
+   },
+   {
+    "name": "Jain Math",
+    "type": "temple",
+    "distance": "0.5 km",
+    "description": "A famous Jain temple with a vast collection of Jain scriptures and artifacts"
+   },
+   {
+    "name": "Bhadrabahu Cave",
+    "type": "heritage",
+    "distance": "1.5 km",
+    "description": "A cave where the Jain saint Bhadrabahu is said to have meditated"
+   },
+   {
+    "name": "Tyagada Kambha",
+    "type": "heritage",
+    "distance": "2 km",
+    "description": "A historic manastambha or pillar with intricate carvings"
+   },
+   {
+    "name": "Vindhyagiri Hill",
+    "type": "nature",
+    "distance": "1 km",
+    "description": "A scenic hill with the 57-foot tall monolithic statue of Bahubali"
+   },
+   {
+    "name": "Shravanabelagola Market",
+    "type": "market",
+    "distance": "0.5 km",
+    "description": "A local market selling traditional souvenirs and snacks"
+   },
+   {
+    "name": "Kalyani Pond",
+    "type": "nature",
+    "distance": "1.5 km",
+    "description": "A peaceful pond with a beautiful garden and walking area"
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "shri-digambar-jain-atishaya-kshetra-mangitungi": {
+  "_h": "trc1kt",
+  "name": "Shri Digambar Jain Atishaya Kshetra Mangitungi",
+  "city": "Nashik",
+  "state": "Maharashtra",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Mangi-Tungi is a Digambar Jain pilgrimage site in the hills of Satana taluka, Nashik district, Maharashtra, with two peaks, Mangi to the west and Tungi to the east. According to Wikipedia, it is regarded as a Siddha Kshetra, and Jain tradition holds that Rama and Hanuman attained liberation here. The hills have old temples and caves, including a Parshvanath cave on Mangi and caves of Chandraprabhu and Rama on Tungi, and the climb to the summit takes roughly 3,500 steps. At the foothill are Jain temples and a Sahastrakoot temple with 1,008 idols. A 108-foot Rishabhanatha figure was consecrated in 2016, and the site's own pages describe a trust office, dharamshala and donation desk.",
+  "extended_description": "Massive Jain pilgrimage with 108-foot Rishabhanatha statue. Hilltop complex with stunning Sahyadri views.",
+  "best_time": "Year-round",
+  "dress_code": "White attire; leather banned on hill",
+  "festivals": "Mahavir Jayanti, Paryushan",
+  "timing": "7AM-6PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: CSIA Mumbai / Pune Airport / Aurangabad Airport (50-300km from Nashik). Taxi from airport to Nashik: ₹1,500-8,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Nashik Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Maharashtra SRTC) connect Nashik with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Nashik railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at base and near summit. Charged ₹5-10. Carry your own tissue/water.",
+   "parking": "✅ Parking at base of hill. Take cable car or walk up. ₹20-50/vehicle.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Limited or No — Hilltop/cave location requires physical ability. Assistance available.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Trimbakeshwar Temple",
+    "type": "temple",
+    "distance": "28 km",
+    "description": "Trimbakeshwar Temple is one of the twelve Jyotirlingas in India and a significant pilgrimage site for Hindus."
+   },
+   {
+    "name": "Nashik City",
+    "type": "city",
+    "distance": "45 km",
+    "description": "Nashik City is a major urban center in Maharashtra known for its temples, vineyards, and historical sites."
+   },
+   {
+    "name": "Sula Vineyards",
+    "type": "vineyard",
+    "distance": "50 km",
+    "description": "Sula Vineyards is a popular wine destination in India, offering wine tastings and tours of its vineyards."
+   },
+   {
+    "name": "Pandavleni Caves",
+    "type": "caves",
+    "distance": "40 km",
+    "description": "Pandavleni Caves are a group of 24 Buddhist caves dating back to the 1st century BC, featuring intricate carvings and sculptures."
+   },
+   {
+    "name": "Dugarwadi Waterfall",
+    "type": "waterfall",
+    "distance": "30 km",
+    "description": "Dugarwadi Waterfall is a scenic waterfall surrounded by lush green forests, perfect for trekking and picnics."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "shri-mahavirji-temple": {
+  "_h": "vtwxim",
+  "name": "Shri Mahavirji Temple",
+  "city": "Karauli",
+  "state": "Rajasthan",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Shri Mahaveer Ji is a Jain pilgrimage town in the Hindaun block of Karauli district, Rajasthan, beside the Gambhir River. The principal shrine is dedicated to Mahavira, shown seated in padmasana in a sandstone image of modest size, and the site belongs to the Digambara tradition. According to Wikipedia, the temple was raised in the 17th century by a merchant, Amar Chand Bilala, after the image was unearthed; the legend tells of a farmer whose cow released milk over a mound where the idol was later found. The complex includes a tall marble column at the gate, the Shantinath Jinalaya and a mirror-work temple. A five-day fair around Mahavir Jayanti ends with a bullock-cart procession. Wikipedia says the Shri Mahaveer Ji Trust governs it.",
+  "extended_description": "Ancient Jain temple with miraculous 24th Tirthankara idol found underground. Annual Shri Mahavirji mela.",
+  "best_time": "Year-round",
+  "dress_code": "White attire; leather banned",
+  "festivals": "Mahavir Jayanti, Paryushan",
+  "timing": "5AM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Jaipur Airport / Udaipur Airport / Jodhpur Airport (80-250km from Karauli). Taxi from airport to Karauli: ₹2,000-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Karauli Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Rajasthan SRTC) connect Karauli with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Karauli railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean, maintained toilets at temple entrance complex. Free for pilgrims.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Rajasthan Tourism RTDC and private hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Shri Chandangaon Jain Temple",
+    "type": "temple",
+    "distance": "6 km",
+    "description": "A significant Digambar Jain temple dedicated to Lord Shantinath, offering a peaceful pilgrimage experience near Shri Mahavirji."
+   },
+   {
+    "name": "Gambhir River",
+    "type": "natural",
+    "distance": "2 km",
+    "description": "Enjoy tranquil moments by the serene Gambhir River, which flows very close to Shri Mahavirji town."
+   },
+   {
+    "name": "Hindaun City",
+    "type": "city",
+    "distance": "23 km",
+    "description": "A bustling town and commercial hub, offering local markets and a glimpse into regional life."
+   },
+   {
+    "name": "Madan Mohan Temple, Karauli",
+    "type": "temple",
+    "distance": "47 km",
+    "description": "An important Vaishnava temple dedicated to Lord Krishna, known for its intricate architecture and spiritual significance in Karauli city."
+   },
+   {
+    "name": "Karauli City Palace",
+    "type": "palace",
+    "distance": "47 km",
+    "description": "Explore the historical royal residence in Karauli city, showcasing exquisite Rajasthani architecture and heritage."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "shri-mata-mansa-devi-temple-panchkula": {
+  "_h": "1uf3mud",
+  "name": "Shri Mata Mansa Devi Temple Panchkula",
+  "city": "Panchkula",
+  "state": "Haryana",
+  "deity": "Durga/Shakti",
+  "type": "Shakti Peetha",
+  "description": "Mata Mansa Devi Mandir is a temple complex of about 100 acres on the Shivalik foothills at Bilaspur village, Panchkula district, Haryana, close to Chandigarh. It has three temples. According to Wikipedia, the main shrine to Mansa Devi, a form of Shakti, was built between 1811 and 1815 by Maharaja Gopal Das Singh of Manimajra, and a Shiva temple nearby was added in 1840 by Maharaja Karam Singh of Patiala. After the princely states merged, royal patronage ended and the shrines were run by priests until the Haryana government stepped in. Under the Shri Mata Mansa Devi Shrine Act of 1991 a Shrine Board, chaired by the Chief Minister, now administers the temple, which also oversees Chandi Mandir. The board's site lists a guest house, a satsang hall, a yajnashala and a meditation centre. Large Navratri fairs are held in the months of Chaitra and Ashvin.",
+  "extended_description": "Goddess Mansa Devi — wish-fulfilling. Important Chandigarh area Shakti site on Shivalik hills.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Navratri",
+  "timing": "Winter: Mandir 5:00 AM-9:00 PM; aarti morning 5:30 or 6:00 AM, evening 6:00 or 6:30 PM. Summer: Mandir 4:00 AM-10:00 PM; aarti morning 4:30 or 5:00 AM, evening 7:00 or 7:30 PM. Bhog 11:00-11:15 AM daily. Season switchover dates not published.",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Chandigarh Airport / IGI Delhi Airport (50-180km from Panchkula). Taxi from airport to Panchkula: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Panchkula Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Haryana SRTC) connect Panchkula with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Panchkula railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Sector 5",
+    "type": "residential area",
+    "distance": "1 km",
+    "description": "Sector 5 is a nearby residential area with various amenities and services."
+   },
+   {
+    "name": "Panchkula Sector 10 Market",
+    "type": "market",
+    "distance": "2 km",
+    "description": "Panchkula Sector 10 Market offers a variety of shopping and dining options for visitors."
+   },
+   {
+    "name": "Bhima Devi Temple",
+    "type": "temple",
+    "distance": "5 km",
+    "description": "Bhima Devi Temple is an ancient temple dedicated to Goddess Bhima Devi, located near Pinjore."
+   },
+   {
+    "name": "Yadavindra Gardens",
+    "type": "garden",
+    "distance": "6 km",
+    "description": "Yadavindra Gardens, also known as Pinjore Gardens, is a beautiful Mughal-style garden with fountains and walking trails."
+   },
+   {
+    "name": "Chandigarh Airport",
+    "type": "airport",
+    "distance": "10 km",
+    "description": "Chandigarh Airport is the nearest airport to Panchkula, providing connectivity to major cities in India."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "shrinathji-temple-nathdwara": {
+  "_h": "pskyyo",
+  "name": "Shrinathji Temple",
+  "city": "Nathdwara",
+  "state": "Rajasthan",
+  "deity": "Shrinathji (Krishna as lifter of Govardhan)",
+  "type": "Vaishnava",
+  "description": "Shrinathji Temple in Nathdwara, in Rajsamand district, is a major Vaishnava pilgrimage centre of the Pushtimarg tradition and is managed by the Nathdwara Temple Board, set up under the Nathdwara Temple Act of 1959. It houses Shrinathji, a form of Krishna shown as a child with one arm raised, recalling the lifting of Govardhan Hill. According to Wikipedia, the image was first worshipped at Govardhan near Mathura and was moved in 1672 to keep it safe from Aurangzeb; tradition holds that when the cart carrying it sank in mud at Sihad, the priests took this as a sign to install it there, with the support of Maharana Raj Singh of Mewar. The deity is carved in black marble. The building is described as haveli-like, in Mewar style, and its spire carries a kalasha and seven flags. Worship is treated as seva to a living child-Lord, with the image dressed and offered meals several times a day. Janmashtami, Holi and Diwali are among the principal festivals."
+ },
+ "siddhachal-caves-gwalior-fort": {
+  "_h": "9z67y3",
+  "name": "Siddhachal Caves Gwalior Fort",
+  "city": "Gwalior",
+  "state": "Madhya Pradesh",
+  "deity": "Multiple Tirthankaras",
+  "type": "Jain",
+  "description": "The Siddhachal Caves are part of the Jain rock-cut sculptures cut into the cliffs around Gwalior Fort in Madhya Pradesh. According to Wikipedia they lie inside the Urvahi gate, below the north-western walls, and include caves, small reliefs and 22 large images, and the statues depict all 24 Tirthankaras. Inscriptions at the site range from 1440 to 1453 CE. Wikipedia attributes the work mainly to the 15th century under the Tomar kings, and gives the height of the largest figure, Adinatha (Rishabhanatha), as about 57 feet. Sahapedia notes that Digambara merchants, bhattaraka lineages and the Tomar rulers supported the carving. Wikipedia says Babur recorded in his memoirs that he ordered the Urvai statues destroyed, while Sahapedia says the defacement is generally attributed to him; many figures were defaced. Local Jains later restored a number of heads in stucco. Today these images are both historic monuments and places of worship, and Wikipedia notes that the Archaeological Survey of India includes them among its Adarsh Smarak monuments.",
+  "best_time": "October to March",
+  "dress_code": "Modest attire. Entry ticket required for Gwalior Fort.",
+  "festivals": "Mahavir Jayanti, Paryushana",
+  "timing": "8:00 AM - 5:30 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest airport is Gwalior Airport (10 km), connected to major cities like Delhi and Mumbai",
+   "by_train": "🚆 Nearest railway station is Gwalior Junction (10 km), connected to major cities like Delhi, Mumbai, and Agra",
+   "by_bus": "🚌 Regular bus services available from Gwalior Bus Station (10 km) to nearby cities",
+   "by_taxi": "🚕 Taxis and auto-rickshaws available from Gwalior city to the temple",
+   "local_tips": "💡 Hire a guide to explore the historic Gwalior Fort and the Siddhachal Caves"
+  },
+  "facilities": {
+   "toilets": "✅ Available near the entrance",
+   "parking": "✅ Limited parking available near the fort",
+   "drinking_water": "✅ Available near the temple complex",
+   "prasad": "✅ Available at the temple",
+   "cloak_room": "❌ Not available",
+   "accommodation": "❌ Not available within the temple complex, but available in Gwalior city",
+   "wheelchair": "⚠️ Limited accessibility due to historic nature of the site",
+   "atm": "❌ Not available within the temple complex, but available in Gwalior city",
+   "medical": "⚠️ Basic first aid available, but major medical facilities available in Gwalior city",
+   "free_meals": "❌ Not available"
+  },
+  "nearby_places": [
+   {
+    "name": "Gwalior Fort",
+    "type": "heritage",
+    "distance": "0 km, within the same complex"
+   },
+   {
+    "name": "Teli Ka Mandir",
+    "type": "temple",
+    "distance": "1 km, within Gwalior Fort"
+   },
+   {
+    "name": "Gujari Mahal",
+    "type": "heritage",
+    "distance": "2 km, within Gwalior city"
+   }
+  ]
+ },
+ "siddhivinayak-siddhatek-ashtavinayak": {
+  "_h": "1g0je1u",
+  "name": "Siddhivinayak Ashtavinayak, Siddhatek",
+  "city": "Ahmednagar",
+  "state": "Maharashtra",
+  "deity": "Ganesha",
+  "type": "Ashtavinayak",
+  "description": "Siddhivinayak at Siddhatek is the second shrine in the prescribed Ashtavinayak circuit, set on a hillock on the northern bank of the Bhima river in Karjat taluka of Ahmednagar district (now also called Ahilyanagar). The deity is a self-manifested Ganesha image whose trunk turns to the right, which Wikipedia describes as unique among the eight shrines; the temple site describes it as roughly three feet tall, facing north, with Riddhi and Siddhi on one lap. According to tradition recounted on the trust's site, Vishnu worshipped Ganesha here before defeating the demons Madhu and Kaitabha and attained siddhi, giving the place its name. Wikipedia credits the present temple to Ahilyabai Holkar and says the Chinchwad Devasthan Trust manages it. Devotees often walk circuits around the hill.",
+  "best_time": "Ganesh Chaturthi; Sankashti Chaturthi",
+  "dress_code": "Modest attire",
+  "festivals": "Ganesh Chaturthi, Sankashti Chaturthi",
+  "timing": "5:00 AM – 9:00 PM",
+  "how_to_reach": {
+   "air": "Pune Airport ~90 km",
+   "rail": "Daund ~18 km",
+   "road": "Siddhatek, Karjat taluka, Ahmednagar",
+   "nearest": "Daund railway station"
+  },
+  "facilities": {
+   "parking": "Available",
+   "prasad": "Modak prasad",
+   "footwear": "Stand outside"
+  },
+  "nearby_places": [
+   "Daund",
+   "Ashtavinayak: Morgaon",
+   "Pune"
+  ],
+  "poojas": [
+   {
+    "name": "Siddhi Abhishek",
+    "description": "Abhishek of the right-trunked Siddhivinayak idol for success and accomplishment.",
+    "is_famous": true,
+    "best_for": "success"
+   }
+  ]
+ }
+}

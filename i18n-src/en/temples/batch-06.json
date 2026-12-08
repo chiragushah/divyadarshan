@@ -1,0 +1,1120 @@
+{
+ "chenna-kesava-temple-belur": {
+  "_h": "1tosmod",
+  "name": "Chenna Kesava Temple Belur",
+  "city": "Hassan",
+  "state": "Karnataka",
+  "deity": "Vishnu",
+  "type": "UNESCO",
+  "description": "The Chennakeshava Temple stands on the bank of the Yagachi river at Belur in Hassan district, Karnataka, about 35 km from Hassan town. It is dedicated to Vishnu as Chennakeshava, a name that inscriptions suggest replaced the earlier Vijayanarayana. The Hoysala king Vishnuvardhana commissioned it, and it was completed in 1117 CE, with further building continuing over roughly the next century. Wikipedia describes a soapstone shrine with a star-shaped plan on a raised circumambulatory platform, carved friezes of elephants, dancers, musicians and scenes from the epics and Puranas, and bracket figures known as madanikas, of which 38 of an original 40 survive. Queen Santala Devi is recorded as sponsor of the neighbouring Kappe Chennigaraya shrine. Under Harihara II of the Vijayanagara empire, a finial and a seven-storey brick gateway were added in the late 14th century. The temple remains in active Vaishnava worship, and in 2023 it was inscribed on the UNESCO World Heritage List as part of the Sacred Ensembles of the Hoysalas.",
+  "extended_description": "12th century Hoysala masterpiece. Star-shaped platform. Took 103 years to complete. 42 doorway guardians.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional preferred",
+  "festivals": "Brahmotsavam",
+  "timing": "8AM-6:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Kempegowda International Airport, Bangalore / Mangalore Airport (80-250km from Hassan). Taxi from airport to Hassan: ₹2,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Hassan Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Karnataka SRTC) connect Hassan with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Hassan railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean ASI-maintained toilet blocks at entry. Free or ₹5 token.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Hoysaleswara Temple, Halebidu",
+    "type": "temple",
+    "distance": "16 km",
+    "description": "A UNESCO World Heritage site renowned for its intricate Hoysala carvings and architectural grandeur dedicated to Lord Shiva."
+   },
+   {
+    "name": "Veera Narayana Temple, Belavadi",
+    "type": "temple",
+    "distance": "10 km",
+    "description": "This unique trikuta temple is one of the largest and most complete Hoysala structures, dedicated to Lord Vishnu in three forms."
+   },
+   {
+    "name": "Lakshmi Narasimha Temple, Javagal",
+    "type": "temple",
+    "distance": "22 km",
+    "description": "Witness exquisite Hoysala craftsmanship at this compact and lesser-known temple dedicated to Lord Narasimha."
+   },
+   {
+    "name": "Gomateshwara Statue, Shravanabelagola",
+    "type": "pilgrimage site",
+    "distance": "55 km",
+    "description": "Marvel at the colossal monolithic statue of Lord Bahubali, a significant Jain pilgrimage site atop Vindhyagiri Hill."
+   },
+   {
+    "name": "Shettihalli Rosary Church (Submerged Church)",
+    "type": "historical site",
+    "distance": "35 km",
+    "description": "Explore the atmospheric ruins of this Gothic-style church, partially submerged in the Hemavathi River backwaters during monsoon."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Sahasranamarchana",
+    "description": "Recitation of the 1000 names of Lord Vishnu with flower offerings. One of the most auspicious Vaishnava rituals.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Wealth, prosperity, peace"
+   },
+   {
+    "name": "Ekadashi Pooja",
+    "description": "Special pooja performed on Ekadashi tithi dedicated to Vishnu. Fasting and special abhishek with tulsi.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Spiritual merit, liberation"
+   },
+   {
+    "name": "Tulsi Archana",
+    "description": "Offering of 108 tulsi leaves to Lord Vishnu — the most beloved offering to Vishnu.",
+    "price": "₹101 – ₹301",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and blessings"
+   }
+  ]
+ },
+ "chidambaram-nataraja-temple": {
+  "_h": "1wekvqw",
+  "name": "Chidambaram Nataraja Temple",
+  "city": "Chidambaram",
+  "state": "Tamil Nadu",
+  "deity": "Shiva",
+  "type": "Pancha Bhuta",
+  "description": "The Nataraja Temple at Chidambaram, in Cuddalore district of Tamil Nadu, is a Shaiva temple where Shiva is worshipped as Nataraja, the lord of dance. The goddess Shivakama Sundari has her own shrine. According to Wikipedia, the temple is counted among the Pancha Bhuta Sthalams, with its sanctum linked to the element of space (akasha). The inner sanctum, the Chit Sabha, contains the Chidambara Rahasyam, a curtained space that devotees understand as representing the formless presence of the deity. The complex covers roughly 40 acres across four courtyards, with nine gopurams, halls such as the Kanaka Sabha and the thousand-pillared Raja Sabha, and the Sivaganga tank. According to Wikipedia, the temple drew patronage from Pallava, Chola, Pandya, Vijayanagara and Nayaka rulers over many centuries; the western gopuram is dated to about 1150 CE. The temple is praised in the Tevaram hymns. It is managed by the Podhu Dikshitars, its hereditary priests, whose management role has been the subject of administrative and legal disputes with the Tamil Nadu government, some of which are reported to be continuing. Margazhi Thiruvadhirai and Aani Thirumanjanam are among its major festivals.",
+  "extended_description": "Pancha Bhuta Stala for Akasha. Lord Natarajas cosmic dance. Unique Dikshitar priest management.",
+  "best_time": "Year-round",
+  "dress_code": "Dhoti for men in sanctum",
+  "festivals": "Natyanjali Festival, Arudra Darshan",
+  "timing": "6AM-12PM, 5PM-10PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Chennai Airport / Madurai Airport / Trichy Airport (40-200km from Chidambaram). Taxi from airport to Chidambaram: ₹1,000-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Chidambaram Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Tamil Nadu SRTC) connect Chidambaram with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Chidambaram railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Tamil Nadu Tourism (TTDC) hotels nearby. Many private pilgrim lodges.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Pichavaram Mangrove Forest",
+    "type": "natural site",
+    "distance": "16 km",
+    "description": "One of the world's largest mangrove forests, offering unique boating experiences through dense waterways."
+   },
+   {
+    "name": "Thillai Kali Amman Temple",
+    "type": "temple",
+    "distance": "1.5 km",
+    "description": "An ancient temple dedicated to Goddess Kali, located within Chidambaram town, known for its spiritual significance."
+   },
+   {
+    "name": "Gangaikondacholapuram Brihadeeswarar Temple",
+    "type": "temple",
+    "distance": "35 km",
+    "description": "A magnificent UNESCO World Heritage Chola temple, famous for its grand architecture and intricate sculptures."
+   },
+   {
+    "name": "Vaitheeswaran Koil (Sri Vaidyanathar Swamy Temple)",
+    "type": "temple",
+    "distance": "27 km",
+    "description": "A famous Shiva temple revered for its healing deity and association with Nadi astrology."
+   },
+   {
+    "name": "Poompuhar (Kavery Poompattinam)",
+    "type": "historical site",
+    "distance": "45 km",
+    "description": "An ancient port city of the Chola kingdom, now an archaeological site with a museum showcasing its rich history."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "chinese-temples-in-kolkata": {
+  "_h": "pelomp",
+  "name": "Chinese temples in Kolkata",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "deity": "Buddha",
+  "type": "Buddhist",
+  "description": "Kolkata's Chinese temples are the shrines attached to community clubs, called huiguans, set up by Chinese immigrants who began settling in the city from the late 18th century. According to Wikipedia, at least eight stand in Tiretta Bazar, the old Chinatown in central Kolkata, while most of the community now lives around Tangra. Locally they are called \"churches\", but the name does not mean Christian worship takes place there. They are places of worship and veneration shaped by Chinese folk religion and Chinese Buddhism; deities mentioned in one travel account include Guan Yu, Guanyin, Tian Hou and the carpenters' patron Lu Ban. Named sites include Sea Ip, Toong On, Nam Soon and the Hsuan Tsang Monastery. In Tangra, a Hindu Kali shrine built in 1998 with Chinese and Bengali donations is looked after by a Chinese caretaker, with a Bengali priest performing the daily rituals, and devotees offer Chinese dishes such as noodles as prasad, according to South Asia Monitor. Chinese New Year is the main festival, drawing many who live elsewhere back to the city.",
+  "best_time": "Early morning or late afternoon",
+  "dress_code": "Modest clothing, avoid revealing outfits",
+  "festivals": "Chinese New Year, Vesak Day, Lunar New Year",
+  "timing": "6:00 AM to 7:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Check nearest airport to India",
+   "by_train": "🚆 Nearest railway station to India",
+   "by_bus": "🚌 State transport buses available to India",
+   "by_taxi": "🚕 Taxis and autos available from nearest town",
+   "local_tips": "💡 Visit during morning or evening darshan hours for best experience"
+  },
+  "facilities": {
+   "toilets": "⚠️ Basic facilities available at temple premises",
+   "parking": "✅ Parking available nearby",
+   "drinking_water": "✅ Drinking water available at temple",
+   "prasad": "✅ Prasad available at temple",
+   "cloak_room": "⚠️ Check with temple management",
+   "accommodation": "✅ Accommodation available in nearby town",
+   "wheelchair": "⚠️ Partial accessibility — contact temple for details",
+   "atm": "✅ ATM available in nearby market",
+   "medical": "✅ Medical facilities in nearby town",
+   "free_meals": "❌ No free meals — food available nearby"
+  },
+  "nearby_places": [
+   {
+    "name": "Dakshineswar Kali Temple",
+    "type": "temple",
+    "distance": "1 km",
+    "description": "A famous Hindu temple located on the banks of the Ganges River, near the Chinese temples in Kolkata."
+   },
+   {
+    "name": "Indian Museum",
+    "type": "museum",
+    "distance": "3 km",
+    "description": "The oldest and largest museum in India, showcasing a vast collection of artifacts and exhibits, including those related to Chinese culture."
+   },
+   {
+    "name": "Park Street",
+    "type": "street",
+    "distance": "2 km",
+    "description": "A popular street in Kolkata known for its shopping, dining, and entertainment options, with several Chinese restaurants and shops."
+   },
+   {
+    "name": "St. Paul's Cathedral",
+    "type": "church",
+    "distance": "2.5 km",
+    "description": "A beautiful Anglican cathedral in Kolkata, showcasing stunning Gothic architecture and a peaceful atmosphere, near the Chinese temples."
+   },
+   {
+    "name": "Rabindra Sadan",
+    "type": "theatre",
+    "distance": "1.5 km",
+    "description": "A cultural complex and theatre in Kolkata, hosting various performances, exhibitions, and events, including those related to Chinese arts and culture."
+   }
+  ]
+ },
+ "chintamani-theur-ashtavinayak": {
+  "_h": "zj1fs8",
+  "name": "Chintamani Ashtavinayak, Theur",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "deity": "Ganesha",
+  "type": "Ashtavinayak",
+  "description": "Theur is a village in Haveli taluka of Pune district, near the meeting of the Bhima and Mula-Mutha rivers, and its Chintamani temple is one of the eight Ashtavinayak Ganesha shrines of Maharashtra. According to Wikipedia, the exact age of the present building is unknown; it is attributed to the saint Morya Gosavi or his descendant, and the Peshwa ruler Madhavrao I renovated it and added a wooden assembly hall. The image of Ganesha is considered self-manifested and is coated with sindoor. Wikipedia notes a large bell donated by Chimaji Appa and the Peshwa palace behind the temple. The trust's site mentions Peshwa-era jewellery on the deity and major festivals in Bhadrapada and Magha. The Chinchwad Deosthan Trust runs the temple.",
+  "best_time": "Ganesh Chaturthi; Sankashti Chaturthi",
+  "dress_code": "Modest attire",
+  "festivals": "Ganesh Chaturthi, Sankashti Chaturthi",
+  "timing": "5:00 AM – 9:30 PM",
+  "how_to_reach": {
+   "air": "Pune Airport ~25 km",
+   "rail": "Loni Kalbhor ~10 km",
+   "road": "Theur, Haveli taluka",
+   "nearest": "Loni Kalbhor railway station"
+  },
+  "facilities": {
+   "parking": "Available",
+   "prasad": "Modak prasad",
+   "footwear": "Stand outside"
+  },
+  "nearby_places": [
+   "Ashtavinayak: Morgaon",
+   "Ranjangaon Mahaganapati",
+   "Pune"
+  ],
+  "poojas": [
+   {
+    "name": "Chintamani Abhishek",
+    "description": "Abhishek of the Chintamani idol to relieve worry and grant peace of mind.",
+    "is_famous": true,
+    "best_for": "peace of mind"
+   }
+  ]
+ },
+ "chintpurni-shakti-peeth": {
+  "_h": "1bcmrsk",
+  "name": "Chintpurni Shakti Peeth",
+  "city": "Una",
+  "state": "Himachal Pradesh",
+  "deity": "Durga/Shakti",
+  "type": "Shakti Peetha",
+  "description": "Chintpurni is a town in Una district, Himachal Pradesh, about 40 km north of Una. Its shrine is dedicated to Mata Chintpurni, identified with Chhinnamasta, the headless form of the goddess, and the sanctum holds a round stone pindi. It is counted among the Shakta pithas associated with the story of Sati; accounts differ on what is said to have fallen here. Tradition credits Pandit Mai Das, a Saraswat Brahmin from Patiala state, with establishing the shrine at Chhaproh village about twelve generations ago, and his descendants serve as the temple priests. Four Shiva temples are said to guard the four directions around the goddess. Large fairs are held during the Navratras in Shravan, Ashwin and Chaitra. The temple is managed by the Maa Chintpurni Temple Trust, which operates under Himachal Pradesh government control; press reports say the district Deputy Commissioner heads such trusts.",
+  "extended_description": "Chhinnamastika (headless Devi) Shakti Peetha. Satis forehead fell here. Wish-fulfilling.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Navratri",
+  "timing": "4AM-10PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Gaggal Airport Dharamsala / Shimla Airport (small) (20-100km from Una). Taxi from airport to Una: ₹500-3,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Una Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Himachal Pradesh SRTC) connect Una with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Una railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Chamunda Devi Temple",
+    "type": "temple",
+    "distance": "15 km",
+    "description": "A revered temple dedicated to Goddess Chamunda, situated on the banks of the Baner River."
+   },
+   {
+    "name": "Bhagwan Mahavir Wildlife Sanctuary",
+    "type": "wildlife sanctuary",
+    "distance": "30 km",
+    "description": "A protected area known for its diverse flora and fauna, including various species of birds and animals."
+   },
+   {
+    "name": "Gobind Sagar Lake",
+    "type": "lake",
+    "distance": "45 km",
+    "description": "A large man-made reservoir created by the Bhakra Dam, offering scenic views and water sports."
+   },
+   {
+    "name": "Una Railway Station",
+    "type": "railway station",
+    "distance": "55 km",
+    "description": "A major railway station connecting Una to other parts of the country, providing easy access to the region."
+   },
+   {
+    "name": "Sujanpur Tira Fort",
+    "type": "fort",
+    "distance": "20 km",
+    "description": "A historic fort built by Raja Abhaya Chand in the 18th century, featuring a unique blend of Mughal and Rajput architectural styles."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "chitrakoot-ram-ghat": {
+  "_h": "1offinz",
+  "name": "Chitrakoot Ram Ghat",
+  "city": "Chitrakoot",
+  "state": "Uttar Pradesh",
+  "deity": "Rama",
+  "type": "Vaishnava",
+  "description": "Ram Ghat is the main bathing ghat on the Mandakini river at Chitrakoot Dham, in Chitrakoot district, Uttar Pradesh. Chitrakoot is traditionally associated with Rama, Sita and Lakshmana, who, according to local belief reported by the district administration, lived in the area for roughly eleven years of their forest exile. The ghat has stepped banks lined with boats and is linked by tradition to the poet-saint Tulsidas, who is said to have had a vision of Rama here; the national tourism site adds that he composed the Ramcharitmanas on these banks, which is a traditional claim. Pilgrims bathe in the river before rituals, and an evening Mandakini aarti with lamps, bells and chanting is held on the riverbank. Nearby, the hill of Kamadgiri is the focus of a circumambulation of about five kilometres. Upstream on the river bank lies the Sphatik Shila, a small boulder noted on the district tourism page.",
+  "extended_description": "Lord Ram spent most of his 14-year exile here. 12km sacred mountain. Aarti on the Mandakini river is ethereal.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional attire",
+  "festivals": "Ram Navami, Kartik Purnima",
+  "timing": "5AM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Varanasi (LBS Airport) / Lucknow (CSAI Airport) (50-200km from Chitrakoot). Taxi from airport to Chitrakoot: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Chitrakoot Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Uttar Pradesh SRTC) connect Chitrakoot with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Chitrakoot railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Kamadgiri Parvat",
+    "type": "hill/pilgrimage site",
+    "distance": "1.5 km",
+    "description": "A sacred hill circled by pilgrims, believed to be the place where Lord Rama resided during his exile."
+   },
+   {
+    "name": "Bharat Milap Mandir",
+    "type": "temple",
+    "distance": "0.8 km",
+    "description": "This temple marks the emotional reunion of Lord Rama with his brother Bharat after Rama's exile."
+   },
+   {
+    "name": "Sphatik Shila",
+    "type": "sacred rock",
+    "distance": "2 km",
+    "description": "A revered rock on the Mandakini river where it is believed Sita rested and Lord Rama identified her with his footprints."
+   },
+   {
+    "name": "Hanuman Dhara",
+    "type": "temple/waterfall",
+    "distance": "4 km",
+    "description": "A temple complex on a hill with a perennial stream of water falling on a statue of Lord Hanuman."
+   },
+   {
+    "name": "Janki Kund",
+    "type": "ghat/sacred pond",
+    "distance": "1 km",
+    "description": "A tranquil bathing ghat on the Mandakini river, believed to be the spot where Sita took her daily bath."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Ramayan Path",
+    "description": "Complete or Sundarkanda recitation of the Ramcharitmanas. Brings peace, removes hardship and bestows Rama's blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Peace, family harmony, protection"
+   },
+   {
+    "name": "Ram Naam Jaap",
+    "description": "Chanting of Sri Ram Jai Ram Jai Jai Ram 108, 1008 or 10008 times.",
+    "price": "₹251 – ₹1,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "Mental peace, spiritual growth"
+   }
+  ]
+ },
+ "chotila-chamunda-temple": {
+  "_h": "4fd0ak",
+  "name": "Chotila Chamunda Temple",
+  "city": "Surendranagar",
+  "state": "Gujarat",
+  "deity": "Durga/Shakti",
+  "type": "Shakti Peetha",
+  "description": "The Chamunda Mataji temple stands at the top of Chotila hill, above the town of Chotila in Surendranagar district, Gujarat. The goddess Chamunda, regarded as a form of Mahakali, is worshipped here. According to tradition, the demons Chand and Mund attacked Mahakali, who killed them and presented their heads to Ambika, who declared that she would be worshipped as Chamunda. Pilgrims climb a long flight of steps to reach the shrine on the summit.",
+  "extended_description": "Goddess Chamunda atop Chotila hill. Navratri draws millions. Ropeway available. Important Saurashtra Shakti site.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Navratri, Chaitra Navratri",
+  "timing": "5AM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Ahmedabad Airport / Surat Airport / Rajkot Airport (50-250km from Surendranagar). Taxi from airport to Surendranagar: ₹1,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Surendranagar Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Gujarat SRTC) connect Surendranagar with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Surendranagar railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at base and near summit. Charged ₹5-10. Carry your own tissue/water.",
+   "parking": "✅ Parking at base of hill. Take cable car or walk up. ₹20-50/vehicle.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Limited or No — Hilltop/cave location requires physical ability. Assistance available.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Thangadh",
+    "type": "cultural/town",
+    "distance": "18 km",
+    "description": "Famous for its traditional pottery and ceramic industries, offering a glimpse into local craftsmanship."
+   },
+   {
+    "name": "Muli",
+    "type": "temple",
+    "distance": "25 km",
+    "description": "A significant pilgrimage site known for its prominent Swaminarayan temples and religious institutions."
+   },
+   {
+    "name": "Sayla",
+    "type": "historical/religious",
+    "distance": "30 km",
+    "description": "Home to ancient temples and historical sites, providing insights into the region's rich past."
+   },
+   {
+    "name": "Surendranagar City",
+    "type": "city/urban",
+    "distance": "40 km",
+    "description": "The district headquarters, offering local markets, textile industries, and some historical landmarks."
+   },
+   {
+    "name": "Wadhwan",
+    "type": "historical/architecture",
+    "distance": "45 km",
+    "description": "Features several ancient temples, historic stepwells like Madhavavav, and traditional architecture."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "chottanikkara-devi-temple": {
+  "_h": "1xxpewb",
+  "name": "Chottanikkara Devi Temple",
+  "city": "Ernakulam",
+  "state": "Kerala",
+  "deity": "Durga/Shakti",
+  "type": "Shakti",
+  "description": "Chottanikkara Temple stands at Chottanikkara, a suburb of Kochi in Ernakulam district, Kerala. The presiding deity is the Mother Goddess worshipped as Rajarajeswari, who according to Wikipedia is invoked as Saraswathi in the morning, Lakshmi at noon and Kali (Durga in Kerala Tourism's account) in the evening. The same pedestal also carries an image of Mahavishnu, which has given rise to the names Ammenarayana and Bhadrenarayana. Wikipedia states that the Cochin Devaswom Board administers the temple, and Kerala Tourism says it dates to the 10th century CE. Local legend tells of a forest tribesman, Kannappan, and his daughter Pavizham, and links the story to the origin of the shrine. Kerala Tourism highlights the Makam Thozhal festival, held on the Makam star in the Malayalam month of Kumbham (roughly mid-February to mid-March), and notes a popular belief that the Goddess relieves mental illness. Navarathri and Thrikarthika are also celebrated.",
+  "extended_description": "Goddess Rajeshwari by day, Durga at dusk, Kali by night — three forms in one. Famous for mental illness cures.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional Kerala attire",
+  "festivals": "Navratri, Karkidaka Vavu",
+  "timing": "5AM-12:30PM, 5PM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Cochin International Airport / Thiruvananthapuram Airport / Calicut Airport (50-150km from Ernakulam). Taxi from airport to Ernakulam: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Ernakulam Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Kerala SRTC) connect Ernakulam with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Ernakulam railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Kerala Tourism KTDC hotels nearby. Private homestays in the area.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Thrikkakara Temple",
+    "type": "temple",
+    "distance": "10 km",
+    "description": "A famous temple dedicated to Lord Vamana."
+   },
+   {
+    "name": "Edappally Church",
+    "type": "heritage",
+    "distance": "12 km",
+    "description": "A beautiful church with stunning architecture."
+   },
+   {
+    "name": "Lulu Mall",
+    "type": "heritage",
+    "distance": "15 km",
+    "description": "One of the largest shopping malls in India."
+   },
+   {
+    "name": "Marine Drive",
+    "type": "heritage",
+    "distance": "17 km",
+    "description": "A scenic waterfront area with beautiful views."
+   },
+   {
+    "name": "Fort Kochi",
+    "type": "heritage",
+    "distance": "25 km",
+    "description": "A historic area with colonial architecture and landmarks."
+   },
+   {
+    "name": "Cherai Beach",
+    "type": "heritage",
+    "distance": "30 km",
+    "description": "A beautiful and tranquil beach with stunning sunsets."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "colgong-rock-temple": {
+  "_h": "1jhuvgw",
+  "name": "Colgong Rock Temple",
+  "city": "Colgong",
+  "state": "Bihar",
+  "deity": "Shiva",
+  "type": "Temple",
+  "description": "The Rock temples in Colgong (or Kahalgaon) located at Kahalgaon are located in Bhagalpur, 80 km away from Sultanganj. The temple dates back to the Gupta period and has carvings showing multiple religions like Hindu, Jainism and Buddhism. The temple is dedicated to Lord Shiva. The monument is central",
+  "best_time": "October to March",
+  "dress_code": "Traditional attire, remove footwear",
+  "festivals": "Maha Shivaratri, Navratri, Diwali",
+  "timing": "6:00 AM - 12:00 PM, 4:00 PM - 8:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Jay Prakash Narayan International Airport, Patna (270 km, taxi/auto available, approximate cost ₹4000-5000)",
+   "by_train": "🚆 Bhagalpur Junction Railway Station (20 km, trains from major cities like Delhi, Kolkata, and Mumbai)",
+   "by_bus": "🚌 Regular bus services from Bhagalpur and other nearby towns, journey time from Bhagalpur is approximately 30-40 minutes",
+   "by_taxi": "🚕 Taxis and autos are available from Bhagalpur Junction Railway Station, approximate cost ₹300-500",
+   "local_tips": "💡 Best time to visit is from October to February, parking is available near the temple, and special access is provided for senior citizens and disabled devotees"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean and well-maintained toilets are available within the temple premises",
+   "parking": "✅ Yes — Ample parking space is available near the temple for cars and two-wheelers",
+   "drinking_water": "✅ Yes — Free drinking water is available near the temple entrance",
+   "prasad": "✅ Yes — Prasad is available at the temple counter, including laddus and other sweet offerings",
+   "cloak_room": "✅ Yes — A cloak room is available for devotees to store their belongings",
+   "accommodation": "✅ Nearby options like Bhagalpur and Kahalgaon offer various hotels and lodges for stay",
+   "wheelchair": "⚠️ Partial — The temple has some ramps, but the terrain can be challenging for wheelchairs",
+   "atm": "❌ Nearest ATM 2 km away in the town of Colgong",
+   "medical": "❌ Nearest hospital 5 km away in the town of Bhagalpur",
+   "free_meals": "✅ Yes — Free meals are provided to devotees on special occasions and festivals"
+  },
+  "nearby_places": [
+   {
+    "name": "Bhagalpur",
+    "type": "city",
+    "distance": "10 km",
+    "description": "Bhagalpur is a city and a municipal corporation located on the southern bank of the Ganges River in the Indian state of Bihar."
+   },
+   {
+    "name": "Vikramshila University",
+    "type": "historical site",
+    "distance": "15 km",
+    "description": "Vikramshila University is an ancient Buddhist university and a historical site located near the town of Bhagalpur in the Indian state of Bihar."
+   },
+   {
+    "name": "Ajgaibinath Temple",
+    "type": "temple",
+    "distance": "20 km",
+    "description": "Ajgaibinath Temple is a Hindu temple dedicated to Lord Shiva and is located in the town of Sultanganj in the Indian state of Bihar."
+   },
+   {
+    "name": "Sultanganj",
+    "type": "town",
+    "distance": "25 km",
+    "description": "Sultanganj is a town located on the southern bank of the Ganges River in the Indian state of Bihar and is known for its historical and cultural significance."
+   },
+   {
+    "name": "Kahalgaon",
+    "type": "town",
+    "distance": "30 km",
+    "description": "Kahalgaon is a town located in the Bhagalpur district of the Indian state of Bihar and is known for its natural beauty and historical landmarks."
+   }
+  ]
+ },
+ "courtallam-kutralanathar-temple": {
+  "_h": "1okveg6",
+  "name": "Courtallam Kutralanathar Temple",
+  "city": "Tenkasi",
+  "state": "Tamil Nadu",
+  "deity": "Shiva",
+  "type": "Shaiva",
+  "description": "Kutralanathar Temple, also called Thirukkutralanathar, stands at Courtallam (Kutralam) in the Tenkasi area of Tamil Nadu, a town known for its waterfalls. It is a Shiva shrine where the deity is worshipped as Kutralanathar alongside the goddess Kuzhalvoimozhi Amman, according to the Tirunelveli district website. The temple is listed among the Thevaram-sung Paadal Petra Sthalams, and the same site records 89 inscriptions. Local tradition holds that the sage Agastya converted an earlier Vishnu image into a Shiva linga here, and the earliest Chola-period inscription calls the deity Thirukkutrala Perumal. Close by is the Chitra Sabha, a hall of Nataraja counted among the five Pancha Sabhas, with a copper-plated roof and paintings made with natural dyes. According to the same site, work on the hall began under Parakrama Pandiyan (1422-1483). The temple has five processional cars, and its listed festivals include the Chithrai Vishu, Aippasi Vishu and Thiruvathirai celebrations.",
+  "extended_description": "Shiva temple near the Courtallam waterfalls — called the Spa of South India. Refreshing pilgrimage experience.",
+  "best_time": "Jun-Aug monsoon",
+  "dress_code": "Traditional attire",
+  "festivals": "Aadi month festival",
+  "timing": "6AM-12PM, 4PM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Chennai Airport / Madurai Airport / Trichy Airport (40-200km from Tenkasi). Taxi from airport to Tenkasi: ₹1,000-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Tenkasi Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Tamil Nadu SRTC) connect Tenkasi with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Tenkasi railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Tamil Nadu Tourism (TTDC) hotels nearby. Many private pilgrim lodges.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Courtallam Main Falls (Peraruvi)",
+    "type": "waterfall",
+    "distance": "0.5 km",
+    "description": "The largest and most popular waterfall in Courtallam, known for its medicinal properties and refreshing waters."
+   },
+   {
+    "name": "Five Falls (Aintharuvi)",
+    "type": "waterfall",
+    "distance": "4 km",
+    "description": "A unique waterfall where the water splits into five different streams, resembling a hand."
+   },
+   {
+    "name": "Chitraruvi (Small Falls)",
+    "type": "waterfall",
+    "distance": "1 km",
+    "description": "A smaller and less crowded waterfall, ideal for a peaceful bath, located close to the Main Falls."
+   },
+   {
+    "name": "Tenkasi Kasi Viswanathar Temple",
+    "type": "temple",
+    "distance": "6 km",
+    "description": "A historic Shiva temple in Tenkasi town, renowned for its grand gopuram and Dravidian architecture."
+   },
+   {
+    "name": "Puliaruvi (Tiger Falls)",
+    "type": "waterfall",
+    "distance": "3 km",
+    "description": "A scenic and relatively secluded waterfall, often frequented by locals, offering a serene bathing experience."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "cuttack-chandi-temple": {
+  "_h": "1u4vzwp",
+  "name": "Cuttack Chandi Temple",
+  "city": "Cuttack",
+  "state": "Odisha",
+  "deity": "Durga/Shakti",
+  "type": "Shakti Peetha",
+  "description": "Cuttack Chandi Temple, also called Katak Chandi, is the presiding goddess shrine of Cuttack city in Odisha, standing near the Mahanadi river. Priests from the Utkala Brahmin community worship her daily, and she is also invoked as Bhuvaneshvari. The Odisha endowments department notes that no written history of the temple exists. Local tradition holds that Hansa Panda, priest of the Kanika king, was told in a dream by the goddess Katakeswari Chandi to uncover her buried image; the king had the spot dug and an idol was found, which has been worshipped since. The fifth generation of the first priest's family is said to perform the daily rituals. The temple is best known for its sixteen-day Durga Puja, from Ashwina Krishna Ashtami to Vijayadashami, and also observes Kali Puja. The Odisha endowments department notes that entry is limited to Hindus.",
+  "extended_description": "Goddess Chandi — powerful Shakti of Cuttack city. The Cuttack Durga Puja is one of Odishas biggest festivals.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Navratri, Durga Puja",
+  "timing": "5AM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Biju Patnaik Airport, Bhubaneswar (50-150km from Cuttack). Taxi from airport to Cuttack: ₹1,200-3,500. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Cuttack Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Odisha SRTC) connect Cuttack with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Cuttack railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Barabati Stadium",
+    "type": "stadium",
+    "distance": "1.5 km",
+    "description": "A popular sports stadium hosting various cricket and football matches throughout the year."
+   },
+   {
+    "name": "Cuttack Chandi Temple Market",
+    "type": "market",
+    "distance": "0.5 km",
+    "description": "A bustling marketplace where devotees can buy various offerings and souvenirs for the temple."
+   },
+   {
+    "name": "Mahanadi River",
+    "type": "river",
+    "distance": "2 km",
+    "description": "A major river in Odisha that offers scenic views and boat rides to visitors."
+   },
+   {
+    "name": "Netaji Bus Terminal",
+    "type": "bus terminal",
+    "distance": "3 km",
+    "description": "A major bus terminal connecting Cuttack to various cities and towns across Odisha."
+   },
+   {
+    "name": "Baxi Jagannath Temple",
+    "type": "temple",
+    "distance": "2.5 km",
+    "description": "An ancient temple dedicated to Lord Jagannath, a popular deity in Odisha."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "dagdusheth-halwai-ganpati": {
+  "_h": "177ehqe",
+  "name": "Shreemant Dagdusheth Halwai Ganpati Temple",
+  "city": "Pune",
+  "state": "Maharashtra",
+  "deity": "Ganesha",
+  "type": "Ganesha",
+  "description": "Shrimant Dagdusheth Halwai Ganpati Temple is in Budhvar Peth, in the old centre of Pune, and is dedicated to Ganesha. According to the trust, the shrine began with the sweet-maker Dagdusheth Halwai and his wife Lakshmibai after they lost their only son to plague. Wikipedia adds that the present image is the third installed by the family, set within a simple structure that allows the idol to be seen from outside, with two marble guardians at the entrance. The trust's site links the temple to the growth of Pune's public Ganpati festival, and it is a focal point during the ten-day Ganeshotsav. The Shreemant Dagdusheth Halwai Sarvajanik Ganpati Trust manages it and also supports education, an old age home and microfinance work.",
+  "best_time": "Ganesh Chaturthi (Aug–Sep); Angaraki & Sankashti Chaturthi",
+  "dress_code": "Modest traditional attire preferred",
+  "festivals": "Ganesh Chaturthi, Sankashti Chaturthi, Angaraki Chaturthi",
+  "timing": "Darshan 5:30 AM-11:00 PM (darshan paused during aartis). Abhishek Shrungar 6:00-7:15 AM, Suprabhatam Aarti 7:30-7:45 AM, Naivedyam Aarti 1:30-2:00 PM, Madhyana Aarti 3:00-3:15 PM, Mahamangal Aarti 8:00-9:00 PM, Shejarti 10:30-10:45 PM. Festival-day timings may differ.",
+  "how_to_reach": {
+   "air": "Pune Airport ~10 km",
+   "rail": "Pune Junction ~2 km",
+   "road": "Central Budhwar Peth, walkable from Shaniwar Wada",
+   "nearest": "Pune Junction railway station"
+  },
+  "facilities": {
+   "darshan": "Free darshan, managed queue",
+   "parking": "Paid parking nearby",
+   "prasad": "Modak & laddoo prasad",
+   "footwear": "Footwear stand outside"
+  },
+  "nearby_places": [
+   "Shaniwar Wada",
+   "Kasba Ganpati",
+   "Tulshibaug",
+   "Lal Mahal"
+  ],
+  "poojas": [
+   {
+    "name": "Atharvashirsha Abhishek",
+    "description": "Group recitation of the Ganapati Atharvashirsha with abhishek of the idol.",
+    "is_famous": true,
+    "best_for": "removing obstacles"
+   },
+   {
+    "name": "Sankashti Sankalp Pooja",
+    "description": "Special sankalp performed on Sankashti Chaturthi for wish-fulfilment.",
+    "is_famous": false,
+    "best_for": "success"
+   }
+  ]
+ },
+ "dakshineswar-kali-temple": {
+  "_h": "lzbx4e",
+  "name": "Dakshineswar Kali Temple",
+  "city": "Kolkata",
+  "state": "West Bengal",
+  "deity": "Durga/Shakti",
+  "type": "Shakti",
+  "description": "The Dakshineswar Kali Temple lies on the eastern bank of the Hooghly River at Dakshineswar, in the northern part of Greater Kolkata. Rani Rashmoni, a zamindar and devotee of Kali, founded the complex, and the image of the goddess was installed on 31 May 1855. The presiding deity is Bhavatarini, a form of Kali, shown standing on the chest of a reclining Shiva in the sanctum. The main shrine is a three-storey, south-facing temple in the navaratna (nine-spired) style of Bengal. Along the riverfront to its west stand twelve identical Shiva temples in the aat-chala style, and a Radha-Krishna temple lies in the north-east of the compound. The temple is closely associated with the saint Sri Ramakrishna, who, according to Wikipedia, came here in 1855 as assistant to his elder brother Ramkumar and later served as a priest of the temple.",
+  "extended_description": "19th century temple of Sri Ramakrishna. Goddess Bhavatarini. Ganges bank. 12 Shiva shrines.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Modest attire",
+  "festivals": "Kali Puja, Durga Puja, Diwali",
+  "timing": "6AM-12:30PM, 3PM-8:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Netaji Subhas Chandra Bose Airport, Kolkata (25km, ~1hr in traffic). Prepaid taxi: ₹500-600.",
+   "by_train": "🚆 Dakshineswar Station (1km) — Circular Railway. Also Shyambazar (6km, then bus). Howrah Station (16km) — most trains terminate here. Metro to Dakshineswar (northernmost station on Blue Line).",
+   "by_bus": "🚌 Dakshineswar Bus Terminus adjacent to temple — buses from Howrah, Esplanade, Shyambazar. Bus No. 35, 38, 78, 201, 234 from city.",
+   "by_taxi": "🚕 From Howrah Station: ₹300-400. From Park Street: ₹250-300. Ola/Uber work well. Metro (Blue Line) to Dakshineswar station is cheapest (₹10-20).",
+   "local_tips": "💡 Metro Blue Line goes directly to Dakshineswar — fastest option. Temple on banks of Hooghly — beautiful setting. Visit Belur Math (Ramakrishna headquarters, 2km by boat) on same trip. Boat service runs between the two."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Belur Math",
+    "type": "temple complex",
+    "distance": "1.5 km (by ferry)",
+    "description": "The headquarters of the Ramakrishna Math and Mission, this serene complex features temples dedicated to Ramakrishna, Sarada Devi, and Swami Vivekananda, showcasing diverse architectural styles."
+   },
+   {
+    "name": "Adyapith",
+    "type": "temple",
+    "distance": "3.5 km",
+    "description": "Dedicated to Adya Ma, a form of Kali, this modern temple complex promotes universal harmony and offers a unique blend of spiritual practices."
+   },
+   {
+    "name": "Pareshnath Jain Temple (Shwetambar)",
+    "type": "temple",
+    "distance": "9 km",
+    "description": "A beautifully ornate and tranquil Jain temple complex, known for its stunning mirror-work, intricate mosaics, and well-maintained gardens, offering a peaceful retreat."
+   },
+   {
+    "name": "Shobhabazar Rajbari",
+    "type": "heritage building",
+    "distance": "8 km",
+    "description": "An ancestral palace of the Shobhabazar Raj family, this grand old mansion offers a glimpse into Kolkata's rich aristocratic past and colonial architecture."
+   },
+   {
+    "name": "Kumartuli",
+    "type": "artisan colony",
+    "distance": "8 km",
+    "description": "A traditional potters' quarter where skilled artisans craft exquisite clay idols of gods and goddesses, especially for Durga Puja and other festivals."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "danteshwari-temple-jagdalpur": {
+  "_h": "1e1nltz",
+  "name": "Danteshwari Temple Jagdalpur",
+  "city": "Dantewada",
+  "state": "Chhattisgarh",
+  "deity": "Durga/Shakti",
+  "type": "Shakti Peetha",
+  "description": "The Danteshwari Temple is in the town of Dantewada in southern Chhattisgarh, at the meeting of the Shankini and Dankini rivers, roughly 80 km from Jagdalpur. The town takes its name from the goddess Danteshwari, regarded as the presiding deity of the Bastar region. Tradition holds that the temple marks the place where a tooth of Sati fell, and it is listed among the 52 Shakti Peethas by Incredible India and Wikipedia, though the number of Shakti Peethas varies between traditions. Sources differ on its origin: one regional heritage page says the Chalukya rulers of Bastar brought the goddess from Warangal and built the temple in the 14th century, while another attributes it to the Kakatiya rulers. The sanctum is made up of a garbha griha and three mandapas, with a stone Garuda pillar opposite the entrance and a black stone image of the goddess inside. Bastar Dussehra, a long festival centred in Jagdalpur, is closely associated with her worship.",
+  "extended_description": "Shakti Peetha — Satis tooth (danta) fell here. Goddess of Bastar kingdom. Bastar Dussehra festival is unique.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Bastar Dussehra, Navratri",
+  "timing": "6AM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Swami Vivekananda Airport, Raipur (100-200km from Bastar). Taxi from airport to Bastar: ₹2,500-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Bastar Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Chhattisgarh SRTC) connect Bastar with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Bastar railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Mandawa Waterfall",
+    "type": "waterfall",
+    "distance": "30 km",
+    "description": "Mandawa Waterfall is a scenic spot surrounded by lush green forests and offers a tranquil atmosphere."
+   },
+   {
+    "name": "Chitrakote Falls",
+    "type": "waterfall",
+    "distance": "38 km",
+    "description": "Chitrakote Falls is a breathtaking waterfall that resembles the Niagara Falls and is a popular tourist destination."
+   },
+   {
+    "name": "Tirathgarh Falls",
+    "type": "waterfall",
+    "distance": "35 km",
+    "description": "Tirathgarh Falls is a stunning waterfall that cascades down a rocky cliff and is surrounded by dense forests."
+   },
+   {
+    "name": "Kanger Ghati National Park",
+    "type": "national park",
+    "distance": "27 km",
+    "description": "Kanger Ghati National Park is a protected area that is home to a diverse range of flora and fauna and offers trekking and hiking opportunities."
+   },
+   {
+    "name": "Dalpat Sagar Lake",
+    "type": "lake",
+    "distance": "4 km",
+    "description": "Dalpat Sagar Lake is a large artificial lake that offers boating and fishing facilities and is a popular spot for relaxation."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1043 @@
+{
+ "dwaraka-tirumala": {
+  "_h": "uikvxo",
+  "name": "Dwaraka Tirumala",
+  "city": "West Godavari",
+  "state": "Andhra Pradesh",
+  "deity": "Vishnu",
+  "type": "Vaishnava",
+  "description": "Sri Venkateswara Swamy Temple at Dwaraka Tirumala is a Vishnu temple dedicated to Venkateswara, set on the Seshachala hill in a village now listed under Eluru district, Andhra Pradesh (older references place it in West Godavari). It is widely called Chinna Tirupati, the smaller Tirupati. According to local tradition, a sage named Dwaraka found a self-manifested image of Venkateswara after long penance, and an anthill grew over the lower part of the figure; a second, complete image was installed behind it; Wikipedia attributes this image to Ramanuja while also saying it was brought from Tirupati. The Dravidian-style complex has a five-storeyed rajagopuram facing south and three other gateway towers, and the sanctum tower is described as Nagara in style. Wikipedia credits the zamindar Dharma Appa Rao (active from 1762 to about 1827) with building the vimana, mantapa, gopura and enclosure wall. The Sri Venkateswara Swamy Vari Devasthanam manages the temple. Tiru Kalyanotsavam is held twice a year, and Wikipedia also lists a Teppotsavam (float festival) in November.",
+  "extended_description": "Chinna Tirupati (Small Tirupati). Lord Venkateswara on Dwaraka Hill. Important AP pilgrimage.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Brahmotsavam",
+  "timing": "6AM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Hyderabad RGI Airport / Vijaywada Airport / Tirupati Airport (30-200km from West Godavari). Taxi from airport to West Godavari: ₹500-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: West Godavari Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Andhra Pradesh SRTC) connect West Godavari with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From West Godavari railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at base and near summit. Charged ₹5-10. Carry your own tissue/water.",
+   "parking": "✅ Parking at base of hill. Take cable car or walk up. ₹20-50/vehicle.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Limited or No — Hilltop/cave location requires physical ability. Assistance available.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Dwaraka Tirumala Temple",
+    "type": "temple",
+    "distance": "0 km",
+    "description": "A famous temple dedicated to Lord Venkateswara."
+   },
+   {
+    "name": "Bilvaka Chintamani Temple",
+    "type": "temple",
+    "distance": "2 km",
+    "description": "A small temple dedicated to Lord Shiva."
+   },
+   {
+    "name": "Kalyana Venkateswara Swamy Temple",
+    "type": "temple",
+    "distance": "5 km",
+    "description": "A temple dedicated to Lord Venkateswara."
+   },
+   {
+    "name": "Pancharama Kshetras",
+    "type": "heritage",
+    "distance": "10 km",
+    "description": "A group of five ancient Shiva temples."
+   },
+   {
+    "name": "Kolleru Lake",
+    "type": "nature",
+    "distance": "20 km",
+    "description": "A large freshwater lake and bird sanctuary."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Sahasranamarchana",
+    "description": "Recitation of the 1000 names of Lord Vishnu with flower offerings. One of the most auspicious Vaishnava rituals.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Wealth, prosperity, peace"
+   },
+   {
+    "name": "Ekadashi Pooja",
+    "description": "Special pooja performed on Ekadashi tithi dedicated to Vishnu. Fasting and special abhishek with tulsi.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Spiritual merit, liberation"
+   },
+   {
+    "name": "Tulsi Archana",
+    "description": "Offering of 108 tulsi leaves to Lord Vishnu — the most beloved offering to Vishnu.",
+    "price": "₹101 – ₹301",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and blessings"
+   }
+  ]
+ },
+ "dwarkadhish-temple": {
+  "_h": "3jot3",
+  "name": "Dwarkadhish Temple",
+  "city": "Dwarka",
+  "state": "Gujarat",
+  "deity": "Krishna",
+  "type": "Char Dham",
+  "description": "The Dwarkadhish Temple, also called Jagat Mandir, stands in Dwarka on Gujarat's western coast and is dedicated to Krishna as the Lord of Dwarka. Wikipedia describes a five-storeyed limestone and sandstone structure facing west, with two gateways, the Swarga Dwar and the Moksha Dwar, and a flight of 56 steps descending to the Gomti ghats. Dwarka is counted among the Char Dham pilgrimage sites; the Advaita tradition attributes the Char Dham scheme to Adi Shankara, though Wikipedia notes its origins are not clearly known. The temple's own website says the Jagat Mandir complex includes 19 temples, that the Archaeological Survey of India took over the main temple in 1963, and that the Government of Gujarat is sole trustee, with the District Collector as president of its committee. Krishna Janmashtami, Krishna's birthday, is among the festivals observed here.",
+  "extended_description": "Char Dham. Lord Krishna as King of Dwarka. 5-storey temple with 78m spire. Submerged city lies underwater nearby.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Dhoti mandatory for entry",
+  "festivals": "Janmashtami, Holi",
+  "timing": "6:30AM-1PM, 5PM-9:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Ahmedabad Airport / Surat Airport / Rajkot Airport (50-250km from Dwarka). Taxi from airport to Dwarka: ₹1,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Dwarka Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Gujarat SRTC) connect Dwarka with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Dwarka railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Gomti Ghat",
+    "type": "religious site",
+    "distance": "0.1 km",
+    "description": "A sacred bathing ghat where the Gomti River meets the Arabian Sea, bustling with pilgrims and offering serene views."
+   },
+   {
+    "name": "Sudama Setu (Signature Bridge)",
+    "type": "bridge",
+    "distance": "0.2 km",
+    "description": "A pedestrian bridge connecting the main temple area to Panchkui Tirth, offering panoramic views of the Gomti riverfront and the sea."
+   },
+   {
+    "name": "Dwarka Beach",
+    "type": "beach",
+    "distance": "0.5 km",
+    "description": "A serene coastline offering beautiful sunsets and a calm atmosphere for relaxation after visiting the bustling temple."
+   },
+   {
+    "name": "Rukmini Devi Temple",
+    "type": "temple",
+    "distance": "3 km",
+    "description": "An ancient temple dedicated to Rukmini, the chief queen of Lord Krishna, known for its beautiful carvings and unique architecture."
+   },
+   {
+    "name": "Nageshwar Jyotirlinga Temple",
+    "type": "temple",
+    "distance": "17 km",
+    "description": "One of the 12 revered Jyotirlinga shrines dedicated to Lord Shiva, featuring a colossal statue of Shiva and a tranquil pond."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Panchamrit Abhishek",
+    "description": "Bathing the deity with five sacred substances — milk, curd, honey, ghee and sugar — amidst Vedic chanting and bhajans.",
+    "price": "₹501 – ₹3,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Love, devotion, blessings"
+   },
+   {
+    "name": "Janmashtami Pooja",
+    "description": "Special midnight pooja on Krishna's birthday. Highly auspicious throughout the year as a special pooja.",
+    "price": "₹251 – ₹1,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "Devotion, joy, children's wellbeing"
+   },
+   {
+    "name": "Madhura Bhog Seva",
+    "description": "Offering of 56 food items (Chhappan Bhog) or a smaller sweet offering to Lord Krishna.",
+    "price": "₹301 – ₹2,100",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Gratitude, abundance"
+   }
+  ]
+ },
+ "dwarkadhish-temple-kankroli": {
+  "_h": "2zwqa8",
+  "name": "Dwarkadhish Temple, Kankroli",
+  "city": "Kankroli",
+  "state": "Rajasthan",
+  "deity": "Krishna as Dwarkadhish",
+  "type": "Vaishnava",
+  "description": "Dwarkadhish Temple stands on the southern bank of Rajsamand Lake at Kankroli, Rajsamand district. It belongs to the Pushtimarg tradition founded by Vallabhacharya, and its presiding deity, Krishna as Dwarkadhish, is counted among the tradition's seven swaroops. Accounts say the image was originally at Gokul and was moved to Ahmedabad in the Mughal period before being brought to Mewar and installed first at the village of Asotiya. After Rajsamand Lake was built, that shrine was flooded, and higher ground was granted for the present temple. Sources disagree on dates: Wikipedia gives 1671 for the invitation to Mewar and 1676 as the completion year, while a heritage-portal account gives 1726 for installation at Asotiya and about 1776 for the new site. The haveli-style building overlooks the lake. Festival days noted by a heritage portal include Poonam (full moon) days, Holi, Diwali, Ram Navami, Janmashtami and Akshaya Tritiya.",
+  "how_to_reach": {
+   "by_air": "Nearest airport is likely Maharana Pratap Airport, Udaipur; Udaipur city is about 65-68 km from Kankroli and the airport lies beyond the city.",
+   "by_train": "Kankroli has a railway station on the Mavli-Marwar Junction line.",
+   "by_road": "Kankroli is on NH 48 (Udaipur-Ajmer road), about 65-68 km north of Udaipur, next to Rajsamand town on Rajsamand Lake."
+  }
+ },
+ "ekachakra-temple": {
+  "_h": "1kt8dew",
+  "name": "Ekachakra Temple",
+  "city": "Birbhum",
+  "state": "West Bengal",
+  "deity": "Shiva",
+  "type": "Mahabharata",
+  "description": "Ekachakra is a village in Birbhum district of West Bengal, about 20 km from Rampurhat. Local and Hindu tradition links it to the Mahabharata: the Pandavas are said to have lived here in disguise during exile, and Bhima is said to have killed the demon Bakasura, who preyed on villagers. A spot known as Pandava Tala is associated with this story in one pilgrim account, and Wikipedia notes that several other places in India also claim to be the ancient Ekachakra. The village is also revered in the Gaudiya Vaishnava tradition as the birthplace of Nityananda, said to have been born around 1474 CE to Hadai Pandita and Padmavati. Wikipedia lists a small shrine beside Nitai Kund marking his birth, a Janmasthan temple, the Hadai Pandita residence and the Bankima Raya temple, whose deity is said to have been found by Nityananda in the local river. Pilgrim accounts also mention a Jagannatha temple and an ISKCON temple.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional attire",
+  "festivals": "Mahashivratri, Durga Puja",
+  "timing": "6AM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Check nearest airport to Birbhum",
+   "by_train": "🚆 Nearest railway station to Birbhum",
+   "by_bus": "🚌 State transport buses available to Birbhum",
+   "by_taxi": "🚕 Taxis and autos available from nearest town",
+   "local_tips": "💡 Visit during morning or evening darshan hours for best experience"
+  },
+  "facilities": {
+   "toilets": "⚠️ Basic facilities available at temple premises",
+   "parking": "✅ Parking available nearby",
+   "drinking_water": "✅ Drinking water available at temple",
+   "prasad": "✅ Prasad available at temple",
+   "cloak_room": "⚠️ Check with temple management",
+   "accommodation": "✅ Accommodation available in nearby town",
+   "wheelchair": "⚠️ Partial accessibility — contact temple for details",
+   "atm": "✅ ATM available in nearby market",
+   "medical": "✅ Medical facilities in nearby town",
+   "free_meals": "❌ No free meals — food available nearby"
+  },
+  "nearby_places": [
+   {
+    "name": "Nalhati",
+    "type": "town",
+    "distance": "10 km",
+    "description": "Nalhati is a small town with historic significance and natural beauty."
+   },
+   {
+    "name": "Tarapith",
+    "type": "pilgrimage site",
+    "distance": "25 km",
+    "description": "Tarapith is a famous pilgrimage site known for its temple dedicated to Goddess Tara."
+   },
+   {
+    "name": "Massanjore Dam",
+    "type": "dam",
+    "distance": "35 km",
+    "description": "Massanjore Dam is a scenic spot with a large reservoir and surrounding hills."
+   },
+   {
+    "name": "Suri",
+    "type": "city",
+    "distance": "45 km",
+    "description": "Suri is the district headquarters of Birbhum and a major commercial center."
+   },
+   {
+    "name": "Kankalitala",
+    "type": "pilgrimage site",
+    "distance": "20 km",
+    "description": "Kankalitala is a sacred place with a temple dedicated to Goddess Kankali."
+   }
+  ]
+ },
+ "ekambareswarar-temple": {
+  "_h": "emvwyf",
+  "name": "Ekambareswarar Temple",
+  "city": "Kanchipuram",
+  "state": "Tamil Nadu",
+  "deity": "Shiva",
+  "type": "Pancha Bhuta",
+  "description": "Ekambareswarar Temple in Kanchipuram, Tamil Nadu, is a Shiva shrine where the deity is worshipped as a Prithvi (earth) lingam, with Parvati honoured as Elavarkuzhali. Wikipedia states the temple has existed since at least 600 CE and attributes the original foundation to the Pallavas, the present masonry to the Cholas in the 9th century, and later expansion, including the pillared hall and the southern gopuram, to the Vijayanagara period. Devotional tradition holds that a mango tree in the precincts is about 3,500 years old, and local legend tells of Parvati's penance beneath a mango tree on the Vegavati's bank. The shrine is a Paadal Petra Sthalam, praised in the Tevaram hymns of Sambandar, Appar and Sundarar. Its main festival is Panguni Uthiram in March-April, culminating in the celebration of the divine wedding. The Hindu Religious and Charitable Endowments Department of Tamil Nadu administers it; after major renovation, a consecration (Maha Kumbhabhishekam) was reported as held on 8 December 2025, the first in about 17 years.",
+  "extended_description": "Pancha Bhuta Stala for Earth. Ancient mango tree over 3,500 years old. Five branches represent five Vedas.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Panguni Uthiram, Mahashivratri",
+  "timing": "6AM-12:30PM, 4PM-8:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Chennai Airport / Madurai Airport / Trichy Airport (40-200km from Kanchipuram). Taxi from airport to Kanchipuram: ₹1,000-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Kanchipuram Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Tamil Nadu SRTC) connect Kanchipuram with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Kanchipuram railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Tamil Nadu Tourism (TTDC) hotels nearby. Many private pilgrim lodges.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Kamakshi Amman Temple",
+    "type": "temple",
+    "distance": "1.5 km",
+    "description": "A significant Shakti Peetham dedicated to Goddess Parvati, a central place of worship in Kanchipuram."
+   },
+   {
+    "name": "Kailasanathar Temple",
+    "type": "temple",
+    "distance": "2.5 km",
+    "description": "An ancient Shiva temple renowned for its exquisite Pallava architecture and intricate sandstone carvings."
+   },
+   {
+    "name": "Ulagalanda Perumal Temple",
+    "type": "temple",
+    "distance": "1.5 km",
+    "description": "This temple houses an enormous idol of Lord Vishnu in his Trivikrama form, depicting his cosmic stride."
+   },
+   {
+    "name": "Varadharaja Perumal Temple",
+    "type": "temple",
+    "distance": "4 km",
+    "description": "A grand Vishnu temple, one of the Divya Desams, famous for its intricate sculptures and a massive temple tank."
+   },
+   {
+    "name": "Kanchi Kudil",
+    "type": "heritage house",
+    "distance": "1 km",
+    "description": "A beautifully preserved ancestral home offering a glimpse into the traditional lifestyle and culture of Kanchipuram."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "eklingji-temple": {
+  "_h": "dmwxu1",
+  "name": "Eklingji Temple",
+  "city": "Kailashpuri (near Nagda)",
+  "state": "Rajasthan",
+  "deity": "Eklingji (Shiva, Harihara form)",
+  "type": "Shaiva",
+  "description": "Eklingji is a Shiva temple complex at Kailashpuri in Girwa tehsil, Udaipur district, about 20 km north of Udaipur city and near Nagda, the former capital of Mewar. The deity is regarded as the kuladevata of Mewar's ruling house, and the Maharanas are traditionally described as acting on the god's behalf as his regent or dewan. The form is often described as Harihara. The 15th-century Ekalinga Mahatmya credits Bappa Rawal with building the first temple in the 8th century, which Live History India calls a legend. Wikipedia says that temple was destroyed during sultanate invasions and the shrine was rebuilt several times. Sources mention renovation by Hamir, Mokal and Rana Kumbha, and the last major rebuilding under Rana Raimal (reigned 1473 to 1509). Live History India associates his reign with the present black marble image, whose four faces are explained as Brahma, Vishnu, Surya and Rudra. Wikipedia notes the site likely began under the Pashupata sect. It is described as a private shrine of the Mewar family, though the public may pray there.",
+  "how_to_reach": {
+   "by_air": "Nearest airport is Maharana Pratap (Dabok) Airport, Udaipur, about 21 km from Udaipur city centre; the temple is about 22 km north of the city, so expect a longer drive from the airport (exact distance not sourced).",
+   "by_train": "Udaipur City railway station is the nearest major station; the temple is about 22-24 km north of Udaipur city.",
+   "by_road": "About 22-24 km north of Udaipur city (roughly 35-45 minutes by cab); at Kailashpuri near Nagda, Girwa tehsil."
+  }
+ },
+ "elephanta-caves": {
+  "_h": "1edbmm2",
+  "name": "Elephanta Caves",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "deity": "Shiva",
+  "type": "UNESCO",
+  "description": "The Elephanta Caves are a group of seven rock-cut cave excavations on Elephanta Island, also called Gharapuri, in Mumbai harbour (administratively in Raigad district, Maharashtra). They are a UNESCO World Heritage Site protected by the Archaeological Survey of India. Cave 1, the largest, is devoted to Shiva. Its entrance is dominated by a sculpture about 7 metres high, Sadashiva, showing three aspects of the god, and panels include Ardhanarishvara, Nataraja, Gangadhara and Shiva and Parvati playing chausar. Cave 1 measures 39 metres from front to back and its plan resembles Dumar Lena at Ellora. The ASI dates the caves to roughly the 6th-7th centuries CE, while UNESCO gives the mid-5th to 6th centuries. The island is named after a colossal elephant statue now kept in Jijamata Garden, Mumbai.",
+  "extended_description": "UNESCO Heritage. 6th-century rock-cut Shiva temples on island near Mumbai. Iconic three-faced Shiva (Trimurti) panel.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional preferred; boat ride to island",
+  "festivals": "Mahashivratri, Elephanta Festival",
+  "timing": "9AM-5:30PM (Tue-Sun)",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: CSIA Mumbai / Pune Airport / Aurangabad Airport (50-300km from Mumbai). Taxi from airport to Mumbai: ₹1,500-8,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Mumbai Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Maharashtra SRTC) connect Mumbai with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Mumbai railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities near cave entry. Basic but available.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Limited or No — Hilltop/cave location requires physical ability. Assistance available.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Gateway of India",
+    "type": "monument",
+    "distance": "0 km",
+    "description": "An iconic arch monument overlooking the Arabian Sea, serving as the main departure point for ferries to Elephanta Caves."
+   },
+   {
+    "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+    "type": "museum",
+    "distance": "1 km",
+    "description": "A grand museum showcasing ancient Indian artifacts, sculptures, miniature paintings, and natural history exhibits."
+   },
+   {
+    "name": "The Taj Mahal Palace Hotel",
+    "type": "hotel/heritage building",
+    "distance": "0.5 km",
+    "description": "A historic and luxurious five-star hotel, an architectural marvel standing majestically beside the Gateway of India."
+   },
+   {
+    "name": "Colaba Causeway Market",
+    "type": "market",
+    "distance": "1.5 km",
+    "description": "A bustling street market known for its vibrant atmosphere, street food, and a wide array of goods including clothes, jewelry, and souvenirs."
+   },
+   {
+    "name": "Jehangir Art Gallery",
+    "type": "art gallery",
+    "distance": "1 km",
+    "description": "A prominent art gallery in Mumbai showcasing contemporary Indian art and hosting regular exhibitions by various artists."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "ellora-caves": {
+  "_h": "ah2s09",
+  "name": "Ellora Caves",
+  "city": "Ellora",
+  "state": "Maharashtra",
+  "deity": "Shiva",
+  "type": "Temple",
+  "description": "Ellora is a complex of rock-cut monuments carved into basalt cliffs near the village of Ellora, in the Aurangabad (Chhatrapati Sambhajinagar) area of Maharashtra. Thirty-four of the excavations are the ones usually visited. They are numbered from south to north: caves 1 to 12 are Buddhist, 13 to 29 are Hindu, and 30 to 34 are Jain. Most are dated between roughly the 6th and 11th centuries CE, though sources place the earliest Buddhist excavations considerably earlier and differ on the exact sequence. The site is valued for placing monasteries and shrines of three traditions side by side. Its best-known monument is the Kailasa temple (Cave 16), a Shiva temple that, according to Britannica, was excavated under the Rashtrakuta king Krishna I in the 8th century. Unlike most caves, it was cut downward from the top of a rock mass, leaving a freestanding structure with carved panels from the Ramayana and Mahabharata. Ellora was inscribed as a UNESCO World Heritage Site in 1983.",
+  "best_time": "October to February",
+  "dress_code": "Modest and comfortable clothing, remove shoes before entering the caves",
+  "festivals": "Mahashivratri, Ellora Festival (held in March)",
+  "timing": "6:00 AM to 6:00 PM (April to October), 7:00 AM to 5:30 PM (November to March)",
+  "how_to_reach": {
+   "by_air": "✈️ Check nearest airport to India",
+   "by_train": "🚆 Nearest railway station to India",
+   "by_bus": "🚌 State transport buses available to India",
+   "by_taxi": "🚕 Taxis and autos available from nearest town",
+   "local_tips": "💡 Visit during morning or evening darshan hours for best experience"
+  },
+  "facilities": {
+   "toilets": "⚠️ Basic facilities available at temple premises",
+   "parking": "✅ Parking available nearby",
+   "drinking_water": "✅ Drinking water available at temple",
+   "prasad": "✅ Prasad available at temple",
+   "cloak_room": "⚠️ Check with temple management",
+   "accommodation": "✅ Accommodation available in nearby town",
+   "wheelchair": "⚠️ Partial accessibility — contact temple for details",
+   "atm": "✅ ATM available in nearby market",
+   "medical": "✅ Medical facilities in nearby town",
+   "free_meals": "❌ No free meals — food available nearby"
+  },
+  "nearby_places": [
+   {
+    "name": "Grishneshwar Temple",
+    "type": "temple",
+    "distance": "1 km",
+    "description": "Grishneshwar Temple is one of the 12 Jyotirlingas in India and a significant pilgrimage site."
+   },
+   {
+    "name": "Aurangabad Caves",
+    "type": "caves",
+    "distance": "30 km",
+    "description": "Aurangabad Caves are a series of 12 artificial rock-cut Buddhist caves dating back to the 6th and 7th centuries."
+   },
+   {
+    "name": "Bibi Ka Maqbara",
+    "type": "tomb",
+    "distance": "35 km",
+    "description": "Bibi Ka Maqbara is a beautiful mausoleum built by Azam Shah, the son of Aurangzeb, in memory of his mother."
+   },
+   {
+    "name": "Daulatabad Fort",
+    "type": "fort",
+    "distance": "15 km",
+    "description": "Daulatabad Fort is a medieval fort built in the 12th century and known for its impressive architecture and strategic location."
+   },
+   {
+    "name": "Pithalkora Caves",
+    "type": "caves",
+    "distance": "18 km",
+    "description": "Pithalkora Caves are a series of 13 rock-cut Buddhist caves that date back to the 1st century BC and are known for their intricate carvings."
+   }
+  ]
+ },
+ "ellora-jain-cave-32-indra-sabha": {
+  "_h": "hzrsll",
+  "name": "Ellora Jain Cave 32 Indra Sabha",
+  "city": "Aurangabad",
+  "state": "Maharashtra",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Cave 32, known as Indra Sabha, is one of five Digambara Jain caves at the northern end of the Ellora complex in Chhatrapati Sambhajinagar (formerly Aurangabad) district, Maharashtra, part of a UNESCO World Heritage Site inscribed in 1983. According to Wikipedia, it is a two-storey excavation with a monolithic shrine in its courtyard, dated to the 9th century. The name is regarded as a misnomer, since 19th-century writers mistook Jain yakshas for images of Indra. The upper level shows signs of continued Jain worship. Inside are an image of Ambika, the yakshi of Neminatha, seated on a lion beneath a mango tree, and a four-faced shrine in which Rishabhanatha, Neminatha, Parshvanatha and Mahavira face the cardinal directions. Jainpedia describes a standing Jina relief, probably Parshvanatha, shown unclothed in deep meditation in the Digambara manner, with a damaged serpent-hood canopy. Wikipedia also notes lotus carvings on the ceiling.",
+  "extended_description": "The finest Jain cave temple in India. Two-storey rock-cut masterpiece. Indra and Indrani figures. 9th century.",
+  "best_time": "Year-round",
+  "dress_code": "Remove shoes; modest attire",
+  "festivals": "Mahavir Jayanti",
+  "timing": "9AM-5:30PM Tue-Sun",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: CSIA Mumbai / Pune Airport / Aurangabad Airport (50-300km from Aurangabad). Taxi from airport to Aurangabad: ₹1,500-8,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Aurangabad Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Maharashtra SRTC) connect Aurangabad with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Aurangabad railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities near cave entry. Basic but available.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Limited or No — Hilltop/cave location requires physical ability. Assistance available.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Grishneshwar Temple",
+    "type": "temple",
+    "distance": "1 km",
+    "description": "A historic Hindu temple and one of the twelve Jyotirlingas in India, located near the Ellora Caves."
+   },
+   {
+    "name": "Buddhist Cave 10",
+    "type": "cave",
+    "distance": "0.5 km",
+    "description": "A Buddhist cave featuring intricate carvings and sculptures, part of the Ellora Caves complex."
+   },
+   {
+    "name": "Aurangzeb Tomb",
+    "type": "tomb",
+    "distance": "4 km",
+    "description": "The final resting place of Mughal emperor Aurangzeb, known for his role in Indian history."
+   },
+   {
+    "name": "Daulatabad Fort",
+    "type": "fort",
+    "distance": "15 km",
+    "description": "A medieval fort city and former capital of the Delhi Sultanate, offering stunning views and historical significance."
+   },
+   {
+    "name": "Bibi Ka Maqbara",
+    "type": "tomb",
+    "distance": "25 km",
+    "description": "A beautiful mausoleum built by Azam Shah, son of Aurangzeb, in memory of his mother, often referred to as the 'Mini Taj Mahal'."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "ellora-jain-caves": {
+  "_h": "kgby73",
+  "name": "Ellora Jain Caves",
+  "city": "Aurangabad",
+  "state": "Maharashtra",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Caves 30 to 34 form the Jain group of the Ellora rock-cut complex near Aurangabad (Chhatrapati Sambhajinagar), Maharashtra, a World Heritage Site looked after by the Archaeological Survey of India. According to the ASI Aurangabad Circle, the group probably began around 800 CE and continued into the 11th century, and unlike most Ellora caves it faces south. Cave 30 is known as Chhota Kailas. Cave 32, the Indra Sabha, has a monolithic elephant in its courtyard facing a tall Manastambha pillar. Caves 32 and 33 (Jagannath Sabha) are linked by a first-floor passage, and the ASI says both retain notable later-period murals. Government tourism text notes the Jain caves hold the most surviving ceiling paintings at Ellora.",
+  "extended_description": "Caves 30-34 at Ellora are magnificent Jain cave temples. Indra Sabha (Cave 32) is finest Jain cave. 9th-11th century Digambara.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Remove shoes; modest attire",
+  "festivals": "Mahavir Jayanti",
+  "timing": "9AM-5:30PM Tue-Sun",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: CSIA Mumbai / Pune Airport / Aurangabad Airport (50-300km from Aurangabad). Taxi from airport to Aurangabad: ₹1,500-8,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Aurangabad Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Maharashtra SRTC) connect Aurangabad with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Aurangabad railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities near cave entry. Basic but available.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Limited or No — Hilltop/cave location requires physical ability. Assistance available.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Ellora Caves (Hindu and Buddhist)",
+    "type": "cave complex",
+    "distance": "1 km",
+    "description": "Explore the magnificent rock-cut temples and monasteries representing Hinduism and Buddhism, including the famous Kailasa Temple."
+   },
+   {
+    "name": "Grishneshwar Jyotirlinga Temple",
+    "type": "temple",
+    "distance": "1 km",
+    "description": "Visit one of the holiest Hindu shrines dedicated to Lord Shiva, renowned for its ancient architecture and spiritual significance."
+   },
+   {
+    "name": "Daulatabad Fort",
+    "type": "fort",
+    "distance": "15 km",
+    "description": "Explore this formidable 14th-century fortress, famous for its unique defense mechanisms and strategic location on a conical hill."
+   },
+   {
+    "name": "Bibi Ka Maqbara",
+    "type": "mausoleum",
+    "distance": "25 km",
+    "description": "Admire this stunning 17th-century mausoleum built by Aurangzeb's son, often called the 'Taj of the Deccan'."
+   },
+   {
+    "name": "Ajanta Caves",
+    "type": "cave complex",
+    "distance": "100 km",
+    "description": "Discover the ancient Buddhist rock-cut caves adorned with exquisite paintings and sculptures depicting Jataka tales and Buddhist deities."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "eme-temple": {
+  "_h": "1h4rng2",
+  "name": "EME Temple",
+  "city": "Vadodara",
+  "state": "Gujarat",
+  "deity": "Shiva",
+  "type": "Temple",
+  "description": "The EME Temple, also called the Dakshinamurti Temple, is on the campus of the EME (Electronics and Mechanical Engineers) School of the Indian Army in Vadodara, Gujarat. According to Wikipedia, it was built in February 1966 under the school's first Commandant, and a separate Navgraha shrine was added in 2023. The main deity is Shiva as Dakshinamurti, the teacher facing south. Its modern dome is said to be inspired by Buckminster Fuller's geodesic design, and Wikipedia reports that its elements are meant to reflect several faiths, a claim it marks as needing a citation. The grounds hold a collection of old stone sculptures, about 108 by Wikipedia's count, a replica of the Amarnath linga and a silver arch inscribed Om Namah Shivaya. It is maintained by the Indian Army through the school. Because it lies on a military campus, visitors may need permission or identification to enter.",
+  "best_time": "October to March",
+  "dress_code": "Traditional attire, remove footwear",
+  "festivals": "Navratri, Diwali, Mahashivratri",
+  "timing": "6:00 AM - 12:00 PM, 4:00 PM - 9:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Sardar Vallabhbhai Patel International Airport (SVPIA), Ahmedabad, 15 km, taxi/auto available, approximate cost ₹200-₹300",
+   "by_train": "🚆 Ahmedabad Railway Station, 12 km, trains from major cities like Mumbai, Delhi, and Bangalore",
+   "by_bus": "🚌 Gujarat State Road Transport Corporation (GSRTC) buses connect the temple to major cities, journey time from Ahmedabad approximately 30 minutes",
+   "by_taxi": "🚕 Taxi and auto-rickshaw services are readily available from Ahmedabad city, approximate cost ₹150-₹250",
+   "local_tips": "💡 Best time to visit is early morning or evening, parking can be challenging on weekends, special access for senior citizens and disabled devotees"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean and well-maintained toilets available within the temple premises",
+   "parking": "✅ Yes — Ample parking space available for cars, buses, and two-wheelers",
+   "drinking_water": "✅ Yes — Free drinking water available at the temple premises",
+   "prasad": "✅ Yes — Prasad is available at the temple counter, including laddus and other sweet offerings",
+   "cloak_room": "✅ Yes — Cloak rooms are available for devotees to store their belongings",
+   "accommodation": "✅ Nearby options — Several dharmashalas and hotels are available in the vicinity, including the EME Temple Guest House",
+   "wheelchair": "⚠️ Partial — The temple has ramps and elevators, but some areas may be inaccessible to wheelchairs",
+   "atm": "✅ Yes — An ATM is available within the temple premises, operated by a nationalized bank",
+   "medical": "✅ Yes — A first-aid room is available, and a nearby hospital is approximately 2 km away",
+   "free_meals": "✅ Yes — Free meals are available for devotees, served in the temple's dining hall"
+  },
+  "nearby_places": [
+   {
+    "name": "Vadodara Railway Station",
+    "type": "transport hub",
+    "distance": "4 km",
+    "description": "A major railway station in Gujarat, connecting Vadodara to the rest of India."
+   },
+   {
+    "name": "Laxmi Vilas Palace",
+    "type": "historical landmark",
+    "distance": "5 km",
+    "description": "A stunning palace built in the 19th century, showcasing a mix of Indian and European architectural styles."
+   },
+   {
+    "name": "Sayaji Baug",
+    "type": "park",
+    "distance": "3 km",
+    "description": "A beautiful park with a variety of flora and fauna, also featuring a zoo and a museum."
+   },
+   {
+    "name": "Maharaja Fateh Singh Museum",
+    "type": "museum",
+    "distance": "5 km",
+    "description": "A museum showcasing a collection of art and artifacts from the royal family of Vadodara, including European and Indian paintings."
+   },
+   {
+    "name": "Kirti Mandir",
+    "type": "temple",
+    "distance": "2 km",
+    "description": "A historic temple built in memory of the Gaekwad dynasty, featuring a unique blend of Indian and European architectural styles."
+   }
+  ]
+ },
+ "ernakulam-shiva-temple": {
+  "_h": "1vfsypg",
+  "name": "Ernakulam Shiva Temple",
+  "city": "Ernakulam",
+  "state": "Kerala",
+  "deity": "Shiva",
+  "type": "Shaiva",
+  "description": "The Ernakulam Shiva Temple, known to devotees as Ernakulathappan (Lord of Ernakulam), stands on the Durbar Hall Ground in central Kochi, Kerala. Wikipedia describes the presiding Shiva in the Gourisankara form, with a lingam regarded as self-manifested, and a sanctum that faces west toward the sea. Local tradition links the site to Arjuna's penance and to Shiva appearing as the hunter Kirata, and to a cursed sage who worshipped the buried lingam. Wikipedia credits the Kochi rulers with settling in Ernakulam after the 17th-century Dutch siege of Fort Kochi, and records a renovation from 1843 under Diwan Edakkunni Sankara Warrier, after which the complex opened to the public in 1846. The structure follows the Kerala style, with a circular sanctum and a two-storey western gopuram. The Cochin Devaswom Board administers it. The annual festival falls in the Malayalam month of Makaram, with flag hoisting, caparisoned elephants, panchavadyam and a ceremonial bath; Maha Shivaratri and Thiruvathira are also observed.",
+  "extended_description": "Important Shiva temple in Kochi district. Siva Linga worshipped with strong local tradition.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional Kerala attire",
+  "festivals": "Mahashivratri, Shravan",
+  "timing": "5AM-12PM, 5PM-8:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Cochin International Airport / Thiruvananthapuram Airport / Calicut Airport (50-150km from Ernakulam). Taxi from airport to Ernakulam: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Ernakulam Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Kerala SRTC) connect Ernakulam with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Ernakulam railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Kerala Tourism KTDC hotels nearby. Private homestays in the area.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Ernakulam Town Railway Station",
+    "type": "railway station",
+    "distance": "1 km",
+    "description": "A major railway station in Ernakulam, providing connectivity to various parts of the country."
+   },
+   {
+    "name": "Lulu International Shopping Mall",
+    "type": "shopping mall",
+    "distance": "2 km",
+    "description": "One of the largest shopping malls in India, offering a wide range of products and entertainment options."
+   },
+   {
+    "name": "Marine Drive",
+    "type": "promenade",
+    "distance": "2 km",
+    "description": "A scenic waterfront area with a beautiful view of the backwaters, ideal for walking and relaxation."
+   },
+   {
+    "name": "St. Francis Church",
+    "type": "church",
+    "distance": "3 km",
+    "description": "One of the oldest European churches in India, built by the Portuguese in the 16th century."
+   },
+   {
+    "name": "Subhash Park",
+    "type": "park",
+    "distance": "1 km",
+    "description": "A popular park in the heart of Ernakulam, providing a peaceful escape from the city's hustle and bustle."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "gajanan-maharaj-temple-shegaon": {
+  "_h": "192h3cs",
+  "name": "Shri Gajanan Maharaj Sansthan, Shegaon",
+  "city": "Shegaon",
+  "state": "Maharashtra",
+  "deity": "Sant Gajanan Maharaj (samadhi shrine)",
+  "type": "Other",
+  "description": "Shri Gajanan Maharaj Sansthan in Shegaon, Buldhana district, Maharashtra, is the trust that looks after the samadhi temple of the saint Gajanan Maharaj. Wikipedia records that he first appeared in Shegaon, probably on 23 February 1878, and lived there until he entered samadhi on 8 September 1910; his origins are uncertain. The Sansthan states that it was formed on 12 September 1908 with twelve trustees, and that the samadhi temple was built of black stone brought from Wadegaon in Balapur and later renovated in marble. It lists rules in force since the first trustees' meetings, including separate entrances for women and men and a limit on how long visitors may stay. Each year the Shree Punyatithi Utsav marks the samadhi anniversary on Rishi Panchami, with a procession of palkhi, elephant, horse and warkari dindis through the town.",
+  "timing": "Per Sansthan FAQ: temple opens 5:00 AM, closing prayer (Shejarti) at 9:30 PM; devotees already in queue at closing are admitted. Abhishek 5:30-7:30 AM."
+ },
+ "galtaji-monkey-temple": {
+  "_h": "1g2k31n",
+  "name": "Galtaji Monkey Temple",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "deity": "Hanuman",
+  "type": "Vaishnava",
+  "description": "Galtaji, also called Galwar Bagh and widely nicknamed the Monkey Temple, is a Hindu pilgrimage complex in a narrow cleft of the Aravalli hills about 10 km east of Jaipur. It is linked with the sage Galav, who by tradition performed penance here and was rewarded with abundant water. A spring feeds a chain of sacred kunds (tanks) where pilgrims bathe, and the Galta Kund is regarded as the holiest. The pink sandstone buildings, with domed pavilions, carved pillars and painted walls, resemble a haveli more than an ordinary temple. The complex includes a Ramgopalji shrine to Vishnu and a hilltop Sun temple, and it has long been a centre for Ramanandi Vaishnava ascetics. Large crowds bathe at Makar Sankranti, and rhesus macaques live throughout the site.",
+  "extended_description": "Pilgrimage complex of temples and natural springs in the Aravalli hills. Thousands of monkeys. Ancient tank.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional attire",
+  "festivals": "Makar Sankranti, Hanuman Jayanti",
+  "timing": "5AM-9PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Jaipur Airport / Udaipur Airport / Jodhpur Airport (80-250km from Jaipur). Taxi from airport to Jaipur: ₹2,000-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Jaipur Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Rajasthan SRTC) connect Jaipur with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Jaipur railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Rajasthan Tourism RTDC and private hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Surya Mandir (Sun Temple)",
+    "type": "temple",
+    "distance": "0.5 km",
+    "description": "This ancient temple dedicated to the Sun God is located on a hill near Galtaji, offering panoramic views."
+   },
+   {
+    "name": "Sisodia Rani Ka Bagh",
+    "type": "garden",
+    "distance": "2.5 km",
+    "description": "A beautiful multi-tiered garden with fountains, water channels, and pavilions, built for Queen Sisodia."
+   },
+   {
+    "name": "Vidyadhar Garden",
+    "type": "garden",
+    "distance": "3.5 km",
+    "description": "A tranquil garden designed in the style of ancient Hindu and Mughal architecture, known for its scenic beauty."
+   },
+   {
+    "name": "Jal Mahal",
+    "type": "palace",
+    "distance": "6 km",
+    "description": "An exquisite palace seemingly floating in the center of the Man Sagar Lake, known for its stunning architecture."
+   },
+   {
+    "name": "Kanak Vrindavan Garden",
+    "type": "garden",
+    "distance": "7 km",
+    "description": "A beautiful garden with temples, fountains, and intricate carvings, offering views of Nahargarh Fort and Amber Fort."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Hanuman Chalisa Path",
+    "description": "Recitation of Hanuman Chalisa 11 or 108 times with sindoor and jasmine oil offering. Most powerful on Tuesdays and Saturdays.",
+    "price": "₹101 – ₹501",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "Courage, protection, removing fear"
+   },
+   {
+    "name": "Sundarkand Path",
+    "description": "Reading of the Sundarkand chapter from Ramayan — a complete prayer to Hanuman.",
+    "price": "₹501 – ₹2,100",
+    "duration": "2 hours",
+    "is_famous": false,
+    "best_for": "Overcoming difficulties, family protection"
+   }
+  ]
+ },
+ "gangai-konda-cholapuram": {
+  "_h": "1kr2u7",
+  "name": "Gangai Konda Cholapuram",
+  "city": "Ariyalur",
+  "state": "Tamil Nadu",
+  "deity": "Shiva",
+  "type": "UNESCO",
+  "description": "Gangaikonda Cholapuram, in Ariyalur district of Tamil Nadu, served as a capital under Rajendra Chola I, son of Rajaraja Chola I. Its Brihadisvara temple is dedicated to Shiva, worshipped as a lingam, with the goddess Periya Nayagi also honoured. According to Wikipedia, the temple was completed in 1035 CE, although some experts place construction earlier, near 1020. It follows the Dravidian style. Its nine-storey vimana rises about 55 metres, roughly three metres lower than the tower at Thanjavur, a difference that historians cited by Wikipedia read as deliberate, out of respect for his father's work. A large seated Nandi faces the sanctum. The sanctum walls carry reliefs, among which Nataraja and Saraswati are the most prominent, and the temple also preserves bronzes. It belongs to UNESCO's Great Living Chola Temples group, is maintained by the Archaeological Survey of India as a protected monument, and continues to host Saivite worship, with festivals such as Shivaratri, Aipassi Pournami and Thiruvadirai.",
+  "extended_description": "Another Great Chola Temple. Built by Rajendra Chola I in 1035 CE. Slightly smaller than Brihadeeswarar but equally magnificent.",
+  "best_time": "Nov-Feb",
+  "dress_code": "Traditional attire",
+  "festivals": "Mahashivratri, Karthigai",
+  "timing": "6AM-12PM, 4PM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Chennai Airport / Madurai Airport / Trichy Airport (40-200km from Ariyalur). Taxi from airport to Ariyalur: ₹1,000-5,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Ariyalur Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Tamil Nadu SRTC) connect Ariyalur with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Ariyalur railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean ASI-maintained toilet blocks at entry. Free or ₹5 token.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Tamil Nadu Tourism (TTDC) hotels nearby. Many private pilgrim lodges.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Brihadeeswara Temple",
+    "type": "temple",
+    "distance": "34 km",
+    "description": "A UNESCO World Heritage Site and one of the largest temples in India, known for its impressive architecture and historical significance."
+   },
+   {
+    "name": "Gangaikonda Cholapuram Temple",
+    "type": "temple",
+    "distance": "0 km",
+    "description": "A historic temple and the capital city of the Chola dynasty, famous for its stunning architecture and intricate carvings."
+   },
+   {
+    "name": "Jayankondam",
+    "type": "town",
+    "distance": "25 km",
+    "description": "A small town with a rich history, known for its ancient temples and traditional Tamil culture."
+   },
+   {
+    "name": "Ariyalur Fort",
+    "type": "fort",
+    "distance": "30 km",
+    "description": "A historic fort that dates back to the medieval period, offering a glimpse into the region's rich history and architecture."
+   },
+   {
+    "name": "Vayalur",
+    "type": "village",
+    "distance": "15 km",
+    "description": "A quaint village surrounded by lush green fields and known for its traditional Tamil way of life and ancient temples."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ }
+}

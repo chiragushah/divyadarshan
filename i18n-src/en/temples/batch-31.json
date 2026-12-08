@@ -1,0 +1,197 @@
+{
+ "yamunotri-temple": {
+  "_h": "189fh0g",
+  "name": "Yamunotri Temple",
+  "city": "Uttarkashi",
+  "state": "Uttarakhand",
+  "deity": "Goddess Yamuna",
+  "type": "Char Dham",
+  "description": "Yamunotri is a Himalayan shrine in Uttarkashi district of Uttarakhand, traditionally regarded as the starting point of the pilgrimage to the source of the Yamuna river and one of the four Char Dham sites. Its deity is Goddess Yamuna, whose image is carved from black stone; Incredible India describes her as the daughter of the sun god and twin sister of Yama. The temple stands at roughly 3,235 to 3,293 metres, depending on the source. Accounts of its origins differ: Incredible India says the Garhwal king Sudarshan Shah built it in 1839 and that Maharani Gularia Devi of Jaipur rebuilt it in the 19th century after an earthquake destroyed it, while Wikipedia gives Sudarshan Shah in one passage and Pratap Shah of Tehri in another. Beside the temple is Surya Kund, a hot spring where pilgrims cook rice and potatoes to offer to the goddess, and the Divya Shila rock is worshipped before the deity. Wikipedia places Janki Chatti about 7 km away. During winter the idol is moved to Kharsali for worship.",
+  "extended_description": "Westernmost Char Dham at source of Yamuna River. Goddess Yamuna. Trek required.",
+  "best_time": "May-Jun, Sep-Oct",
+  "dress_code": "Traditional warm attire",
+  "festivals": "Yamunotri Opening Day",
+  "timing": "Seasonal May-Nov",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Jolly Grant Airport, Dehradun (150-300km from Uttarkashi). Taxi from airport to Uttarkashi: ₹4,000-8,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Uttarkashi Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Uttarakhand SRTC) connect Uttarkashi with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Uttarkashi railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Surya Kund",
+    "type": "natural hot spring",
+    "distance": "0 km",
+    "description": "A natural hot water spring adjacent to Yamunotri Temple, used by pilgrims to cook rice and potatoes as 'prasad'."
+   },
+   {
+    "name": "Divya Shila",
+    "type": "sacred rock",
+    "distance": "0.1 km",
+    "description": "A revered rock pillar near the Yamunotri Temple where pilgrims offer their first prayers before entering the shrine."
+   },
+   {
+    "name": "Janki Chatti",
+    "type": "pilgrimage base",
+    "distance": "6 km (trek from Yamunotri)",
+    "description": "The primary base for the trek to Yamunotri, offering amenities and natural hot springs for pilgrims."
+   },
+   {
+    "name": "Kharsali (Kharshali) Village",
+    "type": "religious village",
+    "distance": "1-2 km from Janki Chatti",
+    "description": "The winter seat of Goddess Yamuna, featuring an ancient temple dedicated to Lord Shiva and additional hot springs."
+   },
+   {
+    "name": "Barkot",
+    "type": "pilgrimage town",
+    "distance": "45 km from Janki Chatti (by road)",
+    "description": "A prominent town on the Yamunotri pilgrimage route, serving as a crucial halt with accommodation and essential services."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "yogeshwari-devi-temple-ambajogai": {
+  "_h": "1d3vbi5",
+  "name": "Yogeshwari Devi Temple",
+  "city": "Ambajogai",
+  "state": "Maharashtra",
+  "deity": "Goddess Yogeshwari (Jogai), a form of Parvati/Durga",
+  "type": "Shakta",
+  "description": "Yogeshwari Devi Temple is in Ambajogai, a town in Beed district of the Marathwada region, on the Jayanti river; the town's name is traditionally linked to the goddess, who is also called Jogai. Wikipedia describes the temple as dedicated to Yogeshwari, a form of Parvati or Durga, and as the family deity of many households across Maharashtra, with Konkan pilgrims especially associated with it. Local accounts describe her as the slayer of the demon Dantasura, and say the temple is built in the Hemadpanthi style, with an east-facing entrance, a nagarkhana, a lamp tower, a tall spire among four smaller ones, and a sacred tank called Sarveshwar Tirth beside the north gate. Chaitra and Ashwin Navratri, Holi and Diwali are observed here, with a fair at Dussehra. Ambajogai also has the Shivleni rock-cut caves and several medieval temples, and the poet-saints Mukundraj and Dasopant are linked to the town.",
+  "how_to_reach": {
+   "by_train": "Parli Vaijnath is the nearest railhead, about 20-25 km away.",
+   "by_road": "Temple is in Ambajogai town on the west bank of the Jayanti River; Ambajogai has State Transport bus links to Beed and other Maharashtra cities, and is about 25 km from Parli Vaijnath."
+  }
+ },
+ "yogmaya-temple-delhi": {
+  "_h": "1gh1ghn",
+  "name": "Yogmaya Temple Delhi",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "deity": "Durga/Shakti",
+  "type": "Shakti Peetha",
+  "description": "Yogmaya Temple is in Mehrauli, South Delhi, close to the Qutb complex, and is dedicated to the goddess Yogmaya. Tradition identifies her as a sister of Krishna, who in the Bhagavata story was exchanged with him at birth and warned the tyrant Kansa of his end. Local tradition, as reported by Wikipedia, holds that it is a pre-Sultanate shrine that was destroyed under the Mamluks and later restored; the present temple dates from 1827, when, according to heritage-walk accounts, Seth Sidha Mal of Chandni Chowk rebuilt it during the reign of Akbar II. Local belief also credits the Pandavas with founding it, which is not historically established. The main image is of black stone, and the shrine is busy during Navratri. The temple is central to Phool Walon Ki Sair, a three-day autumn festival, said to date from 1812, which begins at the nearby dargah of Qutbuddin Bakhtiar Kaki and includes offering a floral fan to the goddess at this temple.",
+  "extended_description": "One of Delhis oldest temples. Yogmaya — Krishnas sister who was swapped with him at birth. Located in Mehrauli near Qutub.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Phool Walon ki Sair",
+  "timing": "6AM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Indira Gandhi International Airport, Delhi (15-35km from New Delhi). Taxi from airport to New Delhi: ₹400-800. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: New Delhi Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Delhi SRTC) connect New Delhi with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From New Delhi railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Qutub Minar Complex",
+    "type": "monument",
+    "distance": "0.8 km",
+    "description": "A UNESCO World Heritage site featuring the iconic Qutub Minar, Alai Darwaza, and the Iron Pillar."
+   },
+   {
+    "name": "Mehrauli Archaeological Park",
+    "type": "park",
+    "distance": "0.2 km",
+    "description": "An expansive archaeological park filled with various historical ruins, tombs, and structures dating back centuries."
+   },
+   {
+    "name": "Adham Khan's Tomb",
+    "type": "tomb",
+    "distance": "0.3 km",
+    "description": "An imposing octagonal tomb built by Emperor Akbar for his foster brother, offering panoramic views of the surrounding area."
+   },
+   {
+    "name": "Jamali Kamali Mosque and Tomb",
+    "type": "mosque",
+    "distance": "0.7 km",
+    "description": "A beautiful 16th-century mosque and tomb complex known for its intricate jali work and the graves of Sufi saint Jamali and Kamali."
+   },
+   {
+    "name": "Garden of Five Senses",
+    "type": "garden",
+    "distance": "2.5 km",
+    "description": "A unique garden designed to stimulate the five senses through its varied landscapes, sculptures, and fragrant plants."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ }
+}

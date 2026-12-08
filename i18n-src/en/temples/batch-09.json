@@ -1,0 +1,1046 @@
+{
+ "gangotri-temple": {
+  "_h": "elpeky",
+  "name": "Gangotri Temple",
+  "city": "Uttarkashi",
+  "state": "Uttarakhand",
+  "deity": "Goddess Ganga",
+  "type": "Char Dham",
+  "description": "Gangotri Temple is a shrine to the goddess Ganga on the right bank of the Bhagirathi river in the village of Gangotri, Uttarkashi district, Uttarakhand, at roughly 3,100 metres. It is one of the four Chota Char Dham sites. The district administration's page and Wikipedia both credit the Gorkha general Amar Singh Thapa with building the temple, and a news report dates the present structure to the 18th century. Local tradition links the place to King Bhagirath, whose penance is said to have brought Ganga down to earth; the Bhagirath Shila near the temple is believed to be the rock where he meditated. The temple is seasonal. It opens on Akshaya Tritiya, usually in the first week of May, and closes around Diwali, when the goddess's image is carried in procession to Mukhba village near Harsil for the winter. The Gangotri glacier and Gaumukh, the traditional source of the Bhagirathi, lie about 19 km further on foot.",
+  "extended_description": "Source of sacred Ganga at 3,048m. Gateway to Gaumukh glacier trek. Goddess Ganga enshrined.",
+  "best_time": "May-Jun, Sep-Oct",
+  "dress_code": "Traditional warm attire",
+  "festivals": "Gangotri Opening Day (Akshaya Tritiya)",
+  "timing": "Seasonal May-Nov",
+  "how_to_reach": {
+   "by_air": "✈️ Jolly Grant Airport, Dehradun (250km). Chinyalisaur helipad available for chartering.",
+   "by_train": "🚆 Haridwar (260km) or Rishikesh (248km). Then bus or taxi via Uttarkashi (100km from Gangotri).",
+   "by_bus": "🚌 GMOU buses from Haridwar/Rishikesh to Uttarkashi (8hr). From Uttarkashi to Gangotri: buses and shared jeeps (4hr, ₹200).",
+   "by_taxi": "🚕 Haridwar to Gangotri: ₹5,500-6,500. Uttarkashi to Gangotri: ₹1,500-2,000. Shared jeep from Uttarkashi: ₹250/person.",
+   "local_tips": "💡 Stay at Uttarkashi night before. Roads are mountain roads — proceed slowly. Gangotri to Gaumukh (19km glacier trek) needs separate permit from Forest Dept."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Bhairavnath Temple",
+    "type": "temple",
+    "distance": "10 km",
+    "description": "This temple is dedicated to Lord Bhairav, the guardian deity of the Gangotri region."
+   },
+   {
+    "name": "Jalmagna Shivling",
+    "type": "temple",
+    "distance": "0.5 km",
+    "description": "A natural rock formation submerged in the Bhagirathi, believed to be where Lord Shiva received the Ganga."
+   },
+   {
+    "name": "Gauri Kund",
+    "type": "temple",
+    "distance": "0.1 km",
+    "description": "A sacred bathing pool near the main temple, revered as a place dedicated to Goddess Gauri."
+   },
+   {
+    "name": "Surya Kund",
+    "type": "temple",
+    "distance": "0.2 km",
+    "description": "A holy waterfall and sacred bathing spot, where devotees offer prayers to the Sun God."
+   },
+   {
+    "name": "Pandava Gufa",
+    "type": "temple",
+    "distance": "1.5 km",
+    "description": "A natural cave believed to be the meditation spot for the Pandavas, containing small shrines."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "ganpatipule-temple": {
+  "_h": "16qyv3l",
+  "name": "Ganpatipule Temple (Swayambhu Ganesh)",
+  "city": "Ganpatipule",
+  "state": "Maharashtra",
+  "deity": "Ganesha (Swayambhu Ganpati, west-facing)",
+  "type": "Ganapatya",
+  "description": "Ganpatipule is a small coastal village on the Konkan shore of Ratnagiri district, roughly 25 to 30 km from Ratnagiri town. Its temple is dedicated to Ganesha, worshipped here as a swayambhu, or self-manifested, image that faces west toward the Arabian Sea; the temple trust describes him as the Western Sentinel deity and counts the site among the Ashta Dwar Devata. According to local tradition, a Brahmin named Balbhatji Bhide, who rented the village, fasted and worshipped in the forest and was shown the image in a vision; a cowherd then saw a cow's milk flowing over the spot, and clearing it revealed the idol. Wikipedia describes the idol as about 400 years old and records a folk explanation of the name Ganpatipule. The trust's own history page dates the shrine to the Peshwa era. Magh Chaturthi and Gauri Ganpati are among the major festivals, and the beach beside the temple is part of the visit.",
+  "how_to_reach": {
+   "by_air": "The temple trust page lists Chipi (Sindhudurg) airport, about 202 km away; no nearer airport with scheduled services is confirmed."
+  }
+ },
+ "ghati-subramanya-temple": {
+  "_h": "3ves70",
+  "name": "Ghati Subramanya Temple",
+  "city": "Bangalore Rural",
+  "state": "Karnataka",
+  "deity": "Murugan",
+  "type": "Murugan",
+  "description": "Ghati Subramanya is a Hindu temple near Tubagere in Doddaballapura taluk, about 60 km from Bengaluru in Karnataka. Its main image shows Lord Subramanya, also called Kartikeya or Murugan, shown beneath a seven-headed cobra and carved from a single stone, with Lord Narasimha carved on the reverse. The two deities face opposite directions, Subramanya east and Narasimha west, and a large mirror in the sanctum lets devotees see both together. Wikipedia and the Bengaluru Rural district website describe the temple as more than 600 years old, and the Incredible India page gives about 600 years; the sources say it was first developed by the Ghorpade rulers of Sandur, and both images are believed to be self-manifested. Local tradition links the name to the demon Ghatikasura. Many carved snake stones are installed around the temple, and devotees come for snake-related worship. Brahmarathotsava on Pushya Shuddha Shashti and Narasimha Jayanti are among its main festivals, and a cattle fair is held in December.",
+  "extended_description": "Important Subramanya temple near Bangalore. In a gorge (ghati) between hills. Major pilgrimage for Kannadigas.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Skanda Sashti, Karthika",
+  "timing": "6AM-8:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Kempegowda International Airport, Bangalore / Mangalore Airport (80-250km from Bangalore Rural). Taxi from airport to Bangalore Rural: ₹2,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Bangalore Rural Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Karnataka SRTC) connect Bangalore Rural with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Bangalore Rural railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Nandi Hills",
+    "type": "hill station",
+    "distance": "15 km",
+    "description": "Nandi Hills is a popular weekend getaway from Bangalore, known for its breathtaking views and historic temples."
+   },
+   {
+    "name": "Bhoganarasimha Temple",
+    "type": "temple",
+    "distance": "10 km",
+    "description": "Bhoganarasimha Temple is a historic temple dedicated to Lord Narasimha, situated in the town of Bhoganarasimha."
+   },
+   {
+    "name": "Skandagiri Hills",
+    "type": "hill station",
+    "distance": "20 km",
+    "description": "Skandagiri Hills is a popular trekking spot, offering stunning views of the surrounding landscape and historic fort ruins."
+   },
+   {
+    "name": "Gudibande Fort",
+    "type": "fort",
+    "distance": "25 km",
+    "description": "Gudibande Fort is a 17th-century fort built by Byre Gowda, offering panoramic views of the surrounding countryside."
+   },
+   {
+    "name": "Lepakshi Temple",
+    "type": "temple",
+    "distance": "30 km",
+    "description": "Lepakshi Temple is a historic temple dedicated to Lord Veerabhadra, famous for its stunning architecture and hanging pillar."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Kavadi Pooja",
+    "description": "Sacred offering ritual involving carrying a kavadi (decorative arch) as a form of devotion to Lord Murugan.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Vow fulfilment, blessings, healing"
+   },
+   {
+    "name": "Vel Pooja",
+    "description": "Worship of Lord Murugan's divine weapon, the Vel — symbolising the destruction of ego and ignorance.",
+    "price": "₹251 – ₹1,100",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Victory, knowledge, spiritual progress"
+   }
+  ]
+ },
+ "gir-somnath-jain-temples": {
+  "_h": "103xsdn",
+  "name": "Gir Somnath Jain Temples",
+  "city": "Veraval",
+  "state": "Gujarat",
+  "deity": "Multiple Tirthankaras",
+  "type": "Jain",
+  "description": "Prabhas Patan, a locality of Veraval in Gir Somnath district, Gujarat, is a pilgrimage town best known for the Somnath Jyotirlinga, and it also has a Shwetambar Jain temple, the Chandraprabh Swami Jain Derasar. According to Wikipedia, the Jain temple lies next to the Daityusudan temple, north of Somnath. Jain pilgrim directories describe the main image as a white Chandraprabhu, the eighth Tirthankara, seated in padmasana, and list the ancient images of Dokadia Parshwanath and Mallinath, an Agam shrine in the basement and a dharamshala. These sources say the place is mentioned in Jain literature as Chandra Prabhas, and attribute the first temple to the legendary emperor Bharat; these accounts are traditional and unverified here. This entry covers only the Chandraprabh Swami Derasar; Jain pilgrim sources mention other temples nearby.",
+  "best_time": "October to March",
+  "dress_code": "White or light coloured clothes. Remove footwear.",
+  "festivals": "Mahavir Jayanti, Paryushana, Kartik Purnima",
+  "timing": "6:00 AM - 12:00 PM, 4:00 PM - 8:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest airport is Diu Airport (DIU), 65 km away",
+   "by_train": "🚆 Veraval Railway Station, 5 km away",
+   "by_bus": "🚌 Regular bus services from major cities like Ahmedabad, Rajkot, and Junagadh",
+   "by_taxi": "🚕 Taxis and auto-rickshaws available from Veraval Railway Station and nearby cities",
+   "local_tips": "💡 Hire a local guide or taxi for convenient travel, avoid visiting during peak summer"
+  },
+  "facilities": {
+   "toilets": "✅ Available",
+   "parking": "✅ Available",
+   "drinking_water": "✅ Available",
+   "prasad": "✅ Available",
+   "cloak_room": "✅ Available",
+   "accommodation": "✅ Available, Dharmshala and Guest Houses",
+   "wheelchair": "⚠️ Limited accessibility",
+   "atm": "✅ Available, nearby banks and ATMs",
+   "medical": "⚠️ Basic first aid available, nearby hospitals for emergencies",
+   "free_meals": "✅ Available, Bhojanalaya for devotees"
+  },
+  "nearby_places": [
+   {
+    "name": "Somnath Temple",
+    "type": "temple",
+    "distance": "5 km"
+   },
+   {
+    "name": "Veraval Beach",
+    "type": "nature",
+    "distance": "7 km"
+   },
+   {
+    "name": "Gir National Park",
+    "type": "nature",
+    "distance": "45 km"
+   }
+  ]
+ },
+ "girnar-amba-mata-temple": {
+  "_h": "1s9lgqt",
+  "name": "Girnar Amba Mata Temple",
+  "city": "Junagadh",
+  "state": "Gujarat",
+  "deity": "Durga/Shakti",
+  "type": "Shakti Peetha",
+  "description": "The Amba Mata temple stands on the first peak of Girnar, the hill above Junagadh that carries both Hindu and Jain shrines. Gujarat Tourism says newly married couples come here to pray for a happy marriage. The shrine is also known as the Ambika (Ambaji) temple; in Jain tradition Ambika is a yakshini attending the 22nd Tirthankara, Neminatha, and the shrine is visited by both Hindu and Jain pilgrims. The present building is dated to about the 15th century. An inscription of 1192 CE records a pilgrimage by the minister Vastupala, and a 1468 CE eulogy credits the merchant Samal Sah with renovating it. A ropeway, inaugurated in October 2020, rises to the temple; the full climb to the highest peak, Neminath Shikhar, is about 10,000 stone steps.",
+  "extended_description": "Goddess Amba atop Girnar mountain (9,999 steps). Also important Jain pilgrimage. Stunning views.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Traditional attire; good shoes for 10,000 steps",
+  "festivals": "Navratri, Karthik Purnima",
+  "timing": "6AM-7PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Ahmedabad Airport / Surat Airport / Rajkot Airport (50-250km from Junagadh). Taxi from airport to Junagadh: ₹1,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Junagadh Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Gujarat SRTC) connect Junagadh with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Junagadh railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at base and near summit. Charged ₹5-10. Carry your own tissue/water.",
+   "parking": "✅ Parking at base of hill. Take cable car or walk up. ₹20-50/vehicle.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Limited or No — Hilltop/cave location requires physical ability. Assistance available.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Girnar Hill",
+    "type": "mountain",
+    "distance": "0 km",
+    "description": "A sacred hill with several temples and a popular pilgrimage site."
+   },
+   {
+    "name": "Junagadh Zoo",
+    "type": "zoo",
+    "distance": "4 km",
+    "description": "A zoo that is home to a wide range of animals, including lions, tigers, and bears."
+   },
+   {
+    "name": "Mahabat Maqbara",
+    "type": "monument",
+    "distance": "5 km",
+    "description": "A historic mausoleum built in the 19th century with a unique blend of Indian and European architectural styles."
+   },
+   {
+    "name": "Uperkot Fort",
+    "type": "fort",
+    "distance": "6 km",
+    "description": "An ancient fort that dates back to the 3rd century BC and features several impressive structures and artifacts."
+   },
+   {
+    "name": "Damodar Kund",
+    "type": "lake",
+    "distance": "7 km",
+    "description": "A sacred lake that is considered a holy site for Hindus and is surrounded by several temples and ghats."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "girnar-jain-temples": {
+  "_h": "1ihvpxs",
+  "name": "Girnar Jain Temples",
+  "city": "Junagadh",
+  "state": "Gujarat",
+  "deity": "Multiple/Other",
+  "type": "Jain Temple",
+  "description": "Girnar is a hill near Junagadh in Gujarat that has a cluster of Jain temples on a ledge along its western face, reached by a climb of roughly 3,500 to 4,000 steps according to Wikipedia. The hill is sacred to both Svetambara and Digambara Jains. The central shrine is dedicated to Neminath, the 22nd Tirthankara, and houses a large black image. Wikipedia describes it as a west-facing granite temple in the Maru-Gurjara style, with a court of 67 shrine cells, rebuilt in 1129 CE and later gilded in 1364 CE. Wikipedia also notes that scholar Madhusudan Dhaky rejects several popular attributions of the other temples there. Wikipedia names the Anandji Kalyanji Trust as the body that manages the Svetambara temples there.",
+  "extended_description": "Neminath temple (22nd Tirthankara) atop Girnar mountain — 10,000+ steps. Also has Amba Mata temple. One of Gujarats greatest pilgrimages.",
+  "best_time": "Oct-Mar",
+  "dress_code": "White attire; leather banned on mountain",
+  "festivals": "Paryushan, Kartik Purnima",
+  "timing": "6AM-6PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Ahmedabad Airport / Surat Airport / Rajkot Airport (50-250km from Junagadh). Taxi from airport to Junagadh: ₹1,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Junagadh Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Gujarat SRTC) connect Junagadh with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Junagadh railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at base and near summit. Charged ₹5-10. Carry your own tissue/water.",
+   "parking": "✅ Parking at base of hill. Take cable car or walk up. ₹20-50/vehicle.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Limited or No — Hilltop/cave location requires physical ability. Assistance available.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Uparkot Fort",
+    "type": "fort/historical site",
+    "distance": "5 km",
+    "description": "Explore this ancient fort with its fascinating Buddhist caves, stepwells like Adi Kadi Vav, and cannons."
+   },
+   {
+    "name": "Ashoka's Rock Edicts",
+    "type": "historical site",
+    "distance": "2 km",
+    "description": "Discover the historical decrees of Emperor Ashoka inscribed on a large granite boulder near the base of Girnar."
+   },
+   {
+    "name": "Mahabat Maqbara",
+    "type": "mausoleum/architecture",
+    "distance": "6 km",
+    "description": "Marvel at the intricate and unique Indo-Islamic architecture of this 19th-century mausoleum with its distinctive spiral minarets."
+   },
+   {
+    "name": "Damodar Kund",
+    "type": "sacred pond/temple",
+    "distance": "2.5 km",
+    "description": "A revered holy bathing tank and an ancient Vishnu temple, significant for Hindu pilgrims and ancestral rites."
+   },
+   {
+    "name": "Sakkarbaug Zoological Garden",
+    "type": "zoo/wildlife",
+    "distance": "7 km",
+    "description": "Home to a diverse collection of animals, including the critically endangered Asiatic lions, crucial for conservation efforts."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "global-vipassana-pagoda": {
+  "_h": "1idhjyo",
+  "name": "Global Vipassana Pagoda",
+  "city": "Mumbai",
+  "state": "Maharashtra",
+  "deity": "Buddha",
+  "type": "Buddhist",
+  "description": "The Global Vipassana Pagoda is a meditation monument at Gorai, Borivali West, Mumbai, on a peninsula between Gorai creek and the Arabian Sea. According to Wikipedia, it was built entirely from voluntary donations in Burmese style, modelled on the Shwedagon Pagoda in Yangon, as thanks to Myanmar and to Sayagyi U Ba Khin for preserving Vipassana, which S. N. Goenka taught in a non-sectarian form. Its central stone dome has no supporting pillars, and the hall is said to seat more than 8,000 meditators. Relics of the Buddha are enshrined in the dome, and the monument was inaugurated in February 2009. The adjoining Dhamma Pattana centre holds ten-day Vipassana courses, offered free of charge, and the complex includes a museum on the Buddha's life.",
+  "best_time": "Early morning or late evening for peaceful meditation",
+  "dress_code": "Modest and comfortable clothing, avoiding shorts and revealing attire",
+  "festivals": "Buddha Purnima, Dhamma Day, and other Buddhist festivals",
+  "timing": "Open on all days, 9:00 AM - 7:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Chhatrapati Shivaji Maharaj International Airport, 40 km, taxi/auto (₹800-₹1,200), bus (₹50-₹100)",
+   "by_train": "🚆 Borivali Railway Station, 16 km, trains from Mumbai, Delhi, and other major cities",
+   "by_bus": "🚌 MSRTC buses connect Gorai to Mumbai, Thane, and other nearby cities, journey time from Mumbai is about 1-2 hours",
+   "by_taxi": "🚕 Taxi/auto available from Borivali Railway Station, approximate cost ₹300-₹500",
+   "local_tips": "💡 Best time to visit is early morning or late evening, parking can be challenging on weekends, visitors are advised to dress modestly and remove their shoes before entering the pagoda"
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Clean and well-maintained toilets are available inside the pagoda complex",
+   "parking": "✅ Yes — Ample parking space is available for cars and buses",
+   "drinking_water": "✅ Yes — Free drinking water is available for visitors",
+   "prasad": "✅ Yes — Prasad is available at the pagoda's canteen, which serves vegetarian food",
+   "cloak_room": "✅ Yes — Cloak rooms and locker facilities are available for storing personal belongings",
+   "accommodation": "✅ Nearby options — Various hotels and guesthouses are available in Gorai and Borivali, with prices starting from ₹1,500 per night",
+   "wheelchair": "✅ Accessible — The pagoda is wheelchair accessible, with ramps and elevators connecting all levels",
+   "atm": "❌ Nearest ATM 2 km — Visitors can find ATMs and banks in the nearby Gorai village",
+   "medical": "❌ Nearest hospital 5 km — The nearest hospital is in Borivali, which is about 30 minutes away by car",
+   "free_meals": "✅ Yes — Free meals are available for visitors who participate in the Vipassana meditation courses"
+  },
+  "nearby_places": [
+   {
+    "name": "Essel World",
+    "type": "amusement park",
+    "distance": "3 km",
+    "description": "Essel World is a popular amusement park offering a variety of rides and attractions for all ages."
+   },
+   {
+    "name": "Gorai Beach",
+    "type": "beach",
+    "distance": "2 km",
+    "description": "Gorai Beach is a serene and picturesque beach perfect for relaxation and sunset viewing."
+   },
+   {
+    "name": "Borivali National Park",
+    "type": "national park",
+    "distance": "10 km",
+    "description": "Borivali National Park is a protected area with a diverse range of flora and fauna, offering hiking trails and wildlife spotting opportunities."
+   },
+   {
+    "name": "Arnala Fort",
+    "type": "historic fort",
+    "distance": "15 km",
+    "description": "Arnala Fort is a 16th-century fort situated on a small island, offering stunning views of the Arabian Sea and surrounding landscape."
+   },
+   {
+    "name": "Manori Beach",
+    "type": "beach",
+    "distance": "5 km",
+    "description": "Manori Beach is a tranquil and less crowded beach, ideal for swimming, sunbathing, and enjoying water sports."
+   }
+  ]
+ },
+ "gnana-saraswati-temple-basar": {
+  "_h": "10972wh",
+  "name": "Gnana Saraswati Temple Basar",
+  "city": "Nirmal",
+  "state": "Telangana",
+  "deity": "Durga/Shakti",
+  "type": "Shakti",
+  "description": "Basar, also spelt Basara, is a town in Nirmal district, Telangana, on the bank of the Godavari near the Maharashtra border. Its Gnana Saraswati temple is dedicated to Saraswati, goddess of learning, with an image of Lakshmi beside her in the sanctum and a Mahakali shrine nearby. According to Telangana Tourism, after the Kurukshetra war the sage Vyasa settled in the Dandaka forest, shaped sand images of Saraswati, Lakshmi and Kali, and the place is said to take its name from him. The present temple is reportedly the work of a Karnataka king, Bijialudu, and Wikipedia adds that idols were reinstated in the 17th century by a chieftain of Nandagiri after earlier destruction. The temple is widely used for aksharabhyasam, the ceremony in which children are introduced to writing before starting school. Daily worship begins around 4 am, and major festivals include Maha Shivaratri and Devi Navaratrulu. Wikipedia places the Basar railway station about 2.4 km away.",
+  "extended_description": "Saraswati temple on the banks of Godavari. Vijayadasami — children start formal education here. Unique tradition.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Vijayadasami (Aksharabhyasam)",
+  "timing": "6AM-8PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Rajiv Gandhi International Airport, Hyderabad (30-100km from Nirmal). Taxi from airport to Nirmal: ₹800-2,500. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Nirmal Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Telangana SRTC) connect Nirmal with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Nirmal railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Godavari River Ghat, Basar",
+    "type": "religious site",
+    "distance": "0 km",
+    "description": "The sacred river where pilgrims take holy dips before visiting the Gnana Saraswati Temple."
+   },
+   {
+    "name": "Lord Shiva Temple, Basar",
+    "type": "temple",
+    "distance": "0.1 km",
+    "description": "An ancient temple dedicated to Lord Shiva, located right next to the main Saraswati temple."
+   },
+   {
+    "name": "Kadem Dam & Project",
+    "type": "dam/nature",
+    "distance": "35 km",
+    "description": "A scenic dam on the Kadem River, offering beautiful views and a tranquil environment, popular for picnics."
+   },
+   {
+    "name": "Pochera Waterfalls",
+    "type": "waterfall/nature",
+    "distance": "50 km",
+    "description": "A picturesque natural waterfall, known for its captivating beauty and refreshing surroundings."
+   },
+   {
+    "name": "Nirmal Fort",
+    "type": "fort/historical",
+    "distance": "70 km",
+    "description": "A historic fort in the district headquarters, offering glimpses into ancient architecture and panoramic views."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Durga Saptashati Path",
+    "description": "Recitation of the 700 verses of Durga Saptashati (Devi Mahatmya) — the most powerful Shakti ritual for protection and blessings.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "3 hours",
+    "is_famous": true,
+    "best_for": "Protection, strength, removing negative energy"
+   },
+   {
+    "name": "Kumkumarchana",
+    "description": "Offering of kumkum (vermilion) to the Goddess with each of her 108 names. Very powerful for women's wellbeing.",
+    "price": "₹251 – ₹1,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Marriage, women's health, fertility"
+   },
+   {
+    "name": "Navratri Vishesh Pooja",
+    "description": "Nine-day special pooja during Navratri. Can be performed as a single-day symbolic ritual.",
+    "price": "₹501 – ₹2,100",
+    "duration": "1 hour",
+    "is_famous": false,
+    "best_for": "All-round blessings, victory"
+   }
+  ]
+ },
+ "gokarna-mahabaleshwar-temple": {
+  "_h": "uhnze1",
+  "name": "Gokarna Mahabaleshwar Temple",
+  "city": "Uttara Kannada",
+  "state": "Karnataka",
+  "deity": "Shiva",
+  "type": "Coastal",
+  "description": "Mahabaleshwar Temple is a Shiva temple in the coastal town of Gokarna in Uttara Kannada district, Karnataka, close to the Arabian Sea beach. Its main lingam is known as the Atmalinga. According to tradition, Ravana received the Atmalinga from Shiva but Ganesha, disguised as a boy, set it on the ground at Gokarna, where it could not be moved and came to be called Mahabaleshwara. Wikipedia reports that the temple is traditionally linked to the Kadamba king Mayuravarma in the 4th century CE, and that the Sanskrit poet Kalidasa mentions the lord of Gokarna. Wikipedia describes a Dravidian-style granite complex, much of it from the Vijayanagara period (1336 to 1646). Karnataka Tourism lists Gokarna among the state's seven Muktisthalas, and Maha Shivaratri is a major festival, with a chariot procession. Following a long legal dispute over its management involving Sri Ramachandrapura Math, a 2021 Supreme Court order placed it under an overseeing committee chaired by retired Justice B. N. Srikrishna.",
+  "extended_description": "One of seven Mukti Sthalas. Atmalinga brought by Ravana enshrined. Powerful Shiva temple on Konkan coast.",
+  "best_time": "Oct-Mar",
+  "dress_code": "Dhoti for men",
+  "festivals": "Mahashivratri, Karthika Purnima",
+  "timing": "6AM-12PM, 5PM-8:30PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Kempegowda International Airport, Bangalore / Mangalore Airport (80-250km from Uttara Kannada). Taxi from airport to Uttara Kannada: ₹2,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Uttara Kannada Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Karnataka SRTC) connect Uttara Kannada with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Uttara Kannada railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Gokarna Beach",
+    "type": "beach",
+    "distance": "0.5 km",
+    "description": "A sacred beach popular with pilgrims and tourists, located adjacent to the Mahabaleshwar Temple."
+   },
+   {
+    "name": "Maha Ganapathi Temple",
+    "type": "temple",
+    "distance": "0.1 km",
+    "description": "A revered temple dedicated to Lord Ganesha, traditionally visited before the Mahabaleshwar Temple."
+   },
+   {
+    "name": "Kudle Beach",
+    "type": "beach",
+    "distance": "6 km",
+    "description": "A beautiful crescent-shaped beach known for its relaxed atmosphere and stunning sunsets."
+   },
+   {
+    "name": "Om Beach",
+    "type": "beach",
+    "distance": "7 km",
+    "description": "Famous for its distinctive Om symbol shape, offering water sports and panoramic views."
+   },
+   {
+    "name": "Mirjan Fort",
+    "type": "fort",
+    "distance": "21 km",
+    "description": "A historic 16th-century fort showcasing impressive ancient architecture and a rich past."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "golden-pagoda-namsai": {
+  "_h": "aq0g4a",
+  "name": "Golden Pagoda, Namsai",
+  "city": "Namsai",
+  "state": "Arunachal Pradesh",
+  "deity": "Buddha",
+  "type": "Buddhist",
+  "description": "The Golden Pagoda, called Kongmu Kham in the Tai-Khamti language, is a Theravada Buddhist temple complex at Tengapani near Namsai in Arunachal Pradesh, on the banks of the Teang river. According to Wikipedia it is built in the Burmese style, was completed in 2010 and covers about 20 hectares; a 2019 report in NE Now says the project was initiated by Chowna Mein, then the state's deputy chief minister. Namsai's district website says a gilded Buddha statue modelled on the Kala Buddha of the Nalanda archive is enshrined inside, and that the grounds include a library, a monastery, a landscaped garden and a centre for cultural research on the Tai Khamti and Singpho communities. Kathina, the robe-offering ceremony, is the main festival, and Loi Krathong lamps are floated on a pond on its final day, according to Wikipedia. The same 2019 report cites over 100,000 visitors in a year, about 40 percent of them from abroad, mostly Thailand and Myanmar.",
+  "best_time": "October to March",
+  "dress_code": "Modest attire, remove footwear",
+  "festivals": "Losar, Buddha Purnima, Mahabodhi Day",
+  "timing": "6:00 AM - 12:00 PM, 4:00 PM - 7:00 PM",
+  "how_to_reach": {
+   "by_air": "✈️ Check nearest airport to Namsai",
+   "by_train": "🚆 Nearest railway station to Namsai",
+   "by_bus": "🚌 State transport buses available to Namsai",
+   "by_taxi": "🚕 Taxis and autos available from nearest town",
+   "local_tips": "💡 Visit during morning or evening darshan hours for best experience"
+  },
+  "facilities": {
+   "toilets": "⚠️ Basic facilities available at temple premises",
+   "parking": "✅ Parking available nearby",
+   "drinking_water": "✅ Drinking water available at temple",
+   "prasad": "✅ Prasad available at temple",
+   "cloak_room": "⚠️ Check with temple management",
+   "accommodation": "✅ Accommodation available in nearby town",
+   "wheelchair": "⚠️ Partial accessibility — contact temple for details",
+   "atm": "✅ ATM available in nearby market",
+   "medical": "✅ Medical facilities in nearby town",
+   "free_meals": "❌ No free meals — food available nearby"
+  },
+  "nearby_places": [
+   {
+    "name": "Namsai District Museum",
+    "type": "museum",
+    "distance": "1 km",
+    "description": "The Namsai District Museum showcases the rich cultural heritage and history of the region."
+   },
+   {
+    "name": "Noa Dihing River",
+    "type": "river",
+    "distance": "5 km",
+    "description": "The Noa Dihing River is a major river in the region, offering scenic views and opportunities for boating and fishing."
+   },
+   {
+    "name": "Kamlang Wildlife Sanctuary",
+    "type": "wildlife sanctuary",
+    "distance": "20 km",
+    "description": "The Kamlang Wildlife Sanctuary is home to a diverse range of flora and fauna, including endangered species like the Bengal tiger and the Asian elephant."
+   },
+   {
+    "name": "Chongkham Village",
+    "type": "village",
+    "distance": "10 km",
+    "description": "Chongkham Village is a picturesque village known for its traditional Tai Khamti houses and vibrant cultural festivals."
+   },
+   {
+    "name": "Lekhapani Oil Field",
+    "type": "oil field",
+    "distance": "15 km",
+    "description": "The Lekhapani Oil Field is one of the oldest oil fields in India, offering insights into the region's industrial heritage."
+   }
+  ]
+ },
+ "golden-temple-amritsar": {
+  "_h": "fffrp0",
+  "name": "Golden Temple Amritsar",
+  "city": "Amritsar",
+  "state": "Punjab",
+  "deity": "Multiple/Other",
+  "type": "Sikh Gurdwara",
+  "extended_description": "Holiest Sikh site. Free langar serves 100,000 daily. Open to all faiths. Most visited site in India.",
+  "how_to_reach": {
+   "by_air": "✈️ Sri Guru Ram Dass Jee International Airport, Amritsar (11km, ~25min). Flights from Delhi (1hr), Mumbai (2hr), many cities. Direct international flights too. Prepaid taxi: ₹300-350.",
+   "by_train": "🚆 Amritsar Railway Station (2km from Golden Temple) — trains from Delhi (6hr Shatabdi), Mumbai (27hr), Jammu (3hr). Very frequent trains from Delhi. Rickshaw from station: ₹60-80.",
+   "by_bus": "🚌 PRTC/PUNBUS Central Bus Stand (2km). Buses from Delhi (8hr, ₹500 Volvo), Chandigarh (3hr), Jammu (4hr). City minibuses run frequently.",
+   "by_taxi": "🚕 From Amritsar station: ₹120-150 cab, ₹60-80 rickshaw. From airport: ₹300-350. From Delhi: ₹8,000-9,000 cab (6hr). From Chandigarh: ₹3,500-4,000. Ola/Uber works in Amritsar.",
+   "local_tips": "💡 Open 24 hours — visit late night (11PM-1AM) for a mystical, less crowded experience. Langar (free kitchen) open round the clock. Head must be covered — free cloth available at entry. Remove shoes at washroom (free locker). Visit Jallianwala Bagh (1km) and Wagah Border (30km) ceremony same day."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Akal Takht",
+    "type": "temple",
+    "distance": "0.1 km",
+    "description": "The highest seat of authority of the Sikh community, located within the Golden Temple complex"
+   },
+   {
+    "name": "Gobindgarh Fort",
+    "type": "heritage",
+    "distance": "0.5 km",
+    "description": "A historic fort that showcases the history and culture of the Sikh empire"
+   },
+   {
+    "name": "Jallianwala Bagh",
+    "type": "heritage",
+    "distance": "0.5 km",
+    "description": "A public park that commemorates the massacre of innocent civilians by British troops in 1919"
+   },
+   {
+    "name": "Wagah Border",
+    "type": "heritage",
+    "distance": "28 km",
+    "description": "The international border between India and Pakistan, known for its elaborate border ceremony"
+   },
+   {
+    "name": "Langar Hall",
+    "type": "food",
+    "distance": "0.1 km",
+    "description": "A large kitchen that serves free meals to thousands of visitors to the Golden Temple every day"
+   },
+   {
+    "name": "Hall Bazaar",
+    "type": "market",
+    "distance": "1 km",
+    "description": "A bustling marketplace that offers a variety of goods, including clothing, shoes, and souvenirs"
+   },
+   {
+    "name": "Durgiana Temple",
+    "type": "temple",
+    "distance": "1.5 km",
+    "description": "A Hindu temple dedicated to Goddess Durga, located near the Golden Temple"
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "gondeshwar-temple-sinnar": {
+  "_h": "9wtd57",
+  "name": "Gondeshwar Temple",
+  "city": "Sinnar",
+  "state": "Maharashtra",
+  "deity": "Shiva (with subsidiary shrines to Surya, Vishnu, Parvati, Ganesha)",
+  "type": "Shaiva",
+  "description": "Gondeshwar Temple stands in Sinnar, a town in Nashik district roughly 30 km southeast of Nashik city on the Nashik-Pune highway. It is a Shiva temple in the Bhumija style, built of basalt and generally dated to the 11th or 12th century under the Seuna (Yadava) dynasty. Local tradition credits a chief named Rav Govinda with commissioning it, though Wikipedia notes that a suggested link to the feudatory Govinda-raja lacks historical evidence. The complex follows a panchayatana plan: a central Shiva shrine with a large linga, surrounded by four smaller shrines to Surya, Vishnu, Parvati and Ganesha, all set on a rectangular platform of about 125 by 95 feet. The main shrine has a Nagara-style tower whose finial has been lost, and a mandapa with porches on three sides. Exterior walls carry scenes from the Ramayana. Wikipedia names Maha Shivratri as the main festival.",
+  "how_to_reach": {
+   "by_road": "Sinnar town is about 27 km from Nashik on the Nashik-Shirdi road; temple is on the north-eastern edge of Sinnar town."
+  }
+ },
+ "gop-sun-temple-gujarat": {
+  "_h": "gbuyh",
+  "name": "Gop Sun Temple Gujarat",
+  "city": "Jamnagar",
+  "state": "Gujarat",
+  "deity": "Surya",
+  "type": "Shaiva",
+  "description": "The Gop Temple stands at Zinavari (also called Juna or Nana Gop) in Jamjodhpur taluka of Jamnagar district, on the Vartu river below Gop hill in the Barda Hills. Locally known as the Surya Mandir, it is generally dated by Wikipedia to the late sixth century, though scholars have proposed anything from the fifth to the early seventh century. Only the square sanctum with its tower survives, about 23 feet high overall and built of dry-laid stone without mortar, with a hollow, corbelled pyramidal spire crowned by an amalaka and decorated with arched window motifs. Its style is described as an unusual variant of Nagara architecture. The Archaeological Survey of India protects it as a Monument of National Importance.",
+  "extended_description": "5th century Surya temple — one of the oldest in Gujarat. Rare Gupta period architecture. Archaeological significance.",
+  "best_time": "Year-round",
+  "dress_code": "Traditional preferred",
+  "festivals": "Makar Sankranti",
+  "timing": "7AM-6PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Ahmedabad Airport / Surat Airport / Rajkot Airport (50-250km from Jamnagar). Taxi from airport to Jamnagar: ₹1,500-6,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Jamnagar Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Gujarat SRTC) connect Jamnagar with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Jamnagar railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet blocks at main entry gates. Maintained by temple trust. Free.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Lakhota Lake",
+    "type": "lake",
+    "distance": "4 km",
+    "description": "Lakhota Lake is a scenic lake with a historic fort and offers boating facilities."
+   },
+   {
+    "name": "Bala Hanuman Temple",
+    "type": "temple",
+    "distance": "5 km",
+    "description": "Bala Hanuman Temple is a famous temple dedicated to Lord Hanuman and is known for its non-stop chanting of the mantra 'Sri Ram, Jai Ram, Jai Jai Ram'."
+   },
+   {
+    "name": "Willington Crescent Park",
+    "type": "park",
+    "distance": "3 km",
+    "description": "Willington Crescent Park is a beautiful park with lush green gardens, walking trails, and a playground for kids."
+   },
+   {
+    "name": "Jamnagar Museum",
+    "type": "museum",
+    "distance": "6 km",
+    "description": "Jamnagar Museum is a museum showcasing the history and culture of the region, with a collection of artifacts, sculptures, and inscriptions."
+   },
+   {
+    "name": "Dwarkadhish Temple",
+    "type": "temple",
+    "distance": "137 km",
+    "description": "Dwarkadhish Temple is a historic temple dedicated to Lord Krishna and is one of the four sacred Char Dham sites in India."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Abhishek Pooja",
+    "description": "Sacred bathing ritual of the deity with panchamrit and water while chanting Vedic hymns.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": true,
+    "best_for": "General blessings and wellbeing"
+   },
+   {
+    "name": "Archana",
+    "description": "Offering of flowers with recitation of the deity's 108 names.",
+    "price": "₹51 – ₹251",
+    "duration": "20 minutes",
+    "is_famous": false,
+    "best_for": "Devotion and daily blessings"
+   },
+   {
+    "name": "Deepa Pooja",
+    "description": "Lighting of oil or ghee lamps before the deity with prayers — the most universal form of temple worship.",
+    "price": "₹51 – ₹501",
+    "duration": "15 minutes",
+    "is_famous": false,
+    "best_for": "Illumination, removing darkness"
+   }
+  ]
+ },
+ "gopnath-mahadev-temple": {
+  "_h": "9f9iw",
+  "name": "Gopnath Mahadev Temple",
+  "city": "Gopnath",
+  "state": "Gujarat",
+  "deity": "Shiva (Gopnath Mahadev)",
+  "type": "Shaiva",
+  "description": "Gopnath Mahadev Temple is a Shiva shrine on the Gulf of Khambhat coast in Talaja taluka of Bhavnagar district, about 22 km from Talaja and some 75 km from Bhavnagar city. The adjoining Gopnath Beach takes its name from the temple. Wikipedia describes the temple as nearly 700 years old, although it gives no source for this figure, so the age should be treated as traditional. The temple is closely linked with the Gujarati poet-saint Narsinh Mehta, who was born in nearby Talaja. According to Wikipedia's article on him, he fasted and meditated for seven days beside a secluded Shiva linga at Gopnath, where Shiva is said to have shown him Krishna and the gopis in the raslila at Vrindavan. Two flags are reported at the site, associated with the Shiva temple and a Vishnu temple, and the beach article also mentions a fort of the Gohil rulers.",
+  "how_to_reach": {
+   "by_air": "Bhavnagar airport is the nearest per gujarattourism Bhavnagar page (about 3.5 km from Bhavnagar town); road distance to Gopnath about 75 km.",
+   "by_road": "About 22 km from Talaja and about 75 km from Bhavnagar city, near Gopnath beach on the Gulf of Khambhat."
+  }
+ },
+ "gorakhnath-temple": {
+  "_h": "1gbmsvp",
+  "name": "Gorakhnath Temple",
+  "city": "Gorakhpur",
+  "state": "Uttar Pradesh",
+  "deity": "Shiva",
+  "type": "Nath Sampradaya",
+  "description": "The Gorakhnath Mandir, also called Gorakhnath Math, sits in the centre of Gorakhpur in eastern Uttar Pradesh, on a campus Wikipedia puts at about 52 acres. The city takes its name from Gorakhnath, a yogi of about the 11th century CE who travelled widely and whose writings belong to the Nath Sampradaya canon; the tradition itself is traced to his guru Matsyendranath. According to Wikipedia, a shrine was raised where Gorakhnath practised, with a chamber associated with his samadhi, halls for other deities and a room of the nine Naths. A flame is said by the temple tradition to have burned since his time. The complex also includes a goshala. Makar Sankranti is a major festival, when devotees offer khichdi to Gorakhnath. The math is led by a mahant. The district administration describes the grounds as a cultural hub, with an evening light and sound show.",
+  "extended_description": "Headquarters of Nath Sampradaya. Gorakhnath — disciple of Matsyendranath. Massive complex with math (monastery).",
+  "best_time": "Year-round",
+  "dress_code": "Traditional attire",
+  "festivals": "Makar Sankranti Mela, Mahashivratri",
+  "timing": "4AM-10PM",
+  "how_to_reach": {
+   "by_air": "✈️ Nearest Airport: Varanasi (LBS Airport) / Lucknow (CSAI Airport) (50-200km from Gorakhpur). Taxi from airport to Gorakhpur: ₹1,500-4,000. Check current flights on MakeMyTrip or Ixigo.",
+   "by_train": "🚆 Nearest Railway Station: Gorakhpur Station or nearest junction. Check trains on IRCTC.co.in. Auto/taxi from station to temple: ₹50-300 depending on distance.",
+   "by_bus": "🚌 State government buses (Uttar Pradesh SRTC) connect Gorakhpur with major cities. Local city buses and share autos available near bus stand. AC Volvo options for long routes.",
+   "by_taxi": "🚕 From Gorakhpur railway station or bus stand to temple: Auto ₹30-100, Cab ₹100-300. Ola/Uber available in most cities. Outstation cabs available from nearby major cities.",
+   "local_tips": "💡 Arrive early morning for shorter queues. For Jain temples — wear white/light attire, no leather items. For hilltop temples — comfortable footwear essential. Check temple official website for festival dates and special darshan timings."
+  },
+  "facilities": {
+   "toilets": "✅ Yes — Toilet facilities available near main entrance. Basic amenities provided.",
+   "parking": "✅ Parking available near temple. ₹20-50/vehicle depending on type.",
+   "drinking_water": "✅ Free drinking water dispensers at entry points.",
+   "prasad": "✅ Temple prasad available at counter — flowers, sweets, coconut depending on deity.",
+   "cloak_room": "✅ Footwear must be removed. Locker/cloak room available at entry.",
+   "accommodation": "✅ Pilgrim rest houses (dharamshala) available near temple. Local hotels nearby.",
+   "wheelchair": "⚠️ Partial access. Contact temple office for assistance.",
+   "atm": "✅ ATM available within 500m of temple.",
+   "medical": "✅ First aid post at temple. Nearest hospital within 5-10km.",
+   "free_meals": "⚠️ During major festivals, free food (bhandara/langar/prasad) is distributed."
+  },
+  "nearby_places": [
+   {
+    "name": "Gita Press",
+    "type": "publishing house",
+    "distance": "3 km",
+    "description": "A world-renowned publishing house dedicated to Hindu religious texts and an important cultural institution in Gorakhpur."
+   },
+   {
+    "name": "Ramgarh Tal Lake",
+    "type": "lake/recreational area",
+    "distance": "6 km",
+    "description": "A large and picturesque lake offering boating, a waterfront promenade, and various leisure activities."
+   },
+   {
+    "name": "Gorakhpur Railway Museum",
+    "type": "museum",
+    "distance": "7 km",
+    "description": "This museum exhibits the rich history and heritage of Indian Railways, especially in the North Eastern region."
+   },
+   {
+    "name": "Vindhyavasini Park",
+    "type": "park",
+    "distance": "6 km",
+    "description": "A beautiful green park situated near Ramgarh Tal, perfect for relaxation and leisurely strolls."
+   },
+   {
+    "name": "Imambara Mubarak Khan",
+    "type": "shrine/historical site",
+    "distance": "2 km",
+    "description": "A historically significant Shia shrine known for its architectural elegance and spiritual importance."
+   }
+  ],
+  "poojas": [
+   {
+    "name": "Rudrabhishek",
+    "description": "Sacred abhishek of the Shivalinga with panchamrit — milk, curd, honey, ghee and water — while chanting Rudra mantras. The most powerful Shiva ritual.",
+    "price": "₹1,100 – ₹5,100",
+    "duration": "1 hour",
+    "is_famous": true,
+    "best_for": "Health, removing obstacles, moksha"
+   },
+   {
+    "name": "Maha Mrityunjaya Jaap",
+    "description": "Chanting of the Maha Mrityunjaya mantra 108 or 1008 times for protection from illness and untimely death.",
+    "price": "₹501 – ₹2,100",
+    "duration": "45 minutes",
+    "is_famous": false,
+    "best_for": "Health, protection, long life"
+   },
+   {
+    "name": "Bilva Archana",
+    "description": "Offering of sacred bilva (bel) leaves to Shivalinga — each leaf representing Brahma, Vishnu and Mahesh. Especially powerful on Mondays.",
+    "price": "₹101 – ₹501",
+    "duration": "30 minutes",
+    "is_famous": false,
+    "best_for": "Blessings, spiritual growth"
+   }
+  ]
+ },
+ "govind-dev-ji-temple-jaipur": {
+  "_h": "1ub9o7r",
+  "name": "Govind Dev Ji Temple",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "deity": "Radha-Govind Dev (Krishna)",
+  "type": "Vaishnava",
+  "description": "Govind Dev Ji Temple lies within the City Palace complex in Jaipur and is dedicated to Krishna as Govind Dev, together with Radha. According to Wikipedia, the image is counted among the seven principal Goswami deities of Vrindavan, and tradition holds that it was made by Bajranabh, Krishna's great-grandson. Rupa Goswami is said to have rediscovered it and built a temple in Vrindavan around 1535. After Vrindavan was attacked in 1670 the icons were moved, first to Kaman, and the journey to Jaipur took many years. Maharaja Sawai Jai Singh II laid out the Kanak Vrindavan garden in 1713, and the deity was installed at Surya Mahal in 1727. A popular account says the deity appeared to the king in a dream and asked to be brought to Jaipur. The temple has a large Satsang Hall with a 119-foot single-span concrete roof. Crowds gather especially at Janmashtami.",
+  "how_to_reach": {
+   "by_road": "Located inside the City Palace complex, in the old city of Jaipur."
+  }
+ }
+}
