@@ -19,6 +19,7 @@ const GROUPS: Group[] = [
     { title: 'Reviews and corrections', desc: 'Read and write reviews, confirm a temple’s details after your visit, or tell us what is wrong.', href: '/yatra/reviews' },
   ] },
   { id: 'plan', title: 'Plan the yatra', lead: 'From the first idea to the packed bag.', items: [
+    { title: 'Ask Yukt, your yatra helper', desc: 'After you sign in, tap the Ask Yukt button and ask about any temple, festival, today’s panchang, a recipe or your karma points, by typing or speaking. She looks up DivyaDarshanam first, then the web, and can read her answers aloud.', href: '/yukt' },
     { title: 'AI yatra planner', desc: 'Give your starting city, destination, days and group, and get a day-by-day plan with stays, budget, season and dress code.', href: '/plan', member: true },
     { title: 'Download and share plans', desc: 'Save a plan as PDF or Word, send it on WhatsApp, or share it with another pilgrim’s account.', href: '/plan', member: true },
     { title: 'Book trains, buses, flights and hotels', desc: 'From any plan or temple page, open IRCTC, ixigo, redBus, MakeMyTrip, Booking.com and others, already pointed at your destination.', href: '/plan' },

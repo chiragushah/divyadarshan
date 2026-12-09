@@ -44,6 +44,7 @@ const NAV: Group[] = [
   { label: "Manifest", href: "/manifest", also: ["/manifest"] },
   { label: "Kuldevi",  href: "/kuldevi",  also: ["/kuldevi"] },
   { label: "My Yatra", items: [
+    { href: "/yukt",          label: "Ask Yukt",        desc: "Your yatra helper: ask by typing or speaking" },
     { href: "/karma",         label: "Karma points",    desc: "Your streak, level and good habits" },
     { href: "/challenges",    label: "Festival challenges", desc: "Short festival goals with bonus points" },
     { href: "/invite",        label: "Invite friends",  desc: "Earn points when friends join" },

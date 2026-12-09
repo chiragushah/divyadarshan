@@ -26,6 +26,7 @@ export const PRIVACY: Record<'en' | 'hi', { title: string; intro: string; sectio
       ]},
       { h: 'AI features', p: [
         'When you use the AI yatra planner, AI search or live price estimates, the text you type is sent to our AI providers (Groq, Google Gemini or Anthropic Claude) to produce the answer. Please do not type health, financial or other sensitive details into these boxes.',
+        'When you talk to Yukt, our chat helper, your questions and her answers are stored for 90 days so the team can check that answers are correct, then deleted automatically. Spoken questions are turned into text by your browser’s own speech service (in Chrome, that is Google); we never receive or keep a recording.',
       ]},
       { h: 'Who else sees your data', p: [
         'Service providers who run the site for us, under contract: Vercel (hosting and photo storage), MongoDB Atlas (database), Google (sign-in and the page translation widget), our email provider, Meta’s WhatsApp Business service (only if you subscribe to WhatsApp alerts) and the AI providers named above. Some of them store data outside India.',
@@ -73,6 +74,7 @@ export const PRIVACY: Record<'en' | 'hi', { title: string; intro: string; sectio
       ]},
       { h: 'AI सुविधाएँ', p: [
         'जब आप AI यात्रा योजनाकार, AI खोज या लाइव क़ीमत का अनुमान इस्तेमाल करते हैं, तो आपका लिखा पाठ जवाब बनाने के लिए हमारे AI सेवा-प्रदाताओं (Groq, Google Gemini या Anthropic Claude) को भेजा जाता है। कृपया इन ख़ानों में स्वास्थ्य, पैसे या दूसरी संवेदनशील जानकारी न लिखें।',
+        'जब आप हमारी चैट सहायक युक्त से बात करते हैं, तो आपके सवाल और उसके जवाब 90 दिन तक रखे जाते हैं ताकि टीम जाँच सके कि जवाब सही हैं; उसके बाद वे अपने आप मिट जाते हैं। बोले गए सवालों को आपके ब्राउज़र की अपनी आवाज़-सेवा (Chrome में Google) लिखित में बदलती है; हमें कोई रिकॉर्डिंग नहीं मिलती और न हम रखते हैं।',
       ]},
       { h: 'आपकी जानकारी और कौन देखता है', p: [
         'साइट चलाने वाले सेवा-प्रदाता, अनुबंध के तहत: Vercel (होस्टिंग और फ़ोटो भंडारण), MongoDB Atlas (डेटाबेस), Google (साइन इन और पेज अनुवाद), हमारा ईमेल सेवा-प्रदाता, Meta की व्हाट्सऐप बिज़नेस सेवा (केवल तब, जब आप व्हाट्सऐप सूचनाएँ लेते हैं) और ऊपर बताए AI सेवा-प्रदाता। इनमें से कुछ जानकारी भारत के बाहर रखते हैं।',

@@ -6,6 +6,7 @@ import PageTracker from '@/components/analytics/PageTracker'
 import PWAInstaller from "@/components/PWAInstaller"
 import AnnouncementBanner from '@/components/layout/AnnouncementBanner'
 import ReferralClaimer from '@/components/membership/ReferralClaimer'
+import YuktLauncher from '@/components/yukt/YuktLauncher'
 
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -22,6 +23,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
     <ContributionBanner />
     <PWAInstaller />
     <ReferralClaimer />
+    <YuktLauncher />
     </>
   )
 }
