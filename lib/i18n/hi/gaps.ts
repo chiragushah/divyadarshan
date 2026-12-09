@@ -389,7 +389,7 @@ const hi: Record<string, string> = {
   "You have used today’s {n} free questions. Members can ask up to {m} a day.": "आपने आज के {n} मुफ़्त सवाल इस्तेमाल कर लिए हैं। सदस्य दिन में {m} सवाल तक पूछ सकते हैं।",
   "Your yatra helper: ask by typing or speaking": "आपकी यात्रा सहायक: लिखकर या बोलकर पूछें",
   "Ask Yukt, your yatra helper": "यात्रा सहायक युक्त से पूछें",
-  "After you sign in, tap the Ask Yukt button and ask about any temple, festival, today’s panchang, a recipe or your karma points, by typing or speaking. She looks up DivyaDarshanam first, then the web, and can read her answers aloud.": "साइन इन के बाद “युक्त से पूछें” दबाएँ और किसी भी मंदिर, पर्व, आज के पंचांग, विधि या अपने कर्म अंकों के बारे में लिखकर या बोलकर पूछें। वह पहले दिव्यदर्शनम् में देखती है, फिर वेब पर, और जवाब बोलकर भी सुना सकती है।",
+  "After you sign in, tap the Ask Yukt button and ask about any temple, festival, today’s panchang, a recipe or your karma points, by typing or speaking, in English, Hindi, Gujarati or Marathi. She looks up DivyaDarshanam first, then the web, and can read her answers aloud.": "साइन इन के बाद “युक्त से पूछें” दबाएँ और किसी भी मंदिर, पर्व, आज के पंचांग, विधि या अपने कर्म अंकों के बारे में अंग्रेज़ी, हिन्दी, गुजराती या मराठी में, लिखकर या बोलकर पूछें। वह पहले दिव्यदर्शनम् में देखती है, फिर वेब पर, और जवाब बोलकर भी सुना सकती है।",
   "Yukt at a temple at sunset": "सूर्यास्त के समय मंदिर पर युक्त",
   "Language": "भाषा",
 }
