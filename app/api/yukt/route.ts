@@ -6,6 +6,8 @@ import { isMember } from '@/lib/membershipServer'
 import { askYukt } from '@/lib/yukt/llm'
 import { istDay } from '@/lib/karma'
 import { getLang, getT } from '@/lib/i18n/server'
+import { isYuktLang, GREETING_GU, GREETING_MR } from '@/lib/yukt/langs'
+import { cloudVoiceReady, speakAllowance } from '@/lib/yukt/voice'
 
 export const dynamic = 'force-dynamic'
 export const maxDuration = 60
@@ -25,7 +27,9 @@ export async function GET() {
   await connectDB()
   const { s, member, limit, used } = await allowance(u.email)
   const lang = getLang()
-  return NextResponse.json({ signedIn: true, enabled: s.enabled, greeting: lang === 'hi' ? s.greeting_hi : s.greeting_en, member, limit, left: Math.max(0, limit - used), voice: { pitch: s.voice_pitch, rate: s.voice_rate } })
+  const cloud = s.cloud_voice && cloudVoiceReady()
+  const sp = cloud ? await speakAllowance(u.email, member, s) : { left: 0 }
+  return NextResponse.json({ signedIn: true, enabled: s.enabled, greeting: lang === 'hi' ? s.greeting_hi : s.greeting_en, greetings: { en: s.greeting_en, hi: s.greeting_hi, gu: GREETING_GU, mr: GREETING_MR }, siteLang: lang, member, limit, left: Math.max(0, limit - used), voice: { pitch: s.voice_pitch, rate: s.voice_rate }, cloudVoice: cloud, speakLeft: sp.left })
 }
 
 // POST {messages:[{role,content}], voice?}: ask Yukt.
@@ -43,7 +47,7 @@ export async function POST(req: NextRequest) {
   const { s, member, limit, used } = await allowance(u.email)
   if (!s.enabled) return NextResponse.json({ error: t('Yukt is resting right now. Please try again later.') }, { status: 503 })
   if (used >= limit) return NextResponse.json({ error: member ? t('You have asked Yukt {n} questions today. She will be back tomorrow morning.', { n: limit }) : t('You have used today’s {n} free questions. Members can ask up to {m} a day.', { n: limit, m: s.member_daily }), upgrade: !member, left: 0 }, { status: 429 })
-  const lang = getLang()
+  const lang = isYuktLang(b.ylang) ? b.ylang : getLang()
   const started = Date.now()
   try {
     const r = await askYukt(history, { email: u.email, lang, name: u.name?.split(' ')[0], webSearch: s.web_search, extra: s.extra_rules })

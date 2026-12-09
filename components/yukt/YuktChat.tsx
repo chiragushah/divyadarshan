@@ -3,14 +3,15 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { Mic, MicOff, Send, Volume2, VolumeX, ThumbsUp, ThumbsDown, Trash2, Square, ExternalLink, Loader2 } from 'lucide-react'
 import { useT, useLang } from '@/lib/i18n/client'
+import { YUKT_LANGS, isYuktLang, type YuktLang } from '@/lib/yukt/langs'
 
 export const YUKT_IMAGE = '/yukt/yukt.png'
 
 type Ln = { title: string; href: string }
 type M = { role: 'user' | 'assistant'; content: string; id?: string; links?: Ln[]; sources?: Ln[]; rating?: number; error?: boolean }
-type Status = { signedIn: boolean; enabled?: boolean; greeting?: string; left?: number; limit?: number; member?: boolean; voice?: { pitch: number; rate: number } }
+type Status = { signedIn: boolean; enabled?: boolean; greeting?: string; left?: number; limit?: number; member?: boolean; voice?: { pitch: number; rate: number }; greetings?: Record<string, string>; cloudVoice?: boolean; speakLeft?: number }
 
-const STORE = 'dd_yukt_chat_v1', SPEAK = 'dd_yukt_speak'
+const STORE = 'dd_yukt_chat_v1', SPEAK = 'dd_yukt_speak', YLANG = 'dd_yukt_lang'
 const load = (): M[] => { try { const a = JSON.parse(localStorage.getItem(STORE) || '[]'); return Array.isArray(a) ? a.slice(-30) : [] } catch { return [] } }
 const save = (m: M[]) => { try { localStorage.setItem(STORE, JSON.stringify(m.slice(-30))) } catch {} }
 
@@ -46,7 +47,9 @@ function Rich({ text }: { text: string }) {
 
 export default function YuktChat({ compact = false, actions }: { compact?: boolean; actions?: React.ReactNode }) {
   const t = useT()
-  const lang = useLang()
+  const siteLang = useLang()
+  const [lang, setLang] = useState<YuktLang>(siteLang === 'hi' ? 'hi' : 'en')
+  const audioRef = useRef<HTMLAudioElement | null>(null)
   const [status, setStatus] = useState<Status | null>(null)
   const [msgs, setMsgs] = useState<M[]>([])
   const [input, setInput] = useState('')
@@ -63,31 +66,54 @@ export default function YuktChat({ compact = false, actions }: { compact?: boole
 
   useEffect(() => {
     setMsgs(load())
+    try { const l = localStorage.getItem(YLANG); if (isYuktLang(l)) setLang(l) } catch {}
     try { setSpeakOn(localStorage.getItem(SPEAK) === '1') } catch {}
     setMicOk(typeof window !== 'undefined' && !!((window as any).SpeechRecognition || (window as any).webkitSpeechRecognition))
     fetch('/api/yukt').then(r => r.json()).then(setStatus).catch(() => setStatus({ signedIn: false }))
-    return () => { try { window.speechSynthesis?.cancel() } catch {} }
+    return () => { try { window.speechSynthesis?.cancel(); audioRef.current?.pause() } catch {} }
   }, [])
   useEffect(() => { endRef.current?.scrollIntoView({ behavior: 'smooth', block: 'end' }) }, [msgs, busy])
 
-  const speak = useCallback((text: string) => {
+  const deviceSpeak = useCallback((text: string) => {
     try {
       const ss = window.speechSynthesis; if (!ss) return
       ss.cancel()
       const u = new SpeechSynthesisUtterance(plain(text))
-      const want = lang === 'hi' ? 'hi' : 'en'
+      const tag = YUKT_LANGS.find(l => l.id === lang)!.speech
+      const want = tag.slice(0, 2)
       const voices = ss.getVoices()
       const female = /female|woman|heera|kalpana|swara|neerja|lekha|veena|aditi|raveena|zira|samantha|google हिन्दी|google uk english female/i
-      const v = voices.find(v => v.lang.toLowerCase().startsWith(want + '-in') && female.test(v.name)) || voices.find(v => v.lang.toLowerCase().startsWith(want + '-in')) || voices.find(v => v.lang.toLowerCase().startsWith(want) && female.test(v.name)) || voices.find(v => v.lang.toLowerCase().startsWith(want))
+      const v = voices.find(v => v.lang.toLowerCase().replace('_', '-').startsWith(want + '-in') && female.test(v.name)) || voices.find(v => v.lang.toLowerCase().replace('_', '-').startsWith(want + '-in')) || voices.find(v => v.lang.toLowerCase().startsWith(want) && female.test(v.name)) || voices.find(v => v.lang.toLowerCase().startsWith(want))
       if (v) u.voice = v
-      u.lang = want === 'hi' ? 'hi-IN' : 'en-IN'
+      u.lang = tag
       u.pitch = status?.voice?.pitch ?? 1.45
       u.rate = status?.voice?.rate ?? 1.02
       u.onstart = () => setSpeaking(true); u.onend = () => setSpeaking(false); u.onerror = () => setSpeaking(false)
       ss.speak(u)
     } catch {}
   }, [lang, status])
-  const stopSpeaking = () => { try { window.speechSynthesis?.cancel() } catch {}; setSpeaking(false) }
+  // Yukt's own voice when the service is set up and today's allowance is left; the device voice otherwise.
+  const speak = useCallback(async (text: string) => {
+    stopSpeaking()
+    if (status?.cloudVoice && (status.speakLeft ?? 0) > 0) {
+      try {
+        setSpeaking(true)
+        const r = await fetch('/api/yukt/speak', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text }) })
+        if (r.ok) {
+          const url = URL.createObjectURL(await r.blob())
+          const au = new Audio(url); audioRef.current = au
+          au.onended = au.onerror = () => { setSpeaking(false); URL.revokeObjectURL(url) }
+          setStatus(s => s && { ...s, speakLeft: Math.max(0, Number(r.headers.get('X-Voice-Left') ?? (s.speakLeft ?? 1) - 1)) })
+          await au.play(); return
+        }
+        if (r.status === 429) setStatus(s => s && { ...s, speakLeft: 0 })
+      } catch {}
+      setSpeaking(false)
+    }
+    deviceSpeak(text)
+  }, [status, deviceSpeak])
+  const stopSpeaking = () => { try { window.speechSynthesis?.cancel(); audioRef.current?.pause() } catch {}; setSpeaking(false) }
+  const pickLang = (l: YuktLang) => { setLang(l); stopSpeaking(); try { localStorage.setItem(YLANG, l) } catch {} }
 
   async function ask(q: string, voice = false) {
     const text = q.trim()
@@ -97,7 +123,7 @@ export default function YuktChat({ compact = false, actions }: { compact?: boole
     const next: M[] = [...msgs, { role: 'user', content: text }]
     setMsgs(next); save(next); setBusy(true)
     try {
-      const r = await fetch('/api/yukt', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: next.filter(m => !m.error).map(m => ({ role: m.role, content: m.content })), voice }) })
+      const r = await fetch('/api/yukt', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: next.filter(m => !m.error).map(m => ({ role: m.role, content: m.content })), voice, ylang: lang }) })
       const j = await r.json().catch(() => ({}))
       if (!r.ok) { setUpgrade(!!j.upgrade); setErr(j.error || t('Yukt could not answer just now. Please try again in a minute.')); if (typeof j.left === 'number') setStatus(s => s && { ...s, left: j.left }); return }
       const done: M[] = [...next, { role: 'assistant', content: j.text, id: j.id, links: j.links, sources: j.sources }]
@@ -114,7 +140,7 @@ export default function YuktChat({ compact = false, actions }: { compact?: boole
     if (!SR) return
     stopSpeaking()
     const rec = new SR()
-    rec.lang = lang === 'hi' ? 'hi-IN' : 'en-IN'
+    rec.lang = YUKT_LANGS.find(l => l.id === lang)!.speech
     rec.interimResults = true; rec.maxAlternatives = 1
     let finalText = ''
     rec.onresult = (e: any) => { let s = ''; for (let i = 0; i < e.results.length; i++) { s += e.results[i][0].transcript; if (e.results[i].isFinal) finalText = s } setInput(s) }
@@ -149,6 +175,7 @@ export default function YuktChat({ compact = false, actions }: { compact?: boole
           <div style={{ fontWeight: 800, fontSize: 16, color: '#7A2E0E' }}>{t('Yukt')}</div>
           <div style={{ fontSize: 12, color: '#8A6A55' }}>{busy ? t('Yukt is thinking…') : speaking ? t('Yukt is speaking…') : listening ? t('Listening…') : t('Your yatra helper')}</div>
         </div>
+        <select aria-label={t('Language')} value={lang} onChange={e => pickLang(e.target.value as YuktLang)} style={{ border: '1px solid #E8D5BC', borderRadius: 8, background: '#fff', padding: '5px 6px', fontSize: 13, color: '#7A2E0E', maxWidth: 96 }}>{YUKT_LANGS.map(l => <option key={l.id} value={l.id}>{l.label}</option>)}</select>
         <button type="button" title={speakOn ? t('Stop reading answers aloud') : t('Read answers aloud')} aria-pressed={speakOn} onClick={() => { const v = !speakOn; setSpeakOn(v); try { localStorage.setItem(SPEAK, v ? '1' : '0') } catch {}; if (!v) stopSpeaking() }} style={iconBtn(speakOn)}>{speakOn ? <Volume2 size={18} /> : <VolumeX size={18} />}</button>
         {msgs.length > 0 && <button type="button" title={t('Clear chat')} onClick={clear} style={iconBtn(false)}><Trash2 size={17} /></button>}
         {actions}
@@ -156,7 +183,7 @@ export default function YuktChat({ compact = false, actions }: { compact?: boole
 
       <div style={{ flex: 1, overflowY: 'auto', padding: 14, minHeight: 0 }} aria-live="polite">
         {msgs.length === 0 && !compact && <img src="/yukt/yukt-scene.jpg" alt={t('Yukt at a temple at sunset')} style={{ width: '100%', aspectRatio: '16 / 9', objectFit: 'cover', objectPosition: '46% 30%', borderRadius: 14, marginBottom: 6, maxHeight: compact ? 170 : 280 }} />}
-        <Bubble who="yukt"><Rich text={status?.greeting || t('Namaste! I am Yukt. Ask me about any temple, festival, today’s panchang, a prasad recipe, or your karma points. You can type, or tap the mic and speak.')} /></Bubble>
+        <Bubble who="yukt"><Rich text={status?.greetings?.[lang] || status?.greeting || t('Namaste! I am Yukt. Ask me about any temple, festival, today’s panchang, a prasad recipe, or your karma points. You can type, or tap the mic and speak.')} /></Bubble>
         {msgs.length === 0 && (
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, margin: '6px 0 12px 46px' }}>
             {starters.map(s => <button key={s} type="button" onClick={() => ask(s)} style={{ fontSize: 13, padding: '6px 11px', borderRadius: 100, border: '1px solid #E9C9A0', background: '#fff', color: '#7A2E0E', cursor: 'pointer', fontWeight: 600 }}>{s}</button>)}

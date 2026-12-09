@@ -7,8 +7,8 @@ import { YuktAvatar } from '@/components/yukt/YuktChat'
 
 type Row = { day: string; lang: string; voice: boolean; tools: string[]; ok: boolean; rating: number; ms: number }
 type Log = { _id: string; email: string; q: string; a?: string; feedback?: string; review?: string; review_note?: string; rating?: number; ok?: boolean; tools?: string[]; lang?: string; voice?: boolean; ms?: number; createdAt: string }
-type Settings = { enabled: boolean; web_search: boolean; free_daily: number; member_daily: number; voice_pitch: number; voice_rate: number; greeting_en: string; greeting_hi: string; extra_rules: string }
-type Data = { daily: Row[]; flagged: Log[]; recent: Log[]; settings: Settings }
+type Settings = { enabled: boolean; web_search: boolean; free_daily: number; member_daily: number; voice_pitch: number; voice_rate: number; cloud_voice: boolean; speak_free_daily: number; speak_member_daily: number; greeting_en: string; greeting_hi: string; extra_rules: string }
+type Data = { daily: Row[]; flagged: Log[]; recent: Log[]; settings: Settings; voiceConfigured?: boolean }
 
 const TOOL_LABEL: Record<string, string> = { none: 'No look-up', search_temples: 'Temple search', get_temple: 'Temple details', festival_info: 'Festival guide', upcoming_festivals: 'Upcoming festivals', panchang: 'Panchang', search_recipes: 'Recipes', my_account: 'Karma & membership', site_help: 'Site help', web_search: 'Web search' }
 const STAGES = ['new', 'reviewing', 'fixed', 'wont_fix'] as const
@@ -40,7 +40,7 @@ export default function YuktAdmin() {
       {tab === 'dash' && <Dashboard d={d} />}
       {tab === 'board' && <Board d={d} reload={load} />}
       {tab === 'recent' && <Recent d={d} />}
-      {tab === 'settings' && <SettingsForm s={d.settings} reload={load} />}
+      {tab === 'settings' && <SettingsForm s={d.settings} reload={load} voiceConfigured={!!d.voiceConfigured} />}
     </div>
   )
 }
@@ -166,7 +166,7 @@ function Recent({ d }: { d: Data }) {
   )
 }
 
-function SettingsForm({ s, reload }: { s: Settings; reload: () => void }) {
+function SettingsForm({ s, reload, voiceConfigured }: { s: Settings; reload: () => void; voiceConfigured: boolean }) {
   const [f, setF] = useState<any>({ ...s })
   const [errors, setErrors] = useState<Record<string, string>>({})
   const [msg, setMsg] = useState('')
@@ -187,6 +187,10 @@ function SettingsForm({ s, reload }: { s: Settings; reload: () => void }) {
     if (!Number.isInteger(fd) || fd < 0 || fd > 500) er.free_daily = '0 to 500'
     if (!Number.isInteger(md) || md < 1 || md > 2000) er.member_daily = '1 to 2,000'
     else if (md < fd) er.member_daily = 'Should be at least the free limit'
+    const sf = Number(f.speak_free_daily), sm = Number(f.speak_member_daily)
+    if (!Number.isInteger(sf) || sf < 0 || sf > 200) er.speak_free_daily = '0 to 200'
+    if (!Number.isInteger(sm) || sm < 0 || sm > 1000) er.speak_member_daily = '0 to 1,000'
+    else if (sm < sf) er.speak_member_daily = 'Should be at least the free limit'
     if (String(f.greeting_en).trim().length < 10) er.greeting_en = 'At least 10 characters'
     if (String(f.greeting_hi).trim().length < 10) er.greeting_hi = 'At least 10 characters'
     if (String(f.extra_rules || '').length > 2000) er.extra_rules = 'Up to 2,000 characters'
@@ -220,7 +224,15 @@ function SettingsForm({ s, reload }: { s: Settings; reload: () => void }) {
           <button type="button" className="btn btn-ghost" onClick={preview}>Play a sample</button>
         </div>
       </Section>
-      <Section n={5} title="Extra guidance" sub="Facts or rules Yukt should follow, one per line. Use this to correct answers from the review board.">
+      <Section n={5} title="Yukt’s own voice" sub="Speaks answers in the cloned voice in English, Hindi, Gujarati and Marathi. Each clip costs a little, so spoken answers are limited per person per day. When the limit is reached or the service is off, the phone’s own voice is used." done={!errors.speak_free_daily && !errors.speak_member_daily}>
+        <p style={{ fontSize: 14, marginBottom: 10, fontWeight: 600, color: voiceConfigured ? '#166534' : '#B45309' }}>{voiceConfigured ? 'Voice service is connected.' : 'Voice service is not connected yet. Add ELEVENLABS_API_KEY and YUKT_VOICE_ID in Vercel, then redeploy.'}</p>
+        <label style={{ display: 'flex', gap: 8, alignItems: 'center', fontWeight: 600, marginBottom: 10 }}><input type="checkbox" checked={!!f.cloud_voice} onChange={e => set('cloud_voice', e.target.checked)} /> Use Yukt’s own voice when available</label>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: 12, alignItems: 'start' }}>
+          <Field label="Free account, spoken answers per day" error={errors.speak_free_daily}><input inputMode="numeric" value={f.speak_free_daily} onChange={e => set('speak_free_daily', e.target.value.replace(/\D/g, ''))} style={inputStyle(!!errors.speak_free_daily)} /></Field>
+          <Field label="Member, spoken answers per day" error={errors.speak_member_daily}><input inputMode="numeric" value={f.speak_member_daily} onChange={e => set('speak_member_daily', e.target.value.replace(/\D/g, ''))} style={inputStyle(!!errors.speak_member_daily)} /></Field>
+        </div>
+      </Section>
+      <Section n={6} title="Extra guidance" sub="Facts or rules Yukt should follow, one per line. Use this to correct answers from the review board.">
         <Field label="Guidance" error={errors.extra_rules} hint={`${String(f.extra_rules || '').length} / 2,000`}><textarea rows={5} value={f.extra_rules || ''} placeholder={'e.g. Kedarnath opens in May; always tell people to check the date on the Shri Badarinath-Kedarnath Temple Committee site.'} onChange={e => set('extra_rules', e.target.value)} style={inputStyle(!!errors.extra_rules)} /></Field>
       </Section>
       {msg && <p role="status" style={{ fontSize: 14, marginBottom: 10, color: msg.startsWith('Saved') ? '#166534' : '#C62828' }}>{msg}</p>}

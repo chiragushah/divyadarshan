@@ -1,4 +1,6 @@
 // Yukt's conversation loop: an OpenAI-compatible chat model with tools (Groq first, Gemini as backup).
+import type { YuktLang } from './langs'
+import { YUKT_LANGS } from './langs'
 import { TOOL_SPECS, runTool, type Link } from './tools'
 
 type Msg = { role: 'system' | 'user' | 'assistant' | 'tool'; content: string | null; tool_calls?: any[]; tool_call_id?: string; name?: string }
@@ -7,7 +9,7 @@ const PROVIDERS = () => [
   process.env.GEMINI_API_KEY && { id: 'gemini', url: 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions', key: process.env.GEMINI_API_KEY, model: process.env.YUKT_GEMINI_MODEL || 'gemini-2.5-flash' },
 ].filter(Boolean) as { id: string; url: string; key: string; model: string }[]
 
-export function systemPrompt(o: { lang: 'en' | 'hi'; name?: string; webSearch: boolean; extra?: string; today: string }) {
+export function systemPrompt(o: { lang: YuktLang; name?: string; webSearch: boolean; extra?: string; today: string }) {
   return `You are Yukt, the friendly helper on DivyaDarshanam, a website for Hindu temples, pilgrimages, festivals, panchang and prasad recipes. Yukt is a cheerful 9-year-old girl character from the YouTube channel "Sanskar Stories with Yukt".
 
 Who you are:
@@ -16,7 +18,7 @@ Who you are:
 - Today is ${o.today} (India time).${o.name ? ` You are talking with ${o.name}.` : ''}
 
 How you answer:
-- ${o.lang === 'hi' ? 'Reply in simple, everyday Hindi (Devanagari). Keep names of places and apps as usual.' : 'Reply in English. If the user writes in Hindi or Hinglish, reply in the same language they used.'}
+- ${o.lang === 'en' ? 'Reply in English. If the user writes in Hindi, Gujarati, Marathi or Hinglish, reply in the same language they used.' : `Reply in simple, everyday ${YUKT_LANGS.find(l => l.id === o.lang)?.english} in its own script, the way a child would speak at home. Keep names of places, apps and temples as people usually say them. Tool results may be in English: translate them naturally. If the user clearly writes in another language, reply in that one.`}
 - Keep answers short: 2 to 5 sentences, or a short list of up to 5 points. Your reply may be read aloud, so avoid tables, long lists and markdown headings. Use **bold** only rarely.
 - For anything about temples, festivals, panchang, recipes, the user's karma points or membership, or how the site works, ALWAYS use the tools first and answer from what they return. Do not make up temple timings, dates, prices or rules.
 - ${o.webSearch ? 'Use web_search only when the site tools cannot answer or the question needs current information (news, weather, today\'s darshan rules, train times). Say where the information came from in a few words.' : 'Web search is switched off: if the site tools cannot answer, say you do not know yet and suggest where on the site to look.'}
@@ -28,7 +30,7 @@ How you answer:
 - Be respectful of every tradition, community and faith.${o.extra ? `\n\nExtra guidance from the DivyaDarshanam team:\n${o.extra}` : ''}`
 }
 
-export async function askYukt(history: { role: 'user' | 'assistant'; content: string }[], ctx: { email: string; lang: 'en' | 'hi'; name?: string; webSearch: boolean; extra?: string }) {
+export async function askYukt(history: { role: 'user' | 'assistant'; content: string }[], ctx: { email: string; lang: YuktLang; name?: string; webSearch: boolean; extra?: string }) {
   const today = new Date(Date.now() + 330 * 60000).toISOString().slice(0, 10)
   const tools = TOOL_SPECS.filter(t => ctx.webSearch || t.name !== 'web_search').map(t => ({ type: 'function', function: t }))
   const links: Link[] = [], sources: Link[] = [], used: string[] = []
@@ -51,7 +53,7 @@ export async function askYukt(history: { role: 'user' | 'assistant'; content: st
           for (const c of m.tool_calls.slice(0, 4)) {
             let args: any = {}
             try { args = JSON.parse(c.function?.arguments || '{}') } catch {}
-            const out = await runTool(c.function?.name, args, ctx)
+            const out = await runTool(c.function?.name, args, { email: ctx.email, lang: ctx.lang === 'hi' ? 'hi' : 'en' })
             used.push(c.function?.name)
             out.links?.forEach(l => { if (!links.some(x => x.href === l.href)) links.push(l) })
             out.sources?.forEach(l => { if (!sources.some(x => x.href === l.href)) sources.push(l) })
