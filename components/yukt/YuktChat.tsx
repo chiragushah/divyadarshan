@@ -155,6 +155,7 @@ export default function YuktChat({ compact = false, actions }: { compact?: boole
       </div>
 
       <div style={{ flex: 1, overflowY: 'auto', padding: 14, minHeight: 0 }} aria-live="polite">
+        {msgs.length === 0 && !compact && <img src="/yukt/yukt-scene.jpg" alt={t('Yukt at a temple at sunset')} style={{ width: '100%', aspectRatio: '16 / 9', objectFit: 'cover', objectPosition: '46% 30%', borderRadius: 14, marginBottom: 6, maxHeight: compact ? 170 : 280 }} />}
         <Bubble who="yukt"><Rich text={status?.greeting || t('Namaste! I am Yukt. Ask me about any temple, festival, today’s panchang, a prasad recipe, or your karma points. You can type, or tap the mic and speak.')} /></Bubble>
         {msgs.length === 0 && (
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, margin: '6px 0 12px 46px' }}>
