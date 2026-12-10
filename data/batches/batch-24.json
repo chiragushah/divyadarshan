@@ -1,0 +1,137 @@
+[
+  {
+    "slug": "namakkal-anjaneyar-temple",
+    "official_website": null,
+    "description": "Namakkal Anjaneyar Temple stands at the foot of Namakkal hill in Namakkal district, Tamil Nadu, on the road towards Salem. Its main image is Anjaneyar, a Hanuman figure carved from a single stone and about 18 feet (5.5 m) tall, shown with folded hands and a sword at the waist, and standing with no roof over the sanctum. The image faces the Narasimha shrine in the foothills, roughly 130 m away. Tradition says Hanuman, returning with a saligrama stone, left it with Lakshmi, who was doing penance to see Narasimha; the stone grew into the hill, and Hanuman is believed to stand in reverence facing Narasimha. The temple is looked after by the Hindu Religious and Charitable Endowments Department of the Tamil Nadu government. The main festival is the fifteen-day Panguni Uthiram in March-April, and devotees commonly offer a garland of vada.",
+    "timings_official": null,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Namakkal_Anjaneyar_Temple",
+        "what_it_supports": "Location at the foot of Namakkal hill, 18 ft single-stone image, no roof over sanctum, faces Narasimha shrine about 130 m away, legend of the saligrama and Lakshmi, HR&CE administration, Panguni Uthiram festival"
+      },
+      {
+        "url": "https://tntemplesproject.in/2022/03/20/anjaneyar-namakkal-namakkal/",
+        "what_it_supports": "18 ft image, saligrama legend, vada offering, distances (Namakkal 2 km, Salem 62 km); gives different timings from Wikipedia"
+      }
+    ],
+    "notes": "Timings conflict between sources (Wikipedia 2015 HR&CE-based page: 6:30 am-1:00 pm and 4:30-9:00 pm; tntemplesproject: 7:00 am-12:00 noon and 4:00-8:30 pm), so timings_official is null. Age conflict (5th vs 6th century, both unsourced), so no century is stated. Neither source is the temple's own site. No official website found. Description deliberately omits 'garland of vada' sourcing beyond tntemplesproject (it says vada malai of black gram); wording kept general. Coordinates from Wikipedia infobox.",
+    "new_temple": {
+      "name": "Namakkal Anjaneyar Temple",
+      "city": "Namakkal",
+      "district": "Namakkal",
+      "state": "Tamil Nadu",
+      "deity": "Hanuman (Anjaneyar)",
+      "type": "Vaishnava",
+      "lat": 11.2222,
+      "lng": 78.1625
+    }
+  },
+  {
+    "slug": "ragigudda-prasanna-anjaneya-swamy-temple-bengaluru",
+    "official_website": null,
+    "description": "Ragigudda Sri Prasanna Anjaneya Swamy Temple stands on a rocky hillock in the 9th Block of Jayanagar, Bengaluru, in a complex of about five acres. The main deity is Prasanna Anjaneya (Hanuman), and the precinct also has a Shivalinga and shrines to Rama, Sita and Lakshmana, with smaller shrines to Ganesha, the Navagrahas and Rajarajeshwari at the foot of the hill. Local tradition says the hill formed from a heap of ragi (finger millet) given by a generous woman, Sudharma, to three guests believed to be the Trimurti, which is how it got the name Ragigudda. The temple was built through the efforts of local devotees, with sources giving 1969 for construction and 1972 for registration, and it is run by a devotees' trust. Hanuman Jayanti, held over about twelve days in December, is the main festival. The Ragigudda station on Namma Metro is a short walk away.",
+    "timings_official": null,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Ragigudda_Anjaneya_Temple",
+        "what_it_supports": "Location in Jayanagar 9th Block, deities and shrines, ragi legend, trust management, 1969/1972 dates, Hanuman Jayanti, Ragigudda metro station (page text appears to be derived from the temple's own site)"
+      },
+      {
+        "url": "https://www.incredibleindia.gov.in/en/karnataka/bengaluru/ragiguda-anjaneya-temple",
+        "what_it_supports": "Ministry of Tourism page: five-acre complex on a knoll, built 1969 and registered 1972, shrines, ragi legend, Hanuman Jayanti over 12 days"
+      }
+    ],
+    "notes": "Timings conflict (Incredible India: 7:00 am-6:00 pm; Wikipedia lists several unlabeled schedules), so timings_official is null. 'Ragigudda Sri Prasanna Anjaneyaswami Temple' also spelled Ragiguddada. Wikipedia text shows 1969/1972 inconsistently; description says 1969 construction and 1972 registration per Incredible India. Temple's own website not confirmed, so official_website is null.",
+    "new_temple": {
+      "name": "Ragigudda Sri Prasanna Anjaneya Swamy Temple",
+      "city": "Bengaluru (Jayanagar 9th Block)",
+      "district": "Bengaluru Urban",
+      "state": "Karnataka",
+      "deity": "Hanuman (Prasanna Anjaneya)",
+      "type": "Vaishnava",
+      "lat": null,
+      "lng": null
+    }
+  },
+  {
+    "slug": "anjaneri-hill-nashik",
+    "official_website": null,
+    "description": "Anjaneri is a hill about 20 km from Nashik on the Trimbak road, in the Trimbakeshwar range of Maharashtra, rising to roughly 1,280 m. It is named after Anjani, and local tradition holds it to be the birthplace of Hanuman, a belief the Marathi saint-poet Eknath's Bhavartha Ramayana connects with Anjana's austerities on the hill; accounts differ, and other places also claim the birthplace. The hill is a popular trek, usually done in 5-6 hours, with caves, an Anjana Mata temple and a hilltop shrine to child Hanuman. It also has a group of rock-cut Jain caves dated roughly to the 11th-12th centuries. The Anjaneri area was declared a conservation reserve in 2017. October to March is the better season for the climb.",
+    "timings_official": null,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Anjaneri",
+        "what_it_supports": "Location about 20 km from Nashik, height about 1,280 m, Hanuman birthplace tradition via Eknath's Bhavartha Ramayana, Jain caves 11th-12th c., 2017 conservation reserve"
+      },
+      {
+        "url": "https://www.incredibleindia.gov.in/en/maharashtra/nashik/anjaneri-hills",
+        "what_it_supports": "Ministry of Tourism page: about 20 km from Nashik, Anjana Devi legend, trek of about 4 km in 5-6 hours, Anjana Mata temple, best season October-March"
+      }
+    ],
+    "notes": "Not a single temple with fixed hours, so timings_official is null. Height differs between sources (1,280 m infobox, about 1,300 m text, 4,264 ft on Incredible India); description says roughly 1,280 m. Wikipedia names no Anjani temple; Incredible India does. Birthplace is a tradition: Anjeyanadri near Hampi is another claimant, hence the wording 'other places also claim'. No official website.",
+    "new_temple": {
+      "name": "Anjaneri Hill (Anjani Mata and Hanuman shrines)",
+      "city": "Anjaneri (near Nashik)",
+      "district": "Nashik",
+      "state": "Maharashtra",
+      "deity": "Hanuman (Anjani Mata)",
+      "type": "Vaishnava",
+      "lat": null,
+      "lng": null
+    }
+  },
+  {
+    "slug": "yantrodharaka-hanuman-temple-hampi",
+    "official_website": null,
+    "description": "Yantrodharaka Hanuman Temple, also called the Pranadeva temple, stands on a hill beside the Tungabhadra river at Hampi in Karnataka, near the Chakratirtha stretch of the river and about 2 km from the Virupaksha Temple. It is linked with the Madhva saint Vyasaraja, the Vijayanagara royal preceptor, who is traditionally said to have installed the image. Hanuman is carved on a granite boulder, seated in padmasana inside a six-cornered yantra, and twelve monkeys around it are said to stand for twelve days of prayer. Tradition places the first meeting of Rama and Hanuman in this area, and a Kodandarama shrine is nearby. Devotees chant the Yantrodharaka Hanuman Stotra here. October to March is the comfortable season to visit. Some lists call this shrine the Hampi Veeranjaneya temple, but the name is not confirmed by the sources used.",
+    "timings_official": null,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Yantrodharaka_Hanuman_Temple,_Hampi",
+        "what_it_supports": "Location, Pranadeva name, Vyasaraja link, six-cornered yantra, padmasana image, twelve monkeys, 15th-century completion (stated), Rama-Hanuman meeting legend"
+      },
+      {
+        "url": "https://karnatakatourism.org/en/attractions/yantrodharaka-temple",
+        "what_it_supports": "Karnataka Tourism: built by Vyasaraja about 500 years ago, about 2 km from Virupaksha Temple, Chakrateertha, twelve monkeys, Srinivasa shrine nearby"
+      }
+    ],
+    "notes": "IDENTITY NEEDS CONFIRMATION: the MSN list says 'Shri Veeranjaneya Temple, Hampi' and gives no further detail. The best-known Hanuman shrine at Hampi is Yantrodharaka (also reached via Chakratirtha), but Anjeyanadri Hill (a separate site across the river, traditionally Hanuman's birthplace) is another Hampi Hanuman site. Reviewer should confirm which one the article meant; this entry is Yantrodharaka. Dates conflict mildly (Karnataka Tourism: about 500 years ago; Wikipedia: 15th century), so description gives no year. Timings not stated by either source: null. No official website.",
+    "new_temple": {
+      "name": "Yantrodharaka Hanuman Temple, Hampi",
+      "city": "Hampi",
+      "district": "Vijayanagara",
+      "state": "Karnataka",
+      "deity": "Hanuman (Yantrodharaka)",
+      "type": "Vaishnava",
+      "lat": null,
+      "lng": null
+    }
+  },
+  {
+    "slug": "hanuman-dandi-temple-devbhumi-dwarka",
+    "official_website": null,
+    "description": "Hanuman Dandi, also called the Makardhwaj Hanuman temple, is on Bet Dwarka, the island off the Gujarat coast near Okha, about 5 km from the main Dwarkadhish temple there. It enshrines Hanuman together with his son Makardhwaj, a pairing that is unusual because Hanuman is usually seen as celibate. In the Ramayana tradition Makardhwaj was born from a drop of Hanuman's sweat swallowed by a fish, and the temple marks the meeting of father and son during the war with Ravana. The deities are shown relaxed, with a club lying between them. One source explains the name Dandi as a Gujarati word for a joyful mood. Bet Dwarka is reached by a short ferry from Okha, and the temple is usually visited along with the Dwarka pilgrimage.",
+    "timings_official": null,
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Hanuman_Dandi_temple",
+        "what_it_supports": "Location on Beyt Dwarka, about 5 km from Dwarkadhish temple, Hanuman and Makardhwaj, legend (page carries a reliability notice, so only broad facts used)"
+      },
+      {
+        "url": "https://devbhumidwarka.nic.in/?p=26559",
+        "what_it_supports": "District website: about 5 km east of the main Sri Krishna temple at Beyt Dwarka, Hanuman and Makaradwaj depicted, club between them, Dandi explained as joyful mood, access via Okha and a ferry"
+      }
+    ],
+    "notes": "Wikipedia page carries a notice that it may be AI-generated and proposed for deletion; only facts also on the district government page (location, Hanuman and Makardhwaj, access, Dandi meaning) are treated as confirmed; the sweat-and-fish birth story is traditional and attributed as such. The article calls it 'Dwarka'; it is on Bet Dwarka island. Timings not given by any source: null. This temple already exists as a bare imported record (Wikidata Q125371967); if its portal slug differs from this one, apply this as a description fill on that record instead of creating a new one. Coordinates 22.4689, 69.1306 from the imported record.",
+    "new_temple": {
+      "name": "Hanuman Dandi Temple (Makardhwaj Temple)",
+      "city": "Bet Dwarka",
+      "district": "Devbhumi Dwarka",
+      "state": "Gujarat",
+      "deity": "Hanuman (with Makardhwaj)",
+      "type": "Vaishnava",
+      "lat": 22.4689,
+      "lng": 69.1306
+    }
+  }
+]

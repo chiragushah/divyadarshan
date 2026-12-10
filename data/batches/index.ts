@@ -21,6 +21,7 @@ import b20 from './batch-20.json'
 import b21 from './batch-21.json'
 import b22 from './batch-22.json'
 import b23 from './batch-23.json'
+import b24 from './batch-24.json'
 
 export interface BatchItem {
   slug: string
@@ -71,4 +72,5 @@ export const BATCHES: Batch[] = [
   { id: 'batch-21', title: 'Batch 21: Hide 13 duplicate entries, keeping one of each pair (reversible)', items: b21 as unknown as BatchItem[] },
   { id: 'batch-22', title: 'Batch 22: Location, tag and website corrections (about 30 temples)', items: b22 as unknown as BatchItem[] },
   { id: 'batch-23', title: 'Batch 23: 5 verified descriptions for previously unverified temples, and 19 unverifiable entries hidden (reversible)', items: b23 as unknown as BatchItem[] },
+  { id: 'batch-24', title: 'Batch 24: 5 Hanuman temples missing from the portal (Namakkal, Ragigudda, Anjaneri, Hampi Yantrodharaka, Bet Dwarka Hanuman Dandi)', items: b24 as unknown as BatchItem[] },
 ]
