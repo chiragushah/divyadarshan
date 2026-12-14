@@ -160,6 +160,7 @@ export interface AIResponse {
   provider: AIProvider
   model: string
   tokens_used?: number
+  truncated?: boolean
 }
 
 export interface PlannerInput {

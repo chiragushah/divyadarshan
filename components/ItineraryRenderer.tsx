@@ -16,6 +16,7 @@ type Piece =
 interface Section { kind: 'intro' | 'day' | 'tips' | 'cost' | 'other'; title: string; num?: number; pieces: Piece[] }
 
 const DAY_RE = /^(?:day|दिन)\s*(\d+)\s*[:\-–—.]?\s*(.*)$/i
+const DAY_PLAIN_RE = /^(?:day|दिन)\s*\d+\s*[:\-–—.]\s*\S/i
 const TIPS_RE = /^(tips|important|things to know|notes?|dress|do note|remember|before you|सुझाव|ज़रूरी|जरूरी|ध्यान दें|टिप्स|नोट)/i
 const COST_RE = /^(total estimated|estimated budget|total cost|budget|cost|expense|ख़र्च|खर्च|कुल ख़र्च|कुल खर्च|बजट|अनुमानित)/i
 // "0 km" / "0 min" carry no information; drop them and tidy the brackets left behind
@@ -35,7 +36,7 @@ function parse(raw: string): Section[] {
   let cur: Section = { kind: 'intro', title: '', pieces: [] }
   const push = () => { if (cur.pieces.length || cur.kind !== 'intro') sections.push(cur) }
   for (let i = 0; i < lines.length; i++) {
-    const line = stripZero(lines[i].trim())
+    const line = stripHash(stripZero(lines[i].trim()))
     if (!line || /^[-_*]{3,}$/.test(line)) continue
     // a table: header row, separator row, body rows
     if (line.startsWith('|') && i + 1 < lines.length && /^\|?\s*:?-{2,}/.test(lines[i + 1].trim())) {
@@ -45,7 +46,7 @@ function parse(raw: string): Section[] {
     }
     if (line.startsWith('|')) { const c = cells(line).filter(Boolean); if (c.length && !/^:?-+:?$/.test(c[0])) cur.pieces.push({ k: 'para', text: c.join(' · ') }); continue }
     const heading = /^#{1,6}\s+/.test(line) ? plain(line) : (/^\*\*[^*]+\*\*:?\s*$/.test(line) ? plain(line).replace(/:$/, '') : '')
-    const dayHere = heading ? DAY_RE.exec(heading) : (/^\*\*\s*(?:day|दिन)\s*\d+/i.test(line) ? DAY_RE.exec(plain(line)) : null)
+    const dayHere = heading ? DAY_RE.exec(heading) : (/^\*\*\s*(?:day|दिन)\s*\d+/i.test(line) || DAY_PLAIN_RE.test(line) ? DAY_RE.exec(plain(line)) : null)
     if (dayHere) { push(); cur = { kind: 'day', num: +dayHere[1], title: dayHere[2].trim(), pieces: [] }; continue }
     if (heading) {
       // a short heading inside a day (### Morning) stays inside the card; top-level ones start a new section
@@ -79,6 +80,7 @@ function inline(text: string) {
 }
 
 const TIME_RE = /^(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)\b/i
+const stripHash = (s: string) => s.replace(/\s#{2,6}\s*(?=\S|$)/g, ' ').replace(/\s#{2,6}$/g, '')
 function icon(label: string) {
   const l = label.toLowerCase()
   const tm = TIME_RE.exec(label.trim())

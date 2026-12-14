@@ -36,6 +36,7 @@ export async function callGroq(
     temperature: 0.7,
   })
   return {
+    truncated:   response.choices[0]?.finish_reason === 'length',
     content:     response.choices[0]?.message?.content || '',
     provider:    'groq',
     model:       AI_MODELS.groq,
@@ -81,32 +82,42 @@ export async function callClaude(
   }
 }
 
+const withTimeout = <T,>(p: Promise<T>, ms: number | undefined, what: string): Promise<T> =>
+  !ms ? p : Promise.race([p, new Promise<T>((_, rej) => setTimeout(() => rej(new Error(`${what} timed out`)), ms))])
+
 export async function routeAI(
   task: AITask,
   systemPrompt: string,
   userMessage: string,
-  options?: { maxTokens?: number; forceProvider?: AIProvider }
+  options?: { maxTokens?: number; forceProvider?: AIProvider; timeoutMs?: number }
 ): Promise<AIResponse> {
   const provider  = options?.forceProvider ?? AI_ROUTING[task]
   const maxTokens = options?.maxTokens
+  const started   = Date.now()
+  // timeoutMs is the whole budget; the first provider may use most of it, a backup gets what is left.
+  const first     = options?.timeoutMs ? Math.round(options.timeoutMs * 0.6) : undefined
+  const left      = () => options?.timeoutMs ? Math.max(options.timeoutMs - (Date.now() - started), 0) : undefined
 
   try {
     switch (provider) {
-      case 'groq':   return await callGroq(systemPrompt, userMessage, maxTokens)
-      case 'gemini': return await callGemini(systemPrompt, userMessage, maxTokens)
-      case 'claude': return await callClaude(systemPrompt, userMessage, maxTokens)
-      default:       return await callGroq(systemPrompt, userMessage, maxTokens)
+      case 'groq':   return await withTimeout(callGroq(systemPrompt, userMessage, maxTokens), first, 'Groq')
+      case 'gemini': return await withTimeout(callGemini(systemPrompt, userMessage, maxTokens), first, 'Gemini')
+      case 'claude': return await withTimeout(callClaude(systemPrompt, userMessage, maxTokens), first, 'Claude')
+      default:       return await withTimeout(callGroq(systemPrompt, userMessage, maxTokens), first, 'Groq')
     }
   } catch (err) {
     console.error(`AI provider ${provider} failed, trying Gemini fallback:`, err)
     // Free backup: Gemini (uses your existing GEMINI_API_KEY). If Gemini also fails
     // and Groq wasn't the provider that already failed, try Groq as a last resort.
     try {
-      return await callGemini(systemPrompt, userMessage, maxTokens)
+      const l = left()
+      if (l !== undefined && l < 5000) throw err
+      return await withTimeout(callGemini(systemPrompt, userMessage, maxTokens), l, 'Gemini')
     } catch (geminiErr) {
       console.error('Gemini fallback also failed:', geminiErr)
-      if (provider !== 'groq') {
-        return await callGroq(systemPrompt, userMessage, maxTokens)
+      const l = left()
+      if (provider !== 'groq' && (l === undefined || l > 5000)) {
+        return await withTimeout(callGroq(systemPrompt, userMessage, maxTokens), l, 'Groq')
       }
       throw err
     }
@@ -122,10 +133,10 @@ FORMAT RULES (strict, the app turns this text into cards):
 - Timeline lines look exactly like: - **6:00 AM** – What to do (distance in km, travel time, mode of transport, and the reason for this timing; include the distance and time ONLY when the person actually moves between places in that hour, and never write "0 km", "0 min" or an empty value). Always the time in bold, then an en dash.
 - Other bullets are "Label: text".
 
-FOOD RULES: This is a vegetarian platform. Suggest only vegetarian, satvik-friendly food and prasad. Never suggest or mention meat, fish, eggs or non-vegetarian options.
+FOOD RULES: This is a vegetarian platform. Suggest only vegetarian food and prasad. Satvik means no onion, garlic, meat, fish or egg; Jain also excludes root vegetables. Name a satvik or Jain dish only when you are sure of it, and mention that fasting days such as Ekadashi or Navratri change the menu. Never suggest or mention meat, fish, eggs or non-vegetarian options (a temple rule saying they are not allowed is fine). For prasad name only the item the temple is known for, say it is bought at the official counters, and for outside food, coconut, garland and footwear rules say to confirm with the temple.
 
-For EVERY day, write a timeline with an entry for roughly every hour from wake-up to sleep (about 5:00 AM to 9:30 PM). Each entry must say: what to do, where, how far it is from the previous stop (km), how long it takes and by what transport, and why this is the right time (for example "go early to beat the queue", "aarti starts at about 6:30 PM", "temple closes 12:30 to 4:00 PM", "avoid midday heat"). Include meals, rest breaks, darshan queue tips and check-in or check-out. On the first and last day include the journey from the starting place with departure and arrival times, the station or airport used, and the last leg by local transport. If the starting place is a small town or village, include how to reach the nearest railway station, bus hub or airport first.
-JOURNEY TIME (train, flight, bus or a long drive): do NOT write hour-by-hour entries while the traveller is on the vehicle. Write ONE entry for the whole journey, for example - **8:00 PM** – Overnight train, about 11 hours. Under the main timeline it is enough to give a short block "On the journey:" with 4 to 6 useful things to do and know, such as: keep ID and ticket handy, what to eat and when, charge phone and power bank, rest or sleep plan, chant or listen to a stotra or bhajan, read about the temple or festival, pack a light shawl or a small bag for valuables, and the last-leg plan on arrival. Use the hourly style again only once the traveller reaches the destination.
+For EVERY day, write a timeline with an entry for roughly every hour from wake-up to sleep (about 5:00 AM to 9:30 PM), except the hours spent on a train, flight, bus or long drive, which follow the JOURNEY TIME rule below. Always write times in the English form, for example **6:00 AM**, in every language. Each entry must say: what to do, where, how far it is from the previous stop (km), how long it takes and by what transport, and why this is the right time (for example "go early to beat the queue", "aarti starts at about 6:30 PM", "temple closes 12:30 to 4:00 PM", "avoid midday heat"). Include meals, rest breaks, darshan queue tips and check-in or check-out. On the first and last day include the journey from the starting place with departure and arrival times, the station or airport used, and the last leg by local transport. If the starting place is a small town or village, include how to reach the nearest railway station, bus hub or airport first.
+JOURNEY TIME (train, flight, bus or a long drive): do NOT write hour-by-hour entries while the traveller is on the vehicle. Write ONE entry for the whole journey, for example - **8:00 PM** – Overnight train, about 11 hours. Put a short block "On the journey:" as the last bullet of that day's timeline, with 4 to 6 useful things to do and know, such as: keep ID and ticket handy, what to eat and when, charge phone and power bank, rest or sleep plan, chant or listen to a stotra or bhajan, read about the temple or festival, pack a light shawl or a small bag for valuables, and the last-leg plan on arrival. Use the hourly style again only once the traveller reaches the destination.
 
 After the timeline of each day add:
 - Nearby temples: 2 to 4 other temples or shrines close by, each with distance from the main stop and the best time to visit
@@ -151,28 +162,28 @@ Respond in exactly this order:
 **Food on the Journey**
 Adapt this to the travel mode(s) in the request and cover each leg (to the destination, local travel, and the return):
 - Pack from home: [vegetarian foods that stay fresh for the journey length, such as thepla, puri-sabzi in dry form, khakhra, roasted chana, dry fruits, fruit, glucose biscuits; what to avoid carrying, such as gravy dishes or cut fruit; a water bottle]
-- By train: [how to order a vegetarian meal in advance through IRCTC e-catering or the pantry car; suggest the stations on this route where food is practical to get, meaning stations with a long enough halt (usually 5 minutes or more), a major junction, or a station where IRCTC e-catering delivers to the seat. Name a station ONLY if you are confident of its halt and that e-catering or stalls work there. Do NOT claim a station is famous for a dish unless that is widely and genuinely true; never attach a regional dish to a station just because of its state or city (for example do not say a city is famous for dhokla unless it truly is). When unsure, simply say a hot vegetarian meal can be ordered by e-catering to the seat at that station, confirmed on the IRCTC app. Food must be what can be eaten at the seat or on the platform in a few minutes: packed thali boxes, puri-sabzi, sandwiches, fruit, snacks. NEVER suggest sit-down meals (such as a banana-leaf meal) on a train or station. Advise ordering a few hours ahead, confirming the station supports e-catering, and the Jain or no onion-garlic option where available. Famous local dishes belong in the destination Local Food section, not at stations]
-- By bus: [pure-vegetarian highway restaurants or well-known rest stops on this road with the usual stop times, and a reminder to carry water and snacks for night buses]
+- By train: [how to order a vegetarian meal in advance through IRCTC e-catering or the pantry car; say that food can be ordered by IRCTC e-catering to the seat at stations that the IRCTC app lists for that train (the app shows the stations and the order cut-off). Never state halt durations. Name a major junction on the route only if you are sure the train passes it. Some trains such as Rajdhani, Shatabdi and Vande Bharat already include meals, and not every train has a pantry car, so say to check the ticket. Do NOT claim a station is famous for a dish unless that is widely and genuinely true; never attach a regional dish to a station just because of its state or city (for example do not say a city is famous for dhokla unless it truly is). When unsure, simply say a hot vegetarian meal can be ordered by e-catering to the seat at that station, confirmed on the IRCTC app. Food must be what can be eaten at the seat or on the platform in a few minutes: packed thali boxes, puri-sabzi, sandwiches, fruit, snacks. NEVER suggest sit-down meals (such as a banana-leaf meal) on a train or station. Advise ordering by the cut-off shown in the app, and asking for the Jain or no onion-garlic option when ordering. Famous local dishes belong in the destination Local Food section, not at stations]
+- By bus: [Do NOT name bus stops, restaurants or stop times. Say to carry water and light snacks, to eat at the operator's scheduled meal stop if it is a pure-veg place, and to confirm the stops with the operator.]
 - By flight: [eat before leaving or at the airport, what the airline sells on board and what to pre-book, the security rules on liquids and wet food in hand baggage, and dry snacks that pack well]
-- By car: [pure-vegetarian stops on the highway spaced about every 2 to 3 hours]
+- By car: [Suggest the kind of stop (pure-veg dhaba or highway restaurant) and an approximate gap of 2 to 3 hours. Name a place only if you are certain it exists.]
 (Include only the modes that apply; for a mixed trip include each one used.) Always give the real station or stop names you are confident about, and say "confirm locally" for anything you are not sure of.
 
 **Travel and Booking**
 Only include the parts that match the travel mode(s) in the request. Accuracy matters more than completeness: if you are not confident of a fact, say "check on IRCTC/NTES" or "confirm locally" instead of guessing. Never invent train numbers, platform numbers or lounge names.
-- Preferred train: [up to 2 well-known trains for this route, each with number, name, usual departure and arrival times and class, marked "approximate"; if unsure, say to search the route on IRCTC]
-- Platform: [give a platform number only where it is widely known for that train at that station, always marked "usually, confirm on the station board or NTES because platforms change"; otherwise skip]
+- Preferred train: [Name up to 2 trains ONLY if you are certain they exist and run on this route: give number and name, a class suggestion, and at most an approximate departure window marked "approx". Never invent a train or a timing. If unsure, say: search the route on the IRCTC app and pick a train that reaches before the temple's opening time.]
+- Platform: Never state a platform number. Say: the platform is announced on the station board and the NTES or IRCTC app close to departure, so reach 45 to 60 minutes early.
 - Tickets: the traveller has ALREADY booked tickets. Do NOT give advice on choosing a berth, seat, class or quota, and do not say anything about booking in this section.
 - Station to stay: [the distance from the station or airport to the stay depends on where the traveller is staying, so give only an approximate travel time by auto-rickshaw or a booked cab to the main temple area, as a range such as 15 to 30 minutes depending on traffic and where you stay; never a single exact km figure]
-- Stations: [facilities at the departure and arrival stations that you are sure of, such as waiting halls, retiring rooms, cloak room, prepaid auto or taxi, and which entrance or side is best for the temple]
-- Airport: [the nearest airport to the destination and the onward road or rail leg with distance and time; terminal, lounges and facilities only if you are sure]
-- Adani airports: [only if the start or destination airport is Mumbai, Navi Mumbai, Ahmedabad, Jaipur, Lucknow, Mangaluru, Guwahati or Thiruvananthapuram, say it is run by Adani and that the Adani One app covers it; do not state tier or point rules, the app shows them]
-Do not repeat IRCTC booking windows or Tatkal timings; the app already shows them.
+- Stations: [Mention only facilities every major station has, such as waiting halls, cloak room and prepaid auto or taxi, and say to confirm at the station. Never say which entrance or side to use.]
+- Airport: [Name the nearest airport to the destination and the onward road or rail leg with an approximate time. Do not mention terminals, lounges or airport facilities.]
+- Adani airports: [Only if the start or destination airport is Mumbai, Navi Mumbai, Ahmedabad, Jaipur, Lucknow, Mangaluru, Guwahati or Thiruvananthapuram, say it is run by Adani and that the Adani One app is available there. Do not promise lounges, Fast Track or tier benefits.]
+Do not state IRCTC rules, fares, refund policy, Aadhaar rules, quotas or booking windows; the page already shows the booking card. Give approximate times as ranges marked "approx".
 
 **Local Food and Prasad**
 - Breakfast: ...
 - Lunch and dinner: ...
 - Prasad: ...
-- Famous old veg eateries: [Include ONLY places you are highly confident exist and are long-established, widely praised pure-vegetarian eateries near this destination (name, area, signature dish, usual busy time). Give 2 to 4 at most; fewer is fine. Never invent a name, rating, review count or address, and never quote a rating. If you are not confident of any, leave this line out completely and do not substitute guesses. End the line with: Confirm timings and recent reviews on Google Maps.]
+- Famous old veg eateries: [Name a place ONLY if you are certain it exists, is long-established and is pure vegetarian: name, area, signature dish. Give at most 3. Do not mention ratings, review counts or addresses. If you are not certain of any, leave this line out and do not guess. End with: Confirm timings and recent reviews on Google Maps.]
 
 **Tips and Things to Know**
 - Dress code: ...

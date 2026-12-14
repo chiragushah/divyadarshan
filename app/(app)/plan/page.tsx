@@ -41,6 +41,7 @@ function PlannerForm() {
     notes:    city && state ? t('Temple located in {city}, {state}.', { city, state }) : '',
   })
   const [result,   setResult]   = useState('')
+  const [truncated, setTruncated] = useState(false)
   const [loading,  setLoading]  = useState(false)
   const [provider, setProvider] = useState('')
   const [error,    setError]    = useState('')
@@ -97,10 +98,11 @@ function PlannerForm() {
           ].filter(Boolean).join(' ')
         }),
       })
-      const data = await res.json()
+      const data = await res.json().catch(() => ({ error: t('The plan took too long. Please try again, or reduce the number of days.') }))
       if (data.error) { setError(data.error); setUpgrade(!!data.upgrade); return }
       setUpgrade(false)
       setResult(data.itinerary)
+      setTruncated(!!data.truncated)
       setProvider(data.provider)
     } catch {
       setError(t('Something went wrong. Please try again.'))
@@ -256,6 +258,7 @@ function PlannerForm() {
           </div>
 
           <ItineraryRenderer text={result} />
+          {truncated && <p style={{ fontSize: 13, color: '#8B1A1A', background: '#FFF5F0', border: '1px solid #FFD4B8', borderRadius: 8, padding: '8px 12px', marginTop: 12 }}>{t('This plan was cut short because it is long. Plan fewer days at a time to see the full budget and tips.')}</p>}
           <TravelGuide mode={form.mode} />
           <PlanActionBar itinerary={result} form={form} />
 
