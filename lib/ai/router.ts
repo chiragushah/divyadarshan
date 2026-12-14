@@ -155,6 +155,15 @@ Adapt this to the travel mode(s) in the request and cover each leg (to the desti
 - By car: [pure-vegetarian stops on the highway spaced about every 2 to 3 hours]
 (Include only the modes that apply; for a mixed trip include each one used.) Always give the real station or stop names you are confident about, and say "confirm locally" for anything you are not sure of.
 
+**Travel and Booking**
+Only include the parts that match the travel mode(s) in the request. Accuracy matters more than completeness: if you are not confident of a fact, say "check on IRCTC/NTES" or "confirm locally" instead of guessing. Never invent train numbers, platform numbers or lounge names.
+- Preferred train: [up to 2 well-known trains for this route, each with number, name, usual departure and arrival times and class, marked "approximate"; if unsure, say to search the route on IRCTC]
+- Platform: [give a platform number only where it is widely known for that train at that station, always marked "usually, confirm on the station board or NTES because platforms change"; otherwise skip]
+- Stations: [facilities at the departure and arrival stations that you are sure of, such as waiting halls, retiring rooms, cloak room, prepaid auto or taxi, and which entrance or side is best for the temple]
+- Airport: [the nearest airport to the destination and the onward road or rail leg with distance and time; terminal, lounges and facilities only if you are sure]
+- Adani airports: [only if the start or destination airport is Mumbai, Navi Mumbai, Ahmedabad, Jaipur, Lucknow, Mangaluru, Guwahati or Thiruvananthapuram, say it is run by Adani and that the Adani One app covers it; do not state tier or point rules, the app shows them]
+Do not repeat IRCTC booking windows or Tatkal timings; the app already shows them.
+
 **Local Food and Prasad**
 - Breakfast: ...
 - Lunch and dinner: ...

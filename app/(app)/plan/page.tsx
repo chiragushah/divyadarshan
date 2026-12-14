@@ -8,6 +8,7 @@ import { Bus, Hotel, Landmark, Loader2, Plane, TrainFront } from 'lucide-react'
 import Link from 'next/link'
 import { finverseLink } from '@/lib/utils'
 import ItineraryRenderer from '@/components/ItineraryRenderer'
+import TravelGuide from '@/components/plan/TravelGuide'
 import PlanActionBar from '@/components/PlanActionBar'
 import PlanMyTripModal from '@/components/PlanMyTripModal'
 import { useT, useLang } from '@/lib/i18n/client'
@@ -255,6 +256,7 @@ function PlannerForm() {
           </div>
 
           <ItineraryRenderer text={result} />
+          <TravelGuide mode={form.mode} />
           <PlanActionBar itinerary={result} form={form} />
 
           {/* Plan My Trip — Premium CTA */}
