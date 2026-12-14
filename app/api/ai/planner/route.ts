@@ -9,6 +9,8 @@ import { getT, getLang } from '@/lib/i18n/server'
 import { aiPlanAllowance } from '@/lib/membershipServer'
 export const dynamic = 'force-dynamic'
 
+export const maxDuration = 60   // detailed hour-by-hour plans take longer to write
+
 export async function POST(req: NextRequest) {
   const start = Date.now()
   const session = await getServerSession(authOptions)
@@ -35,12 +37,12 @@ Travel mode: ${mode || 'Mixed'}.
 ${deity ? `Deity focus: ${deity}.` : ''}
 ${notes ? `Additional context: ${notes}` : ''}
 
-Follow the format rules in your instructions exactly. Vegetarian food only.${lang === 'hi' ? `
+Follow the format rules in your instructions exactly. Make the plan hour by hour with distances, travel times, the right time to visit each place, nearby temples and must-see places for every day. Vegetarian food only.${lang === 'hi' ? `
 
 LANGUAGE: Write the whole answer in simple, everyday Hindi (Devanagari script), as a family would speak it at home. Keep the same structure and markdown formatting. Write each day heading as **दिन 1: [शहर/मंदिर]**, **दिन 2: ...** and so on. Use सुबह/दोपहर/शाम/रात for times, ₹ for money and Western digits (1, 2, 3).` : ''}`
 
   try {
-    const result = await routeAI('planner', SYSTEM_PROMPTS.planner, userMessage, { maxTokens: 3000 })
+    const result = await routeAI('planner', SYSTEM_PROMPTS.planner, userMessage, { maxTokens: 7000 })
     const duration_ms = Date.now() - start
 
     await connectDB()

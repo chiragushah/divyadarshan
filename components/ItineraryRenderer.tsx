@@ -71,8 +71,11 @@ function inline(text: string) {
   return out
 }
 
+const TIME_RE = /^(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm)\b/i
 function icon(label: string) {
   const l = label.toLowerCase()
+  const tm = TIME_RE.exec(label.trim())
+  if (tm) { let h = +tm[1] % 12; if (/pm/i.test(tm[3])) h += 12; return h < 11 ? <Sunrise size={16} /> : h < 16 ? <Sun size={16} /> : h < 19 ? <Sunset size={16} /> : <Moon size={16} /> }
   if (/morning|dawn|sunrise|सुबह|प्रातः/.test(l)) return <Sunrise size={16} />
   if (/afternoon|noon|दोपहर/.test(l)) return <Sun size={16} />
   if (/evening|sunset|aarti|शाम|आरती/.test(l)) return <Sunset size={16} />
@@ -110,6 +113,11 @@ function Pieces({ pieces, accent, ink, withIcons }: { pieces: Piece[]; accent: s
           </div>)
         if (p.k === 'sub') return <div key={j} style={{ fontWeight: 700, fontSize: 14, color: accent }}>{inline(p.text)}</div>
         if (p.k === 'para') return <p key={j} style={{ fontSize: 14, color: ink, lineHeight: 1.65, margin: 0 }}>{inline(p.text)}</p>
+        if (withIcons && TIME_RE.test(p.label)) return (
+          <div key={j} style={{ display: 'flex', gap: 10, alignItems: 'flex-start' }}>
+            <span style={{ flexShrink: 0, minWidth: 74, fontSize: 12.5, fontWeight: 700, color: accent, background: 'rgba(255,255,255,.75)', border: `1px solid ${accent}33`, borderRadius: 999, padding: '3px 10px', textAlign: 'center', marginTop: 1 }}>{p.label}</span>
+            <span style={{ fontSize: 14, color: ink, lineHeight: 1.65 }}>{inline(p.text)}</span>
+          </div>)
         return (
           <div key={j} style={{ display: 'flex', gap: 10, alignItems: 'flex-start' }}>
             <span style={{ flexShrink: 0, marginTop: 2, display: 'inline-flex', color: accent }}>{withIcons ? icon(p.label) : <span style={{ fontSize: 12, marginTop: 1 }}>▸</span>}</span>
