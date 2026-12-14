@@ -9,13 +9,13 @@ export type KarmaAction =
   | 'shop_purchase' | 'shop_redeem' | 'shop_refund'
   | 'referral_join' | 'referral_welcome' | 'referral_member' | 'challenge' | 'membership_redeem'
 
-interface ActionDef { points: number; label: string; how: string; client?: boolean }
+interface ActionDef { points: number; label: string; how: string; client?: boolean; minSeconds?: number }
 
 export const KARMA_ACTIONS: Record<KarmaAction, ActionDef> = {
-  panchang_daily: { points: 5,  label: 'Checked today’s panchang',        how: 'Open the Panchang page, once a day',             client: true },
+  panchang_daily: { points: 5,  label: 'Checked today’s panchang',        how: 'Spend about 30 seconds reading the Panchang page, once a day', client: true, minSeconds: 30 },
   streak_7:       { points: 25, label: '7-day panchang streak',          how: 'Check the panchang 7 days in a row' },
   streak_30:      { points: 100,label: '30-day panchang streak',         how: 'Check the panchang 30 days in a row' },
-  festival_read:  { points: 3,  label: 'Read a festival guide',          how: 'Read a festival guide (once per festival)',      client: true },
+  festival_read:  { points: 3,  label: 'Read a festival guide',          how: 'Read a festival guide for about a minute (once per festival)', client: true, minSeconds: 60 },
   recipe_cooked:  { points: 10, label: 'Made a prasad recipe',           how: 'Tap “I made this” on a prasad recipe',            client: true },
   temple_visit:   { points: 25, label: 'Marked a temple visit',          how: 'Mark a temple as visited (once per temple)' },
   temple_verify:  { points: 5,  label: 'Checked a temple’s details',     how: 'Confirm a temple’s timings and facilities after a visit' },

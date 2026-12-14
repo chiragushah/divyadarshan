@@ -35,6 +35,9 @@ const hi: Record<string, string> = {
 
   // Ways to earn (lib/karma.ts "how")
   'Open the Panchang page, once a day': 'पंचांग पेज खोलें, दिन में एक बार',
+  'Spend about 30 seconds reading the Panchang page, once a day': 'पंचांग पेज पर लगभग 30 सेकंड पढ़ें, दिन में एक बार',
+  'Read a festival guide for about a minute (once per festival)': 'त्योहार मार्गदर्शिका लगभग एक मिनट पढ़ें (हर त्योहार के लिए एक बार)',
+  'Spend a little more time on the page first': 'पहले पेज पर थोड़ा और समय बिताएँ',
   'Check the panchang 7 days in a row': 'लगातार 7 दिन पंचांग देखें',
   'Check the panchang 30 days in a row': 'लगातार 30 दिन पंचांग देखें',
   'Read a festival guide (once per festival)': 'त्योहार मार्गदर्शिका पढ़ें (हर त्योहार के लिए एक बार)',

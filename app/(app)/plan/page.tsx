@@ -11,6 +11,7 @@ import ItineraryRenderer from '@/components/ItineraryRenderer'
 import PlanActionBar from '@/components/PlanActionBar'
 import PlanMyTripModal from '@/components/PlanMyTripModal'
 import { useT, useLang } from '@/lib/i18n/client'
+import { INDIA_STATES } from '@/lib/places'
 import UpgradeNote from '@/components/membership/UpgradeNote'
 
 function PlannerForm() {
@@ -27,6 +28,7 @@ function PlannerForm() {
 
   const [form, setForm] = useState({
     from:     '',
+    from_state: '',
     to:       destination,
     mode:     'Train',
     days:     3,
@@ -79,6 +81,7 @@ function PlannerForm() {
   const generate = async (e: React.FormEvent) => {
     e.preventDefault()
     if (!form.from || !form.to) return
+    if (!form.is_international && !form.from_state) { setError(t('Pick the state you are starting from')); return }
     setLoading(true); setResult(''); setError('')
     try {
       const res = await fetch('/api/ai/planner', {
@@ -128,7 +131,7 @@ function PlannerForm() {
             {city && state && <span className="ml-1" style={{ color: 'var(--muted2)', fontSize: 12 }}>({city}, {state})</span>}
           </div>
           <button
-            onClick={() => setForm({ from: '', to: '', mode: 'Train', days: 3, pilgrims: 2, deity: '', auspicious_date: '', is_international: false, country: '', notes: '' })}
+            onClick={() => setForm({ from: '', from_state: '', to: '', mode: 'Train', days: 3, pilgrims: 2, deity: '', auspicious_date: '', is_international: false, country: '', notes: '' })}
             className="ml-auto text-xs underline"
             style={{ color: 'var(--muted2)' }}>
             {t('Clear')}
@@ -141,9 +144,18 @@ function PlannerForm() {
         <form onSubmit={generate}>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
-              <label className="label">{t('Starting City')}</label>
-              <input className="input" placeholder={t('e.g. Mumbai, Delhi, Pune…')}
+              <label className="label">{t('Starting town, city or village')}</label>
+              <input className="input" placeholder={t('e.g. Pune, Pandharpur, a village…')}
                 value={form.from} onChange={e => set('from', e.target.value)} required />
+            </div>
+            <div>
+              <label className="label">{form.is_international ? t('State or region (optional)') : t('Starting state')}</label>
+              {form.is_international
+                ? <input className="input" value={form.from_state} onChange={e => set('from_state', e.target.value.slice(0, 60))} />
+                : <select className="input" value={form.from_state} onChange={e => set('from_state', e.target.value)} required>
+                    <option value="">{t('Select your state…')}</option>
+                    {INDIA_STATES.map(s => <option key={s} value={s}>{t(s)}</option>)}
+                  </select>}
             </div>
                         {/* International Traveller Toggle */}
             <div className="md:col-span-2">

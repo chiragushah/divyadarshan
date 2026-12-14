@@ -16,7 +16,9 @@ export async function POST(req: NextRequest) {
   const t = getT()
 
   // Fixed: match exact field names sent by the planner form
-  const { from, to, mode, days, pilgrims, deity, notes } = body
+  const { from, to, mode, days, pilgrims, deity, notes, from_state, country, is_international } = body
+  const clip = (v: any, n = 80) => String(v ?? '').replace(/[<>{}\[\]\\]/g, '').trim().slice(0, n)
+  const startPlace = [clip(from), clip(from_state, 60), is_international ? clip(country, 60) : 'India'].filter(Boolean).join(', ')
 
   // Free accounts get a few AI plans a month; members get more (lib/membership.ts). Off until membership is on sale.
   const allowance = await aiPlanAllowance(session?.user?.email)
@@ -27,7 +29,7 @@ export async function POST(req: NextRequest) {
   }, { status: 402 })
 
   const userMessage = `Plan a ${days || 3}-day pilgrimage to ${to} for ${pilgrims || 2} pilgrim(s).
-Starting from: ${from}.
+Starting from: ${startPlace}. This may be a small town or village: work out the nearest railway station, bus hub and airport from there, and include the first leg (local transport to that hub) in the plan.
 Travel mode: ${mode || 'Mixed'}.
 ${deity ? `Deity focus: ${deity}.` : ''}
 ${notes ? `Additional context: ${notes}` : ''}

@@ -51,6 +51,9 @@ export async function POST(req: NextRequest) {
   const b = await req.json().catch(() => ({}))
   const action = b.action as KarmaAction
   if (!KARMA_ACTIONS[action]?.client) return NextResponse.json({ error: getT()('Not allowed') }, { status: 400 })
+  // Reading actions need real time on the page: the browser reports active seconds, and we refuse anything shorter.
+  const need = KARMA_ACTIONS[action].minSeconds ?? 0
+  if (need && !(Number(b.dwell) >= need)) return NextResponse.json({ awarded: 0, error: getT()('Spend a little more time on the page first') })
   let ref = String(b.ref || '').replace(/[^a-z0-9/_-]/gi, '').slice(0, 80)
   if (action === 'panchang_daily') ref = istDay()
   if (!ref) return NextResponse.json({ error: getT()('Missing ref') }, { status: 400 })

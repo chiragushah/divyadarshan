@@ -191,7 +191,7 @@ export default async function FestivalDetailPage({ params }: Props) {
           </div>
         )}
 
-        <KarmaPing action="festival_read" refKey={f.slug} delayMs={15000} />
+        <KarmaPing action="festival_read" refKey={f.slug} />
         {occ && <FestivalPanchang y={occ.date.getFullYear()} m={occ.date.getMonth() + 1} d={occ.date.getDate()} accent={f.accent} approx={occ.approx} />}
 
         {/* Significance */}

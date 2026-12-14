@@ -19,9 +19,9 @@ export function showKarma(k?: KarmaResult | null) {
   if (k.bonus) setTimeout(() => toast.success(t('+{n} karma · {label}', { n: k.bonus!.points, label: t(k.bonus!.label) }), { duration: 3200 }), 900)
 }
 
-export async function claimKarma(action: string, ref = ''): Promise<KarmaResult | null> {
+export async function claimKarma(action: string, ref = '', dwell?: number): Promise<KarmaResult | null> {
   try {
-    const r = await fetch('/api/karma', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action, ref }) })
+    const r = await fetch('/api/karma', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action, ref, dwell }) })
     const j = await r.json()
     showKarma(j)
     return j
