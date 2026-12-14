@@ -260,7 +260,7 @@ function PlannerForm() {
           <ItineraryRenderer text={result} />
           {truncated && <p style={{ fontSize: 13, color: '#8B1A1A', background: '#FFF5F0', border: '1px solid #FFD4B8', borderRadius: 8, padding: '8px 12px', marginTop: 12 }}>{t('This plan was cut short because it is long. Plan fewer days at a time to see the full budget and tips.')}</p>}
           <p style={{ fontSize: 13, lineHeight: 1.6, color: '#5B4B3E', background: '#FFFBF3', border: '1px solid #F0E2C4', borderRadius: 8, padding: '10px 14px', marginTop: 14 }}>
-            {t('This plan is a suggestion based on assumptions. Train, flight and bus timings, travel times, temple timings and costs may vary, so please confirm them before you travel. The stays suggested are only examples; you are free to choose your own. We advise booking your own local travel.')}
+            {t('This plan is a suggestion based on assumptions. Train, flight and bus timings, travel times, temple timings and costs may vary, so please confirm them before you travel. We advise booking your stay near the recommended area or hotel, close to the temple, though you are free to choose your own. We advise booking your own local travel.')}
           </p>
           <TravelGuide mode={form.mode} />
           <PlanActionBar itinerary={result} form={form} />

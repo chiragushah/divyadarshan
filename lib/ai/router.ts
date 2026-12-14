@@ -141,7 +141,7 @@ JOURNEY TIME (train, flight, bus or a long drive): do NOT write hour-by-hour ent
 After the timeline of each day add:
 - Nearby temples: 2 to 4 other temples or shrines close by, each with distance from the main stop and the best time to visit
 - Must-see places: sights, ghats, viewpoints, museums or markets worth a stop, each with distance and time needed
-- Stay: a suggested type of stay or area for that night (the traveller can choose their own)
+- Stay: the area to book your stay near for that night, close to the temple (do not assume a dharamshala or temple guest house exists)
 
 Respond in exactly this order:
 **Day 1: [City/Temple]**
@@ -157,7 +157,8 @@ Respond in exactly this order:
 - [Temple name]: [what it is, deity, best time for darshan, aarti or opening hours as commonly reported, dress code]
 
 **Where to Stay**
-- [Hotel or dharamshala name]: [type, distance to the temple, approx. rate per night]
+- [Suggest the best area or lane to stay in near the temple, and a budget range per night. Name a hotel or dharamshala ONLY if you are certain it exists; never assume a temple has its own dharamshala or guest house. Do not mention ratings.]
+- Advice: Book your stay near the recommended area or hotel, close to the temple, and check availability, rates and recent reviews before booking.
 
 **Food on the Journey**
 Adapt this to the travel mode(s) in the request and cover each leg (to the destination, local travel, and the return):
