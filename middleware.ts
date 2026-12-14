@@ -81,7 +81,7 @@ export async function middleware(request: NextRequest) {
   // Temple pages: signed-out visitors get a short public preview (the page itself decides what to show).
   if (pathname.startsWith('/temple/')) return NextResponse.next()
 
-  const PUBLIC = ['/auth/', '/api/auth', '/api/analytics', '/api/admin', '/api/health',
+  const PUBLIC = ['/auth/', '/api/auth', '/api/analytics', '/api/admin', '/api/health', '/api/stats',
     '/go/', '/api/announcement', '/api/panchang', '/api/whatsapp', '/api/temples', '/api/nearby', '/api/image-proxy', '/api/alerts', '/api/cron', '/api/geocode']
   if (PUBLIC.some(p => pathname.startsWith(p))) return NextResponse.next()
 

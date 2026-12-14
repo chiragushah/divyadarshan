@@ -4,9 +4,11 @@ import { Bot, CalendarDays, ChefHat, HandHeart, Landmark, Tv } from 'lucide-reac
 import { LIVE_DARSHAN } from '@/lib/featureFlags'
 import LiveToday from '@/components/home/LiveToday'
 import { useT } from '@/lib/i18n/client'
+import { useTempleCount } from '@/lib/useTempleCount'
 
 export default function SplashScreen() {
   const t = useT()
+  const templeCount = useTempleCount()
   const audioRef = useRef<HTMLAudioElement>(null)
   const [visible, setVisible] = useState(true)
   const [muted, setMuted] = useState(false)
@@ -151,7 +153,7 @@ export default function SplashScreen() {
           {/* 4 pillars */}
           <div style={{display:'flex',gap:24,marginBottom:24,flexWrap:'wrap',justifyContent:'center',maxWidth:640}}>
             {[
-              {icon:<Landmark size={24}/>,label:'444 Temples'},
+              {icon:<Landmark size={24}/>,label:'{n} Temples'},
               ...(LIVE_DARSHAN ? [{icon:<Tv size={24}/>,label:'Live Darshan'}] : []),
               {icon:<CalendarDays size={24}/>,label:'Panchang & Muhurat'},
               {icon:<ChefHat size={24}/>,label:'Festivals & Prasad'},
@@ -160,7 +162,7 @@ export default function SplashScreen() {
             ].map(p => (
               <div key={p.label} style={{textAlign:'center'}}>
                 <div style={{marginBottom:4,display:'flex',justifyContent:'center',color:'#C0570A'}}>{p.icon}</div>
-                <div style={{fontSize:11,fontWeight:700,color:'#8B1A1A',letterSpacing:'.08em',textTransform:'uppercase'}}>{t(p.label)}</div>
+                <div style={{fontSize:11,fontWeight:700,color:'#8B1A1A',letterSpacing:'.08em',textTransform:'uppercase'}}>{t(p.label, { n: templeCount })}</div>
               </div>
             ))}
           </div>

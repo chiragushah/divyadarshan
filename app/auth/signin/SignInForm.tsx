@@ -1,5 +1,6 @@
 'use client'
 import { useEffect, useState } from 'react'
+import { useTempleCount } from '@/lib/useTempleCount'
 import VerifyNotice from '@/components/auth/VerifyNotice'
 import { useT } from '@/lib/i18n/client'
 import { signIn } from 'next-auth/react'
@@ -30,6 +31,7 @@ const FEATURES = [
 
 export default function SignInForm() {
   const t = useT()
+  const templeCount = useTempleCount()
   const router = useRouter()
   const searchParams = useSearchParams()
   const callbackUrl = searchParams.get('callbackUrl') || '/explore'
@@ -188,7 +190,7 @@ export default function SignInForm() {
             </Link>
 
             <div className="hero">
-              <div className="eyebrow"><span className="ldot" /> {t('444 Temples · Daily Panchang · Festival Guide')}</div>
+              <div className="eyebrow"><span className="ldot" /> {t('{n} Temples · Daily Panchang · Festival Guide', { n: templeCount })}</div>
               <h1>{t('Every sacred temple.')}<br /><em>{t('One companion.')}</em></h1>
               <p className="hero-body">{t('India has over 2 million temples. Planning a pilgrimage means dozens of scattered tabs, outdated blogs, and guesswork on auspicious dates. DivyaDarshanam brings AI-powered planning, savings tools, and a pilgrim community — into one platform.')}</p>
             </div>

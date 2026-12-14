@@ -4,6 +4,7 @@ import LiveToday from '@/components/home/LiveToday'
 import { LIVE_DARSHAN } from '@/lib/featureFlags'
 import { SITE_STATS } from '@/lib/siteStats'
 import { useT } from '@/lib/i18n/client'
+import { useTempleCount } from '@/lib/useTempleCount'
 import LangToggle from '@/components/i18n/LangToggle'
 
 const TEMPLE_CARDS = [
@@ -36,6 +37,7 @@ const CSS = "@import url('https://fonts.googleapis.com/css2?family=Playfair+Disp
 
 export default function HomePage() {
   const t = useT()
+  const templeCount = useTempleCount()
   return (
     <>
       <style dangerouslySetInnerHTML={{__html: CSS}} />
@@ -71,7 +73,7 @@ export default function HomePage() {
 
       <div className="stats">
         <div className="stats-inner">
-          {[{n:String(SITE_STATS.temples),l:'Sacred Temples'},{n:String(SITE_STATS.prasadRecipes),l:'Prasad Recipes'},{n:String(SITE_STATS.states),l:'States & UTs'},{n:'\u20B90',l:'Free Forever'}].map(s => (
+          {[{n:String(templeCount),l:'Sacred Temples'},{n:String(SITE_STATS.prasadRecipes),l:'Prasad Recipes'},{n:String(SITE_STATS.states),l:'States & UTs'},{n:'\u20B90',l:'Free Forever'}].map(s => (
             <div key={s.l}><div className="stat-n">{s.n}</div><div className="stat-l">{t(s.l)}</div></div>
           ))}
         </div>
@@ -110,7 +112,7 @@ export default function HomePage() {
           ))}
         </div>
         <div style={{textAlign:'center',marginTop:40}}>
-          <a href="/explore" style={{display:'inline-flex',alignItems:'center',gap:8,padding:'12px 32px',borderRadius:100,border:'2px solid #8B1A1A',color:'#8B1A1A',textDecoration:'none',fontWeight:700,fontSize:15}}>{t('View All {n} Temples', { n: SITE_STATS.temples })} &rarr;</a>
+          <a href="/explore" style={{display:'inline-flex',alignItems:'center',gap:8,padding:'12px 32px',borderRadius:100,border:'2px solid #8B1A1A',color:'#8B1A1A',textDecoration:'none',fontWeight:700,fontSize:15}}>{t('View All {n} Temples', { n: templeCount })} &rarr;</a>
         </div>
       </div>
 

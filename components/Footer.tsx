@@ -1,10 +1,11 @@
 import Link from 'next/link'
 import Logo from '@/components/Logo'
 import { getT } from '@/lib/i18n/server'
-import { SITE_STATS } from '@/lib/siteStats'
+import { getTempleCount } from '@/lib/siteStats.server'
 
-export default function Footer() {
+export default async function Footer() {
   const t = getT()
+  const templeCount = await getTempleCount()
   return (
     <footer style={{
       background: '#FFFFFF',
@@ -22,7 +23,7 @@ export default function Footer() {
               marginTop: 16, fontSize: 14, color: '#888888', lineHeight: 1.7, maxWidth: 280,
               fontFamily: "'Inter', sans-serif",
             }}>
-              {t("India's most complete temple discovery platform. Explore {n}+ sacred temples, plan pilgrimages and track your yatra journey.", { n: SITE_STATS.temples })}
+              {t("India's most complete temple discovery platform. Explore {n}+ sacred temples, plan pilgrimages and track your yatra journey.", { n: templeCount })}
             </p>
             {/* Tagline */}
             <p style={{ marginTop: 12, fontSize: 12, color: '#C0570A', fontFamily: "'Inter', sans-serif", letterSpacing: '0.05em' }}>

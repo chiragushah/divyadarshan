@@ -1,5 +1,6 @@
 'use client'
 import { useT } from '@/lib/i18n/client'
+import { useTempleCount } from '@/lib/useTempleCount'
 import LangToggle from '@/components/i18n/LangToggle'
 import { SITE_STATS } from '@/lib/siteStats'
 import { KARMA_ACTIONS, LEVELS, DAILY_CAP, type KarmaAction } from '@/lib/karma'
@@ -163,10 +164,11 @@ const CSS = `@import url('https://fonts.googleapis.com/css2?family=Playfair+Disp
 
 export default function FeaturesPage() {
   const t = useT()
+  const templeCount = useTempleCount()
   const price = Math.round(MEMBERSHIP_PRICE_PAISE / 100)
   const top = LEVELS[LEVELS.length - 1].min
   const weekTotal = WEEK.reduce((a, w) => a + w.pts, 0)
-  const fill = (s: string) => t(s, { n: SITE_STATS.temples, s: SITE_STATS.states, r: SITE_STATS.prasadRecipes, p: price, pct: MAX_POINTS_PCT, cap: DAILY_CAP })
+  const fill = (s: string) => t(s, { n: templeCount, s: SITE_STATS.states, r: SITE_STATS.prasadRecipes, p: price, pct: MAX_POINTS_PCT, cap: DAILY_CAP })
   return (
     <div className="fp">
       <style dangerouslySetInnerHTML={{ __html: CSS }} />

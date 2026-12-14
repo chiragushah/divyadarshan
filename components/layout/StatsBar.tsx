@@ -1,7 +1,7 @@
 'use client'
-import { useEffect, useState } from 'react'
 import { useT } from '@/lib/i18n/client'
 import { SITE_STATS } from '@/lib/siteStats'
+import { useTempleCount } from '@/lib/useTempleCount'
 
 const DEFAULT_STATS = [
   { value: String(SITE_STATS.temples), label: 'Sacred Temples' },
@@ -12,14 +12,7 @@ const DEFAULT_STATS = [
 
 export default function StatsBar() {
   const t = useT()
-  const [templeCount, setTempleCount] = useState(String(SITE_STATS.temples))
-
-  useEffect(() => {
-    fetch('/api/health')
-      .then(r => r.json())
-      .then(d => { if (d.temples) setTempleCount(String(d.temples)) })
-      .catch(() => {})
-  }, [])
+  const templeCount = String(useTempleCount())
 
   const stats = [
     { value: templeCount, label: 'Sacred Temples' },

@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { useSession } from 'next-auth/react'
 import { useT } from '@/lib/i18n/client'
-import { SITE_STATS } from '@/lib/siteStats'
+import { useTempleCount } from '@/lib/useTempleCount'
 import { BarChart3, Bell, ChevronRight, HandHeart, Heart, Landmark, Laptop, Map, MapPin, Medal, Phone, Trophy, Users, X } from 'lucide-react'
 
 const AMOUNTS = [5000, 10000, 25000, 50000, 100000]
@@ -27,6 +27,7 @@ const BENEFITS = [
 
 export default function ContributionModal({ onClose }: { onClose: () => void }) {
   const t = useT()
+  const templeCount = useTempleCount()
   const { data: session } = useSession()
   const [step, setStep] = useState<'info' | 'form' | 'success'>('info')
   const [form, setForm] = useState({
@@ -138,7 +139,7 @@ export default function ContributionModal({ onClose }: { onClose: () => void }) 
                       <span style={{ flexShrink:0, display:'inline-flex', color:'#C0570A' }}>{item.icon}</span>
                       <div>
                         <div style={{ fontSize:13, fontWeight:600, color:'#1A0A00', marginBottom:2 }}>{t(item.title)}</div>
-                        <div style={{ fontSize:12, color:'#6B5B4E', lineHeight:1.5 }}>{t(item.desc, { n: SITE_STATS.temples })}</div>
+                        <div style={{ fontSize:12, color:'#6B5B4E', lineHeight:1.5 }}>{t(item.desc, { n: templeCount })}</div>
                       </div>
                     </div>
                   ))}

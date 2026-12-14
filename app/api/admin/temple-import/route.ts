@@ -1,3 +1,4 @@
+import { revalidateTag } from 'next/cache'
 import { NextRequest, NextResponse } from 'next/server'
 import connectDB from '@/lib/mongodb/connect'
 import { AdminSession, Temple } from '@/models'
@@ -37,6 +38,7 @@ export async function POST(req: NextRequest) {
   const states: string[] = Array.isArray(b.states) && b.states.length ? b.states.map(String) : []
   await markAutoImportDone()   // the overnight automatic import must never run after a manual one
   const { batch, inserted, attempted, failed } = await runOpenImport(states)
+  revalidateTag('site-stats')
   return NextResponse.json({ ok: true, batch, inserted, attempted, failed })
 }
 
@@ -46,5 +48,6 @@ export async function DELETE(req: NextRequest) {
   const batch = new URL(req.url).searchParams.get('batch') || ''
   if (!/^open-wikidata-[a-z0-9-]+$/.test(batch)) return NextResponse.json({ error: 'Invalid batch.' }, { status: 400 })
   const r = await (Temple as any).deleteMany({ import_batch: batch, is_basic: true })
+  revalidateTag('site-stats')
   return NextResponse.json({ ok: true, removed: r.deletedCount || 0 })
 }

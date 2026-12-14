@@ -1,4 +1,4 @@
-import { SITE_STATS } from '@/lib/siteStats'
+import { getTempleCount } from '@/lib/siteStats.server'
 export const dynamic = 'force-dynamic'
 import { honestLive } from '@/lib/liveStatus'
 import type { Metadata } from 'next'
@@ -8,11 +8,12 @@ import ExploreClient from './ExploreClient'
 import { getT, getLang } from '@/lib/i18n/server'
 import { templeL } from '@/lib/i18n/content'
 
-export function generateMetadata(): Metadata {
+export async function generateMetadata(): Promise<Metadata> {
   const t = getT()
+  const templeCount = await getTempleCount()
   return {
     title: t('Explore Temples — DivyaDarshanam'),
-    description: t('Browse {n}+ sacred temples across India. Filter by deity, state and more.', { n: SITE_STATS.temples }),
+    description: t('Browse {n}+ sacred temples across India. Filter by deity, state and more.', { n: templeCount }),
   }
 }
 

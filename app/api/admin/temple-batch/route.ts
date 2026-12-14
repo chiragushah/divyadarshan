@@ -1,3 +1,4 @@
+import { revalidateTag } from 'next/cache'
 import { NextRequest, NextResponse } from 'next/server'
 import connectDB from '@/lib/mongodb/connect'
 import { AdminSession } from '@/models'
@@ -28,12 +29,12 @@ export async function POST(req: NextRequest) {
   if (!(await admin(req))) return bad('Unauthorised', 401)
   const b = await req.json().catch(() => ({}))
   if (b.confirm !== 'APPLY') return bad('Type APPLY to confirm.')
-  try { return NextResponse.json({ ok: true, ...(await applyBatch(String(b.batch), Array.isArray(b.slugs) ? b.slugs.map(String) : [])) }) }
+  try { const r = await applyBatch(String(b.batch), Array.isArray(b.slugs) ? b.slugs.map(String) : []); revalidateTag('site-stats'); return NextResponse.json({ ok: true, ...r }) }
   catch (e: any) { return bad(e?.message || 'Could not apply.', 409) }
 }
 
 export async function DELETE(req: NextRequest) {
   if (!(await admin(req))) return bad('Unauthorised', 401)
-  try { return NextResponse.json({ ok: true, ...(await undoBatch(new URL(req.url).searchParams.get('batch') || '')) }) }
+  try { const r = await undoBatch(new URL(req.url).searchParams.get('batch') || ''); revalidateTag('site-stats'); return NextResponse.json({ ok: true, ...r }) }
   catch (e: any) { return bad(e?.message || 'Could not undo.', 409) }
 }

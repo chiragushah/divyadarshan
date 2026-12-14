@@ -1,11 +1,13 @@
 import Link from 'next/link'
+import { getTempleCount } from '@/lib/siteStats.server'
 import type { Metadata } from 'next'
 import { Eye, Flag, HandHeart, Heart, Landmark } from 'lucide-react'
 import { getT, getLang } from '@/lib/i18n/server'
 export function generateMetadata(): Metadata { const t = getT(); return { title: t('About Us | DivyaDarshanam') } }
 
-export default function AboutPage() {
+export default async function AboutPage() {
   const t = getT()
+  const templeCount = await getTempleCount()
   const lang = getLang()
   return (
     <>
@@ -47,7 +49,7 @@ export default function AboutPage() {
           </div>
           <div className="card">
             <h3 style={{display:'flex',alignItems:'center',gap:8}}><Landmark size={20} color="#C0570A"/> {t('What We Built')}</h3>
-            <p>{t('444 temples, AI yatra planner, daily panchang and muhurat, festival guide with prasad recipes, Navagraha shanti guide, pilgrimage journal, group yatra tools and savings goals.')}</p>
+            <p>{t('{n} temples, AI yatra planner, daily panchang and muhurat, festival guide with prasad recipes, Navagraha shanti guide, pilgrimage journal, group yatra tools and savings goals.', { n: templeCount })}</p>
           </div>
           <div className="card">
             <h3 style={{display:'flex',alignItems:'center',gap:8}}><Flag size={20} color="#C0570A"/> {t('Made in India')}</h3>

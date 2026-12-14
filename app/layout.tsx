@@ -1,3 +1,4 @@
+import { getTempleCount } from '@/lib/siteStats.server'
 import type { Metadata } from 'next'
 import { Cormorant_Garamond, Outfit, Noto_Sans_Devanagari, Noto_Serif_Devanagari } from 'next/font/google'
 import { getLang } from '@/lib/i18n/server'
@@ -27,13 +28,15 @@ const outfit = Outfit({
 const devaSans = Noto_Sans_Devanagari({ subsets: ['devanagari'], weight: ['400', '500', '600', '700'], variable: '--font-deva', display: 'swap' })
 const devaSerif = Noto_Serif_Devanagari({ subsets: ['devanagari'], weight: ['500', '600', '700'], variable: '--font-deva-serif', display: 'swap' })
 
-export const metadata: Metadata = {
+export async function generateMetadata(): Promise<Metadata> {
+  const n = await getTempleCount()
+  return {
   metadataBase: new URL('https://divyadarshanam.org'),
   title: {
     default: 'DivyaDarshanam — India\'s Temple Explorer',
     template: '%s | DivyaDarshanam',
   },
-  description: 'Discover 440+ sacred temples across India. Plan your yatra with AI, track savings, log pilgrimages. Your complete pilgrimage companion.',
+  description: `Discover ${n}+ sacred temples across India. Plan your yatra with AI, track savings, log pilgrimages. Your complete pilgrimage companion.`,
   keywords: ['temples india', 'yatra planner', 'pilgrimage guide', 'hindu temples', 'temple darshan', 'divyadarshanam'],
   authors: [{ name: 'DivyaDarshanam' }],
   creator: 'DivyaDarshanam',
@@ -43,7 +46,7 @@ export const metadata: Metadata = {
     url: 'https://divyadarshanam.org',
     siteName: 'DivyaDarshanam',
     title: 'DivyaDarshanam — India\'s Temple Explorer',
-    description: 'Discover 440+ sacred temples. Plan your yatra with AI.',
+    description: `Discover ${n}+ sacred temples. Plan your yatra with AI.`,
     images: [{ url: '/og-image.jpg', width: 1200, height: 630 }],
   },
   twitter: {
@@ -56,6 +59,7 @@ export const metadata: Metadata = {
     icon: '/favicon.ico',
     apple: '/apple-touch-icon.png',
   },
+  }
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
