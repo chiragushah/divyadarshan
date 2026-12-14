@@ -1,88 +1,90 @@
 'use client'
 import { Footprints, Hotel, Landmark, Lightbulb, MapPin, Moon, Sun, Sunrise, Sunset, TrainFront, UtensilsCrossed, Wallet } from 'lucide-react'
 import { useT } from '@/lib/i18n/client'
+import { vegOnly } from '@/lib/ai/vegOnly'
 
 interface Props { text: string }
 
-type Block =
-  | { type: 'day';   num: number; title: string; items: string[] }
-  | { type: 'tips';  items: string[] }
-  | { type: 'cost';  items: string[] }
-  | { type: 'note';  text: string }
+// ---- Reading the AI's text -------------------------------------------------------------------------------
+// The model's markdown is not always tidy (### headings, tables, bold that spans a line), so this reads it
+// the way a markdown viewer would and lays it out in cards.
+type Piece =
+  | { k: 'bullet'; label: string; text: string }
+  | { k: 'para'; text: string }
+  | { k: 'sub'; text: string }
+  | { k: 'table'; head: string[]; rows: string[][] }
+interface Section { kind: 'intro' | 'day' | 'tips' | 'cost' | 'other'; title: string; num?: number; pieces: Piece[] }
 
-function parseItinerary(text: string): Block[] {
-  const lines = text.split('\n').filter(l => l.trim())
-  const blocks: Block[] = []
-  let current: Block | null = null
+const DAY_RE = /^(?:day|दिन)\s*(\d+)\s*[:\-–—.]?\s*(.*)$/i
+const TIPS_RE = /^(tips|important|things to know|notes?|dress|do note|remember|before you|सुझाव|ज़रूरी|जरूरी|ध्यान दें|टिप्स|नोट)/i
+const COST_RE = /^(total estimated|estimated budget|total cost|budget|cost|expense|ख़र्च|खर्च|कुल ख़र्च|कुल खर्च|बजट|अनुमानित)/i
+const plain = (s: string) => s.replace(/\*\*/g, '').replace(/__/g, '').replace(/^#+\s*/, '').replace(/[*_`]+$/g, '').trim()
 
-  for (const raw of lines) {
-    const line = raw.trim().replace(/^\*+/, "").replace(/\*+$/, "")
+function cells(line: string) { return line.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(c => c.trim()) }
 
-    // Day heading ("Day 1: …" or, for Hindi answers, "दिन 1: …")
-    const dayMatch = line.match(/^((?:day|दिन)\s*(\d+))[:\-–—]?\s*(.*)?$/i)
-    if (dayMatch) {
-      if (current) blocks.push(current)
-      current = {
-        type: 'day',
-        num: parseInt(dayMatch[2]),
-        title: dayMatch[3]?.trim().replace(/\*+$/, '').trim() || '',
-        items: [],
-      }
-      continue
+function parse(raw: string): Section[] {
+  const lines = raw.replace(/\r/g, '').split('\n')
+  const sections: Section[] = []
+  let cur: Section = { kind: 'intro', title: '', pieces: [] }
+  const push = () => { if (cur.pieces.length || cur.kind !== 'intro') sections.push(cur) }
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i].trim()
+    if (!line || /^[-_*]{3,}$/.test(line)) continue
+    // a table: header row, separator row, body rows
+    if (line.startsWith('|') && i + 1 < lines.length && /^\|?\s*:?-{2,}/.test(lines[i + 1].trim())) {
+      const head = cells(line); const rows: string[][] = []; i += 2
+      while (i < lines.length && lines[i].trim().startsWith('|')) { rows.push(cells(lines[i])); i++ }
+      i--; cur.pieces.push({ k: 'table', head, rows }); continue
     }
-
-    // Tips / Notes / Important section
-    if (/^(tips|important|notes|things to|do note|remember|before you|सुझाव|ज़रूरी|जरूरी|ध्यान दें|टिप्स|नोट)/i.test(line)) {
-      if (current) blocks.push(current)
-      current = { type: 'tips', items: [] }
-      continue
+    if (line.startsWith('|')) { const c = cells(line).filter(Boolean); if (c.length && !/^:?-+:?$/.test(c[0])) cur.pieces.push({ k: 'para', text: c.join(' · ') }); continue }
+    const heading = /^#{1,6}\s+/.test(line) ? plain(line) : (/^\*\*[^*]+\*\*:?\s*$/.test(line) ? plain(line).replace(/:$/, '') : '')
+    const dayHere = heading ? DAY_RE.exec(heading) : (/^\*\*\s*(?:day|दिन)\s*\d+/i.test(line) ? DAY_RE.exec(plain(line)) : null)
+    if (dayHere) { push(); cur = { kind: 'day', num: +dayHere[1], title: dayHere[2].trim(), pieces: [] }; continue }
+    if (heading) {
+      // a short heading inside a day (### Morning) stays inside the card; top-level ones start a new section
+      if (cur.kind === 'day' && /^#{4,}\s/.test(line)) { cur.pieces.push({ k: 'sub', text: heading }); continue }
+      push(); cur = { kind: COST_RE.test(heading) ? 'cost' : TIPS_RE.test(heading) ? 'tips' : 'other', title: heading, pieces: [] }; continue
     }
-
-    // Cost / Budget section
-    if (/^(cost|budget|expense|estimated|total cost|ख़र्च|खर्च|कुल ख़र्च|कुल खर्च|बजट|अनुमानित)/i.test(line)) {
-      if (current) blocks.push(current)
-      current = { type: 'cost', items: [] }
-      continue
-    }
-
-    // Add item to current block
-    if (current) {
-      const clean = line.replace(/^[-•*✓→▸◆\d+\.\s]+/, '').trim()
-      if (clean && (current.type === 'day' || current.type === 'tips' || current.type === 'cost')) {
-        current.items.push(line)
-      }
-    } else if (line.length > 10) {
-      blocks.push({ type: 'note', text: line })
-    }
+    // "**Total Estimated Budget:** ₹12,000" style lines
+    const kv = /^\*\*([^*]+?):?\*\*:?\s*(.+)$/.exec(line)
+    if (kv && COST_RE.test(kv[1])) { push(); cur = { kind: 'cost', title: plain(kv[1]), pieces: [{ k: 'para', text: kv[2] }] }; continue }
+    const b = /^(?:[-•*▸→✓]|\d+[.)])\s+(.*)$/.exec(line)
+    const body = b ? b[1] : line
+    const lab = /^\**([^:*|]{1,40}?):\**\s+(.*)$/.exec(body) || /^\*\*([^*]{1,40})\*\*\s*[:–-]\s*(.*)$/.exec(body)
+    if (b || lab) cur.pieces.push({ k: 'bullet', label: lab ? plain(lab[1]) : '', text: (lab ? lab[2] : body).trim() })
+    else cur.pieces.push({ k: 'para', text: line })
   }
-
-  if (current) blocks.push(current)
-  return blocks
+  push()
+  return sections
 }
 
-function renderLine(line: string) {
-  // Bold **text**
-  const parts = line.split(/\*\*(.*?)\*\*/g)
-  return parts.map((p, i) =>
-    i % 2 === 1
-      ? <strong key={i} style={{ color: 'var(--crimson)', fontWeight: 600 }}>{p}</strong>
-      : p
-  )
+// bold **text** and italic *text*; leftover stars never show
+function inline(text: string) {
+  const out: any[] = []; const re = /\*\*([^*]+?)\*\*|\*([^*\s][^*]*?)\*/g; let last = 0, m: RegExpExecArray | null, n = 0
+  const clean = (s: string) => s.replace(/\*+/g, '')
+  while ((m = re.exec(text))) {
+    if (m.index > last) out.push(clean(text.slice(last, m.index)))
+    out.push(m[1] ? <strong key={n++} style={{ color: 'var(--crimson)', fontWeight: 600 }}>{m[1]}</strong> : <em key={n++}>{m[2]}</em>)
+    last = re.lastIndex
+  }
+  if (last < text.length) out.push(clean(text.slice(last)))
+  return out
 }
 
-function getTimeIcon(item: string) {
-  const l = item.toLowerCase()
-  if (l.includes('morning') || l.includes('am') || l.includes('dawn') || l.includes('sunrise') || l.startsWith('सुबह')) return <Sunrise size={16}/>
-  if (l.includes('afternoon') || l.includes('noon') || l.includes('lunch') || l.startsWith('दोपहर')) return <Sun size={16}/>
-  if (l.includes('evening') || l.includes('sunset') || l.includes('aarti') || l.startsWith('शाम')) return <Sunset size={16}/>
-  if (l.includes('night') || l.includes('dinner') || l.includes('pm') || l.startsWith('रात')) return <Moon size={16}/>
-  if (l.includes('temple') || l.includes('darshan') || l.includes('puja') || l.includes('मंदिर') || l.includes('दर्शन')) return <Landmark size={16}/>
-  if (l.includes('hotel') || l.includes('stay') || l.includes('check') || l.includes('होटल') || l.startsWith('ठहर') || l.startsWith('रुक')) return <Hotel size={16}/>
-  if (l.includes('train') || l.includes('flight') || l.includes('bus') || l.includes('travel') || l.includes('ट्रेन') || l.includes('बस')) return <TrainFront size={16}/>
-  if (l.includes('food') || l.includes('eat') || l.includes('prasad') || l.includes('breakfast') || l.includes('भोजन') || l.includes('नाश्त')) return <UtensilsCrossed size={16}/>
-  if (l.includes('trek') || l.includes('walk') || l.includes('hike') || l.includes('पैदल')) return <Footprints size={16}/>
-  if (l.includes('₹') || l.includes('cost') || l.includes('budget') || l.includes('ख़र्च') || l.includes('बजट')) return <Wallet size={16}/>
-  return <MapPin size={16}/>
+function icon(label: string) {
+  const l = label.toLowerCase()
+  if (/morning|dawn|sunrise|सुबह|प्रातः/.test(l)) return <Sunrise size={16} />
+  if (/afternoon|noon|दोपहर/.test(l)) return <Sun size={16} />
+  if (/evening|sunset|aarti|शाम|आरती/.test(l)) return <Sunset size={16} />
+  if (/night|रात/.test(l)) return <Moon size={16} />
+  if (/stay|hotel|lodge|check|ठहर|रुक|होटल/.test(l)) return <Hotel size={16} />
+  if (/train|flight|bus|travel|transport|ट्रेन|बस|यात्रा/.test(l)) return <TrainFront size={16} />
+  if (/food|eat|breakfast|lunch|dinner|prasad|snack|भोजन|नाश्त|प्रसाद/.test(l)) return <UtensilsCrossed size={16} />
+  if (/trek|walk|hike|पैदल/.test(l)) return <Footprints size={16} />
+  if (/tip|सुझाव/.test(l)) return <Lightbulb size={16} />
+  if (/cost|budget|₹|ख़र्च|खर्च|बजट/.test(l)) return <Wallet size={16} />
+  if (/temple|darshan|puja|मंदिर|दर्शन|पूजा/.test(l)) return <Landmark size={16} />
+  return <MapPin size={16} />
 }
 
 const DAY_COLORS = [
@@ -95,140 +97,63 @@ const DAY_COLORS = [
   { bg: '#F0FDFA', border: '#99F6E4', accent: '#0F766E', light: '#CCFBF1' },
 ]
 
+function Pieces({ pieces, accent, ink, withIcons }: { pieces: Piece[]; accent: string; ink: string; withIcons?: boolean }) {
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+      {pieces.map((p, j) => {
+        if (p.k === 'table') return (
+          <div key={j} style={{ overflowX: 'auto' }}>
+            <table style={{ borderCollapse: 'collapse', width: '100%', fontSize: 13.5, color: ink }}>
+              <thead><tr>{p.head.map((h, c) => <th key={c} style={{ textAlign: 'left', padding: '7px 10px', borderBottom: `2px solid ${accent}`, color: accent, whiteSpace: 'nowrap' }}>{inline(h)}</th>)}</tr></thead>
+              <tbody>{p.rows.map((r, ri) => <tr key={ri}>{p.head.map((_, c) => <td key={c} style={{ padding: '7px 10px', borderBottom: '1px solid rgba(0,0,0,.08)', verticalAlign: 'top' }}>{inline(r[c] || '')}</td>)}</tr>)}</tbody>
+            </table>
+          </div>)
+        if (p.k === 'sub') return <div key={j} style={{ fontWeight: 700, fontSize: 14, color: accent }}>{inline(p.text)}</div>
+        if (p.k === 'para') return <p key={j} style={{ fontSize: 14, color: ink, lineHeight: 1.65, margin: 0 }}>{inline(p.text)}</p>
+        return (
+          <div key={j} style={{ display: 'flex', gap: 10, alignItems: 'flex-start' }}>
+            <span style={{ flexShrink: 0, marginTop: 2, display: 'inline-flex', color: accent }}>{withIcons ? icon(p.label) : <span style={{ fontSize: 12, marginTop: 1 }}>▸</span>}</span>
+            <span style={{ fontSize: 14, color: ink, lineHeight: 1.65 }}>
+              {p.label && <strong style={{ fontWeight: 700, color: ink }}>{p.label}: </strong>}{inline(p.text)}
+            </span>
+          </div>)
+      })}
+    </div>
+  )
+}
+
 export default function ItineraryRenderer({ text }: Props) {
   const t = useT()
-  const blocks = parseItinerary(text)
-  if (!blocks.length) return null
-
-  const dayBlocks = blocks.filter(b => b.type === 'day') as Extract<Block, { type: 'day' }>[]
-  const tipBlocks = blocks.filter(b => b.type === 'tips') as Extract<Block, { type: 'tips' }>[]
-  const costBlocks = blocks.filter(b => b.type === 'cost') as Extract<Block, { type: 'cost' }>[]
-  const noteBlocks = blocks.filter(b => b.type === 'note') as Extract<Block, { type: 'note' }>[]
-
+  const sections = parse(vegOnly(text))
+  if (!sections.length) return null
+  let dayNo = 0
   return (
-    <div style={{ fontFamily: 'var(--font-sans)' }}>
-
-      {/* Intro notes */}
-      {noteBlocks.slice(0, 1).map((b, i) => (
-        <p key={i} style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.7, marginBottom: 24 }}>
-          {renderLine(b.text)}
-        </p>
-      ))}
-
-      {/* Day cards */}
-      {dayBlocks.length > 0 && (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 16, marginBottom: 24 }}>
-          {dayBlocks.map((day, i) => {
-            const col = DAY_COLORS[i % DAY_COLORS.length]
-            return (
-              <div key={i} style={{
-                border: `1.5px solid ${col.border}`,
-                borderRadius: 12,
-                overflow: 'hidden',
-                background: col.bg,
-              }}>
-                {/* Day header */}
-                <div style={{
-                  background: col.light,
-                  borderBottom: `1.5px solid ${col.border}`,
-                  padding: '12px 20px',
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: 12,
-                }}>
-                  <div style={{
-                    width: 36, height: 36, borderRadius: '50%',
-                    background: col.accent, color: 'white',
-                    display: 'flex', alignItems: 'center', justifyContent: 'center',
-                    fontFamily: 'var(--font-serif)', fontSize: 15, fontWeight: 700,
-                    flexShrink: 0,
-                  }}>
-                    {day.num}
-                  </div>
-                  <div>
-                    <div style={{ fontSize: 11, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: col.accent, opacity: 0.7 }}>
-                      {t('Day {n}', { n: day.num })}
-                    </div>
-                    <div style={{ fontFamily: 'var(--font-serif)', fontSize: 17, fontWeight: 600, color: '#111', lineHeight: 1.2 }}>
-                      {day.title || t('Day {n}', { n: day.num })}
-                    </div>
-                  </div>
-                </div>
-
-                {/* Day items */}
-                <div style={{ padding: '14px 20px', display: 'flex', flexDirection: 'column', gap: 10 }}>
-                  {day.items.map((item, j) => {
-                    const clean = item.replace(/^[-•*✓→▸◆\d+\.\s]+/, '').trim()
-                    const icon = getTimeIcon(clean)
-                    return (
-                      <div key={j} style={{ display: 'flex', gap: 10, alignItems: 'flex-start' }}>
-                        <span style={{ flexShrink: 0, marginTop: 2, display: 'inline-flex', color: col.accent }}>{icon}</span>
-                        <span style={{ fontSize: 14, color: '#333', lineHeight: 1.65 }}>
-                          {renderLine(clean)}
-                        </span>
-                      </div>
-                    )
-                  })}
+    <div style={{ fontFamily: 'var(--font-sans)', display: 'flex', flexDirection: 'column', gap: 16 }}>
+      {sections.map((s, i) => {
+        if (s.kind === 'intro') return <div key={i} style={{ fontSize: 15, color: 'var(--muted)', lineHeight: 1.7 }}><Pieces pieces={s.pieces} accent="var(--crimson)" ink="var(--muted)" /></div>
+        if (s.kind === 'day') {
+          const col = DAY_COLORS[dayNo++ % DAY_COLORS.length]
+          return (
+            <div key={i} style={{ border: `1.5px solid ${col.border}`, borderRadius: 12, overflow: 'hidden', background: col.bg }}>
+              <div style={{ background: col.light, borderBottom: `1.5px solid ${col.border}`, padding: '12px 20px', display: 'flex', alignItems: 'center', gap: 12 }}>
+                <div style={{ width: 36, height: 36, borderRadius: '50%', background: col.accent, color: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-serif)', fontSize: 15, fontWeight: 700, flexShrink: 0 }}>{s.num}</div>
+                <div>
+                  <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '0.08em', color: col.accent, opacity: 0.7 }}>{t('Day {n}', { n: s.num })}</div>
+                  <div style={{ fontFamily: 'var(--font-serif)', fontSize: 17, fontWeight: 600, color: '#111', lineHeight: 1.2 }}>{plain(s.title) || t('Day {n}', { n: s.num })}</div>
                 </div>
               </div>
-            )
-          })}
-        </div>
-      )}
-
-      {/* Tips */}
-      {tipBlocks.map((block, i) => (
-        <div key={i} style={{
-          border: '1.5px solid #FDE68A',
-          borderLeft: '4px solid #F59E0B',
-          borderRadius: 10,
-          background: '#FFFBEB',
-          padding: '14px 18px',
-          marginBottom: 16,
-        }}>
-          <div style={{ fontSize: 12, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#92400E', marginBottom: 10, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-            <Lightbulb size={14}/> {t('Tips & Notes')}
-          </div>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-            {block.items.map((item, j) => {
-              const clean = item.replace(/^[-•*✓→▸◆\d+\.\s]+/, '').trim()
-              return (
-                <div key={j} style={{ display: 'flex', gap: 8, alignItems: 'flex-start' }}>
-                  <span style={{ color: '#F59E0B', fontSize: 12, marginTop: 3, flexShrink: 0 }}>▸</span>
-                  <span style={{ fontSize: 14, color: '#78350F', lineHeight: 1.6 }}>{renderLine(clean)}</span>
-                </div>
-              )
-            })}
-          </div>
-        </div>
-      ))}
-
-      {/* Cost */}
-      {costBlocks.map((block, i) => (
-        <div key={i} style={{
-          border: '1.5px solid #BBF7D0',
-          borderLeft: '4px solid #16A34A',
-          borderRadius: 10,
-          background: '#F0FDF4',
-          padding: '14px 18px',
-          marginBottom: 16,
-        }}>
-          <div style={{ fontSize: 12, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: '#166534', marginBottom: 10, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-            <Wallet size={14}/> {t('Budget Estimate')}
-          </div>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-            {block.items.map((item, j) => {
-              const clean = item.replace(/^[-•*✓→▸◆\d+\.\s]+/, '').trim()
-              return (
-                <div key={j} style={{ display: 'flex', gap: 8, alignItems: 'flex-start' }}>
-                  <span style={{ color: '#16A34A', fontSize: 12, marginTop: 3, flexShrink: 0 }}>▸</span>
-                  <span style={{ fontSize: 14, color: '#14532D', lineHeight: 1.6 }}>{renderLine(clean)}</span>
-                </div>
-              )
-            })}
-          </div>
-        </div>
-      ))}
+              <div style={{ padding: '14px 20px' }}><Pieces pieces={s.pieces} accent={col.accent} ink="#333" withIcons /></div>
+            </div>)
+        }
+        const tone = s.kind === 'tips' ? { bd: '#FDE68A', bar: '#F59E0B', bg: '#FFFBEB', title: '#92400E', ink: '#78350F', ic: <Lightbulb size={14} /> }
+          : s.kind === 'cost' ? { bd: '#BBF7D0', bar: '#16A34A', bg: '#F0FDF4', title: '#166534', ink: '#14532D', ic: <Wallet size={14} /> }
+          : { bd: '#E5E7EB', bar: '#8B1A1A', bg: '#FFFFFF', title: '#7A2E0E', ink: '#333', ic: icon(s.title) }
+        return (
+          <div key={i} style={{ border: `1.5px solid ${tone.bd}`, borderLeft: `4px solid ${tone.bar}`, borderRadius: 10, background: tone.bg, padding: '14px 18px' }}>
+            <div style={{ fontSize: 13, fontWeight: 700, color: tone.title, marginBottom: 10, display: 'inline-flex', alignItems: 'center', gap: 6 }}>{tone.ic} {s.title}</div>
+            <Pieces pieces={s.pieces} accent={tone.bar} ink={tone.ink} />
+          </div>)
+      })}
     </div>
   )
 }

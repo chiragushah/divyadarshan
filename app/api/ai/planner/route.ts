@@ -1,3 +1,4 @@
+import { vegOnly } from '@/lib/ai/vegOnly'
 import { NextRequest, NextResponse } from 'next/server'
 import { getServerSession } from 'next-auth'
 import { authOptions } from '@/lib/auth/options'
@@ -34,12 +35,7 @@ Travel mode: ${mode || 'Mixed'}.
 ${deity ? `Deity focus: ${deity}.` : ''}
 ${notes ? `Additional context: ${notes}` : ''}
 
-Please provide:
-1. A detailed day-by-day itinerary with timings
-2. Key temples and darshan spots to visit
-3. Recommended accommodation near the temple
-4. Local food and prasad tips
-5. Important tips and things to know before visiting${lang === 'hi' ? `
+Follow the format rules in your instructions exactly. Vegetarian food only.${lang === 'hi' ? `
 
 LANGUAGE: Write the whole answer in simple, everyday Hindi (Devanagari script), as a family would speak it at home. Keep the same structure and markdown formatting. Write each day heading as **दिन 1: [शहर/मंदिर]**, **दिन 2: ...** and so on. Use सुबह/दोपहर/शाम/रात for times, ₹ for money and Western digits (1, 2, 3).` : ''}`
 
@@ -58,7 +54,7 @@ LANGUAGE: Write the whole answer in simple, everyday Hindi (Devanagari script), 
       success:     true,
     }).catch(() => {})
 
-    return NextResponse.json({ itinerary: result.content, provider: result.provider })
+    return NextResponse.json({ itinerary: vegOnly(result.content), provider: result.provider })
 
   } catch (err: any) {
     await connectDB()
