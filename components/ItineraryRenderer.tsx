@@ -18,6 +18,13 @@ interface Section { kind: 'intro' | 'day' | 'tips' | 'cost' | 'other'; title: st
 const DAY_RE = /^(?:day|दिन)\s*(\d+)\s*[:\-–—.]?\s*(.*)$/i
 const TIPS_RE = /^(tips|important|things to know|notes?|dress|do note|remember|before you|सुझाव|ज़रूरी|जरूरी|ध्यान दें|टिप्स|नोट)/i
 const COST_RE = /^(total estimated|estimated budget|total cost|budget|cost|expense|ख़र्च|खर्च|कुल ख़र्च|कुल खर्च|बजट|अनुमानित)/i
+// "0 km" / "0 min" carry no information; drop them and tidy the brackets left behind
+const stripZero = (s: string) => s
+  .replace(/(^|[\s(,;])0(?:\.0+)?\s*(?:km|kms|min|mins|minutes?)\b\s*[,;]?/gi, '$1')
+  .replace(/\(\s*[,;]?\s*\)/g, '')
+  .replace(/\(\s*[,;]\s*/g, '(').replace(/\s*[,;]\s*\)/g, ')')
+  .replace(/\(\s+/g, '(').replace(/\s+\)/g, ')')
+  .replace(/\s+([,.;])/g, '$1').replace(/ {2,}/g, ' ')
 const plain = (s: string) => s.replace(/\*\*/g, '').replace(/__/g, '').replace(/^#+\s*/, '').replace(/[*_`]+$/g, '').trim()
 
 function cells(line: string) { return line.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map(c => c.trim()) }
@@ -28,7 +35,7 @@ function parse(raw: string): Section[] {
   let cur: Section = { kind: 'intro', title: '', pieces: [] }
   const push = () => { if (cur.pieces.length || cur.kind !== 'intro') sections.push(cur) }
   for (let i = 0; i < lines.length; i++) {
-    const line = lines[i].trim()
+    const line = stripZero(lines[i].trim())
     if (!line || /^[-_*]{3,}$/.test(line)) continue
     // a table: header row, separator row, body rows
     if (line.startsWith('|') && i + 1 < lines.length && /^\|?\s*:?-{2,}/.test(lines[i + 1].trim())) {

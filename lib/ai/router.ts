@@ -119,7 +119,7 @@ export const SYSTEM_PROMPTS = {
 FORMAT RULES (strict, the app turns this text into cards):
 - Use only the bold headings and "- " bullets shown below. No "#" headings, no tables, no horizontal rules, no emojis.
 - Do not leave a "**" unclosed.
-- Timeline lines look exactly like: - **6:00 AM** – What to do (distance in km, travel time, mode of transport, and the reason for this timing). Always the time in bold, then an en dash.
+- Timeline lines look exactly like: - **6:00 AM** – What to do (distance in km, travel time, mode of transport, and the reason for this timing; include the distance and time ONLY when the person actually moves between places in that hour, and never write "0 km", "0 min" or an empty value). Always the time in bold, then an en dash.
 - Other bullets are "Label: text".
 
 FOOD RULES: This is a vegetarian platform. Suggest only vegetarian, satvik-friendly food and prasad. Never suggest or mention meat, fish, eggs or non-vegetarian options.
@@ -159,6 +159,8 @@ Adapt this to the travel mode(s) in the request and cover each leg (to the desti
 Only include the parts that match the travel mode(s) in the request. Accuracy matters more than completeness: if you are not confident of a fact, say "check on IRCTC/NTES" or "confirm locally" instead of guessing. Never invent train numbers, platform numbers or lounge names.
 - Preferred train: [up to 2 well-known trains for this route, each with number, name, usual departure and arrival times and class, marked "approximate"; if unsure, say to search the route on IRCTC]
 - Platform: [give a platform number only where it is widely known for that train at that station, always marked "usually, confirm on the station board or NTES because platforms change"; otherwise skip]
+- Tickets: the traveller has ALREADY booked tickets. Do NOT give advice on choosing a berth, seat, class or quota, and do not say anything about booking in this section.
+- Station to stay: [the distance from the station or airport to the stay depends on where the traveller is staying, so give only an approximate travel time by auto-rickshaw or a booked cab to the main temple area, as a range such as 15 to 30 minutes depending on traffic and where you stay; never a single exact km figure]
 - Stations: [facilities at the departure and arrival stations that you are sure of, such as waiting halls, retiring rooms, cloak room, prepaid auto or taxi, and which entrance or side is best for the temple]
 - Airport: [the nearest airport to the destination and the onward road or rail leg with distance and time; terminal, lounges and facilities only if you are sure]
 - Adani airports: [only if the start or destination airport is Mumbai, Navi Mumbai, Ahmedabad, Jaipur, Lucknow, Mangaluru, Guwahati or Thiruvananthapuram, say it is run by Adani and that the Adani One app covers it; do not state tier or point rules, the app shows them]
