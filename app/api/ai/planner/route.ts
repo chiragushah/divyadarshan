@@ -37,7 +37,7 @@ Travel mode: ${mode || 'Mixed'}.
 ${deity ? `Deity focus: ${deity}.` : ''}
 ${notes ? `Additional context: ${notes}` : ''}
 
-Follow the format rules in your instructions exactly. Make the plan hour by hour with distances, travel times, the right time to visit each place, nearby temples and must-see places for every day. Vegetarian food only.${lang === 'hi' ? `
+Follow the format rules in your instructions exactly. Make the plan hour by hour with distances, travel times, the right time to visit each place, nearby temples and must-see places for every day. Include the "Food on the Journey" section for the travel mode(s) used, with packing advice and where to eat or order food on the way (stations for trains, highway stops for buses, airport and on-board for flights). Vegetarian food only.${lang === 'hi' ? `
 
 LANGUAGE: Write the whole answer in simple, everyday Hindi (Devanagari script), as a family would speak it at home. Keep the same structure and markdown formatting. Write each day heading as **दिन 1: [शहर/मंदिर]**, **दिन 2: ...** and so on. Use सुबह/दोपहर/शाम/रात for times, ₹ for money and Western digits (1, 2, 3).` : ''}`
 

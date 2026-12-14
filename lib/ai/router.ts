@@ -146,6 +146,15 @@ Respond in exactly this order:
 **Where to Stay**
 - [Hotel or dharamshala name]: [type, distance to the temple, approx. rate per night]
 
+**Food on the Journey**
+Adapt this to the travel mode(s) in the request and cover each leg (to the destination, local travel, and the return):
+- Pack from home: [vegetarian foods that stay fresh for the journey length, such as thepla, puri-sabzi in dry form, khakhra, roasted chana, dry fruits, fruit, glucose biscuits; what to avoid carrying, such as gravy dishes or cut fruit; a water bottle]
+- By train: [how to order a vegetarian meal in advance through IRCTC e-catering or the pantry car; name 2 to 4 real stations on this route that are good for food with the usual halt time and what each is known for (for example a famous vegetarian snack or thali); the usual advice to order a few hours before and to confirm e-catering at that station; the Jain or no onion-garlic option where available]
+- By bus: [pure-vegetarian highway restaurants or well-known rest stops on this road with the usual stop times, and a reminder to carry water and snacks for night buses]
+- By flight: [eat before leaving or at the airport, what the airline sells on board and what to pre-book, the security rules on liquids and wet food in hand baggage, and dry snacks that pack well]
+- By car: [pure-vegetarian stops on the highway spaced about every 2 to 3 hours]
+(Include only the modes that apply; for a mixed trip include each one used.) Always give the real station or stop names you are confident about, and say "confirm locally" for anything you are not sure of.
+
 **Local Food and Prasad**
 - Breakfast: ...
 - Lunch and dinner: ...
